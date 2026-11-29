@@ -1,0 +1,19 @@
+{
+  "status": 202,
+  "statusText": "Accepted",
+  "durationMs": 118,
+  "headers": {
+    "server": "awselb/2.0",
+    "date": "Sun, 29 Nov 2026 22:03:27 GMT",
+    "content-length": "2022",
+    "connection": "keep-alive",
+    "x-amzn-waf-action": "challenge",
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html; charset=UTF-8",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "86400",
+    "access-control-allow-methods": "OPTIONS,GET,POST",
+    "access-control-expose-headers": "x-amzn-waf-action"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title></title>\n    <style>\n        body {\n            font-family: \"Arial\";\n        }\n    </style>\n    <script type=\"text/javascript\">\n    window.awsWafCookieDomainList = [];\n    window.gokuProps = {\n\"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AF8Pjdobs/Fk1bkClZhWFawAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMFg0h5jBW37lTyEw+AgEQgDsINoVcQhrfbLMsQtPsx/s1obKsKDGN1wOOc2NQLPD8XtGfHV1Q/XUaMVZSuBU4VgZmWD7tXHH5E8U+Qg==\",\n          \"iv\":\"CgAGNBqJuAAADPdI\",\n          \"context\":\"ekL/QmgyUw6FwvcNvuR/krHzo4+dKF5GOdahXmcrUTvawkMBQOfjcR3tj6MRftpngv9q9ZqZYuhmXX8zpP6BdMaAgwrrC6gTIZqBb3MqsPEx2THBRUdozBqsgjkrs8jtAqkm+qsoS8WWxBKuCuBvoTO2c9S3nEAsCOeDRGxoMxFxWJ9hYP7o2wRWDu6gFQLh80/fo4VWTGT5fPK64Ap9lTRnOZvGXdroBh7BnFmzZdvKDNRhf1I8CnWhpPIEg2ervH3JfmW2gRI0N+H3fKHkzVt3BUHuY9xduZLkM9mqZqjROITAO1m1g0P2E2QIm/qe0eLJfvbx/SntYS+wzjYy/nq3T0cWJEjoUeoHm4Tt5ff/csdzSiFg+JDjESAV/8yuwC+h2G2mq5I8FkXMb/8=\"\n};\n    </script>\n    <script src=\"https://86efa1b670ce.644752ca.eu-central-1.token.awswaf.com/86efa1b670ce/2a571d06c07d/4f58403ec1f5/challenge.js\"></script>\n</head>\n<body>\n    <div id=\"challenge-container\"></div>\n    <script type=\"text/javascript\">\n        AwsWafIntegration.saveReferrer();\n        AwsWafIntegration.checkForceRefresh().then((forceRefresh) => {\n            if (forceRefresh) {\n                AwsWafIntegration.forceRefreshToken().then(() => {\n                    window.location.reload(true);\n                });\n            } else {\n                AwsWafIntegration.getToken().then(() => {\n                    window.location.reload(true);\n                });\n            }\n        });\n    </script>\n    <noscript>\n        <h1>JavaScript is disabled</h1>\n        In order to continue, we need to verify that you're not a robot.\n        This requires JavaScript. Enable JavaScript and then reload the page.\n    </noscript>\n</body>\n</html>"
+}
