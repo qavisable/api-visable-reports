@@ -1,0 +1,77 @@
+{
+  "status": 200,
+  "statusText": "OK",
+  "durationMs": 542,
+  "headers": {
+    "date": "Thu, 03 Dec 2026 03:47:25 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Cookie",
+    "set-cookie": "***",
+    "x-envoy-upstream-service-time": "430",
+    "access-control-allow-origin": "https://www.europages-staging.de",
+    "strict-transport-security": "max-age=31536000",
+    "x-user-traffic": "external",
+    "content-encoding": "gzip"
+  },
+  "body": {
+    "identity": {
+      "id": "185972c2-f281-46a6-8029-e3ad15c16359",
+      "schema_id": "v2",
+      "schema_url": "https://www.europages-staging.de/.ory/kratos/schemas/djI",
+      "state": "active",
+      "state_changed_at": "2026-12-03T03:47:25.537641586Z",
+      "traits": {
+        "email": "test+17962696447108149@automation.com",
+        "profile_registration": {
+          "surname": "ApiTest",
+          "salutation": "mr",
+          "phone": "+49 - 1701234567",
+          "given_name": "QA",
+          "preferred_language": "en",
+          "country_code": "GB"
+        }
+      },
+      "verifiable_addresses": [
+        {
+          "id": "db5caf30-2763-4285-a765-2af4e59ee0f5",
+          "value": "test+17962696447108149@automation.com",
+          "verified": false,
+          "via": "email",
+          "status": "sent",
+          "created_at": "2026-12-03T03:47:25.547408Z",
+          "updated_at": "2026-12-03T03:47:25.547408Z"
+        }
+      ],
+      "recovery_addresses": [
+        {
+          "id": "1351eaba-9509-4d96-bd0f-50ce5204d3ba",
+          "value": "test+17962696447108149@automation.com",
+          "via": "email",
+          "created_at": "2026-12-03T03:47:25.553576Z",
+          "updated_at": "2026-12-03T03:47:25.553576Z"
+        }
+      ],
+      "metadata_public": null,
+      "created_at": "2026-12-03T03:47:25.540331Z",
+      "updated_at": "2026-12-03T03:47:25.540331Z",
+      "organization_id": null
+    },
+    "continue_with": [
+      {
+        "action": "redirect_browser_to",
+        "redirect_browser_to": "/"
+      },
+      {
+        "action": "show_verification_ui",
+        "flow": {
+          "id": "d390874a-9572-45b2-9ef1-46ae4ea255b0",
+          "verifiable_address": "test+17962696447108149@automation.com",
+          "url": "/.ory/backend/self-service/verification/browser/ui?flow=d390874a-9572-45b2-9ef1-46ae4ea255b0"
+        }
+      }
+    ]
+  }
+}
