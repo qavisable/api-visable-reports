@@ -1,0 +1,443 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 1025,
+  "headers": {
+    "date": "Thu, 03 Dec 2026 03:54:33 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "gzip"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "categoryName": "Machine tools and equipment",
+      "categorySubtitle": "",
+      "categoryType": "root",
+      "categoryLogoUrl": null,
+      "categoryTitle": "Machine tools and equipment on ep : 22915 suppliers & 0 products online",
+      "totalCompanyCount": 22915,
+      "totalProductCount": 0,
+      "childNodes": [
+        {
+          "categoryName": "Pneumatic Tools",
+          "categoryId": "601109",
+          "categoryUrl": "pneumatic-tools-601109"
+        },
+        {
+          "categoryName": "Electric Tools",
+          "categoryId": "601107",
+          "categoryUrl": "electric-tools-601107"
+        },
+        {
+          "categoryName": "Tyre Mounting Devices",
+          "categoryId": "601106",
+          "categoryUrl": "tyre-mounting-devices-601106"
+        },
+        {
+          "categoryName": "Hot Air Guns",
+          "categoryId": "601105",
+          "categoryUrl": "hot-air-guns-601105"
+        },
+        {
+          "categoryName": "Central Lubricating Systems",
+          "categoryId": "601104",
+          "categoryUrl": "central-lubricating-systems-601104"
+        },
+        {
+          "categoryName": "Multifunctional Tools",
+          "categoryId": "601103",
+          "categoryUrl": "multifunctional-tools-601103"
+        },
+        {
+          "categoryName": "Pelletizing Plants",
+          "categoryId": "601101",
+          "categoryUrl": "pelletizing-plants-601101"
+        },
+        {
+          "categoryName": "Bar Loader",
+          "categoryId": "601100",
+          "categoryUrl": "bar-loader-601100"
+        },
+        {
+          "categoryName": "Engraving Devices",
+          "categoryId": "601099",
+          "categoryUrl": "engraving-devices-601099"
+        },
+        {
+          "categoryName": "Pin Markers",
+          "categoryId": "601098",
+          "categoryUrl": "pin-markers-601098"
+        },
+        {
+          "categoryName": "Nailers",
+          "categoryId": "601096",
+          "categoryUrl": "nailers-601096"
+        },
+        {
+          "categoryName": "Paint Spray Systems",
+          "categoryId": "601095",
+          "categoryUrl": "paint-spray-systems-601095"
+        },
+        {
+          "categoryName": "Machine tools and equipment (Other)",
+          "categoryId": "601093",
+          "categoryUrl": "machine-tools-and-equipment-other-601093"
+        },
+        {
+          "categoryName": "Lapping Machines",
+          "categoryId": "601092",
+          "categoryUrl": "lapping-machines-601092"
+        },
+        {
+          "categoryName": "Embossing Machines",
+          "categoryId": "601091",
+          "categoryUrl": "embossing-machines-601091"
+        },
+        {
+          "categoryName": "Balancing Machines",
+          "categoryId": "601090",
+          "categoryUrl": "balancing-machines-601090"
+        },
+        {
+          "categoryName": "Shaping Machines",
+          "categoryId": "601089",
+          "categoryUrl": "shaping-machines-601089"
+        },
+        {
+          "categoryName": "Beading Machines",
+          "categoryId": "601088",
+          "categoryUrl": "beading-machines-601088"
+        },
+        {
+          "categoryName": "Border Crimping Machines",
+          "categoryId": "601087",
+          "categoryUrl": "border-crimping-machines-601087"
+        },
+        {
+          "categoryName": "Rolling Machines",
+          "categoryId": "601086",
+          "categoryUrl": "rolling-machines-601086"
+        },
+        {
+          "categoryName": "Electric Staplers",
+          "categoryId": "601084",
+          "categoryUrl": "electric-staplers-601084"
+        },
+        {
+          "categoryName": "Riveting Machines",
+          "categoryId": "601067",
+          "categoryUrl": "riveting-machines-601067"
+        },
+        {
+          "categoryName": "Honing Machines",
+          "categoryId": "601065",
+          "categoryUrl": "honing-machines-601065"
+        },
+        {
+          "categoryName": "Erosion Machines",
+          "categoryId": "601059",
+          "categoryUrl": "erosion-machines-601059"
+        },
+        {
+          "categoryName": "Brushing Machines",
+          "categoryId": "601057",
+          "categoryUrl": "brushing-machines-601057"
+        },
+        {
+          "categoryName": "Polishing Machines",
+          "categoryId": "601019",
+          "categoryUrl": "polishing-machines-601019"
+        },
+        {
+          "categoryName": "Deburring Machines",
+          "categoryId": "600954",
+          "categoryUrl": "deburring-machines-600954"
+        },
+        {
+          "categoryName": "Punching Machines",
+          "categoryId": "600947",
+          "categoryUrl": "punching-machines-600947"
+        },
+        {
+          "categoryName": "Screw Machines",
+          "categoryId": "200084",
+          "categoryUrl": "screw-machines-200084"
+        },
+        {
+          "categoryName": "Planing Machines",
+          "categoryId": "200079",
+          "categoryUrl": "planing-machines-200079"
+        },
+        {
+          "categoryName": "Drilling Machines",
+          "categoryId": "200078",
+          "categoryUrl": "drilling-machines-200078"
+        },
+        {
+          "categoryName": "Grinding Machines",
+          "categoryId": "200076",
+          "categoryUrl": "grinding-machines-200076"
+        },
+        {
+          "categoryName": "Bending Machines",
+          "categoryId": "200073",
+          "categoryUrl": "bending-machines-200073"
+        },
+        {
+          "categoryName": "Pressing Machines",
+          "categoryId": "200072",
+          "categoryUrl": "pressing-machines-200072"
+        },
+        {
+          "categoryName": "Sawing Machines",
+          "categoryId": "200071",
+          "categoryUrl": "sawing-machines-200071"
+        },
+        {
+          "categoryName": "Cutting Machines",
+          "categoryId": "200070",
+          "categoryUrl": "cutting-machines-200070"
+        },
+        {
+          "categoryName": "Lathes",
+          "categoryId": "200069",
+          "categoryUrl": "lathes-200069"
+        },
+        {
+          "categoryName": "Milling Machines",
+          "categoryId": "200068",
+          "categoryUrl": "milling-machines-200068"
+        },
+        {
+          "categoryName": "CNC Machines",
+          "categoryId": "200067",
+          "categoryUrl": "cnc-machines-200067"
+        },
+        {
+          "categoryName": "Machine Tools",
+          "categoryId": "200066",
+          "categoryUrl": "machine-tools-200066"
+        }
+      ],
+      "supplierRecom": null,
+      "supplierCards": {
+        "companyId": "1269599",
+        "uuid": "00505682-f25b-1ee9-bd91-d264dbd357fb",
+        "slug": "cnc-step-gmbh-co-kg-1269599",
+        "averageResponseTime": "less_than_24h",
+        "certificatesCount": "3",
+        "city": "Geldern",
+        "countryCode": "DE",
+        "distributionArea": "international",
+        "employeeCount": "20-49",
+        "foundingYear": "2005",
+        "supplierTypeCounts": [
+          {
+            "supplierType": "distribution",
+            "count": 1
+          },
+          {
+            "supplierType": "production",
+            "count": 1
+          },
+          {
+            "supplierType": "service",
+            "count": 1
+          }
+        ],
+        "productCount": "56",
+        "responseRate": 0.96,
+        "logoUrl": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b3b8cd99-c578-4936-a582-8b0a7d0ebbf6.jpeg",
+        "portfolioProducts": [
+          {
+            "productId": null,
+            "name": "CNC engraving machine High-Z S-1000 for engraving, 2D and 3D milling, dosing, turning",
+            "images": [
+              {
+                "url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ef838d5e-dea0-11ed-ab3e-0a58a9feac02.jpeg"
+              }
+            ],
+            "slug": "cnc-graviermaschine-high-z-s-1000-zum-gravieren-2d-und-3d-fraesen-dosieren-drechseln-19186532",
+            "detailUrl": null
+          },
+          {
+            "productId": null,
+            "name": "Portal milling machine T-Rex Servo-2141 with servo motors and control panel, travel paths 2100 x 4100mm",
+            "images": [
+              {
+                "url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4e3626d7-5376-11f1-8b83-0a58a9feac02.jpeg"
+              }
+            ],
+            "slug": "portalfraese-t-rex-servo-2141-mit-servomotoren-und-bedienpult-verfahrwege-2100-x-4100mm-28662878",
+            "detailUrl": null
+          },
+          {
+            "productId": null,
+            "name": "T-Rex N-1218 Portal Milling Machine",
+            "images": [
+              {
+                "url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/3b1fce04-dea0-11ed-99f4-0a58a9feac02.jpeg"
+              }
+            ],
+            "slug": "portalfraesmaschine-t-rex-n-1218-18714310",
+            "detailUrl": null
+          },
+          {
+            "productId": null,
+            "name": "Portal milling machine T-REX N-0609",
+            "images": [
+              {
+                "url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/3084bccd-de9b-11ed-b031-0a58a9feac02.jpeg"
+              }
+            ],
+            "slug": "portalfraesmaschine-t-rex-n-0609-13312436",
+            "detailUrl": null
+          },
+          {
+            "productId": null,
+            "name": "Portal milling machine T-Rex Servo-2131 with Yaskawa servomotors",
+            "images": [
+              {
+                "url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c8f5ea5c-a9bb-11f0-8f60-0a58a9feac02.png"
+              }
+            ],
+            "slug": "portalfraese-t-rex-servo-2131-mit-servomotoren-von-yaskawa-27206092",
+            "detailUrl": null
+          }
+        ],
+        "highlightings": {
+          "name": "CNC-STEP GmbH & Co. KG",
+          "description": "German manufacturer of numerically controlled CNC milling machines, portal milling machines, plasma cutting machines and engraving machines based in Geldern..."
+        },
+        "name": "CNC-STEP GmbH & Co. KG",
+        "street": "Siemensstrasse 13-15",
+        "zipcode": "47608",
+        "email": "",
+        "companyShotDescstring": null,
+        "isCustomer": true,
+        "acronym": "CS",
+        "companyUrl": null,
+        "epId": "00000004732559-001",
+        "epSlug": ""
+      },
+      "products": null,
+      "productList": null,
+      "breadCrumbs": [
+        {
+          "categoryName": "Machine tools and equipment",
+          "categoryId": "100014",
+          "categoryUrl": null
+        }
+      ],
+      "internalLinks": null,
+      "meta": {
+        "keywords": "Machine tools and equipment",
+        "metaKeywords": "Machine tools and equipment",
+        "title": "Machine tools and equipment on ep : 22915 suppliers & 0 products online",
+        "site": "europages.co.uk",
+        "description": "Machine tools and equipment on ep : 22915 suppliers & 0 products online",
+        "canonicalUrl": "/en/showroom-cate/machine-tools-and-equipment-100014",
+        "h1": null,
+        "alternates": [
+          {
+            "lang": "hu-HU",
+            "url": "https://www.europages.co.hu/hu/showroom-cate/gepek-es-berendezesek-100014"
+          },
+          {
+            "lang": "en-GB",
+            "url": "https://www.europages.co.uk/en/showroom-cate/machine-tools-and-equipment-100014"
+          },
+          {
+            "lang": "it-IT",
+            "url": "https://www.europages.it/it/showroom-cate/macchine-utensili-e-attrezzature-100014"
+          },
+          {
+            "lang": "cs-CZ",
+            "url": "https://www.europages.cz/cs/showroom-cate/strojni-nařadi-a-zařizeni-100014"
+          },
+          {
+            "lang": "lt-LT",
+            "url": "https://www.europages.lt/lt/showroom-cate/įrenginiai-ir-įranga-100014"
+          },
+          {
+            "lang": "es-ES",
+            "url": "https://www.europages.es/es/showroom-cate/herramientas-y-equipos-de-maquinas-100014"
+          },
+          {
+            "lang": "nl-NL",
+            "url": "https://www.europages.nl/nl/showroom-cate/machinegereedschap-apparatuur-100014"
+          },
+          {
+            "lang": "de-DE",
+            "url": "https://www.europages.de/de/showroom-cate/werkzeugmaschinen-geraete-100014"
+          },
+          {
+            "lang": "no-NO",
+            "url": "https://www.europages.no/no/showroom-cate/maskinverktoey-og-utstyr-100014"
+          },
+          {
+            "lang": "et-EE",
+            "url": "https://www.europages.ee/et/showroom-cate/masinatoeoeriistad-ja-seadmed-100014"
+          },
+          {
+            "lang": "pl-PL",
+            "url": "https://www.europages.pl/pl/showroom-cate/obrabiarki-i-narzędzia-100014"
+          },
+          {
+            "lang": "bg-BG",
+            "url": "https://www.europages.bg/bg/showroom-cate/машини-инструменти-и-оборудване-100014"
+          },
+          {
+            "lang": "pt-PT",
+            "url": "https://www.europages.pt/pt/showroom-cate/maquinas-ferramentas-e-equipamentos-100014"
+          },
+          {
+            "lang": "fi-FI",
+            "url": "https://www.europages.fi/fi/showroom-cate/konepajateollisuuden-koneet-ja-laitteet-100014"
+          },
+          {
+            "lang": "ro-RO",
+            "url": "https://www.europages.ro/ro/showroom-cate/utilaje-și-echipamente-industriale-100014"
+          },
+          {
+            "lang": "el-GR",
+            "url": "https://www.europages.gr/el/showroom-cate/εργαλεία-μηχανών-και-εξοπλισμός-100014"
+          },
+          {
+            "lang": "sl-SI",
+            "url": "https://www.europages.si/sl/showroom-cate/stroji-in-oprema-100014"
+          },
+          {
+            "lang": "fr-FR",
+            "url": "https://www.europages.fr/fr/showroom-cate/machines-outils-et-appareils-100014"
+          },
+          {
+            "lang": "sv-SE",
+            "url": "https://www.europages.se/sv/showroom-cate/maskinverktyg-och-utrustning-100014"
+          },
+          {
+            "lang": "da-DK",
+            "url": "https://www.europages.dk/da/showroom-cate/maskinvaerktoej-og-udstyr-100014"
+          },
+          {
+            "lang": "tr-TR",
+            "url": "https://www.europages.com.tr/tr/showroom-cate/takım-tezgahları-ve-ekipmanları-100014"
+          }
+        ],
+        "index": null,
+        "follow": null
+      },
+      "paging": null,
+      "pageSize": 0,
+      "filters": null
+    }
+  }
+}
