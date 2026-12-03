@@ -1,0 +1,77 @@
+{
+  "status": 200,
+  "statusText": "OK",
+  "durationMs": 173,
+  "headers": {
+    "date": "Thu, 03 Dec 2026 08:30:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Cookie",
+    "cache-control": "private, no-cache, no-store, must-revalidate",
+    "x-kratos-authenticated-identity-id": "02f058f9-33be-4536-84c7-673ffe70f82f",
+    "x-envoy-upstream-service-time": "5",
+    "strict-transport-security": "max-age=31536000",
+    "x-user-traffic": "external",
+    "content-encoding": "gzip"
+  },
+  "body": {
+    "id": "2b4ccb9f-9b55-43fb-a8e1-a95ef2234e90",
+    "active": true,
+    "expires_at": "2027-01-02T08:30:42.894013Z",
+    "authenticated_at": "2026-12-03T08:30:42.894013Z",
+    "authenticator_assurance_level": "aal1",
+    "authentication_methods": [
+      {
+        "method": "password",
+        "aal": "aal1",
+        "completed_at": "2026-12-03T08:30:42.893875298Z"
+      }
+    ],
+    "issued_at": "2026-12-03T08:30:42.894013Z",
+    "identity": {
+      "id": "02f058f9-33be-4536-84c7-673ffe70f82f",
+      "schema_id": "v2",
+      "schema_url": "https://www.wlw-staging.de/.ory/kratos/schemas/djI",
+      "state": "active",
+      "state_changed_at": "2024-09-06T09:46:22.484511Z",
+      "traits": {
+        "email": "anytherm.redaktion@gmail.com"
+      },
+      "verifiable_addresses": [
+        {
+          "id": "2534d373-0d5d-4f3c-854e-efc6e507ea3a",
+          "value": "anytherm.redaktion@gmail.com",
+          "verified": true,
+          "via": "email",
+          "status": "completed",
+          "verified_at": "2026-08-19T09:43:03.29283Z",
+          "created_at": "2024-09-06T09:46:22.498644Z",
+          "updated_at": "2024-09-06T09:46:22.498644Z"
+        }
+      ],
+      "recovery_addresses": [
+        {
+          "id": "df5bdb24-fec7-4db4-ab12-f0e90dcd3158",
+          "value": "anytherm.redaktion@gmail.com",
+          "via": "email",
+          "created_at": "2024-09-06T09:46:22.500419Z",
+          "updated_at": "2024-09-06T09:46:22.500419Z"
+        }
+      ],
+      "metadata_public": null,
+      "created_at": "2024-09-06T09:46:22.485918Z",
+      "updated_at": "2026-08-19T09:43:13.854227Z",
+      "organization_id": null
+    },
+    "devices": [
+      {
+        "id": "d14591cd-eeaf-466d-9078-cdb02f463f40",
+        "ip_address": "52.234.1.101",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Safari/537.36",
+        "location": ""
+      }
+    ]
+  }
+}

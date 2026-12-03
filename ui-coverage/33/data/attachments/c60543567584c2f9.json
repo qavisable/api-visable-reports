@@ -1,0 +1,297 @@
+{
+  "status": 400,
+  "statusText": "Bad Request",
+  "durationMs": 125,
+  "headers": {
+    "date": "Thu, 03 Dec 2026 08:30:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Cookie",
+    "x-envoy-upstream-service-time": "13",
+    "access-control-allow-origin": "https://www.europages-staging.de"
+  },
+  "body": {
+    "id": "2e1a4f0e-992f-4266-ac38-1e5f94b3dfc6",
+    "organization_id": null,
+    "type": "browser",
+    "expires_at": "2026-12-03T10:30:20.331226Z",
+    "issued_at": "2026-12-03T08:30:20.331226Z",
+    "request_url": "https://www.europages-staging.de/self-service/login/browser",
+    "ui": {
+      "action": "https://www.europages-staging.de/.ory/kratos/self-service/login?flow=2e1a4f0e-992f-4266-ac38-1e5f94b3dfc6",
+      "method": "POST",
+      "nodes": [
+        {
+          "type": "input",
+          "group": "oidc",
+          "attributes": {
+            "name": "provider",
+            "type": "submit",
+            "value": "alibaba",
+            "disabled": false,
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {
+            "label": {
+              "id": 1010002,
+              "text": "Sign in with alibaba",
+              "type": "info",
+              "context": {
+                "provider": "alibaba",
+                "provider_id": "alibaba"
+              }
+            }
+          }
+        },
+        {
+          "type": "input",
+          "group": "oidc",
+          "attributes": {
+            "name": "provider",
+            "type": "submit",
+            "value": "apple",
+            "disabled": false,
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {
+            "label": {
+              "id": 1010002,
+              "text": "Sign in with apple",
+              "type": "info",
+              "context": {
+                "provider": "apple",
+                "provider_id": "apple"
+              }
+            }
+          }
+        },
+        {
+          "type": "input",
+          "group": "oidc",
+          "attributes": {
+            "name": "provider",
+            "type": "submit",
+            "value": "google",
+            "disabled": false,
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {
+            "label": {
+              "id": 1010002,
+              "text": "Sign in with google",
+              "type": "info",
+              "context": {
+                "provider": "google",
+                "provider_id": "google"
+              }
+            }
+          }
+        },
+        {
+          "type": "input",
+          "group": "oidc",
+          "attributes": {
+            "name": "provider",
+            "type": "submit",
+            "value": "internal",
+            "disabled": false,
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {
+            "label": {
+              "id": 1010002,
+              "text": "Sign in with internal",
+              "type": "info",
+              "context": {
+                "provider": "internal",
+                "provider_id": "internal"
+              }
+            }
+          }
+        },
+        {
+          "type": "input",
+          "group": "default",
+          "attributes": {
+            "name": "csrf_token",
+            "type": "hidden",
+            "value": "tPU2uAhImT6cNDED/IKRf4vn3EtVpS1aLjOuu9hf95ejTpiXh5I4oPCJjwuXJ3tmTj+RGmj4w2EirVpQUQSYLA==",
+            "required": true,
+            "disabled": false,
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {}
+        },
+        {
+          "type": "input",
+          "group": "default",
+          "attributes": {
+            "name": "identifier",
+            "type": "text",
+            "value": "test@account.com",
+            "required": true,
+            "autocomplete": "username webauthn",
+            "disabled": false,
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {
+            "label": {
+              "id": 1070002,
+              "text": "E-Mail",
+              "type": "info",
+              "context": {
+                "name": "traits.email",
+                "title": "E-Mail"
+              }
+            }
+          }
+        },
+        {
+          "type": "script",
+          "group": "webauthn",
+          "attributes": {
+            "src": "https://www.europages-staging.de/.ory/kratos/.well-known/ory/webauthn.js",
+            "async": true,
+            "referrerpolicy": "no-referrer",
+            "crossorigin": "anonymous",
+            "integrity": "sha512-Dg0gN3fy+JoKxRp9Zda/4KYn3SlMdaKjs3fK5g6nDVQ/CVakD1dfMQyvRtJeiAtzSMEFviJbBLcVSrsBPGsFBA==",
+            "type": "text/javascript",
+            "id": "webauthn_script",
+            "nonce": "b7f3b4c5-530a-4e67-810a-548038667dda",
+            "node_type": "script"
+          },
+          "messages": [],
+          "meta": {}
+        },
+        {
+          "type": "input",
+          "group": "passkey",
+          "attributes": {
+            "name": "passkey_login_trigger",
+            "type": "button",
+            "value": "",
+            "disabled": false,
+            "onclick": "window.oryPasskeyLogin()",
+            "onclickTrigger": "oryPasskeyLogin",
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {
+            "label": {
+              "id": 1010021,
+              "text": "Sign in with passkey",
+              "type": "info"
+            }
+          }
+        },
+        {
+          "type": "input",
+          "group": "passkey",
+          "attributes": {
+            "name": "passkey_login",
+            "type": "hidden",
+            "disabled": false,
+            "onload": "window.oryPasskeyLoginAutocompleteInit()",
+            "onloadTrigger": "oryPasskeyLoginAutocompleteInit",
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {}
+        },
+        {
+          "type": "input",
+          "group": "passkey",
+          "attributes": {
+            "name": "passkey_challenge",
+            "type": "hidden",
+            "value": "{\"publicKey\":{\"challenge\":\"BPZVqZhtL9ya8ZKalt9TRWiWhnMJ7VpFXswMb5ddU3s\",\"timeout\":300000,\"rpId\":\"www.europages-staging.de\",\"userVerification\":\"preferred\"}}",
+            "disabled": false,
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {}
+        },
+        {
+          "type": "input",
+          "group": "code",
+          "attributes": {
+            "name": "method",
+            "type": "submit",
+            "value": "code",
+            "disabled": false,
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {
+            "label": {
+              "id": 1010015,
+              "text": "Send sign in code",
+              "type": "info"
+            }
+          }
+        },
+        {
+          "type": "input",
+          "group": "password",
+          "attributes": {
+            "name": "password",
+            "type": "password",
+            "required": true,
+            "autocomplete": "current-password",
+            "disabled": false,
+            "node_type": "input"
+          },
+          "messages": [
+            {
+              "id": 4000002,
+              "text": "Property password is missing.",
+              "type": "error",
+              "context": {
+                "property": "password"
+              }
+            }
+          ],
+          "meta": {
+            "label": {
+              "id": 1070001,
+              "text": "Password",
+              "type": "info"
+            }
+          }
+        },
+        {
+          "type": "input",
+          "group": "password",
+          "attributes": {
+            "name": "method",
+            "type": "submit",
+            "value": "password",
+            "disabled": false,
+            "node_type": "input"
+          },
+          "messages": [],
+          "meta": {
+            "label": {
+              "id": 1010022,
+              "text": "Sign in with password",
+              "type": "info"
+            }
+          }
+        }
+      ]
+    },
+    "created_at": "2026-12-03T08:30:20.336993Z",
+    "updated_at": "2026-12-03T08:30:20.336993Z",
+    "refresh": false,
+    "requested_aal": "aal1",
+    "state": "choose_method"
+  }
+}

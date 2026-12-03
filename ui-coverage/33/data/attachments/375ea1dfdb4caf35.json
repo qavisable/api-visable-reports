@@ -1,0 +1,24 @@
+{
+  "method": "POST",
+  "url": "https://www.europages-staging.de/.ory/kratos/self-service/registration?flow=7192a1be-83e3-4d6c-adb0-6354a942b643",
+  "durationMs": 594,
+  "headers": {
+    "Accept": "application/json",
+    "Origin": "https://www.europages-staging.de",
+    "Referer": "https://www.europages-staging.de/en/supplier-registration",
+    "Content-Type": "application/x-www-form-urlencoded"
+  },
+  "body": {
+    "csrf_token": "***",
+    "method": "password",
+    "traits.email": "test+17962865886049318@automation.com",
+    "password": "***",
+    "traits.profile_registration.given_name": "QA",
+    "traits.profile_registration.surname": "ApiTest",
+    "traits.profile_registration.salutation": "mr",
+    "traits.profile_registration.preferred_language": "en",
+    "traits.profile_registration.country_code": "GB",
+    "traits.profile_registration.phone": "+49 - 1701234567",
+    "traits.profile_registration.mobile": ""
+  }
+}
