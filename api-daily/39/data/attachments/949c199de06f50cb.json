@@ -1,0 +1,129 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 458,
+  "headers": {
+    "date": "Thu, 03 Dec 2026 02:19:44 GMT",
+    "content-type": "application/json;charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding",
+    "traceid": "21038c2217962643847544475e0ede",
+    "set-cookie": "***",
+    "requestid": "210386eamwbs4b8w-324097548",
+    "x-requestid": "210386eamwbs4b8w-324097548",
+    "x-apiid": "com.alibaba.v.buyer:pre.aiSearch.termRecommend-1",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "pragma": "no-cache",
+    "expires": "0",
+    "x-frame-options": "DENY",
+    "content-encoding": "gzip",
+    "ups-target-key": "deapi.alibaba.com.vipserver",
+    "x-protocol": "HTTP/1.1",
+    "eagleeye-traceid": "21038c2217962643847544475e0ede",
+    "strict-transport-security": "max-age=31536000, max-age=31536000",
+    "s-brt": "10",
+    "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "s-rt": "11",
+    "timing-allow-origin": "*",
+    "eagleid": "21038c2217962643847544475e0ede",
+    "server-timing": "rt;dur=0.011,eagleid;desc=21038c2217962643847544475e0ede,brt;dur=10",
+    "x-user-traffic": "external"
+  },
+  "body": {
+    "success": true,
+    "model": {
+      "engineTime": 5,
+      "debugInfo": {
+        "country": "",
+        "traceInfoId": "7978ddbe-9683-4c72-94dc-59149d1d1d99",
+        "loginId": "",
+        "rLabAppId": "com.alibaba.icbu.rlabservice.RLabAppId@e9ece3cd",
+        "utdid": "ai-search-exp",
+        "siteId": "wlw",
+        "language": "en",
+        "rLabSuccess": true,
+        "platform": "pc",
+        "rLabResultId": "2765062fcc77637e87896c2653899098"
+      },
+      "results": [
+        {
+          "highlighted": "wholesale bale clothing",
+          "text": "wholesale bale clothing"
+        },
+        {
+          "highlighted": "reinforcing steel",
+          "text": "reinforcing steel"
+        },
+        {
+          "highlighted": "disposable wooden cutlery",
+          "text": "disposable wooden cutlery"
+        },
+        {
+          "highlighted": "sandblasting",
+          "text": "sandblasting"
+        },
+        {
+          "highlighted": "heater",
+          "text": "heater"
+        },
+        {
+          "highlighted": "wooden briquettes",
+          "text": "wooden briquettes"
+        },
+        {
+          "highlighted": "woodworking machines",
+          "text": "woodworking machines"
+        },
+        {
+          "highlighted": "water filter",
+          "text": "water filter"
+        },
+        {
+          "highlighted": "industrial engineering",
+          "text": "industrial engineering"
+        },
+        {
+          "highlighted": "prefabricated houses",
+          "text": "prefabricated houses"
+        },
+        {
+          "highlighted": "ecoflow",
+          "text": "ecoflow"
+        },
+        {
+          "highlighted": "smart lock",
+          "text": "smart lock"
+        },
+        {
+          "highlighted": "dog toys",
+          "text": "dog toys"
+        },
+        {
+          "highlighted": "event technology",
+          "text": "event technology"
+        },
+        {
+          "highlighted": "mini perfume",
+          "text": "mini perfume"
+        },
+        {
+          "highlighted": "seeds",
+          "text": "seeds"
+        },
+        {
+          "highlighted": "optical fiber",
+          "text": "optical fiber"
+        },
+        {
+          "highlighted": "camping",
+          "text": "camping"
+        }
+      ],
+      "debugMode": true
+    }
+  }
+}
