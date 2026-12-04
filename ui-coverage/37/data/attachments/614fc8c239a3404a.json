@@ -1,0 +1,77 @@
+{
+  "status": 200,
+  "statusText": "OK",
+  "durationMs": 563,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 22:03:53 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Cookie",
+    "set-cookie": "***",
+    "x-envoy-upstream-service-time": "416",
+    "access-control-allow-origin": "https://www.wlw-staging.de",
+    "strict-transport-security": "max-age=31536000",
+    "x-user-traffic": "external",
+    "content-encoding": "br"
+  },
+  "body": {
+    "identity": {
+      "id": "10227565-4108-4474-b456-f1d7f9c113da",
+      "schema_id": "v2",
+      "schema_url": "https://www.wlw-staging.de/.ory/kratos/schemas/djI",
+      "state": "active",
+      "state_changed_at": "2026-12-04T22:03:53.732224048Z",
+      "traits": {
+        "email": "test+17964218327645274@automation.com",
+        "profile_registration": {
+          "given_name": "QA",
+          "surname": "ApiTest",
+          "salutation": "mr",
+          "country_code": "DE",
+          "preferred_language": "en",
+          "phone": "+49 - 1701234567"
+        }
+      },
+      "verifiable_addresses": [
+        {
+          "id": "7df002c3-d60d-4b74-b4ba-7b96cd939501",
+          "value": "test+17964218327645274@automation.com",
+          "verified": false,
+          "via": "email",
+          "status": "sent",
+          "created_at": "2026-12-04T22:03:53.74019Z",
+          "updated_at": "2026-12-04T22:03:53.74019Z"
+        }
+      ],
+      "recovery_addresses": [
+        {
+          "id": "b08c56e6-9897-42ac-9cb2-4f410a03c6b9",
+          "value": "test+17964218327645274@automation.com",
+          "via": "email",
+          "created_at": "2026-12-04T22:03:53.744959Z",
+          "updated_at": "2026-12-04T22:03:53.744959Z"
+        }
+      ],
+      "metadata_public": null,
+      "created_at": "2026-12-04T22:03:53.734052Z",
+      "updated_at": "2026-12-04T22:03:53.734052Z",
+      "organization_id": null
+    },
+    "continue_with": [
+      {
+        "action": "redirect_browser_to",
+        "redirect_browser_to": "/"
+      },
+      {
+        "action": "show_verification_ui",
+        "flow": {
+          "id": "1b272b1f-f154-4b36-a435-57d34a2d5363",
+          "verifiable_address": "test+17964218327645274@automation.com",
+          "url": "/.ory/backend/self-service/verification/browser/ui?flow=1b272b1f-f154-4b36-a435-57d34a2d5363"
+        }
+      }
+    ]
+  }
+}
