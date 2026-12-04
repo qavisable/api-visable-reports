@@ -1,0 +1,1283 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 179,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:01 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestproduct",
+      "slug": "2-2-wegeventile-im-hydraulik-und-pneumatikbereich",
+      "topic": "2/2-Wegeventile im Hydraulik- und Pneumatikbereich",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "2/2-Wegeventile für Hydraulik und Pneumatik ermöglichen die präzise Steuerung von Medienflüssen in industriellen Systemen. Diese Bauteile sind als direkt-, servo- oder zwangsgesteuerte Varianten erhältlich und decken ein breites Spektrum an Druckbereichen ab.",
+        "summary": "Die angebotenen 2/2-Wegeventile umfassen magnetisch betätigte Modelle für Druckluft, neutrale Gase sowie flüssige Medien bis zu bestimmten Temperaturgrenzen. Je nach Ausführung arbeiten sie ohne Hilfsdruck ab 0 bar oder erfordern MindestDrücke für den Servobetrieb. Die Gehäusewerkstoffe reichen von Aluminium und Edelstahl über Messing bis hin zu spezialisierten Kunststoffen mit Dichtungen aus NBR, EPDM oder FKM. Viele Ventile sind mit standardisierten Gewinde- oder Flanschanschlüssen wie DIN 2501 oder EN 1092 verfügbar und erfüllen Schutzarten wie IP 65."
+      },
+      "entities": [
+        {
+          "company_id": "2788870",
+          "name": "DIREKTGESTEUERTE MAGNETVENTILE – VD",
+          "cpp_url": "https://www.wlw.de/de/firma/cic-klaus-czerwonka-615650",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5da86695-e130-4d86-80df-559f884837e1.gif",
+          "city": "Weissach",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1991",
+          "employees_label": "10–19",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2008",
+            "ISO 9001:2015"
+          ],
+          "pitch": "Direktgesteuert, schaltet ab 0 bar, robustes Aluminium- oder Edelstahlgehäuse.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2788870",
+          "description": "Direktgesteuerte Magnetventile der Serie VD sind universell einsetzbare 2/2-Wegeventile für Druckluft und neutrale Medien. Sie arbeiten ohne Hilfsdruck und schalten zuverlässig bereits ab 0 bar. Die robuste Konstruktion mit Aluminium- oder Edelstahlgehäuse sowie hochwertigen Dichtungswerkstoffen gewährleistet langjährige Funktionsfähigkeit auch unter schwierigen Umgebungsbedingungen. Erhältlich mit verschiedenen Anschlussgrößen (DN 10–25 mm), elektrischen Anschlüssen (M12, Klemmen, Kabel), Spann",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/81a51a37-1239-11f1-bc39-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/cic-klaus-czerwonka-615650/produkte/direktgesteuerte-magnetventile-vd-36559084",
+          "owner_name": "CIC - Klaus Czerwonka",
+          "owner_company_id": "19487",
+          "owner_slug": "36559084",
+          "sparse_attrs": {
+            "Standort": "Weissach",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1991",
+            "Rollen": "Vertrieb/Händler, Hersteller, Dienstleister"
+          },
+          "fit_points": [
+            "Universell einsetzbar für Druckluft und neutrale Medien",
+            "Schaltet zuverlässig bereits ab 0 bar ohne Hilfsdruck",
+            "Robustes Aluminium- oder Edelstahlgehäuse mit hochwertigen Dichtungen"
+          ]
+        },
+        {
+          "company_id": "22609",
+          "name": "2/2-Wege-Magnetventile DN 15 - DN 200",
+          "cpp_url": "https://www.wlw.de/de/firma/franz-duerholdt-gmbh-co-kg-industriearmaturen-271518",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a27db175-3ecc-47fe-92e7-68deb1e200ea.gif",
+          "city": "Wuppertal",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1873",
+          "employees_label": "20–49",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2008",
+            "DGRL 97/23/EG",
+            "ATEX",
+            "Ausbildungsbetrieb",
+            "DGRL 2014/68/EU",
+            "ISO 9001",
+            "UN Global Compact"
+          ],
+          "pitch": "Direktgesteuerte Sitzventile DN 15–200 für Medien bis 80°C.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "22609",
+          "description": "direktgesteuert - Typ 300.301 Verwendungsbereich: gasförmige und flüssige Medien bis 80°C, Umgebungstemperatur +35°C. Ausführung: direktgesteuert; stromlos geschlossen (NC), Sitzventil mit Tellerdichtung, Einbaulage nur mit stehendem Magnet. Werkstoffe: siehe Tabelle (andere Werkstoffe auf Anfrage). Betriebsdruck: siehe Tabelle Spannung: 230 V, 50 Hz Wechselstrom (AC), 24 V Gleichstrom (DC), Schutzart IP 65, 100% ED. Flanschanschluss: DIN 2501, PN 16, DIN 2533 / EN 1092",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/31294909-26f9-4059-a69f-1f7fb0540098.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/franz-duerholdt-gmbh-co-kg-industriearmaturen-271518/produkte/22-wege-magnetventile-dn-15-dn-200-14287151",
+          "owner_name": "Franz Dürholdt GmbH & Co KG Industriearmaturen",
+          "owner_company_id": "14286",
+          "owner_slug": "14287151",
+          "sparse_attrs": {
+            "Standort": "Wuppertal",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1873",
+            "Rollen": "Vertrieb/Händler, Hersteller"
+          },
+          "fit_points": [
+            "Direktgesteuert für gasförmige und flüssige Medien bis 80°C",
+            "Sitzventil mit Tellerdichtung stromlos geschlossen NC",
+            "Einbaulage nur mit stehendem Magnet erforderlich"
+          ]
+        },
+        {
+          "company_id": "499161",
+          "name": "Bürkert Servogesteuertes 2/2-Wege-Magnetventil mit KTW-Zulassung und ATEX-Befähigung",
+          "cpp_url": "https://www.wlw.de/de/firma/ahrendt-industriearmaturen-ek-1923209",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/82405953-a15b-44e0-89b9-7e6c1ba6511a.jpeg",
+          "city": "Celle",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1995",
+          "employees_label": "1–4",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Servogesteuert mit KTW-Zulassung und ATEX-Befähigung für flexible Einsätze.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "499161",
+          "description": "Servo-gesteuertes 2/2-Wege-Magnetventil , lieferbar u.a. mit KTW-, EG1935-, ATEX-, UL- und BAM-Sauerstoffzulassung Das Magnetventil von Bürkert ist ein servogesteuertes 2/2-Wege Membranventil. Es ist für einen vielseitigen Einsatz geeignet und besitzt viele optionale Variationen, um das Ventile genaustens an Ihre Anforderungen anpassen zu können. Es kann sowohl in Ruhestellung offen oder geschlossen bestellt werden und mit den wählbaren Dichtungswerkostoffen NBR, EPDM oder FKM (früher FPM). D",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ecef1e03-deb1-11ed-833b-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/ahrendt-industriearmaturen-e-k-1923209/produkte/b-rkert-servogesteuertes-2-2-wege-magnetventil-mit-ktw-zulassung-und-atex-bef-hi-33350875",
+          "owner_name": "Ahrendt Industriearmaturen e.K",
+          "owner_company_id": "17463",
+          "owner_slug": "33350875",
+          "sparse_attrs": {
+            "Standort": "Celle",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "1995",
+            "Rollen": "Hersteller, Dienstleister, Großhändler"
+          },
+          "fit_points": [
+            "Servogesteuertes Membranventil mit KTW- und ATEX-Zulassung",
+            "Dichtungswerkstoffe NBR EPDM oder FKM wählbar",
+            "Ruhestellung offen oder geschlossen konfigurierbar"
+          ]
+        },
+        {
+          "company_id": "1224440",
+          "name": "2/2-MV,MS,NC,vorge.,24V DC,5W,FKM,G1/2,PN0,1-10bar",
+          "cpp_url": "https://www.wlw.de/de/firma/seifert-drucklufttechnik-gmbh-535372",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/128008d3-eb89-4355-bf70-e38792e78844.jpeg",
+          "city": "Bernsbach",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1981",
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2000"
+          ],
+          "pitch": "Vorgesteuert, NC, FKM-Dichtung, G1/2, PN 0,1–10 bar, 24V DC.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1224440",
+          "description": "2/2-Wege-MV, MS, NC, vorgesteuert, 24V DC, 5W, Mediumstemp. -10°C bis 140°C, FKM, G 1/2, PN 0,1 - 10bar Artikel-Nr.: 102936 Typen-Nr.: MV 1367 G",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ddaced8c-f5ad-11ee-9dfb-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/seifert-drucklufttechnik-gmbh-535372/produkte/2-2-mv-ms-nc-vorge-24v-dc-5w-fkm-g1-2-pn0-1-10bar-35121431",
+          "owner_name": "Seifert Drucklufttechnik GmbH",
+          "owner_company_id": "13019",
+          "owner_slug": "35121431",
+          "sparse_attrs": {
+            "Standort": "Bernsbach",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1981",
+            "Rollen": "Hersteller"
+          },
+          "fit_points": [
+            "Vorgesteuertes Ventil mit Mediumstemperatur -10°C bis 140°C",
+            "FKM-Dichtmaterial für hohe Temperaturbeständigkeit",
+            "Betriebsdruckbereich von 0,1 bis 10 bar"
+          ]
+        },
+        {
+          "company_id": "3688456",
+          "name": "2/2-MV,MS,NC,zwangsgesteuert,24V DC, 14W,NBR+PA, G3/4, PN 0-14bar",
+          "cpp_url": "https://www.wlw.de/de/firma/muenchner-druckluftzentrale-gmbh-918207",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2a07d79b-ceaa-4c3e-b3a4-b0889dc9a33f.gif",
+          "city": "Planegg/Martinsried",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "2022",
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Zwangsgesteuert, NBR+PA, G3/4, PN 0–14 bar, 24V DC.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3688456",
+          "description": "2/2-Wege-MV, MS, NC, zwangsgesteuert, 24V DC, 14W, Mediumstemp. -10°C bis 90°C, NBR+PA, G 3/4, PN 0 - 14bar Preiswerte Baureihe in den Ausführungen direktgesteuert zwangsgesteuert vorgesteuert Für alle Anwendungen mit Druckluft, neutralen Gasen und dünnflüssigen, neutralen Medien. Gewinde | G 3/4 Funktion | stromlos geschlossen (NC) Betriebsdruck max. | 14 Betriebsdruck min. | 0 Dichtmaterial | NBR DN | 16 Gehäuse | Messing Mediumstemperatur max. | 90 Mediumstemperatur min. | -10 Umgebungstemper",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4d71eca2-f063-42bf-9c1f-8529a06eda8e.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/m-nchner-druckluftzentrale-gmbh-918207/produkte/2-2-mv-ms-nc-zwangsgesteuert-24v-dc-14w-nbr-pa-g3-4-pn-0-14bar-37441834",
+          "owner_name": "Münchner Druckluftzentrale GmbH",
+          "owner_company_id": "4453612",
+          "owner_slug": "37441834",
+          "sparse_attrs": {
+            "Standort": "Planegg/Martinsried",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2022",
+            "Rollen": "Hersteller, Vertrieb/Händler, Großhändler"
+          },
+          "fit_points": [
+            "Zwangsgesteuert für Druckluft neutrale Gase dünnflüssige Medien",
+            "Mediumstemperatur -10°C bis 90°C mit NBR+PA Dichtung",
+            "Messinggehäuse mit G 3/4 Gewindeanschluss"
+          ]
+        },
+        {
+          "company_id": "4366045",
+          "name": "Valvole a 2 vie",
+          "cpp_url": "https://www.wlw.de/de/firma/sas-sinterizzati-srl-22349921",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7b7e9efd-abd2-482f-9d30-6b611b7a1041.jpeg",
+          "city": "SALA BOLOGNESE",
+          "country_code": "IT",
+          "country_name": "Italien",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "50–99",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller",
+            "kundenindividuelle Fertigung"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015",
+            "IATF 16949:2016",
+            "DIN EN ISO 14001:2015"
+          ],
+          "pitch": "2-Wege-Ventile in den Baureihen HVFF, HVSS, HVSF-A und B.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4366045",
+          "description": "2-Wege-Ventile HVFF HVSS HVSF-A HVSF-B",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/8d445631-68d1-4244-bdd0-e470589d89c9.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/sas-sinterizzati-s-r-l-22349921/produkte/valvole-a-2-vie-38101488",
+          "owner_name": "SAS SINTERIZZATI S.R.L.",
+          "owner_company_id": "138304517",
+          "owner_slug": "38101488",
+          "sparse_attrs": {
+            "Standort": "SALA BOLOGNESE",
+            "Mitarbeiter": "50–99",
+            "Rollen": "Vertrieb/Händler, Hersteller, kundenindividuelle Fertigung"
+          },
+          "fit_points": [
+            "Produktreihe HVFF HVSS HVSF-A HVSF-B",
+            "Spezialisierung auf 2-Wege-Ventile",
+            "Keine weiteren Details in Beschreibung vorhanden"
+          ]
+        },
+        {
+          "company_id": "2510691",
+          "name": "Hydraulik Wegeventile",
+          "cpp_url": "https://www.wlw.de/de/firma/lutz-kracht-lukra-pumpen-ek-664272",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4decf5c9-d4d3-4355-aebe-79e9bafac790.png",
+          "city": "Neuenrade",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time": "24–48 Stunden",
+          "response_time_label": "24–48 Stunden",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1983",
+          "employees_label": "10–19",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2008"
+          ],
+          "pitch": "Elektromagnetisch betätigte Wegeventile zur Hydrauliksteuerung.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2510691",
+          "description": "Hydraulik Wegeventile Elektromagnetisch betätigte Wegeventile zur perfekten Steuerung Ihrer Hydraulik.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cb3cc592-7cf4-11f0-afd5-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/lutz-kracht-lukra-pumpen-ek-664272/produkte/hydraulik-wegeventile-36343590",
+          "owner_name": "Lutz Kracht - LUKRA Pumpen e.K.",
+          "owner_company_id": "87601",
+          "owner_slug": "36343590",
+          "sparse_attrs": {
+            "Standort": "Neuenrade",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1983",
+            "Rollen": "Vertrieb/Händler, Hersteller"
+          },
+          "fit_points": [
+            "Elektromagnetisch betätigte Wegeventile",
+            "Perfekte Steuerung der Hydraulik",
+            "Fokus auf hydraulische Anwendungsbereiche"
+          ]
+        },
+        {
+          "company_id": "608113",
+          "name": "Pneumatische Wege- / Steuerventile",
+          "cpp_url": "https://www.wlw.de/de/firma/somatec-gmbh-588186",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3eed2cad-6736-4211-a974-27544e731ef7.jpeg",
+          "city": "Illmensee",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 52,
+          "distribution_area": "International",
+          "distribution_area_label": "",
+          "founding_year": 1994,
+          "employees_label": "10–19",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Pneumatische Ventile für Handarbeitsplätze und teilautomatisierte Steuerungen.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "608113",
+          "description": "Pneumatische Wegeventile Unsere pneumatischen Wegeventile sind für den Einsatz an Handarbeitsplätzen und teilautomatisierten Arbeitsplätzen ausgelegt. Hierbei handelt es sich um Ventile, durch welche der Arbeiter einen Impuls einleiten kann und somit eine mechanische Bewegung im System steuert.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/8143a36c-68ed-11ee-bf70-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/somatec-gmbh-588186/produkte/pneumatische-wege-steuerventile-33432133",
+          "owner_name": "Somatec GmbH",
+          "owner_company_id": "15963",
+          "owner_slug": "33432133",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bb6c55ad-268b-4697-a977-580d440b694d.jpeg",
+              "title": "Frässpindel SK40"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/130315b7-d311-415e-8123-f5d769c5bbf5.jpeg",
+              "title": "Mehrspindelbohrköpfe"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/511c4bac-0ac7-488a-896a-c90ad23141dd.jpeg",
+              "title": "Powerzylinder"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/128850b0-da7e-466e-86a6-b0118715934e.jpeg",
+              "title": "Bohreinheiten"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Illmensee",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1994",
+            "Rollen": "Hersteller"
+          },
+          "fit_points": [
+            "Einsatz an Handarbeitsplätzen und teilautomatisierten Systemen",
+            "Manuelle Impulseinleitung zur Bewegungssteuerung",
+            "Pneumatische Wegeventile für mechanische Steuerung"
+          ]
+        },
+        {
+          "company_id": "522434",
+          "name": "Pneumatische Ventile",
+          "cpp_url": "https://www.wlw.de/de/firma/technomatik-gmbh-273730",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ea2116fc-7289-48d0-ad18-0e0351846392.gif",
+          "city": "Dietramszell",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 7,
+          "distribution_area": "International",
+          "distribution_area_label": "",
+          "founding_year": 1959,
+          "employees_label": "100–199",
+          "roles": [
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [
+            "DIN EN ISO 14001:2005",
+            "VDA 6.1",
+            "DIN EN ISO 9001:2000",
+            "ISO 14001"
+          ],
+          "pitch": "Hochdichte pneumatische Ventile wie 3/2-Wege- und Entwässerungsventile.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "522434",
+          "description": "Alle Anwendungen der Pneumatik verlangen nach hochdichten, absolut betriebssicheren Ventilen. Wir entwickeln und produzieren sie zum Beispiel als 3/2-Wegeventil, Drehknopf- und Kopfschaltventil für Druckluftverbraucher, Schaltknopfventil für Getriebesteuerungen oder als Ventile zur Entwässerung. Zum Beispiel: 3/2-Wegeventile Drehknopfventile Entwässerungsventile Rückschlagventile Kippschaltventil",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/dfcfdb05-53a9-11f1-b4ac-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/technomatik-gmbh-273730/produkte/pneumatische-ventile-16883537",
+          "owner_name": "TECHNOMATIK GmbH",
+          "owner_company_id": "290899",
+          "owner_slug": "16883537",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a61a3d31-c647-4be1-aafa-680ea320434f.jpeg",
+              "title": "Logo"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Dietramszell",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "1959",
+            "Rollen": "Hersteller, Dienstleister"
+          },
+          "fit_points": [
+            "Hochdichte betriebssichere Ventilentwicklung",
+            "Entwässerungsventile und Rückschlagventile im Sortiment",
+            "Schaltknopfventile für Getriebesteuerungen"
+          ]
+        },
+        {
+          "company_id": "2733725",
+          "name": "Hydraulikkomponenten / Hydraulikzubehör",
+          "cpp_url": "https://www.wlw.de/de/firma/tyroller-hydraulik-gmbh-852880",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/db6cb1d7-b9be-4253-b191-db9aff88431f.png",
+          "city": "Waidhofen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 25,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "",
+          "founding_year": 1979,
+          "employees_label": "50–99",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Hydraulikventile renommierter Hersteller wie Bosch Rexroth und Parker.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2733725",
+          "description": "Hydraulikventile, Hydraulikpumpen, Hydraulikmotore, Komponenten und Zubehör – von unseren geschulten Technikern fachgerecht ausgelegt auf Ihr System oder als qualitativ hochwertige Handelsware vertrieben. Wir führen Produkte renommierter Hersteller (z. B. Bosch Rexroth, Parker, HYDAC, Moog) sowie eigene Tyroller-Komponenten. Unser Angebot umfasst: Proportional- und Servoventile, Druckbegrenzungs- und Wegeventile, Axialkolben- und Zahnradpumpen, Radialkolben- und Drehkolbenmotoren, Filter, Kühler",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4c66a497-1967-40d9-abe7-aa5e88ac64e0.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/tyroller-hydraulik-gmbh-852880/produkte/hydraulikkomponenten-hydraulikzubeh-r-36518296",
+          "owner_name": "TYROLLER HYDRAULIK GmbH",
+          "owner_company_id": "1807421",
+          "owner_slug": "36518296",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c6df9b13-0cf7-452e-a8d1-f61651f9d20d.jpeg",
+              "title": "Hydraulik für den Anlagenbau"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ed42cd2c-46fe-470d-b3d7-00c8c035d921.jpeg",
+              "title": "Unser Firmengelände in Waidhofen"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3406172c-6c23-4cae-8780-9f2cc14b388c.jpeg",
+              "title": "Lagerhaltung von Hydraulikkomponenten"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/09ad5668-36c4-4ed9-bd24-48af047512e7.jpeg",
+              "title": "Hydraulikmontage"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Waidhofen",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1979",
+            "Rollen": "Hersteller"
+          },
+          "fit_points": [
+            "Fachgerechte Auslegung durch geschulte Techniker",
+            "Proportional- und Servoventile sowie Wegeventile",
+            "Handelsware renommierter Hersteller wie Bosch Rexroth Parker"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "2788870",
+            "name": "DIREKTGESTEUERTE MAGNETVENTILE – VD",
+            "paid": true,
+            "owner_company_id": "19487",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5da86695-e130-4d86-80df-559f884837e1.gif",
+            "cpp_url": "https://www.wlw.de/de/firma/cic-klaus-czerwonka-615650",
+            "pdp_url": "https://www.wlw.de/de/firma/cic-klaus-czerwonka-615650/produkte/direktgesteuerte-magnetventile-vd-36559084"
+          },
+          {
+            "company_id": "22609",
+            "name": "2/2-Wege-Magnetventile DN 15 - DN 200",
+            "paid": true,
+            "owner_company_id": "14286",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a27db175-3ecc-47fe-92e7-68deb1e200ea.gif",
+            "cpp_url": "https://www.wlw.de/de/firma/franz-duerholdt-gmbh-co-kg-industriearmaturen-271518",
+            "pdp_url": "https://www.wlw.de/de/firma/franz-duerholdt-gmbh-co-kg-industriearmaturen-271518/produkte/22-wege-magnetventile-dn-15-dn-200-14287151"
+          },
+          {
+            "company_id": "499161",
+            "name": "Bürkert Servogesteuertes 2/2-Wege-Magnetventil mit KTW-Zulassung und ATEX-Befähigung",
+            "paid": true,
+            "owner_company_id": "17463",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/82405953-a15b-44e0-89b9-7e6c1ba6511a.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/ahrendt-industriearmaturen-ek-1923209",
+            "pdp_url": "https://www.wlw.de/de/firma/ahrendt-industriearmaturen-e-k-1923209/produkte/b-rkert-servogesteuertes-2-2-wege-magnetventil-mit-ktw-zulassung-und-atex-bef-hi-33350875"
+          }
+        ],
+        "seats": [
+          "2788870",
+          "22609",
+          "499161"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Anbieter",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "2788870",
+            "Name": "DIREKTGESTEUERTE MAGNETVENTILE – VD",
+            "Anbieter": "CIC - Klaus Czerwonka",
+            "Mitarbeiter": "10–19",
+            "Rollen": "Vertrieb/Händler, Hersteller, Dienstleister",
+            "Standort": "Weissach",
+            "Gegründet": "1991"
+          },
+          {
+            "company_id": "22609",
+            "Name": "2/2-Wege-Magnetventile DN 15 - DN 200",
+            "Anbieter": "Franz Dürholdt GmbH & Co KG Industriearmaturen",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Vertrieb/Händler, Hersteller",
+            "Standort": "Wuppertal",
+            "Gegründet": "1873"
+          },
+          {
+            "company_id": "499161",
+            "Name": "Bürkert Servogesteuertes 2/2-Wege-Magnetventil mit KTW-Zulassung und ATEX-Befähigung",
+            "Anbieter": "Ahrendt Industriearmaturen e.K",
+            "Mitarbeiter": "1–4",
+            "Rollen": "Hersteller, Dienstleister, Großhändler",
+            "Standort": "Celle",
+            "Gegründet": "1995"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "2788870",
+            "points": [
+              "Universell einsetzbar für Druckluft und neutrale Medien",
+              "Schaltet zuverlässig bereits ab 0 bar ohne Hilfsdruck",
+              "Robustes Aluminium- oder Edelstahlgehäuse mit hochwertigen Dichtungen"
+            ]
+          },
+          {
+            "company_id": "22609",
+            "points": [
+              "Direktgesteuert für gasförmige und flüssige Medien bis 80°C",
+              "Sitzventil mit Tellerdichtung stromlos geschlossen NC",
+              "Einbaulage nur mit stehendem Magnet erforderlich"
+            ]
+          },
+          {
+            "company_id": "499161",
+            "points": [
+              "Servogesteuertes Membranventil mit KTW- und ATEX-Zulassung",
+              "Dichtungswerkstoffe NBR EPDM oder FKM wählbar",
+              "Ruhestellung offen oder geschlossen konfigurierbar"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Für Druckluftanwendungen ohne Hilfsdruck bei Nullbar",
+          "company_id": "2788870",
+          "name": "DIREKTGESTEUERTE MAGNETVENTILE – VD",
+          "url": "https://www.wlw.de/de/firma/cic-klaus-czerwonka-615650",
+          "points": [
+            "Spannweite DN 10–25 mm",
+            "Elektrische Anschlüsse M12 oder Klemmen"
+          ]
+        },
+        {
+          "if": "Für flüssige Medien bis 80°C mit Flanschanschluss",
+          "company_id": "22609",
+          "name": "2/2-Wege-Magnetventile DN 15 - DN 200",
+          "url": "https://www.wlw.de/de/firma/franz-duerholdt-gmbh-co-kg-industriearmaturen-271518",
+          "points": [
+            "Flansch DIN 2501 PN 16",
+            "Schutzart IP 65 bei 100% ED"
+          ]
+        },
+        {
+          "if": "Für Trinkwasser und explosionsgefährdete Bereiche",
+          "company_id": "499161",
+          "name": "Bürkert Servogesteuertes 2/2-Wege-Magnetventil mit KTW-Zulassung und ATEX-Befähigung",
+          "url": "https://www.wlw.de/de/firma/ahrendt-industriearmaturen-ek-1923209",
+          "points": [
+            "EG1935- und UL-Zulassung vorhanden",
+            "BAM-Sauerstoffzulassung verfügbar"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Für welche Medien sind die vorgestellten 2/2-Wegeventile geeignet?",
+          "a": "Die Ventile sind für Druckluft, neutrale Gase, gasförmige Medien sowie flüssige Medien ausgelegt. Einige Modelle eignen sich spezifisch für dünnflüssige, neutrale Medien oder hydraulische Anwendungen."
+        },
+        {
+          "q": "Welche Steuerungsprinzipien werden bei diesen Ventilserien angewendet?",
+          "a": "Das Angebot umfasst direktgesteuerte, servogesteuerte, vorgesteuerte und zwangsgesteuerte Magnetventile. Bei der hydraulischen Kategorie kommen elektromagnetisch betätigte Wegeventile zum Einsatz."
+        },
+        {
+          "q": "Welche Anschlussnormen und Größen sind für die pneumatischen Ventile verfügbar?",
+          "a": "Verfügbare Anschlüsse umfassen Gewindegrößen wie G 1/2 und G 3/4 sowie Flanschanschlüsse nach DIN 2501 (PN 16) und DIN 2533 / EN 1092. Bei den Direktgesteuerten sind Anschlussgrößen von DN 10 bis DN 25 mm möglich."
+        },
+        {
+          "q": "Welche elektrischen Daten und Schutzarten kennzeichnen die Magnetventile?",
+          "a": "Die elektrischen Anschlüsse variieren zwischen M12, Klemmen und Kabeln. Spannungsvarianten beinhalten 230 V AC (50 Hz) und 24 V DC. Die Schutzart IP 65 wird für bestimmte direktgesteuerte Typen angegeben, wobei einige Modelle eine 100% ED-Belastbarkeit aufweisen."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Direktgesteuertes Magnetventil",
+          "material": "Aluminium oder Edelstahl",
+          "ideal": "Druckluft und neutrale Medien",
+          "anbieter": "DIREKTGESTEUERTE MAGNETVENTILE – VD",
+          "company_id": "2788870",
+          "pdp_url": "https://www.wlw.de/de/firma/cic-klaus-czerwonka-615650/produkte/direktgesteuerte-magnetventile-vd-36559084"
+        },
+        {
+          "typ": "Direktgesteuertes Sitzventil",
+          "material": "Siehe Tabelle (andere auf Anfrage)",
+          "ideal": "Gasförmige und flüssige Medien bis 80°C",
+          "anbieter": "2/2-Wege-Magnetventile DN 15 - DN 200",
+          "company_id": "22609",
+          "pdp_url": "https://www.wlw.de/de/firma/franz-duerholdt-gmbh-co-kg-industriearmaturen-271518/produkte/22-wege-magnetventile-dn-15-dn-200-14287151"
+        },
+        {
+          "typ": "Servogesteuertes Membranventil",
+          "material": "Optionale Dichtungswerkstoffe NBR, EPDM, FKM",
+          "ideal": "Vielseitiger Einsatz mit KTW- und ATEX-Zulassung",
+          "anbieter": "Bürkert Servogesteuertes 2/2-Wege-Magnetventil mit KTW-Zulassung und ATEX-Befähigung",
+          "company_id": "499161",
+          "pdp_url": "https://www.wlw.de/de/firma/ahrendt-industriearmaturen-e-k-1923209/produkte/b-rkert-servogesteuertes-2-2-wege-magnetventil-mit-ktw-zulassung-und-atex-bef-hi-33350875"
+        },
+        {
+          "typ": "Vorgesteuertes Magnetventil",
+          "material": "FKM",
+          "ideal": "Mediumstemperatur -10°C bis 140°C",
+          "anbieter": "2/2-MV,MS,NC,vorge.,24V DC,5W,FKM,G1/2,PN0,1-10bar",
+          "company_id": "1224440",
+          "pdp_url": "https://www.wlw.de/de/firma/seifert-drucklufttechnik-gmbh-535372/produkte/2-2-mv-ms-nc-vorge-24v-dc-5w-fkm-g1-2-pn0-1-10bar-35121431"
+        },
+        {
+          "typ": "Zwangsgesteuertes Magnetventil",
+          "material": "Messing mit NBR+PA",
+          "ideal": "Druckluft, neutrale Gase und dünnflüssige Medien",
+          "anbieter": "2/2-MV,MS,NC,vorge.,24V DC,5W,FKM,G1/2,PN0,1-10bar",
+          "company_id": "1224440",
+          "pdp_url": "https://www.wlw.de/de/firma/seifert-drucklufttechnik-gmbh-535372/produkte/2-2-mv-ms-nc-vorge-24v-dc-5w-fkm-g1-2-pn0-1-10bar-35121431"
+        },
+        {
+          "typ": "Hydraulisches Wegeventil",
+          "material": "Nicht spezifiziert",
+          "ideal": "Steuerung von Hydrauliksystemen",
+          "anbieter": "Hydraulik Wegeventile",
+          "company_id": "2510691",
+          "pdp_url": "https://www.wlw.de/de/firma/lutz-kracht-lukra-pumpen-ek-664272/produkte/hydraulik-wegeventile-36343590"
+        }
+      ],
+      "norms": {
+        "intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "items": [
+          "ATEX",
+          "Ausbildungsbetrieb",
+          "DGRL 2014/68/EU",
+          "DGRL 97/23/EG",
+          "DIN EN ISO 14001:2005",
+          "DIN EN ISO 14001:2015",
+          "DIN EN ISO 9001:2000",
+          "DIN EN ISO 9001:2008",
+          "DIN EN ISO 9001:2015",
+          "IATF 16949:2016",
+          "ISO 14001",
+          "ISO 9001",
+          "ISO 9001:2015",
+          "UN Global Compact",
+          "VDA 6.1"
+        ]
+      },
+      "portfolio": [
+        {
+          "company_id": "608113",
+          "name": "Pneumatische Wege- / Steuerventile",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bb6c55ad-268b-4697-a977-580d440b694d.jpeg",
+          "title": "Frässpindel SK40",
+          "cpp_url": "https://www.wlw.de/de/firma/somatec-gmbh-588186"
+        },
+        {
+          "company_id": "522434",
+          "name": "Pneumatische Ventile",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a61a3d31-c647-4be1-aafa-680ea320434f.jpeg",
+          "title": "Logo",
+          "cpp_url": "https://www.wlw.de/de/firma/technomatik-gmbh-273730"
+        },
+        {
+          "company_id": "2733725",
+          "name": "Hydraulikkomponenten / Hydraulikzubehör",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c6df9b13-0cf7-452e-a8d1-f61651f9d20d.jpeg",
+          "title": "Hydraulik für den Anlagenbau",
+          "cpp_url": "https://www.wlw.de/de/firma/tyroller-hydraulik-gmbh-852880"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "2/2-Wegeventile im Hydraulik- und Pneumatikbereich",
+        "slug": "2-2-wegeventile-im-hydraulik-und-pneumatikbereich",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestproduct/2-2-wegeventile-im-hydraulik-und-pneumatikbereich",
+        "og_title": "2/2-Wegeventile für Hydraulik & Pneumatik im B2B-Vergleich",
+        "og_description": "Vergleichen Sie Anbieter von 2/2-Wegeventilen. Von direkt- bis servogesteuerten Magnetventilen mit Zulassungen wie ATEX oder KTW. Jetzt Lieferanten anfragen.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestproduct/2-2-wegeventile-im-hydraulik-und-pneumatikbereich",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Für welche Medien sind die vorgestellten 2/2-Wegeventile geeignet?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Ventile sind für Druckluft, neutrale Gase, gasförmige Medien sowie flüssige Medien ausgelegt. Einige Modelle eignen sich spezifisch für dünnflüssige, neutrale Medien oder hydraulische Anwendungen."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Steuerungsprinzipien werden bei diesen Ventilserien angewendet?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Das Angebot umfasst direktgesteuerte, servogesteuerte, vorgesteuerte und zwangsgesteuerte Magnetventile. Bei der hydraulischen Kategorie kommen elektromagnetisch betätigte Wegeventile zum Einsatz."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Anschlussnormen und Größen sind für die pneumatischen Ventile verfügbar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Verfügbare Anschlüsse umfassen Gewindegrößen wie G 1/2 und G 3/4 sowie Flanschanschlüsse nach DIN 2501 (PN 16) und DIN 2533 / EN 1092. Bei den Direktgesteuerten sind Anschlussgrößen von DN 10 bis DN 25 mm möglich."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche elektrischen Daten und Schutzarten kennzeichnen die Magnetventile?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die elektrischen Anschlüsse variieren zwischen M12, Klemmen und Kabeln. Spannungsvarianten beinhalten 230 V AC (50 Hz) und 24 V DC. Die Schutzart IP 65 wird für bestimmte direktgesteuerte Typen angegeben, wobei einige Modelle eine 100% ED-Belastbarkeit aufweisen."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "DIREKTGESTEUERTE MAGNETVENTILE – VD",
+                "url": "https://www.wlw.de/de/firma/cic-klaus-czerwonka-615650"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "2/2-Wege-Magnetventile DN 15 - DN 200",
+                "url": "https://www.wlw.de/de/firma/franz-duerholdt-gmbh-co-kg-industriearmaturen-271518"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Bürkert Servogesteuertes 2/2-Wege-Magnetventil mit KTW-Zulassung und ATEX-Befähigung",
+                "url": "https://www.wlw.de/de/firma/ahrendt-industriearmaturen-ek-1923209"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "2/2-MV,MS,NC,vorge.,24V DC,5W,FKM,G1/2,PN0,1-10bar",
+                "url": "https://www.wlw.de/de/firma/seifert-drucklufttechnik-gmbh-535372"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "2/2-MV,MS,NC,zwangsgesteuert,24V DC, 14W,NBR+PA, G3/4, PN 0-14bar",
+                "url": "https://www.wlw.de/de/firma/muenchner-druckluftzentrale-gmbh-918207"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Valvole a 2 vie",
+                "url": "https://www.wlw.de/de/firma/sas-sinterizzati-srl-22349921"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Hydraulik Wegeventile",
+                "url": "https://www.wlw.de/de/firma/lutz-kracht-lukra-pumpen-ek-664272"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Pneumatische Wege- / Steuerventile",
+                "url": "https://www.wlw.de/de/firma/somatec-gmbh-588186"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Pneumatische Ventile",
+                "url": "https://www.wlw.de/de/firma/technomatik-gmbh-273730"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Hydraulikkomponenten / Hydraulikzubehör",
+                "url": "https://www.wlw.de/de/firma/tyroller-hydraulik-gmbh-852880"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "2/2-Wegeventile im Hydraulik- und Pneumatikbereich",
+                "item": "https://www.wlw.de/de/bestproduct/2-2-wegeventile-im-hydraulik-und-pneumatikbereich"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "2/2-Wegeventile im Hydraulik- und Pneumatikbereich",
+            "url": ""
+          }
+        ],
+        "title": "2/2-Wegeventile für Hydraulik & Pneumatik – Anbietervergleich",
+        "description": "Vergleichen Sie Lieferanten für 2/2-Wegeventile. Das Sortiment umfasst pneumatische und hydraulische Ventile in verschiedenen Nennweiten. Jetzt Anbieter anfragen.",
+        "h1": "2/2-Wegeventile im Hydraulik- und Pneumatikbereich"
+      },
+      "products": [
+        {
+          "auction_id": "2788870",
+          "name": "DIREKTGESTEUERTE MAGNETVENTILE – VD",
+          "pdp_url": "https://www.wlw.de/de/firma/cic-klaus-czerwonka-615650/produkte/direktgesteuerte-magnetventile-vd-36559084",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/81a51a37-1239-11f1-bc39-0a58a9feac02.jpeg",
+          "owner_company_id": "19487",
+          "owner_name": "CIC - Klaus Czerwonka",
+          "owner_slug": "36559084",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Universell einsetzbar für Druckluft und neutrale Medien",
+            "Schaltet zuverlässig bereits ab 0 bar ohne Hilfsdruck",
+            "Robustes Aluminium- oder Edelstahlgehäuse mit hochwertigen Dichtungen"
+          ],
+          "pitch": "Direktgesteuert, schaltet ab 0 bar, robustes Aluminium- oder Edelstahlgehäuse.",
+          "sparse_attrs": {
+            "Standort": "Weissach",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1991",
+            "Rollen": "Vertrieb/Händler, Hersteller, Dienstleister"
+          }
+        },
+        {
+          "auction_id": "22609",
+          "name": "2/2-Wege-Magnetventile DN 15 - DN 200",
+          "pdp_url": "https://www.wlw.de/de/firma/franz-duerholdt-gmbh-co-kg-industriearmaturen-271518/produkte/22-wege-magnetventile-dn-15-dn-200-14287151",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/31294909-26f9-4059-a69f-1f7fb0540098.jpeg",
+          "owner_company_id": "14286",
+          "owner_name": "Franz Dürholdt GmbH & Co KG Industriearmaturen",
+          "owner_slug": "14287151",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Direktgesteuert für gasförmige und flüssige Medien bis 80°C",
+            "Sitzventil mit Tellerdichtung stromlos geschlossen NC",
+            "Einbaulage nur mit stehendem Magnet erforderlich"
+          ],
+          "pitch": "Direktgesteuerte Sitzventile DN 15–200 für Medien bis 80°C.",
+          "sparse_attrs": {
+            "Standort": "Wuppertal",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1873",
+            "Rollen": "Vertrieb/Händler, Hersteller"
+          }
+        },
+        {
+          "auction_id": "499161",
+          "name": "Bürkert Servogesteuertes 2/2-Wege-Magnetventil mit KTW-Zulassung und ATEX-Befähigung",
+          "pdp_url": "https://www.wlw.de/de/firma/ahrendt-industriearmaturen-e-k-1923209/produkte/b-rkert-servogesteuertes-2-2-wege-magnetventil-mit-ktw-zulassung-und-atex-bef-hi-33350875",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ecef1e03-deb1-11ed-833b-0a58a9feac02.jpeg",
+          "owner_company_id": "17463",
+          "owner_name": "Ahrendt Industriearmaturen e.K",
+          "owner_slug": "33350875",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Servogesteuertes Membranventil mit KTW- und ATEX-Zulassung",
+            "Dichtungswerkstoffe NBR EPDM oder FKM wählbar",
+            "Ruhestellung offen oder geschlossen konfigurierbar"
+          ],
+          "pitch": "Servogesteuert mit KTW-Zulassung und ATEX-Befähigung für flexible Einsätze.",
+          "sparse_attrs": {
+            "Standort": "Celle",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "1995",
+            "Rollen": "Hersteller, Dienstleister, Großhändler"
+          }
+        },
+        {
+          "auction_id": "1224440",
+          "name": "2/2-MV,MS,NC,vorge.,24V DC,5W,FKM,G1/2,PN0,1-10bar",
+          "pdp_url": "https://www.wlw.de/de/firma/seifert-drucklufttechnik-gmbh-535372/produkte/2-2-mv-ms-nc-vorge-24v-dc-5w-fkm-g1-2-pn0-1-10bar-35121431",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ddaced8c-f5ad-11ee-9dfb-0a58a9feac02.jpeg",
+          "owner_company_id": "13019",
+          "owner_name": "Seifert Drucklufttechnik GmbH",
+          "owner_slug": "35121431",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Vorgesteuertes Ventil mit Mediumstemperatur -10°C bis 140°C",
+            "FKM-Dichtmaterial für hohe Temperaturbeständigkeit",
+            "Betriebsdruckbereich von 0,1 bis 10 bar"
+          ],
+          "pitch": "Vorgesteuert, NC, FKM-Dichtung, G1/2, PN 0,1–10 bar, 24V DC.",
+          "sparse_attrs": {
+            "Standort": "Bernsbach",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1981",
+            "Rollen": "Hersteller"
+          }
+        },
+        {
+          "auction_id": "3688456",
+          "name": "2/2-MV,MS,NC,zwangsgesteuert,24V DC, 14W,NBR+PA, G3/4, PN 0-14bar",
+          "pdp_url": "https://www.wlw.de/de/firma/m-nchner-druckluftzentrale-gmbh-918207/produkte/2-2-mv-ms-nc-zwangsgesteuert-24v-dc-14w-nbr-pa-g3-4-pn-0-14bar-37441834",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4d71eca2-f063-42bf-9c1f-8529a06eda8e.jpeg",
+          "owner_company_id": "4453612",
+          "owner_name": "Münchner Druckluftzentrale GmbH",
+          "owner_slug": "37441834",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Zwangsgesteuert für Druckluft neutrale Gase dünnflüssige Medien",
+            "Mediumstemperatur -10°C bis 90°C mit NBR+PA Dichtung",
+            "Messinggehäuse mit G 3/4 Gewindeanschluss"
+          ],
+          "pitch": "Zwangsgesteuert, NBR+PA, G3/4, PN 0–14 bar, 24V DC.",
+          "sparse_attrs": {
+            "Standort": "Planegg/Martinsried",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2022",
+            "Rollen": "Hersteller, Vertrieb/Händler, Großhändler"
+          }
+        },
+        {
+          "auction_id": "4366045",
+          "name": "Valvole a 2 vie",
+          "pdp_url": "https://www.wlw.de/de/firma/sas-sinterizzati-s-r-l-22349921/produkte/valvole-a-2-vie-38101488",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/8d445631-68d1-4244-bdd0-e470589d89c9.jpeg",
+          "owner_company_id": "138304517",
+          "owner_name": "SAS SINTERIZZATI S.R.L.",
+          "owner_slug": "38101488",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Produktreihe HVFF HVSS HVSF-A HVSF-B",
+            "Spezialisierung auf 2-Wege-Ventile",
+            "Keine weiteren Details in Beschreibung vorhanden"
+          ],
+          "pitch": "2-Wege-Ventile in den Baureihen HVFF, HVSS, HVSF-A und B.",
+          "sparse_attrs": {
+            "Standort": "SALA BOLOGNESE",
+            "Mitarbeiter": "50–99",
+            "Rollen": "Vertrieb/Händler, Hersteller, kundenindividuelle Fertigung"
+          }
+        },
+        {
+          "auction_id": "2510691",
+          "name": "Hydraulik Wegeventile",
+          "pdp_url": "https://www.wlw.de/de/firma/lutz-kracht-lukra-pumpen-ek-664272/produkte/hydraulik-wegeventile-36343590",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cb3cc592-7cf4-11f0-afd5-0a58a9feac02.jpeg",
+          "owner_company_id": "87601",
+          "owner_name": "Lutz Kracht - LUKRA Pumpen e.K.",
+          "owner_slug": "36343590",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Elektromagnetisch betätigte Wegeventile",
+            "Perfekte Steuerung der Hydraulik",
+            "Fokus auf hydraulische Anwendungsbereiche"
+          ],
+          "pitch": "Elektromagnetisch betätigte Wegeventile zur Hydrauliksteuerung.",
+          "sparse_attrs": {
+            "Standort": "Neuenrade",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1983",
+            "Rollen": "Vertrieb/Händler, Hersteller"
+          }
+        },
+        {
+          "auction_id": "608113",
+          "name": "Pneumatische Wege- / Steuerventile",
+          "pdp_url": "https://www.wlw.de/de/firma/somatec-gmbh-588186/produkte/pneumatische-wege-steuerventile-33432133",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/8143a36c-68ed-11ee-bf70-0a58a9feac02.jpeg",
+          "owner_company_id": "15963",
+          "owner_name": "Somatec GmbH",
+          "owner_slug": "33432133",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Einsatz an Handarbeitsplätzen und teilautomatisierten Systemen",
+            "Manuelle Impulseinleitung zur Bewegungssteuerung",
+            "Pneumatische Wegeventile für mechanische Steuerung"
+          ],
+          "pitch": "Pneumatische Ventile für Handarbeitsplätze und teilautomatisierte Steuerungen.",
+          "sparse_attrs": {
+            "Standort": "Illmensee",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1994",
+            "Rollen": "Hersteller"
+          }
+        },
+        {
+          "auction_id": "522434",
+          "name": "Pneumatische Ventile",
+          "pdp_url": "https://www.wlw.de/de/firma/technomatik-gmbh-273730/produkte/pneumatische-ventile-16883537",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/dfcfdb05-53a9-11f1-b4ac-0a58a9feac02.jpeg",
+          "owner_company_id": "290899",
+          "owner_name": "TECHNOMATIK GmbH",
+          "owner_slug": "16883537",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Hochdichte betriebssichere Ventilentwicklung",
+            "Entwässerungsventile und Rückschlagventile im Sortiment",
+            "Schaltknopfventile für Getriebesteuerungen"
+          ],
+          "pitch": "Hochdichte pneumatische Ventile wie 3/2-Wege- und Entwässerungsventile.",
+          "sparse_attrs": {
+            "Standort": "Dietramszell",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "1959",
+            "Rollen": "Hersteller, Dienstleister"
+          }
+        },
+        {
+          "auction_id": "2733725",
+          "name": "Hydraulikkomponenten / Hydraulikzubehör",
+          "pdp_url": "https://www.wlw.de/de/firma/tyroller-hydraulik-gmbh-852880/produkte/hydraulikkomponenten-hydraulikzubeh-r-36518296",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4c66a497-1967-40d9-abe7-aa5e88ac64e0.jpeg",
+          "owner_company_id": "1807421",
+          "owner_name": "TYROLLER HYDRAULIK GmbH",
+          "owner_slug": "36518296",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Fachgerechte Auslegung durch geschulte Techniker",
+            "Proportional- und Servoventile sowie Wegeventile",
+            "Handelsware renommierter Hersteller wie Bosch Rexroth Parker"
+          ],
+          "pitch": "Hydraulikventile renommierter Hersteller wie Bosch Rexroth und Parker.",
+          "sparse_attrs": {
+            "Standort": "Waidhofen",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1979",
+            "Rollen": "Hersteller"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/de/suche/hydraulikventile",
+          "name": "hydraulikventile",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/pneumatikventile",
+          "name": "pneumatikventile",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/pneumatikzylinder",
+          "name": "pneumatikzylinder",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/teleskopzylinder-pneumatik",
+          "name": "teleskopzylinder pneumatik",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/holzspalter-hydraulikventil",
+          "name": "holzspalter hydraulikventil",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/hydraulikventil",
+          "name": "hydraulikventil",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/3-2-wegeventile",
+          "name": "3/2-Wegeventile",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/pneumatikverschraubungen",
+          "name": "pneumatikverschraubungen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/magnetventile",
+          "name": "magnetventile",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/hydraulikverschraubungen",
+          "name": "hydraulikverschraubungen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/mobile-hydraulikaggregate",
+          "name": "mobile Hydraulikaggregate",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/hydraulikmotoren",
+          "name": "hydraulikmotoren",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/druckschalter-fuer-pneumatik",
+          "name": "druckschalter fuer pneumatik",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/hydraulikaggregate",
+          "name": "hydraulikaggregate",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/hochtemperatur-magnetventile",
+          "name": "hochtemperatur magnetventile",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kolbenstangenlose-pneumatikzylinder",
+          "name": "kolbenstangenlose pneumatikzylinder",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/flanschverbindungen-fuer-hydraulikleitungen",
+          "name": "flanschverbindungen fuer hydraulikleitungen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/explosionsgeschuetzte-hydraulikaggregate",
+          "name": "explosionsgeschuetzte hydraulikaggregate",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/magnetventile-aus-metall",
+          "name": "magnetventile aus metall",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/geraete-fuer-pneumatik",
+          "name": "geraete fuer pneumatik",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

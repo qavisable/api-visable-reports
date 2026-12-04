@@ -1,0 +1,1199 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 153,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestproduct",
+      "slug": "tchibo-cafissimo-kaffee-maschinen",
+      "topic": "Tchibo Cafissimo Kaffee-Maschinen",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Diese Übersicht stellt verschiedene Kaffeemaschinen und kompatible Kaffeevarianten vor, die für den professionellen Einsatz in Büros und Gastronomie geeignet sind. Die vorgestellten Lösungen reichen von automatischen Vollautomaten bis hin zu spezialisierten Systemen für hohe Tassenvolumina.",
+        "summary": "Die angebotenen Produkte umfassen moderne Kaffeevollautomaten sowie passende Kaffeebohnen und Pads, die auf unterschiedliche Bedürfnisse im gewerblichen Umfeld zugeschnitten sind. Anbieter wie Schultze Vending, Der Kaffeemann und Tchibo Coffee Service liefern Geräte mit präziser Temperaturkontrolle und hoher Tagesleistung, teilweise bis zu 250 Tassen pro Tag. Ergänzend werden spezifische Kaffeesorten wie Caffè Crema oder gemahlener Röstkaffee angeboten, die mit Systemen wie Cafissimo, Caffitaly oder klassischen Mengenbrühsystemen kompatibel sind. Die Maschinen zeichnen sich durch Benutzerfreundlichkeit aus, etwa durch Touch-Steuerungen, automatische Entkalkungsprogramme und flexible Anschlussmöglichkeiten für Frischmilch oder Festwasser."
+      },
+      "entities": [
+        {
+          "company_id": "4828694",
+          "name": "Coffee caps for Tchibo Cafissimo/Caffitaly systems Tchibo Cafissimo Caffè Crema Fine Aroma, 10 pcs",
+          "cpp_url": "https://www.wlw.de/de/firma/coffee-friend-kavos-draugas-uab-152772213",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e6e6c329-5fa1-480f-aaec-587e41bc114e.jpeg",
+          "city": "Kaunas",
+          "country_code": "LT",
+          "country_name": "LT",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2010",
+          "employees_label": "500–999",
+          "roles": [
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Caffitaly-kompatible Kapseln mit samtigem Schaum und Intensität 3/6.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4828694",
+          "description": "Genießen Sie die fruchtige Subtilität dieses Caffè Crema, bedeckt mit einer Schicht aus weichem, samtigem Schaum. Dank eines neuen, verbesserten Rezepts ist Tchibo’s „Caffè Crema Fine Aroma“ jetzt noch zarter. Lassen Sie sich von diesem samtigen Genuss verführen! Kompatibel mit „Tchibo Cafissimo“ und „Caffitaly“ Systemen Kompatibel mit Paulig Kaffeepadmaschinen Intensität: 3/6 Zutaten: gemahlener Röstkaffee. Lagerbedingungen: an einem kühlen, trockenen, dunklen Ort lagern. Der Preis kann",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/797ca561-de90-4515-9db0-c6a293a64555.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/coffee-friend-kavos-draugas-uab-22395384/produkte/coffee-caps-for-tchibo-cafissimo-caffitaly-systems-tchibo-cafissimo-caff-crema-f-38559761",
+          "owner_name": "Coffee Friend - Kavos Draugas UAB",
+          "owner_company_id": "152772213",
+          "owner_slug": "38559761",
+          "sparse_attrs": {
+            "Standort": "Kaunas",
+            "Mitarbeiter": "500–999",
+            "Gegründet": "2010",
+            "Rollen": "Großhändler"
+          },
+          "fit_points": [
+            "Kompatibel mit Tchibo Cafissimo und Caffitaly",
+            "Intensität 3/6 samtiger Schaum",
+            "Gemahlener Röstkaffee in Kapseln"
+          ]
+        },
+        {
+          "company_id": "2508191",
+          "name": "Fully-automatic coffee machines for offices",
+          "cpp_url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/086e1c7d-b596-4848-802f-d1e866a0e098.jpeg",
+          "city": "Osnabrück",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time": "> 72 Stunden",
+          "response_time_label": "> 72 Stunden",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "1973",
+          "employees_label": "500–999",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "HACCP",
+            "Bio-Siegel",
+            "TransFair Fairtrade"
+          ],
+          "pitch": "Kaffee Partner liefert Büro-Kaffeemaschinen für Mitarbeiter und Gäste.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2508191",
+          "description": "Kaffeemaschinen für Büros Leckerer Kaffee für Mitarbeiter, Vielfalt für Gäste und eine ordentliche Küche - verlassen Sie sich auf Kaffee Partner in Ihrem Büro und erledigen Sie alles mit einem Schlag. Informieren Sie sich jetzt und sichern Sie sich ein Angebot! Wir können es \"im Handumdrehen\" machen. \"Einen Kaffee holen\" geht noch schneller - ohne diesen Satz ist das Büroleben kaum vorstellbar. Aber andere Dinge sind schwieriger zu klären: Wer macht den Kaffee, wer räumt auf und wer bestellt neu",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/026155da-79cc-11f0-9630-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461/produkte/fully-automatic-coffee-machines-for-offices-36340443",
+          "owner_name": "Kaffee Partner GmbH",
+          "owner_company_id": "169495",
+          "owner_slug": "36340443",
+          "sparse_attrs": {
+            "Standort": "Osnabrück",
+            "Mitarbeiter": "500–999",
+            "Gegründet": "1973",
+            "Rollen": "Hersteller, Dienstleister, Vertrieb/Händler, Großhändler"
+          },
+          "fit_points": [
+            "Vollautomatische Bürokaffeemaschinen",
+            "Service für Mitarbeiter und Gäste",
+            "Unterstützung bei Bestellung und Reinigung"
+          ]
+        },
+        {
+          "company_id": "2255070",
+          "name": "Kaffeeautomaten – Moderne & zuverlässige Kaffeelösungen für Büros, Unternehmen & öffentliche Einrichtungen",
+          "cpp_url": "https://www.wlw.de/de/firma/schultze-vending-systeme-gmbh-1618121",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c4402750-dfdf-431f-be43-98ea8c8e0660.png",
+          "city": "Magdeburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 20,
+          "distribution_area": "National",
+          "distribution_area_label": "",
+          "employees_label": "5–9",
+          "roles": [
+            "Vertrieb/Händler",
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "Schultze Vending Automaten bieten präzise Temperaturkontrolle für Büros.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2255070",
+          "description": "Die Kaffeeautomaten von Schultze Vending bieten Unternehmen eine hochwertige und komfortable Lösung zur professionellen Kaffeeversorgung. Entwickelt für den täglichen Einsatz in Büros, Lobbys und öffentlichen Bereichen, kombinieren sie modernste Technologie mit erstklassiger Kaffeequalität – für ein Geschmackserlebnis wie frisch aus dem Café. Dank fortschrittlicher Brühsysteme und präziser Temperaturkontrolle wird jeder Kaffee frisch und aromatisch zubereitet. Ob Espresso, Cappuccino, Latte Ma",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cd695d5c-04e6-11f0-95a4-0a58a9feac02.png",
+          "pdp_url": "https://www.wlw.de/de/firma/schultze-vending-systeme-gmbh-1618121/produkte/kaffeeautomaten-moderne-zuverlaessige-kaffeeloesungen-fuer-bueros-unternehmen-oeffentliche-einrichtungen-36096685",
+          "owner_name": "Schultze Vending - Systeme GmbH",
+          "owner_company_id": "4098715",
+          "owner_slug": "36096685",
+          "sparse_attrs": {
+            "Standort": "Magdeburg",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Vertrieb/Händler, Dienstleister"
+          },
+          "fit_points": [
+            "Kaffeeautomaten für Büros und öffentliche Bereiche",
+            "Fortschrittliche Brühsysteme mit Temperaturkontrolle",
+            "Zubereitung von Espresso bis Latte Macchiato"
+          ]
+        },
+        {
+          "company_id": "2466364",
+          "name": "BRERA – Automatic Bean-to-Cup Coffee Machine",
+          "cpp_url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f364eda8-aa1c-4529-944a-09b4269ccbe6.gif",
+          "city": "Andalo Valtellino",
+          "country_code": "IT",
+          "country_name": "Italien",
+          "response_rate_label": "",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "BRERA Bean-to-Cup Maschine mit 19-bar-Pumpe ohne Nutzerintervention.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2466364",
+          "description": "BRERA – Automatische Bean-to-Cup Kaffeemaschine Bean-to-Cup Maschinen erfordern keine Benutzerintervention: Die Menge an Kaffee und alle spezifischen Brühparameter (Druck, Temperatur, Durchlaufzeit) sind im Werk fein abgestimmt, um hochwertigen Kaffee zu gewährleisten und den Aufwand zu vermeiden, die richtigen Einstellungen zu finden. - Touch-Tasten - Getränkewahl - Pumpe: 19 bar - Entkalkungsprogramm - Tassenvolumen-Speicher - Bequem zu bedienen - Sehr kompakt - Touchpanel-Steuerung - Verstel",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c83ac22d-52ab-11f1-b4ac-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327/produkte/brera-automatic-bean-to-cup-coffee-machine-36314791",
+          "owner_name": "CAFFÈ DE ROCCIS",
+          "owner_company_id": "4938616",
+          "owner_slug": "36314791",
+          "sparse_attrs": {
+            "Standort": "Andalo Valtellino",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Hersteller"
+          },
+          "fit_points": [
+            "Automatische Bean-to-Cup Kaffeemaschine",
+            "Werkseitig abgestimmte Brühparameter",
+            "Touchpanel-Steuerung und Entkalkungsprogramm"
+          ]
+        },
+        {
+          "company_id": "2537101",
+          "name": "WMF 5000 S+ Kaffeevollautomat",
+          "cpp_url": "https://www.wlw.de/de/firma/zvn-hygiene-kaffee-gmbh-547862",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/59b59148-e50e-43cb-ae82-631e0ccb1c31.jpeg",
+          "city": "Lüneburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "1974",
+          "employees_label": "5–9",
+          "roles": [
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "WMF 5000 S+ erreicht bis zu 250 Tassen pro Tag.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2537101",
+          "description": "WMF 5000 S+ Kaffeevollautomat 2 Mühlen abschließbar + Pulverdosierer (Choc) Easy Milk mit Frischmilch Festwasseranschluss Heißwasser Steam Jet, Jet Option Easy Clean Maße: B 325 x H 706 x T 590 mm Unterstellhöhe: bis zu 74-179 mm Unterstellhöhe bei Easy Milk: 66-171 mm Stromanschluss: 2,75–3,25 kW / 220–240 V Empfohlene Tages- / max. Stundenleistung: bis zu 250 Tassen WMF 5000S+ Kaffeevollautomat- „Mehr Genussmomente pro Stunde, mehr Umsatz pro Tag“ Dieser Profi- Kaffeevollautomat kombiniert sch",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/bd41f533-88ab-11f0-9039-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/zvn-hygiene-kaffee-gmbh-547862/produkte/wmf-5000-s-kaffeevollautomat-36358161",
+          "owner_name": "ZVN Hygiene + Kaffee GmbH",
+          "owner_company_id": "661860",
+          "owner_slug": "36358161",
+          "sparse_attrs": {
+            "Standort": "Lüneburg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1974",
+            "Rollen": "Vertrieb/Händler, Großhändler"
+          },
+          "fit_points": [
+            "Profi-Vollautomat mit zwei Mühlen",
+            "Bis zu 250 Tassen pro Tag",
+            "Easy Milk System mit Frischmilch"
+          ]
+        },
+        {
+          "company_id": "2612307",
+          "name": "JURA Professional: Kaffeevollautomaten für Büro & Gewerbe",
+          "cpp_url": "https://www.wlw.de/de/firma/der-kaffeemann-gmbh-1017029",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/43dcf5f0-addd-4b0f-bb71-cc5420ca9031.jpeg",
+          "city": "Solingen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time": "24–48 Stunden",
+          "response_time_label": "24–48 Stunden",
+          "distribution_area": "Regional",
+          "distribution_area_label": "Regional",
+          "founding_year": "1994",
+          "employees_label": "10–19",
+          "roles": [
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "JURA Professional versorgt Unternehmen mit 10–200 Tassen täglich.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2612307",
+          "description": "Als autorisierter Fachhandelspartner vertreibt Der Kaffeemann die hochwertigen JURA Professional Kaffeevollautomaten, die beste Wahl für Unternehmen, wo täglich zwischen 10 und 200 Tassen Kaffee genossen werden. Die Stil-Ikonen aus der Schweiz stehen für herausragendes Design, einfache Bedienung und unübertroffene Kaffeequalität – stets frisch gemahlen, nicht gekapselt. Das JURA Portfolio umfasst Modelle wie die GIGA X-Linie (X8, X3) und die X-Linie (X10, X4), die mit Profitechnik wie zwei Ther",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/6d3b9876-be1b-11f0-a4bd-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/der-kaffeemann-gmbh-1017029/produkte/jura-professional-kaffeevollautomaten-fuer-buero-gewerbe-36433152",
+          "owner_name": "Der Kaffeemann GmbH",
+          "owner_company_id": "885777",
+          "owner_slug": "36433152",
+          "sparse_attrs": {
+            "Standort": "Solingen",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1994",
+            "Rollen": "Dienstleister, Vertrieb/Händler, Großhändler"
+          },
+          "fit_points": [
+            "JURA Professional Vollautomaten im Vertrieb",
+            "Für 10 bis 200 Tassen täglich",
+            "Frisch gemahlen statt gekapselt"
+          ]
+        },
+        {
+          "company_id": "2709367",
+          "name": "TCHIBO 1KG CAFFE CREMA INTENSE BEANS",
+          "cpp_url": "https://www.wlw.de/de/firma/nostra-trade-sp-z-oo-22289757",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bba357e4-9c8f-48a2-a72a-c262726f8437.png",
+          "city": "Młyny",
+          "country_code": "PL",
+          "country_name": "Polen",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "20–49",
+          "roles": [
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Tchibo Intense Bohnen liefern kräftiges Aroma aus Arabica/Robusta.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2709367",
+          "description": "TCHIBO Caffè Crema Intense 1 kg liefert einen kräftigen, vollmundigen Geschmack, der aus sorgfältig ausgewählten Arabica- und Robusta-Bohnen hergestellt wird. Mitteldunkel geröstet, entwickelt er ein tiefes Aroma, eine reichhaltige goldene Crema und einen intensiven, ausgewogenen Geschmack mit Anklängen von Schokolade und Gewürzen. Perfekt für automatische Kaffeemaschinen oder Haushaltsmühlen, garantieren diese Bohnen eine sanfte, aromatische Tasse für diejenigen, die ein stärkeres Kaffeearoma g",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/766a55d6-00ea-11f1-be15-0a58a9feac02.png",
+          "pdp_url": "https://www.wlw.de/de/firma/nostra-trade-sp-z-o-o-22289757/produkte/tchibo-1kg-caffe-crema-intense-beans-36494040",
+          "owner_name": "Nostra Trade Sp. z o.o.",
+          "owner_company_id": "74903454",
+          "owner_slug": "36494040",
+          "sparse_attrs": {
+            "Standort": "Młyny",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Vertrieb/Händler"
+          },
+          "fit_points": [
+            "Arabica- und Robusta-Bohnen",
+            "Mitteldunkel geröstet mit Schokoladennoten",
+            "Für automatische Maschinen oder Mühlen"
+          ]
+        },
+        {
+          "company_id": "2567059",
+          "name": "TC Classic Mild 75 x 70g",
+          "cpp_url": "https://www.wlw.de/de/firma/caterpointde-inh-carsten-bode-1736169",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f11a0e89-b92e-4c61-8641-5894ff4b22ab.png",
+          "city": "Ochtrup",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "2013",
+          "employees_label": "5–9",
+          "roles": [
+            "Vertrieb/Händler",
+            "Dienstleister",
+            "Großhändler"
+          ],
+          "certificates": [
+            "Fairtrade",
+            "PEFC"
+          ],
+          "pitch": "TC Classic Mild bietet harmonisches Profil mit Intensität 2/6.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2567059",
+          "description": "TC Classic Mild 75 x 70g Der Café Mild No. 10 aus Arabica-Bohnen kreiert ein harmonisches & mildes Tassenprofil mit feiner Hafernote. Intensität von 2/6 Jeder Tchibo Classic Collection Kaffee verspricht: Eine sorgsam geprüfte Auswahl bester Rohkaffees aus Provenienzen der begehrtesten Anbaugebiete Erfüllung höchster Qualitätsstandards & Expertise bei der Röstung & Veredelung bedarfsgerechte Abpackungsgrößen Speziell für Kaffeemaschinen mit Mengenbrühsystem 75 x 70g (5250g) gemahlen ... für Ihr u",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1991c896-9f9e-11f0-91bc-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/caterpoint-de-inh-carsten-bode-1736169/produkte/tc-classic-mild-75-x-70g-36388998",
+          "owner_name": "CaterPoint.de Inh. Carsten Bode",
+          "owner_company_id": "13829",
+          "owner_slug": "36388998",
+          "sparse_attrs": {
+            "Standort": "Ochtrup",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2013",
+            "Rollen": "Vertrieb/Händler, Dienstleister, Großhändler"
+          },
+          "fit_points": [
+            "Café Mild No. 10 aus Arabica",
+            "Harmonisches Profil mit Hafernote",
+            "Für Mengenbrühsysteme geeignet"
+          ]
+        },
+        {
+          "company_id": "5159935",
+          "name": "Coffea Enjoy Coffee Machine – Professionelle Kaffeelösung für durchschnittlich 20 Tassen täglich in Deutschland",
+          "cpp_url": "https://www.wlw.de/de/firma/tchibo-coffee-service-gmbh-22412063",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/38789e8f-b96e-41a2-a836-73944fcccb81.png",
+          "city": "Hamburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "1972",
+          "employees_label": "500–999",
+          "roles": [
+            "Vertrieb/Händler",
+            "Dienstleister",
+            "Hersteller",
+            "Großhändler"
+          ],
+          "certificates": [
+            "EcoVadis"
+          ],
+          "pitch": "Coffea Enjoy bewältigt bis zu 150 Tassen pro Tag.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5159935",
+          "description": "Coffea Enjoy: Professioneller Kaffeevollautomat für Unternehmen und Gastronomie Vielseitige Kaffeeversorgung im Arbeitsalltag Die Coffea Enjoy von Tchibo Coffee Service verbindet professionelle Ausstattung mit einer breiten Getränkeauswahl und einfacher Bedienung. Mit einer Tagesleistung von bis zu 150 Tassen eignet sich der gewerbliche Kaffeevollautomat für Büros, Büroetagen, Hotels, Restaurants, Pensionen, Catering und Coffee-to-go-Angebote. 24 individuell programmierbare Getränkespezialitä",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/129569d6-c81b-42ae-b6d2-607f4fc957b6.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/tchibo-coffee-service-gmbh-22412063/produkte/coffea-enjoy-kaffeevollautomat-professionelle-kaffeeloesung-ab-durchschnittlich-20-tassen-taeglich-38863659",
+          "owner_name": "Tchibo Coffee Service GmbH",
+          "owner_company_id": "153316981",
+          "owner_slug": "38863659",
+          "sparse_attrs": {
+            "Standort": "Hamburg",
+            "Mitarbeiter": "500–999",
+            "Gegründet": "1972",
+            "Rollen": "Vertrieb/Händler, Dienstleister, Hersteller, Großhändler"
+          },
+          "fit_points": [
+            "Professioneller Vollautomat für Gastronomie",
+            "Tagesleistung bis zu 150 Tassen",
+            "24 programmierbare Getränkespezialitäten"
+          ]
+        },
+        {
+          "company_id": "4894025",
+          "name": "Tchibo Coffee Wholesale Supplier | Original German Coffee Beans, Ground Coffee & Instant Coffee for Global Export",
+          "cpp_url": "https://www.wlw.de/de/firma/shiv-general-trading-limited-151798776",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5a22e1e8-73e1-496e-a950-446e99a3a913.png",
+          "city": "London",
+          "country_code": "GB",
+          "country_name": "GB",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2022",
+          "employees_label": "20–49",
+          "roles": [
+            "Vertrieb/Händler",
+            "Großhändler",
+            "Dienstleister"
+          ],
+          "certificates": [
+            "Halal"
+          ],
+          "pitch": "Tchibo beliefert global mit Premium-Bohnen, gemahlenem und Instant-Kaffee.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4894025",
+          "description": "Tchibo Kaffee ist eine der bekanntesten und vertrauenswürdigsten Premium-Kaffeemarken Deutschlands, die für ihre außergewöhnliche Qualität, ihr reiches Aroma und sorgfältig ausgewählte Kaffeebohnen bekannt ist. Mit jahrzehntelanger Erfahrung in der Kaffeeröstung bietet Tchibo eine vielfältige Palette von Premium-Kaffeprodukten an, die Haushalte, Cafés, Hotels, Restaurants, Büros, Supermärkte und Kaffeeverkäufer weltweit bedienen. Wir liefern authentischen Tchibo Kaffee für den internationalen G",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0b966a4f-5b8f-410a-9756-a88410f4582a.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/shiv-general-trading-limited-22375828/produkte/tchibo-coffee-wholesale-supplier-original-german-coffee-beans-ground-coffee-inst-38619058",
+          "owner_name": "SHIV GENERAL TRADING LIMITED",
+          "owner_company_id": "151798776",
+          "owner_slug": "38619058",
+          "sparse_attrs": {
+            "Standort": "London",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2022",
+            "Rollen": "Vertrieb/Händler, Großhändler, Dienstleister"
+          },
+          "fit_points": [
+            "Großhandel für Tchibo Kaffeeprodukte",
+            "Export von Bohnen und Instant-Kaffee",
+            "Lieferung an Hotels und Supermärkte"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "4828694",
+            "name": "Coffee caps for Tchibo Cafissimo/Caffitaly systems Tchibo Cafissimo Caffè Crema Fine Aroma, 10 pcs",
+            "paid": true,
+            "owner_company_id": "152772213",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e6e6c329-5fa1-480f-aaec-587e41bc114e.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/coffee-friend-kavos-draugas-uab-152772213",
+            "pdp_url": "https://www.wlw.de/de/firma/coffee-friend-kavos-draugas-uab-22395384/produkte/coffee-caps-for-tchibo-cafissimo-caffitaly-systems-tchibo-cafissimo-caff-crema-f-38559761"
+          },
+          {
+            "company_id": "2508191",
+            "name": "Fully-automatic coffee machines for offices",
+            "paid": true,
+            "owner_company_id": "169495",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/086e1c7d-b596-4848-802f-d1e866a0e098.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461",
+            "pdp_url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461/produkte/fully-automatic-coffee-machines-for-offices-36340443"
+          },
+          {
+            "company_id": "2255070",
+            "name": "Kaffeeautomaten – Moderne & zuverlässige Kaffeelösungen für Büros, Unternehmen & öffentliche Einrichtungen",
+            "paid": true,
+            "owner_company_id": "4098715",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c4402750-dfdf-431f-be43-98ea8c8e0660.png",
+            "cpp_url": "https://www.wlw.de/de/firma/schultze-vending-systeme-gmbh-1618121",
+            "pdp_url": "https://www.wlw.de/de/firma/schultze-vending-systeme-gmbh-1618121/produkte/kaffeeautomaten-moderne-zuverlaessige-kaffeeloesungen-fuer-bueros-unternehmen-oeffentliche-einrichtungen-36096685"
+          }
+        ],
+        "seats": [
+          "4828694",
+          "2508191",
+          "2255070"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Anbieter",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "4828694",
+            "Name": "Coffee caps for Tchibo Cafissimo/Caffitaly systems Tchibo Cafissimo Caffè Crema Fine Aroma, 10 pcs",
+            "Anbieter": "Coffee Friend - Kavos Draugas UAB",
+            "Mitarbeiter": "500–999",
+            "Rollen": "Großhändler",
+            "Standort": "Kaunas",
+            "Gegründet": "2010"
+          },
+          {
+            "company_id": "2508191",
+            "Name": "Fully-automatic coffee machines for offices",
+            "Anbieter": "Kaffee Partner GmbH",
+            "Mitarbeiter": "500–999",
+            "Rollen": "Hersteller, Dienstleister, Vertrieb/Händler, Großhändler",
+            "Standort": "Osnabrück",
+            "Gegründet": "1973"
+          },
+          {
+            "company_id": "2255070",
+            "Name": "Kaffeeautomaten – Moderne & zuverlässige Kaffeelösungen für Büros, Unternehmen & öffentliche Einrichtungen",
+            "Anbieter": "Schultze Vending - Systeme GmbH",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Vertrieb/Händler, Dienstleister",
+            "Standort": "Magdeburg"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "4828694",
+            "points": [
+              "Kompatibel mit Tchibo Cafissimo und Caffitaly",
+              "Intensität 3/6 samtiger Schaum",
+              "Gemahlener Röstkaffee in Kapseln"
+            ]
+          },
+          {
+            "company_id": "2508191",
+            "points": [
+              "Vollautomatische Bürokaffeemaschinen",
+              "Service für Mitarbeiter und Gäste",
+              "Unterstützung bei Bestellung und Reinigung"
+            ]
+          },
+          {
+            "company_id": "2255070",
+            "points": [
+              "Kaffeeautomaten für Büros und öffentliche Bereiche",
+              "Fortschrittliche Brühsysteme mit Temperaturkontrolle",
+              "Zubereitung von Espresso bis Latte Macchiato"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Wenn Sie fruchtigen Caffè Crema mit samtigem Schaum für Cafissimo Kapselmaschinen suchen",
+          "company_id": "4828694",
+          "name": "Coffee caps for Tchibo Cafissimo/Caffitaly systems Tchibo Cafissimo Caffè Crema Fine Aroma, 10 pcs",
+          "url": "https://www.wlw.de/de/firma/coffee-friend-kavos-draugas-uab-152772213",
+          "points": [
+            "Fruchtige Subtilität und weicher Schaum",
+            "Verbessertes Rezept für zarteren Genuss",
+            "Kompatibel mit Paulig Padmaschinen"
+          ]
+        },
+        {
+          "if": "Wenn Sie kräftige Bohnen für Vollautomaten oder Mühlen mit Schokoladennoten benötigen",
+          "company_id": "2709367",
+          "name": "TCHIBO 1KG CAFFE CREMA INTENSE BEANS",
+          "url": "https://www.wlw.de/de/firma/nostra-trade-sp-z-oo-22289757",
+          "points": [
+            "Kräftiger, vollmundiger Geschmack",
+            "Reichhaltige goldene Crema",
+            "Ausgewogener Geschmack mit Gewürzen"
+          ]
+        },
+        {
+          "if": "Wenn Sie milden Kaffee mit Hafernote für Mengenbrühsysteme im Büro bestellen",
+          "company_id": "2567059",
+          "name": "TC Classic Mild 75 x 70g",
+          "url": "https://www.wlw.de/de/firma/caterpointde-inh-carsten-bode-1736169",
+          "points": [
+            "Feine Hafernote im Tassenprofil",
+            "Intensität von nur 2/6",
+            "Abpackung in 75 x 70g Einheiten"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Tagesleistungen bieten die vorgestellten Kaffeevollautomaten?",
+          "a": "Die Leistungen variieren je nach Modell: Der WMF 5000 S+ ist für bis zu 250 Tassen empfohlen, während der JURA Professional Bereich für 10 bis 200 Tassen ausgelegt ist. Die Coffea Enjoy Maschine bewältigt bis zu 150 Tassen pro Tag."
+        },
+        {
+          "q": "Sind die Maschinen für den direkten Wasseranschluss geeignet?",
+          "a": "Ja, der WMF 5000 S+ verfügt über einen Festwasseranschluss und eine Option für Frischmilch. Auch andere professionelle Modelle wie die JURA GIGA X-Linie setzen auf Profitechnik für kontinuierliche Versorgung."
+        },
+        {
+          "q": "Welche Kompatibilität besteht bei den angebotenen Kapseln?",
+          "a": "Die angebotenen Kaffee Capsules sind explizit mit „Tchibo Cafissimo“ und „Caffitaly“ Systemen kompatibel. Zudem passen sie in Paulig Kaffeepadmaschinen."
+        },
+        {
+          "q": "Wie einfach ist die Bedienung der automatischen Geräte?",
+          "a": "Viele Modelle sind benutzerfreundlich gestaltet. Die BRERA Maschine erfordert keine Benutzerintervention dank werksseitig abgestimmter Parameter und Touch-Steuerung. Die Coffea Enjoy bietet 24 individuell programmierbare Getränke."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Kaffeevollautomat",
+          "material": "Metall/Kunststoff (implizit durch Technik)",
+          "ideal": "Büros, Lobbys, öffentliche Bereiche",
+          "anbieter": "Kaffeeautomaten – Moderne & zuverlässige Kaffeelösungen für Büros, Unternehmen & öffentliche Einrichtungen",
+          "company_id": "2255070",
+          "pdp_url": "https://www.wlw.de/de/firma/schultze-vending-systeme-gmbh-1618121/produkte/kaffeeautomaten-moderne-zuverlaessige-kaffeeloesungen-fuer-bueros-unternehmen-oeffentliche-einrichtungen-36096685"
+        },
+        {
+          "typ": "Bean-to-Cup Kaffeemaschine",
+          "material": "Touch-Tasten/Panel",
+          "ideal": "Kompakter Einsatz ohne Benutzerintervention",
+          "anbieter": "BRERA – Automatic Bean-to-Cup Coffee Machine",
+          "company_id": "2466364",
+          "pdp_url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327/produkte/brera-automatic-bean-to-cup-coffee-machine-36314791"
+        },
+        {
+          "typ": "Profi-Kaffeevollautomat",
+          "material": "Frischmilch/Festwasseranschluss",
+          "ideal": "Hochvolumige Nutzung (bis 250 Tassen)",
+          "anbieter": "WMF 5000 S+ Kaffeevollautomat",
+          "company_id": "2537101",
+          "pdp_url": "https://www.wlw.de/de/firma/zvn-hygiene-kaffee-gmbh-547862/produkte/wmf-5000-s-kaffeevollautomat-36358161"
+        },
+        {
+          "typ": "Gewerblicher Kaffeevollautomat",
+          "material": "Profitechnik (zwei Thermoblöcke)",
+          "ideal": "Unternehmen mit 10–200 Tassen täglich",
+          "anbieter": "JURA Professional: Kaffeevollautomaten für Büro & Gewerbe",
+          "company_id": "2612307",
+          "pdp_url": "https://www.wlw.de/de/firma/der-kaffeemann-gmbh-1017029/produkte/jura-professional-kaffeevollautomaten-fuer-buero-gewerbe-36433152"
+        },
+        {
+          "typ": "Professioneller Kaffeevollautomat",
+          "material": "Programmierbare Getränkespezialitäten",
+          "ideal": "Hotels, Restaurants, Catering",
+          "anbieter": "Coffea Enjoy Coffee Machine – Professionelle Kaffeelösung für durchschnittlich 20 Tassen täglich in Deutschland",
+          "company_id": "5159935",
+          "pdp_url": "https://www.wlw.de/de/firma/tchibo-coffee-service-gmbh-22412063/produkte/coffea-enjoy-kaffeevollautomat-professionelle-kaffeeloesung-ab-durchschnittlich-20-tassen-taeglich-38863659"
+        },
+        {
+          "typ": "Kaffeepads",
+          "material": "Gemahlener Röstkaffee",
+          "ideal": "Kompatibel mit Cafissimo/Caffitaly",
+          "anbieter": "Coffee caps for Tchibo Cafissimo/Caffitaly systems Tchibo Cafissimo Caffè Crema Fine Aroma, 10 pcs",
+          "company_id": "4828694",
+          "pdp_url": "https://www.wlw.de/de/firma/coffee-friend-kavos-draugas-uab-22395384/produkte/coffee-caps-for-tchibo-cafissimo-caffitaly-systems-tchibo-cafissimo-caff-crema-f-38559761"
+        }
+      ],
+      "norms": {
+        "intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "items": [
+          "Bio-Siegel",
+          "EcoVadis",
+          "Fairtrade",
+          "HACCP",
+          "Halal",
+          "PEFC",
+          "TransFair Fairtrade"
+        ]
+      },
+      "portfolio": null,
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "Tchibo Cafissimo Kaffee-Maschinen",
+        "slug": "tchibo-cafissimo-kaffee-maschinen",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestproduct/tchibo-cafissimo-kaffee-maschinen",
+        "og_title": "Tchibo Cafissimo Kaffeemaschinen: Anbietervergleich 2026",
+        "og_description": "Vergleichen Sie Tchibo Cafissimo Kaffeemaschinen. Über 10 B2B-Anbieter für Kapselmaschinen im Vergleich. Jetzt Lieferanten finden und Angebote einholen.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestproduct/tchibo-cafissimo-kaffee-maschinen",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Tagesleistungen bieten die vorgestellten Kaffeevollautomaten?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Leistungen variieren je nach Modell: Der WMF 5000 S+ ist für bis zu 250 Tassen empfohlen, während der JURA Professional Bereich für 10 bis 200 Tassen ausgelegt ist. Die Coffea Enjoy Maschine bewältigt bis zu 150 Tassen pro Tag."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Sind die Maschinen für den direkten Wasseranschluss geeignet?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ja, der WMF 5000 S+ verfügt über einen Festwasseranschluss und eine Option für Frischmilch. Auch andere professionelle Modelle wie die JURA GIGA X-Linie setzen auf Profitechnik für kontinuierliche Versorgung."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Kompatibilität besteht bei den angebotenen Kapseln?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die angebotenen Kaffee Capsules sind explizit mit „Tchibo Cafissimo“ und „Caffitaly“ Systemen kompatibel. Zudem passen sie in Paulig Kaffeepadmaschinen."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie einfach ist die Bedienung der automatischen Geräte?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Viele Modelle sind benutzerfreundlich gestaltet. Die BRERA Maschine erfordert keine Benutzerintervention dank werksseitig abgestimmter Parameter und Touch-Steuerung. Die Coffea Enjoy bietet 24 individuell programmierbare Getränke."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Coffee caps for Tchibo Cafissimo/Caffitaly systems Tchibo Cafissimo Caffè Crema Fine Aroma, 10 pcs",
+                "url": "https://www.wlw.de/de/firma/coffee-friend-kavos-draugas-uab-152772213"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Fully-automatic coffee machines for offices",
+                "url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Kaffeeautomaten – Moderne & zuverlässige Kaffeelösungen für Büros, Unternehmen & öffentliche Einrichtungen",
+                "url": "https://www.wlw.de/de/firma/schultze-vending-systeme-gmbh-1618121"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "BRERA – Automatic Bean-to-Cup Coffee Machine",
+                "url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "WMF 5000 S+ Kaffeevollautomat",
+                "url": "https://www.wlw.de/de/firma/zvn-hygiene-kaffee-gmbh-547862"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "JURA Professional: Kaffeevollautomaten für Büro & Gewerbe",
+                "url": "https://www.wlw.de/de/firma/der-kaffeemann-gmbh-1017029"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "TCHIBO 1KG CAFFE CREMA INTENSE BEANS",
+                "url": "https://www.wlw.de/de/firma/nostra-trade-sp-z-oo-22289757"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "TC Classic Mild 75 x 70g",
+                "url": "https://www.wlw.de/de/firma/caterpointde-inh-carsten-bode-1736169"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Coffea Enjoy Coffee Machine – Professionelle Kaffeelösung für durchschnittlich 20 Tassen täglich in Deutschland",
+                "url": "https://www.wlw.de/de/firma/tchibo-coffee-service-gmbh-22412063"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Tchibo Coffee Wholesale Supplier | Original German Coffee Beans, Ground Coffee & Instant Coffee for Global Export",
+                "url": "https://www.wlw.de/de/firma/shiv-general-trading-limited-151798776"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Tchibo Cafissimo Kaffee-Maschinen",
+                "item": "https://www.wlw.de/de/bestproduct/tchibo-cafissimo-kaffee-maschinen"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "Tchibo Cafissimo Kaffee-Maschinen",
+            "url": ""
+          }
+        ],
+        "title": "Tchibo Cafissimo Kaffee-Maschinen: Anbieter für B2B",
+        "description": "Vergleichen Sie Tchibo Cafissimo Kaffee-Maschinen. Fachhändler mit breitem Sortiment an Espressogeräten. Jetzt Lieferanten kontaktieren. Anbieter im Überblick.",
+        "h1": "Tchibo Cafissimo Kaffee-Maschinen"
+      },
+      "products": [
+        {
+          "auction_id": "4828694",
+          "name": "Coffee caps for Tchibo Cafissimo/Caffitaly systems Tchibo Cafissimo Caffè Crema Fine Aroma, 10 pcs",
+          "pdp_url": "https://www.wlw.de/de/firma/coffee-friend-kavos-draugas-uab-22395384/produkte/coffee-caps-for-tchibo-cafissimo-caffitaly-systems-tchibo-cafissimo-caff-crema-f-38559761",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/797ca561-de90-4515-9db0-c6a293a64555.jpeg",
+          "owner_company_id": "152772213",
+          "owner_name": "Coffee Friend - Kavos Draugas UAB",
+          "owner_slug": "38559761",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Kompatibel mit Tchibo Cafissimo und Caffitaly",
+            "Intensität 3/6 samtiger Schaum",
+            "Gemahlener Röstkaffee in Kapseln"
+          ],
+          "pitch": "Caffitaly-kompatible Kapseln mit samtigem Schaum und Intensität 3/6.",
+          "sparse_attrs": {
+            "Standort": "Kaunas",
+            "Mitarbeiter": "500–999",
+            "Gegründet": "2010",
+            "Rollen": "Großhändler"
+          }
+        },
+        {
+          "auction_id": "2508191",
+          "name": "Fully-automatic coffee machines for offices",
+          "pdp_url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461/produkte/fully-automatic-coffee-machines-for-offices-36340443",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/026155da-79cc-11f0-9630-0a58a9feac02.jpeg",
+          "owner_company_id": "169495",
+          "owner_name": "Kaffee Partner GmbH",
+          "owner_slug": "36340443",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Vollautomatische Bürokaffeemaschinen",
+            "Service für Mitarbeiter und Gäste",
+            "Unterstützung bei Bestellung und Reinigung"
+          ],
+          "pitch": "Kaffee Partner liefert Büro-Kaffeemaschinen für Mitarbeiter und Gäste.",
+          "sparse_attrs": {
+            "Standort": "Osnabrück",
+            "Mitarbeiter": "500–999",
+            "Gegründet": "1973",
+            "Rollen": "Hersteller, Dienstleister, Vertrieb/Händler, Großhändler"
+          }
+        },
+        {
+          "auction_id": "2255070",
+          "name": "Kaffeeautomaten – Moderne & zuverlässige Kaffeelösungen für Büros, Unternehmen & öffentliche Einrichtungen",
+          "pdp_url": "https://www.wlw.de/de/firma/schultze-vending-systeme-gmbh-1618121/produkte/kaffeeautomaten-moderne-zuverlaessige-kaffeeloesungen-fuer-bueros-unternehmen-oeffentliche-einrichtungen-36096685",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cd695d5c-04e6-11f0-95a4-0a58a9feac02.png",
+          "owner_company_id": "4098715",
+          "owner_name": "Schultze Vending - Systeme GmbH",
+          "owner_slug": "36096685",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Kaffeeautomaten für Büros und öffentliche Bereiche",
+            "Fortschrittliche Brühsysteme mit Temperaturkontrolle",
+            "Zubereitung von Espresso bis Latte Macchiato"
+          ],
+          "pitch": "Schultze Vending Automaten bieten präzise Temperaturkontrolle für Büros.",
+          "sparse_attrs": {
+            "Standort": "Magdeburg",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Vertrieb/Händler, Dienstleister"
+          }
+        },
+        {
+          "auction_id": "2466364",
+          "name": "BRERA – Automatic Bean-to-Cup Coffee Machine",
+          "pdp_url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327/produkte/brera-automatic-bean-to-cup-coffee-machine-36314791",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c83ac22d-52ab-11f1-b4ac-0a58a9feac02.jpeg",
+          "owner_company_id": "4938616",
+          "owner_name": "CAFFÈ DE ROCCIS",
+          "owner_slug": "36314791",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Automatische Bean-to-Cup Kaffeemaschine",
+            "Werkseitig abgestimmte Brühparameter",
+            "Touchpanel-Steuerung und Entkalkungsprogramm"
+          ],
+          "pitch": "BRERA Bean-to-Cup Maschine mit 19-bar-Pumpe ohne Nutzerintervention.",
+          "sparse_attrs": {
+            "Standort": "Andalo Valtellino",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Hersteller"
+          }
+        },
+        {
+          "auction_id": "2537101",
+          "name": "WMF 5000 S+ Kaffeevollautomat",
+          "pdp_url": "https://www.wlw.de/de/firma/zvn-hygiene-kaffee-gmbh-547862/produkte/wmf-5000-s-kaffeevollautomat-36358161",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/bd41f533-88ab-11f0-9039-0a58a9feac02.jpeg",
+          "owner_company_id": "661860",
+          "owner_name": "ZVN Hygiene + Kaffee GmbH",
+          "owner_slug": "36358161",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Profi-Vollautomat mit zwei Mühlen",
+            "Bis zu 250 Tassen pro Tag",
+            "Easy Milk System mit Frischmilch"
+          ],
+          "pitch": "WMF 5000 S+ erreicht bis zu 250 Tassen pro Tag.",
+          "sparse_attrs": {
+            "Standort": "Lüneburg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1974",
+            "Rollen": "Vertrieb/Händler, Großhändler"
+          }
+        },
+        {
+          "auction_id": "2612307",
+          "name": "JURA Professional: Kaffeevollautomaten für Büro & Gewerbe",
+          "pdp_url": "https://www.wlw.de/de/firma/der-kaffeemann-gmbh-1017029/produkte/jura-professional-kaffeevollautomaten-fuer-buero-gewerbe-36433152",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/6d3b9876-be1b-11f0-a4bd-0a58a9feac02.jpeg",
+          "owner_company_id": "885777",
+          "owner_name": "Der Kaffeemann GmbH",
+          "owner_slug": "36433152",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "JURA Professional Vollautomaten im Vertrieb",
+            "Für 10 bis 200 Tassen täglich",
+            "Frisch gemahlen statt gekapselt"
+          ],
+          "pitch": "JURA Professional versorgt Unternehmen mit 10–200 Tassen täglich.",
+          "sparse_attrs": {
+            "Standort": "Solingen",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1994",
+            "Rollen": "Dienstleister, Vertrieb/Händler, Großhändler"
+          }
+        },
+        {
+          "auction_id": "2709367",
+          "name": "TCHIBO 1KG CAFFE CREMA INTENSE BEANS",
+          "pdp_url": "https://www.wlw.de/de/firma/nostra-trade-sp-z-o-o-22289757/produkte/tchibo-1kg-caffe-crema-intense-beans-36494040",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/766a55d6-00ea-11f1-be15-0a58a9feac02.png",
+          "owner_company_id": "74903454",
+          "owner_name": "Nostra Trade Sp. z o.o.",
+          "owner_slug": "36494040",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Arabica- und Robusta-Bohnen",
+            "Mitteldunkel geröstet mit Schokoladennoten",
+            "Für automatische Maschinen oder Mühlen"
+          ],
+          "pitch": "Tchibo Intense Bohnen liefern kräftiges Aroma aus Arabica/Robusta.",
+          "sparse_attrs": {
+            "Standort": "Młyny",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Vertrieb/Händler"
+          }
+        },
+        {
+          "auction_id": "2567059",
+          "name": "TC Classic Mild 75 x 70g",
+          "pdp_url": "https://www.wlw.de/de/firma/caterpoint-de-inh-carsten-bode-1736169/produkte/tc-classic-mild-75-x-70g-36388998",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1991c896-9f9e-11f0-91bc-0a58a9feac02.jpeg",
+          "owner_company_id": "13829",
+          "owner_name": "CaterPoint.de Inh. Carsten Bode",
+          "owner_slug": "36388998",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Café Mild No. 10 aus Arabica",
+            "Harmonisches Profil mit Hafernote",
+            "Für Mengenbrühsysteme geeignet"
+          ],
+          "pitch": "TC Classic Mild bietet harmonisches Profil mit Intensität 2/6.",
+          "sparse_attrs": {
+            "Standort": "Ochtrup",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2013",
+            "Rollen": "Vertrieb/Händler, Dienstleister, Großhändler"
+          }
+        },
+        {
+          "auction_id": "5159935",
+          "name": "Coffea Enjoy Coffee Machine – Professionelle Kaffeelösung für durchschnittlich 20 Tassen täglich in Deutschland",
+          "pdp_url": "https://www.wlw.de/de/firma/tchibo-coffee-service-gmbh-22412063/produkte/coffea-enjoy-kaffeevollautomat-professionelle-kaffeeloesung-ab-durchschnittlich-20-tassen-taeglich-38863659",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/129569d6-c81b-42ae-b6d2-607f4fc957b6.jpeg",
+          "owner_company_id": "153316981",
+          "owner_name": "Tchibo Coffee Service GmbH",
+          "owner_slug": "38863659",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Professioneller Vollautomat für Gastronomie",
+            "Tagesleistung bis zu 150 Tassen",
+            "24 programmierbare Getränkespezialitäten"
+          ],
+          "pitch": "Coffea Enjoy bewältigt bis zu 150 Tassen pro Tag.",
+          "sparse_attrs": {
+            "Standort": "Hamburg",
+            "Mitarbeiter": "500–999",
+            "Gegründet": "1972",
+            "Rollen": "Vertrieb/Händler, Dienstleister, Hersteller, Großhändler"
+          }
+        },
+        {
+          "auction_id": "4894025",
+          "name": "Tchibo Coffee Wholesale Supplier | Original German Coffee Beans, Ground Coffee & Instant Coffee for Global Export",
+          "pdp_url": "https://www.wlw.de/de/firma/shiv-general-trading-limited-22375828/produkte/tchibo-coffee-wholesale-supplier-original-german-coffee-beans-ground-coffee-inst-38619058",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0b966a4f-5b8f-410a-9756-a88410f4582a.jpeg",
+          "owner_company_id": "151798776",
+          "owner_name": "SHIV GENERAL TRADING LIMITED",
+          "owner_slug": "38619058",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Großhandel für Tchibo Kaffeeprodukte",
+            "Export von Bohnen und Instant-Kaffee",
+            "Lieferung an Hotels und Supermärkte"
+          ],
+          "pitch": "Tchibo beliefert global mit Premium-Bohnen, gemahlenem und Instant-Kaffee.",
+          "sparse_attrs": {
+            "Standort": "London",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2022",
+            "Rollen": "Vertrieb/Händler, Großhändler, Dienstleister"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/de/showroom/lidl-kaffeekapseln-fuer-cafissimo",
+          "name": "lidl kaffeekapseln für cafissimo",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/milchpulver-fuer-kaffeeautomaten-kaufen",
+          "name": "milchpulver für kaffeeautomaten kaufen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeeautomaten-mit-milchpulver",
+          "name": "Kaffeeautomaten mit Milchpulver",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeebohnen-fuer-espresso",
+          "name": "kaffeebohnen fuer espresso",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeebohnen-fuer-espresso",
+          "name": "Kaffeebohnen für Espresso",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeevollautomaten-firmen",
+          "name": "Kaffeevollautomaten Firmen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/italienische-kaffeevollautomaten-gastronomie",
+          "name": "italienische kaffeevollautomaten gastronomie",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeeautomaten",
+          "name": "kaffeeautomaten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/tchibo-kaffeeautomaten",
+          "name": "tchibo kaffeeautomaten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeevollautomaten-fuer-gewerbe",
+          "name": "kaffeevollautomaten fuer gewerbe",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/professionelle-kaffeevollautomaten",
+          "name": "professionelle Kaffeevollautomaten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeebohnen",
+          "name": "kaffeebohnen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeeglaeser",
+          "name": "Kaffeegläser",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeekapseln-nespresso-kompatibel",
+          "name": "Kaffeekapseln Nespresso kompatibel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/rewe-kaffeekapseln-nespresso",
+          "name": "rewe kaffeekapseln nespresso",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/mobile-kaffeebars-kaffeeservice",
+          "name": "mobile kaffeebars kaffeeservice",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeevollautomaten-fuer-gewerbe",
+          "name": "Kaffeevollautomaten für Gewerbe",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeevollautomaten-mieten-buero",
+          "name": "kaffeevollautomaten mieten buero",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeevollautomaten-fuer-buero",
+          "name": "kaffeevollautomaten fuer buero",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeevollautomaten-buero",
+          "name": "kaffeevollautomaten buero",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

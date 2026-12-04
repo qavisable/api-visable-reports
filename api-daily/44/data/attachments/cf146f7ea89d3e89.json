@@ -1,0 +1,1004 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 172,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:01 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestsupplier",
+      "slug": "wotan-eiche-regale",
+      "topic": "Wotan-Eiche Regale",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Diese Kategorie umfasst Anbieter von Wotan-Eichen-Regalen und verwandten Lagerlösungen. Die Übersicht stellt Hersteller und Händler vor, die individuelle Möbel oder robuste Regalsysteme für den B2B-Bereich fertigen.",
+        "summary": "Die gelisteten Unternehmen bieten eine breite Palette an Lagertechnik und Möbellösungen an, darunter Stahlregale, Fachbodenregale und kundenindividuelle Holzmöbel. Viele Anbieter sind seit Jahrzehnten am Markt tätig und legen Wert auf zertifizierte Qualität nach Normen wie DIN EN ISO 9001 oder RAL-RG 614. Der Fokus liegt auf der Fertigung in Deutschland sowie auf spezialisierten Lösungen für Industrie, Handel und Objektbereiche. Kunden können zwischen Standardprodukten und maßgeschneiderten Sonderanfertigungen wählen, wobei einige Lieferanten auch Montage und Planungsservices anbieten."
+      },
+      "entities": [
+        {
+          "company_id": "22407305",
+          "name": "Jansora, Inh. Christian Janhsen",
+          "cpp_url": "https://www.wlw.de/de/firma/jansora-inh-christian-janhsen-22407305",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a7087c24-23d8-49e3-947f-d232fe7fe81e.jpeg",
+          "city": "Tönisvorst",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 55,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2025,
+          "employees_label": "10–19",
+          "roles": [
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "DIN EN ISO 14001"
+          ],
+          "pitch": "Minimalistische Stahl-Designmöbel für Wohn-, Arbeits- und Objektbereiche.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Jansora steht für hochwertige, minimalistische Designmöbel aus Stahl, die Ordnung, Funktion und klare Ästhetik verbinden. Unser Sortiment umfasst belastbare Standregale und Metallregale, Wein- und Getränkekistenregale, Beistelltische, Garderobenlösungen und ausgewählte Wohnaccessoires für moderne Wohn-, Arbeits- und Objektbereiche. Wir richten uns an Unternehmen, Architekten, Interior Designer, Objektausstatter, Hotels, Gastronomie, Praxen, Büros, Showrooms und den Fachhandel. Unsere Regalsysteme verbinden die Stabilität funktionaler Lagerregale mit der Gestaltung moderner Wohn- und Büromöbel. Ein großer Teil unseres Sortiments wird in Deutschland gefertigt. Als B2B-Partner bietet Jansora persönliche Beratung, kurze Entscheidungswege und eine verlässliche Abwicklung aus dem eigenen Lager in Tönisvorst. Projektmengen, Staffelabnahmen, Liefertermine und besondere Anforderungen stimmen wir transparent und individuell ab. Wir suchen Fachhändler, Einrichtungspartner, Architekten, Objektplaner und Unternehmen, die unsere Stahlmöbel in Projekte, Raumkonzepte oder Sortimente integrieren möchten. Sowohl einzelne Objektanfragen als auch langfristige Vertriebs- und Kooperationspartnerschaften sind willkommen. Sie suchen Designregale, Metallmöbel oder moderne Lösungen für Büro-, Hotel-, Praxis- oder Objekteinrichtungen? Sprechen Sie uns an – wir prüfen Ihre Anfrage persönlich und entwickeln gemeinsam eine passende Lösung.",
+          "homepage": "https://www.jansora.de/",
+          "fit_points": [
+            "Minimalistische Designmöbel aus Stahl",
+            "Standregale Wein- und Getränkekistenregale",
+            "Für Objektbereich Hotels Gastronomie"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/00cf4547-5ff7-4697-9169-656e84558459.jpeg",
+              "title": "Lager"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/449a7733-1a36-4eed-ac7e-d2fcf6b9c894.jpeg",
+              "title": "Pakete"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6839d83a-9bb6-40d4-b81b-21a818444af3.png",
+              "title": "Trittleitern"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2fd3e192-b49c-4ee0-9f79-6ff2c8ce9761.jpeg",
+              "title": "Decken-Kleiderstange"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/jansora-inh-christian-janhsen-22407305"
+        },
+        {
+          "company_id": "418442",
+          "name": "HORGES GmbH Lagertechnik",
+          "cpp_url": "https://www.wlw.de/de/firma/horges-gmbh-lagertechnik-418442",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7eb3027b-2097-4ef6-9473-27dd740d582d.jpeg",
+          "city": "St. Gangloff",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.66,
+          "response_rate_label": "66 %",
+          "response_time": "> 72 Stunden",
+          "response_time_label": "> 72 Stunden",
+          "product_count": 10,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 1990,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Großhändler"
+          ],
+          "certificates": [
+            "RAL-RG 614"
+          ],
+          "pitch": "Gütegesicherte Stahlregale mit GS-Zeichen und fünf Jahren Garantie.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Standard- und Universelle Regale für Lager, Werkstatt und Betrieb, auch in Sonderausführungen möglich. Alle Regale sind gütegesichert und haben das GS-Zeichen. 5 Jahre Garantie. Wir liefern als Hersteller Stahlregale in hoher Qualität zu günstigen Preisen. Unsere Regale verzinkt oder kunststoffbeschichtet bieten vielfältige Lösungen für Industrie, Handel, Handwerk und Archiv. Steckregale und Schraubregale werden von uns individuell für Sie geplant und meistens innerhalb 48 Stunden ausgeliefert. Bei uns bekommen Sie Spezialregale und Sonderkonstruktionen von Regalen für fast jedes Lagergut. Wir sind nach RAL RG 614/1 zertifiziert! Herstellen, planen, liefern, montieren, mit 3 D-Service, Akten-, Fachbodenregale, Weitspannregale, Kragarm-, Palettenregale, Kunststoffbehälter, Transportgeräte, Werkbänke, Kleiderschränke, Jetzt grosser Online-Shop und interessante Schnäppchenangebote www.horges.de.Unser hochinteraktiver CD-ROM-Katalog generiert Ihnen mehr als 2500 Regallösungen mit über 1000 Zubehörteilen Neuer CD-ROM-Katalog zur Verkaufsunterstützung für Händler",
+          "homepage": "http://www.horges.de/",
+          "fit_points": [
+            "Stahlregale verzinkt oder kunststoffbeschichtet",
+            "Steck- und Schraubregale Sonderkonstruktionen",
+            "Für Industrie Handel Handwerk Archiv"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/28cb3808-6b55-4b88-9381-ac422abcfe54.jpeg",
+              "title": "verfahrbare Regale"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4ede44e4-f6b3-4cc6-be12-4f850cf1740a.jpeg",
+              "title": "Getränkeregal"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7be98ca5-6385-4195-a481-ea0ef27e4bb4.jpeg",
+              "title": "Aktenregal Typ Orion Plus"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1d7b4710-4308-4ffe-a442-42a3961706d3.jpeg",
+              "title": "Reifenregal Felgenregal"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/horges-gmbh-lagertechnik-418442"
+        },
+        {
+          "company_id": "276539",
+          "name": "Julius vom Hofe GmbH & Co. KG",
+          "cpp_url": "https://www.wlw.de/de/firma/julius-vom-hofe-gmbh-co-kg-276539",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5dc4b58e-06e5-4219-b0a3-c61168f55866.gif",
+          "city": "Lüdenscheid",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 35,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1863,
+          "employees_label": "100–199",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "EcoVadis CSR",
+            "DIN EN ISO 9001:2015",
+            "GS-Zeichen",
+            "RAL-RG 614"
+          ],
+          "pitch": "Familienbetrieb seit 1863 für hochwertige Fachboden- und Spezialregale.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Hersteller und Lieferant für hochwertige Fachbodenregale, Aktenregale, Archivregale, Regalanlagen, Edelstahlregale und viele Spezialregale wie z. B. Reifenregale, . Bereits über 150 Jahre besteht das Familienunternehmen hofe Regalsysteme. Was im Jahre 1863 als Schmiede von Julius vom Hofe in Heedfeld begann, ist zu einem mittelständischen Familienbetrieb gewachsen. Seit mehr als 60 Jahren sind wir auf die Serienfertigung von Regalen spezialisiert. Die langjährige Erfahrung, im Zusammenspiel von neuester Technologie und qualifizierten Mitarbeitern, macht uns zu Experten auf diesem Gebiet. Dennoch kennen wir keinen Stillstand. Die Herausforderung immer neue Ideen und Lösungen im Bereich der Lagerlogistik zu entwickeln nehmen wir an. Als Familienunternehmen in der fünften Generation setzen wir auf die heimische Industrie und den Erhalt von Arbeitsplätzen in unserem Land. Wir können mit Stolz sagen, dass viele unserer Mitarbeiter seit vielen Jahren bei uns sind. Langjährige Erfahrung, gepaart mit hoher Motivation, sind der Antrieb unsere Produkte und unseren Service immer weiter zu entwickeln. Unsere Regale werden ausschließlich in Deutschland gefertigt. Damit Sie mit unseren Produkten zufrieden sind, stehen Qualität und Sicherheit an oberster Stelle. Das ist unser Versprechen. Deshalb haben wir uns der Gütegemeinschaft Lager- und Betriebseinrichtungen e.V. angeschlossen. So gewährleisten wir Ihnen die Qualität und die Sicherheit, die Sie für Ihren Betrieb beanspruchen.",
+          "homepage": "http://www.hofe.de/",
+          "fit_points": [
+            "Fachboden Akten Archiv Edelstahlregale",
+            "Spezialregale wie Reifenregale",
+            "Serienfertigung seit über 60 Jahren"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a5173c2c-c340-460e-a711-4b39f2106c92.jpeg",
+              "title": "Firmensitz in Lüdenscheid"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9c80e44c-d7b8-4501-8e4c-fb04f366c0df.jpeg",
+              "title": "Hochwertiger Stahl für die Produktion"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9dd72fb7-e1f2-4469-9be5-c7472439f6ee.jpeg",
+              "title": "Fertigung ausschließlich in Deutschland"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b115fde8-9cf7-420d-8ca9-1d371b35a7d8.jpeg",
+              "title": "Ordnerregale aus Lüdenscheid"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/julius-vom-hofe-gmbh-co-kg-276539"
+        },
+        {
+          "company_id": "662603",
+          "name": "Room & Garden GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/room-garden-gmbh-1567438",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5e9b15af-67d3-413c-8f69-0d4fbb3c8dc0.jpeg",
+          "city": "Berlin",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2003,
+          "employees_label": "1–4",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Massivholzmöbel für Innen- und Außenbereich inklusive Sonderanfertigungen.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Möbel für den Innen - und Außenbereich. Massivholzmöbel, Parkbänke. Realisierung von projektbezogenen Sonderanfertigungen. Gastrostühle und Sonnenschirme.",
+          "homepage": "http://www.room-garden.de/",
+          "fit_points": [
+            "Massivholzmöbel Innen Außenbereich",
+            "Projektbezogene Sonderanfertigungen",
+            "Parkbänke Gastrostühle Sonnenschirme"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/room-garden-gmbh-1567438"
+        },
+        {
+          "company_id": "290164",
+          "name": "J. Lucht GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/j-lucht-gmbh-291894",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/28c1b6ea-ed35-4bd3-9de9-e1462999bf50.png",
+          "city": "Kerpen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 1979,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Hersteller von Schwerlast- und Industrieregalen, gegründet 1979.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Hersteller von Schwerlast- und Industrieregalen, sowie Einrichter von Fachmärkten. Ihr Ansprechpartner bei Neueinrichtungen und Umbauten. Das Unternehmen wurde bereits 1979 gegründet. Der Firmensitz befindet sich in Kerpen-Türnich bei Köln. Als Produzent von Schwerlast- und Industrieregalen, sowie als Einrichter von Fachmärkten, sind wir Ihr kompetenter Ansprechpartner bei Neueinrichtungen und Umbauten. Alle Regale für den Außenbereich können Sie mit Dach und in feuerverzinkter Ausführung erhalten. Zusätzlich zur Produktion und zum Vertrieb von Schwerlastregalen bieten wir Ihnen ein Tegometall-Service-Center mit einem Auslieferungs-Lager von 1000 m². Lucht ist Ihr Partner für Shop- und Verkaufsregale.",
+          "homepage": "http://www.lucht-regale.de/",
+          "fit_points": [
+            "Schwerlast- und Industrieregalen Hersteller",
+            "Einrichter von Fachmärkten",
+            "Feuerverzinkte Ausführung mit Dach"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/j-lucht-gmbh-291894"
+        },
+        {
+          "company_id": "351067",
+          "name": "Gemac Lagertechnik + Trennwand GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/gemac-lagertechnik-trennwand-gmbh-351067",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fe201c9c-3ac1-4ef2-b693-aeca29e7614c.gif",
+          "city": "Bückeburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.33,
+          "response_rate_label": "33 %",
+          "response_time": "24–48 Stunden",
+          "response_time_label": "24–48 Stunden",
+          "product_count": 29,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 1972,
+          "employees_label": "50–99",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "DIN EN 1090-1",
+            "DIN EN 1090-2",
+            "RAL-RG 614"
+          ],
+          "pitch": "Gütegesicherte Lagertechnik nach RAL-RG 614 und DGUV.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "GEMAC spezialisiert sich auf die Entwicklung funktionaler Lösungen für Office, Lager und Produktion. Sie profitieren von unserer Erfahrung als Hersteller im Bereich Lagertechnik und Raumsysteme Gütegesicherte Lagertechnik und Raumsysteme nach RAL-RG 614 und DGUV Regel 108-007 - Industrieregale: Fachbodenregale im Stecksystem, Palettenregale, Schubladenregale, Durchlaufregale, Kragarmregale für Langgut und Plattenware, Regalschränke – Stahlleichtbau: Lagerbühnen, Systembühnen, Stahlbaubühnen, Mehrgeschossanlagen - Industrie-Raumsysteme aus doppelwandigen Stahlblechelementen: variable Mehrzweckbüros, Messräume nach VDI/VDE 2627 - alle Produkte mit hochwertiger Pulverbeschichtung - Maßgeschneiderte Lösungen für Office, Produktion und Lager direkt vom Hersteller – Vielfältige Einsatzmöglichkeiten von Produkten aufgrund des Baukastenprinzips",
+          "homepage": "https://www.gemac.de/",
+          "fit_points": [
+            "Lagertechnik Raumsysteme Office Produktion",
+            "Kragarmregale Durchlaufregale Regalschränke",
+            "Stahlbaubühnen Mehrgeschossanlagen"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d2d74fa9-2a78-430b-a297-5b3730f5265b.jpeg",
+              "title": "Kragarmregalanlage"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ebe3b10b-1e1c-471e-8ed8-82429ac659f1.jpeg",
+              "title": "Messraum GEMAC"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1dfe21d8-00b9-4966-98eb-6a3efba6ed81.jpeg",
+              "title": "Lagerbühne GEMAC"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/98f1757f-861b-4512-9c31-4e39bb98ae1e.jpeg",
+              "title": "Feinmessraum GEMAC"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/gemac-lagertechnik-trennwand-gmbh-351067"
+        },
+        {
+          "company_id": "319874",
+          "name": "Polypal Germany GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/polypal-germany-gmbh-319874",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4b83ea2e-92e4-40a4-93e9-f6793560d2c6.png",
+          "city": "Bad Homburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 16,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 1988,
+          "employees_label": "10–19",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001"
+          ],
+          "pitch": "Komplettanbieter für Lagereinrichtungen seit über 50 Jahren.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Hersteller + Lieferant von Regalen und Lagereinrichtungen: Palettenregale, Einfahrregal Drive-in, Breitfachregale, Stahlbaubühnen, Verfahrregale, Kragarmregale, Fachbodenregale, Schranksysteme, Spinde Polypal Germany GmbH ist seit über 50 Jahren auf dem Markt präsent. Erwachsen aus einem reinen Anbieter für Großprojekte, haben wir uns im Laufe der Jahre zu einem Komplettanbieter für Lagereinrichtung und Betriebseinrichtung entwickelt. Zugehörig zu Whittan Storage Systems sind wir in eine der größten europäischen Gruppen der Lagertechnik eingebunden. Whittan Storage Systems Group ist ein in Großbrittanien ansässiger, europaweit agierender Hersteller von Lagersystemen und Lagereinrichtungen. Zur Gruppe gehören etablierte Markennamen – APEX, Hi-Store, LINBINS, LINK 51, Polypal UK, Polypal Europe, PROBE und storage direct – die sich eine führende Posi­tion in den entsprechenden Marktsegmenten erobern konnten. Mit Niederlassungen in sechs Ländern liefert die WSS Group international, der Umsatz liegt bei ca. 200 Millionen Euro, erwirtschaftet von ca. 950 Mitarbeitern. Das Kerngeschäft – Palettenregale, Fachbodenregale, Kragarmregale, mehrgeschossige Anlagen, verfahrbare Systeme und Schranksysteme – wird in fünf Werken europaweit produziert mit einem jährlichen Bedarf von 55.000 Tonnen Stahl. Whittan Storage Systems ist Großbrittaniens marktführender Lieferant für Lagersysteme und Lagereinrichtungen, inkl. Displaysysteme für den Wiederverkauf, und expandiert stark in den wachsenden Markt Europas. Qualität bei Polypal Polypal garantiert qualitativ hochwertige Produkte und Dienstleistungen. Unsere Fertigungsstätten entsprechen Qualitätsmanagementsystemen nach dem neuesten DIN EN ISO 9001: 2008 Standard.",
+          "homepage": "http://www.polypal.de/",
+          "fit_points": [
+            "Paletten Einfahr Kragarm Verfahrregale",
+            "Komplettanbieter Lagereinrichtung Betriebseinrichtung",
+            "Teil großer europäischer Lagergruppe"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0e2f408e-0c6b-4fb8-a0b0-c7dd9ba63bbd.jpeg",
+              "title": "Polypal Deutschland in Bad Homburg"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/76ea665b-b922-476d-82b1-3005327905fb.jpeg",
+              "title": "Land Verkaufsleiter Sascha Kirschner"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a619bffc-c51b-4cfe-bdf6-c0133314df5b.png",
+              "title": "PERMAR Durango Vizcaya, Spanien"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/20e5f37d-3082-4a6d-8ff4-bdf03f94e2a7.png",
+              "title": "LINKLOCKERS Telford, England"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/polypal-germany-gmbh-319874"
+        },
+        {
+          "company_id": "14713",
+          "name": "Ohra-Regalanlagen GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/ohra-regalanlagen-gmbh-349422",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3490e8d7-037e-4be9-9d55-2f2e84182f93.jpeg",
+          "city": "Kerpen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1979,
+          "employees_label": "100–199",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Robuste Kragarmregal-Spezialist seit fast 50 Jahren.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Wir sind Entwickler, Planer und Hersteller von Regalsystemen für Industrie- und Handwerksbetriebe sowie für den Groß- und Einzelhandel. Seit fast 50 Jahren produziert OHRA robuste Lagertechnik, und Regalsysteme für schwere Lasten. Insbesondere das Kragarmregal gehört zu den am meisten verkauften Lagersystemen des in Kerpen ansässigen Unternehmens. Für jede Branche planen und fertigen wir das passende Lagersystem. Passgenau für Ihr Lager. Kragarmregale, Palettenregale, Lagerbühnen oder Vertikalregale. Überall da, wo gelagert werden muss, haben sich die Regalsysteme von OHRA als stabil und langlebig erwiesen. Der Vertrieb erfolgt über eigene geschulte Fachberater oder online. Hier finden Sie auch den Regalkonfigurator für Kragarmregale. Einfach zu bedienen, mit 3-D Darstellung. Auf Knopfdruck wird Ihre individuelle Konfiguration direkt als Anfrage an uns weitergeleitet. Sie erhalten zeitnah Ihr individuelles Angebot. Jetzt ausprobieren: https://www.ohra.de/regalkonfiguratoren/kragarmregal-konfigurator",
+          "homepage": "https://www.ohra.de/",
+          "fit_points": [
+            "Entwickler Planer Hersteller Regalsysteme",
+            "Robuste Lagertechnik schwere Lasten",
+            "Kragarmregale Vertikalregale Lagerbühnen"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/ohra-regalanlagen-gmbh-349422"
+        },
+        {
+          "company_id": "169238",
+          "name": "Kiesewalter GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/kiesewalter-gmbh-1386314",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e1426a55-7684-4587-a235-875c6b16dad1.jpeg",
+          "city": "Urbach",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 6,
+          "distribution_area": "Regional",
+          "distribution_area_label": "Regional",
+          "founding_year": 2003,
+          "employees_label": "10–19",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "kundenindividuelle Fertigung"
+          ],
+          "certificates": [],
+          "pitch": "Individuelle Holzmöbel nach Kundenwunsch aus kreativer Werkstatt.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Wir fertigen individuelle Möbel nach Kundenwunsch! Qualität, Zuverlässigkeit, Engagement, innovative Ideen und die Begeisterung zum kreativen Gestalten mit Holz prägen unsere Arbeit und unser Verhältnis zu Kunden und Mitarbeitern. Junge Menschen für das Schreinerhandwerk zu begeistern und unser Wissen und Erfahrung weiterzugeben ist uns wichtig. Daher bildet die holzwerkstatt kiesewalter seit vielen Jahren Schreinerinnen und Schreiner in diesem anspruchsvollen Handwerk aus. Historie: 1986 Meisterprüfung von Rudi Kiesewalter in Stuttgart, seitdem selbstständig in Urbach 2003 Gründung der holzwerkstatt kiesewalter GmbH",
+          "homepage": "http://www.kiesewalter-moebel.de/",
+          "fit_points": [
+            "Individuelle Möbel nach Kundenwunsch",
+            "Kreatives Gestalten mit Holz",
+            "Ausbildung im Schreinerhandwerk"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/kiesewalter-gmbh-1386314"
+        },
+        {
+          "company_id": "4271940",
+          "name": "ABELATEC GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/abelatec-gmbh-1720708",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/475d8153-ee1f-4a6f-ac29-cd87f16962cd.jpeg",
+          "city": "Wennigsen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Regional",
+          "distribution_area_label": "Regional",
+          "founding_year": 1976,
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [
+            "DIN EN 15635"
+          ],
+          "pitch": "Herstellerunabhängige Lagereinrichtung namhafter Marken seit 1976.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Sie haben den Anspruch Ihre Ware kostengünstig und optimal zu lagern? Die ABELATEC GmbH aus Wennigsen hat die Lösung in professioneller Qualität für Sie. Bereits seit 1976 also seit nunmehr über 40 Ja Für jeden Betrieb haben wir die lösungsorientierte und herstellerunabhängige Antwort. Auch für Sie bieten wir die passende Lagereinrichtung namhafter Hersteller. Gemeinsam erarbeiten wir mit Ihnen das individuelle Konzept für Ihren Betrieb. Vertrauen Sie auf unsere jahrzehntelange Erfahrung in Beratung, Planung und Montage von Regalsystemen vieler führender Hersteller. Wir sind nicht nur gerne für die Planung und Montage Ihrer Lagertechnik und Betriebseinrichtung tätig, sondern übernehmen auch die professionelle und zertifizierte Regalinspektion und Leiterprüfung vor. Bei uns werden Sie auf der Suche nach einer maßgeschneiderten Lösung für Ihren Betrieb fündig, denn die ABELATEC GmbH hat das nötige Fachwissen. So wird eine gute Investition in die Zukunft gewährleistet.",
+          "homepage": "http://www.abelatec.de/",
+          "fit_points": [
+            "Beratung Planung Montage Regalsysteme",
+            "Herstellerunabhängige Lagereinrichtung",
+            "Konzept für optimale Lagerung"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/abelatec-gmbh-1720708"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22407305",
+            "name": "Jansora, Inh. Christian Janhsen",
+            "paid": true,
+            "owner_company_id": "22407305",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a7087c24-23d8-49e3-947f-d232fe7fe81e.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/jansora-inh-christian-janhsen-22407305"
+          },
+          {
+            "company_id": "418442",
+            "name": "HORGES GmbH Lagertechnik",
+            "paid": true,
+            "owner_company_id": "418442",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7eb3027b-2097-4ef6-9473-27dd740d582d.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/horges-gmbh-lagertechnik-418442"
+          },
+          {
+            "company_id": "276539",
+            "name": "Julius vom Hofe GmbH & Co. KG",
+            "paid": true,
+            "owner_company_id": "13535",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5dc4b58e-06e5-4219-b0a3-c61168f55866.gif",
+            "cpp_url": "https://www.wlw.de/de/firma/julius-vom-hofe-gmbh-co-kg-276539"
+          }
+        ],
+        "seats": [
+          "22407305",
+          "418442",
+          "276539"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Zertifikate",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Antwortquote (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Antwortzeit (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produkte",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Liefergebiet",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22407305",
+            "Name": "Jansora, Inh. Christian Janhsen",
+            "Standort (Ort, Land)": "Tönisvorst, Deutschland",
+            "Zertifikate": [
+              "DIN EN ISO 14001"
+            ],
+            "Antwortquote": "100 %",
+            "Antwortzeit": "< 24 Stunden",
+            "Produkte": 55,
+            "Liefergebiet": "Europaweit",
+            "Gegründet": 2025,
+            "Rollen": [
+              "Vertrieb/Händler",
+              "Großhändler"
+            ]
+          },
+          {
+            "company_id": "418442",
+            "Name": "HORGES GmbH Lagertechnik",
+            "Standort (Ort, Land)": "St. Gangloff, Deutschland",
+            "Zertifikate": [
+              "RAL-RG 614"
+            ],
+            "Antwortquote": "66 %",
+            "Antwortzeit": "> 72 Stunden",
+            "Produkte": 10,
+            "Liefergebiet": "Europaweit",
+            "Gegründet": 1990,
+            "Rollen": [
+              "Hersteller",
+              "Dienstleister",
+              "Großhändler"
+            ]
+          },
+          {
+            "company_id": "276539",
+            "Name": "Julius vom Hofe GmbH & Co. KG",
+            "Standort (Ort, Land)": "Lüdenscheid, Deutschland",
+            "Zertifikate": [
+              "EcoVadis CSR",
+              "DIN EN ISO 9001:2015",
+              "GS-Zeichen",
+              "RAL-RG 614"
+            ],
+            "Antwortquote": "100 %",
+            "Antwortzeit": "< 24 Stunden",
+            "Produkte": 35,
+            "Liefergebiet": "International",
+            "Gegründet": 1863,
+            "Rollen": [
+              "Hersteller"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22407305",
+            "points": [
+              "Minimalistische Designmöbel aus Stahl",
+              "Standregale Wein- und Getränkekistenregale",
+              "Für Objektbereich Hotels Gastronomie"
+            ]
+          },
+          {
+            "company_id": "418442",
+            "points": [
+              "Stahlregale verzinkt oder kunststoffbeschichtet",
+              "Steck- und Schraubregale Sonderkonstruktionen",
+              "Für Industrie Handel Handwerk Archiv"
+            ]
+          },
+          {
+            "company_id": "276539",
+            "points": [
+              "Fachboden Akten Archiv Edelstahlregale",
+              "Spezialregale wie Reifenregale",
+              "Serienfertigung seit über 60 Jahren"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Designorientierte Stahlmöbel für Hotels und Showrooms",
+          "company_id": "22407305",
+          "name": "Jansora, Inh. Christian Janhsen",
+          "url": "https://www.wlw.de/de/firma/jansora-inh-christian-janhsen-22407305",
+          "points": [
+            "Klare Ästhetik Wohnaccessoires",
+            "Zielgruppe Architekten Interior Designer"
+          ]
+        },
+        {
+          "if": "Schnelle Lieferung von Standard-Regalen für Werkstätten",
+          "company_id": "418442",
+          "name": "HORGES GmbH Lagertechnik",
+          "url": "https://www.wlw.de/de/firma/horges-gmbh-lagertechnik-418442",
+          "points": [
+            "Auslieferung innerhalb 48 Stunden",
+            "Gütegesichert mit GS-Zeichen"
+          ]
+        },
+        {
+          "if": "Traditionelles Familienunternehmen für Spezialregale seit 1863",
+          "company_id": "276539",
+          "name": "Julius vom Hofe GmbH & Co. KG",
+          "url": "https://www.wlw.de/de/firma/julius-vom-hofe-gmbh-co-kg-276539",
+          "points": [
+            "Familienbetrieb Heedfeld gegründet",
+            "Langjährige Erfahrung Serienfertigung"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Zertifikate haben die Anbieter?",
+          "a": "Julius vom Hofe GmbH & Co. KG weist 4 Zertifikate auf, darunter EcoVadis CSR, DIN EN ISO 9001:2015, GS-Zeichen."
+        },
+        {
+          "q": "Welche Anbieter haben die höchste Antwortquote?",
+          "a": "Jansora, Inh. Christian Janhsen hat eine Antwortquote von 100 %."
+        },
+        {
+          "q": "Woher kommen die Anbieter?",
+          "a": "Die Anbieter kommen aus Deutschland (12), Österreich (2), Polen (1)."
+        },
+        {
+          "q": "Wie werden die Anbieter ausgewählt?",
+          "a": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22407305",
+          "name": "Jansora, Inh. Christian Janhsen",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/00cf4547-5ff7-4697-9169-656e84558459.jpeg",
+          "title": "Lager",
+          "cpp_url": "https://www.wlw.de/de/firma/jansora-inh-christian-janhsen-22407305"
+        },
+        {
+          "company_id": "418442",
+          "name": "HORGES GmbH Lagertechnik",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/28cb3808-6b55-4b88-9381-ac422abcfe54.jpeg",
+          "title": "verfahrbare Regale",
+          "cpp_url": "https://www.wlw.de/de/firma/horges-gmbh-lagertechnik-418442"
+        },
+        {
+          "company_id": "276539",
+          "name": "Julius vom Hofe GmbH & Co. KG",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a5173c2c-c340-460e-a711-4b39f2106c92.jpeg",
+          "title": "Firmensitz in Lüdenscheid",
+          "cpp_url": "https://www.wlw.de/de/firma/julius-vom-hofe-gmbh-co-kg-276539"
+        },
+        {
+          "company_id": "351067",
+          "name": "Gemac Lagertechnik + Trennwand GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d2d74fa9-2a78-430b-a297-5b3730f5265b.jpeg",
+          "title": "Kragarmregalanlage",
+          "cpp_url": "https://www.wlw.de/de/firma/gemac-lagertechnik-trennwand-gmbh-351067"
+        },
+        {
+          "company_id": "319874",
+          "name": "Polypal Germany GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0e2f408e-0c6b-4fb8-a0b0-c7dd9ba63bbd.jpeg",
+          "title": "Polypal Deutschland in Bad Homburg",
+          "cpp_url": "https://www.wlw.de/de/firma/polypal-germany-gmbh-319874"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "Wotan-Eiche Regale",
+        "slug": "wotan-eiche-regale",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestsupplier/wotan-eiche-regale",
+        "og_title": "Wotan-Eiche-Regale: B2B-Anbieter im Vergleich 2026",
+        "og_description": "Vergleichen Sie Anbieter für Wotan-Eiche-Regale. Überwiegend in Deutschland ansässig mit ISO-Zertifizierungen. Jetzt Lieferanten kontaktieren.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestsupplier/wotan-eiche-regale",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Zertifikate haben die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Julius vom Hofe GmbH & Co. KG weist 4 Zertifikate auf, darunter EcoVadis CSR, DIN EN ISO 9001:2015, GS-Zeichen."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Anbieter haben die höchste Antwortquote?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Jansora, Inh. Christian Janhsen hat eine Antwortquote von 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Woher kommen die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Anbieter kommen aus Deutschland (12), Österreich (2), Polen (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie werden die Anbieter ausgewählt?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Jansora, Inh. Christian Janhsen",
+                "url": "https://www.wlw.de/de/firma/jansora-inh-christian-janhsen-22407305"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "HORGES GmbH Lagertechnik",
+                "url": "https://www.wlw.de/de/firma/horges-gmbh-lagertechnik-418442"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Julius vom Hofe GmbH & Co. KG",
+                "url": "https://www.wlw.de/de/firma/julius-vom-hofe-gmbh-co-kg-276539"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Room & Garden GmbH",
+                "url": "https://www.wlw.de/de/firma/room-garden-gmbh-1567438"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "J. Lucht GmbH",
+                "url": "https://www.wlw.de/de/firma/j-lucht-gmbh-291894"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Gemac Lagertechnik + Trennwand GmbH",
+                "url": "https://www.wlw.de/de/firma/gemac-lagertechnik-trennwand-gmbh-351067"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Polypal Germany GmbH",
+                "url": "https://www.wlw.de/de/firma/polypal-germany-gmbh-319874"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Ohra-Regalanlagen GmbH",
+                "url": "https://www.wlw.de/de/firma/ohra-regalanlagen-gmbh-349422"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Kiesewalter GmbH",
+                "url": "https://www.wlw.de/de/firma/kiesewalter-gmbh-1386314"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "ABELATEC GmbH",
+                "url": "https://www.wlw.de/de/firma/abelatec-gmbh-1720708"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Wotan-Eiche Regale",
+                "item": "https://www.wlw.de/de/bestsupplier/wotan-eiche-regale"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "Wotan-Eiche Regale",
+            "url": ""
+          }
+        ],
+        "title": "Wotan-Eiche Regale: Anbieter für hochwertige Holzregale",
+        "description": "Vergleichen Sie Wotan-Eiche Regale. Deutsche Lieferanten mit ISO-Zertifikaten bieten langlebige Lösungen. Jetzt passende Anbieter kontaktieren.",
+        "h1": "Wotan-Eiche Regale"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/de/showroom/qualitative-und-quantitative-forschungsmethoden-heinke-roebken-kathrin-wetzel",
+          "name": "qualitative und quantitative forschungsmethoden heinke röbken kathrin wetzel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kleinsche-felder-einlegesohlen",
+          "name": "kleinsche felder einlegesohlen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/aepfel-geschaelte-und-geschnittene",
+          "name": "aepfel geschaelte und geschnittene",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/blaue-glasflasche-1-liter",
+          "name": "blaue glasflasche 1 liter",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/factory-outlet-schmuck-edelsteine-mineralien-idar-oberstein",
+          "name": "factory outlet schmuck edelsteine mineralien idar oberstein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/gruene-glasflasche",
+          "name": "grüne Glasflasche",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kropp-selbstklebende-farbfolien-fuer-led-lampen",
+          "name": "kropp selbstklebende farbfolien für led lampen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/markus-kroesche-design",
+          "name": "markus krösche design",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/knackige-aepfel",
+          "name": "knackige aepfel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/koelsche-spezialitaeten",
+          "name": "koelsche spezialitaeten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/wasserloesliche-stifte",
+          "name": "wasserloesliche stifte",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/nachruestbare-sitzheizung",
+          "name": "nachruestbare sitzheizung",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/haengende-blumentoepfe",
+          "name": "hängende blumentöpfe",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/knoechelhohe-arbeitsschuhe",
+          "name": "knoechelhohe arbeitsschuhe",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/tiefdruck-schwann-bagel-moenchengladbach",
+          "name": "tiefdruck schwann bagel mönchengladbach",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/seitz-dometic-fenster-ersatzteile",
+          "name": "seitz dometic fenster ersatzteile",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/siloanlagen-fuer-koernige-und-staubfoermige-schuettgueter",
+          "name": "siloanlagen fuer koernige und staubfoermige schuettgueter",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/mineralwasser-blaue-glasflasche",
+          "name": "mineralwasser blaue glasflasche",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/rebschere",
+          "name": "rebschere",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/dietzel-wurstwaren",
+          "name": "dietzel wurstwaren",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

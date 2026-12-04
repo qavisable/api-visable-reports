@@ -1,0 +1,935 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 162,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:03 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestsupplier",
+      "slug": "cancelli-a-scomparsa-e-a-ventaglio-guida-e-scelta",
+      "topic": "Cancelli a scomparsa e a ventaglio: guida e scelta",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "La categoria dei cancelli a scomparsa e a ventaglio riunisce fornitori specializzati in sistemi di chiusura automatizzati, barriere verticali e soluzioni scorrevoli per la sicurezza perimetrale. Questi operatori propongono tecnologie che ottimizzano lo spazio disponibile, adattandosi sia ad ambienti industriali che residenziali.",
+        "summary": "Il mercato include produttori e distributori con una forte presenza in Germania, Francia, Italia, Portogallo, Spagna e Belgio, offrendo un'ampia varietà di ruoli commerciali. Le aziende presenti vantano certificazioni di qualità come ISO 9001 e standard strutturali EN 1090, garantendo affidabilità nei processi produttivi. La copertura geografica si estende da ambiti nazionali a distribuzioni europee e internazionali, supportata da team tecnici dedicati alla progettazione su misura e all'installazione."
+      },
+      "entities": [
+        {
+          "company_id": "20024610",
+          "name": "Krapp Zaungroßhandel GmbH",
+          "cpp_url": "https://www.europages.it/it/company/krapp-zaungrosshandel-gmbh-20024610",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/dac4ce64-e47a-4656-9e34-45a84e9b9957.jpeg",
+          "city": "Bad Laer",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 17,
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": 1897,
+          "employees_label": "50–99",
+          "roles": [
+            "Produttore",
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Grossista dal 1897 specializzato in recinzioni e cancelli.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Dal 1897, Krapp rappresenta qualità, affidabilità e soluzioni innovative nel settore dei sistemi di recinzione e cancelli. Come uno dei principali grossisti, offriamo un ampio assortimento per costruttori di recinzioni, fabbri, giardinieri e il commercio specializzato. Il nostro assortimento di prodotti comprende recinzioni a doppio filo, recinzioni decorative, gabbioni, recinzioni per la privacy, cancelli d'ingresso, impianti di cancelli scorrevoli, pali per recinzioni, strisce per la privacy, cancelli da giardino e molto altro. Puntiamo su materiali di alta qualità, lavorazione durevole e soluzioni moderne per progetti privati, commerciali e industriali. Oltre a prodotti di prima classe, i nostri clienti beneficiano di un'offerta di servizi completa. Vi supportiamo con consulenze esperte, gestione degli ordini affidabile e una rapida consegna a livello nazionale. Grazie al nostro parco veicoli specializzato con carrelli elevatori, anche merci ingombranti come impianti di recinzione possono essere consegnate in modo sicuro, efficiente e puntuale, e scaricate direttamente in loco. Che si tratti di un progetto di nuova costruzione, di sicurezza del terreno o di una soluzione di recinzione personalizzata, Krapp è il vostro partner competente per la tecnologia di recinzione e cancelli professionale. Qualità, esperienza e vicinanza al cliente sono per noi una priorità da oltre 125 anni.",
+          "homepage": "https://www.krapp-zaun.de/",
+          "fit_points": [
+            "Grossista specializzato in recinzioni e cancelli",
+            "Ampio assortimento per professionisti del settore",
+            "Materiali di alta qualità e durevolezza"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ca17bee2-19b3-4ea9-bf0a-dae6c3556e72.jpeg",
+              "title": "Vista aerea del magazzino di Lohne"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9fd3cef5-8e90-4587-a19a-ad840b7e1853.jpeg",
+              "title": "Krapp Dinklage"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fa96757f-05f5-45eb-8d5f-d2f6e5835879.jpeg",
+              "title": "Krapp Bad Laer"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5d9d8237-3cdb-42a3-aca8-47c17af2ec76.jpeg",
+              "title": "Flotta Krapp"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/krapp-zaungrosshandel-gmbh-20024610"
+        },
+        {
+          "company_id": "170591",
+          "name": "hermetec GmbH",
+          "cpp_url": "https://www.europages.it/it/company/hermetec-gmbh-1397627",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c21dd6dd-3c99-43f3-b377-7b2aa5b9883d.jpeg",
+          "city": "Krefeld",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2005,
+          "employees_label": "10–19",
+          "roles": [
+            "Distributore",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Oltre mezzo secolo di esperienza in sicurezza esterna.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Come azienda specializzata nella sicurezza delle aree esterne, hermetec è il vostro punto di riferimento per tornelli, recinzioni, barriere, cancelli scorrevoli e altri prodotti per la sicurezza. Come azienda attiva nel settore della sicurezza delle aree esterne, la nostra solidità è trasmessa dai nostri dipendenti. Oltre mezzo secolo di esperienza nel settore è un segno di competenza e capacità. Partner selezionati nel materiale e nel montaggio completano il portfolio perfetto e ci rendono costantemente performanti.",
+          "homepage": "http://hermetec.de/",
+          "fit_points": [
+            "Specializzata in sicurezza aree esterne",
+            "Tornelli, barriere e cancelli scorrevoli",
+            "Oltre mezzo secolo di esperienza nel settore"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/hermetec-gmbh-1397627"
+        },
+        {
+          "company_id": "22171432",
+          "name": "QUAGLIA DIFFUSION",
+          "cpp_url": "https://www.europages.it/it/company/quaglia-diffusion-22171432",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/286e702a-faf4-40fd-9b58-e8432acf3837.jpeg",
+          "city": "AUTERIVE",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 89,
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": 1989,
+          "employees_label": "50–99",
+          "roles": [
+            "Distributore",
+            "Produttore",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Trentacinque anni di esperienza in arredamento esterno.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Con 35 anni di esperienza nel settore dell'arredamento esterno, la nostra azienda è specializzata nella produzione e vendita di recinzioni, cancelli, reti, schermature e attrezzature sportive. Offriamo prodotti standard e su misura, adattati alle vostre esigenze e al vostro budget. La nostra ampia gamma di prodotti è progettata per unire estetica e sicurezza, offrendo al contempo prezzi competitivi. Ci rivolgiamo principalmente ai professionisti, artigiani, installatori di recinzioni, sviluppatori, architetti, rivenditori e distributori. I nostri prodotti sono fabbricati in Francia, garantendo così una qualità e un'affidabilità impeccabili. Siamo a vostra disposizione per consigliarvi e supportarvi in tutti i vostri progetti di arredamento esterno.",
+          "homepage": "https://quaglia-diffusion.com/",
+          "fit_points": [
+            "Produzione francese di recinzioni e cancelli",
+            "Prodotti standard e su misura",
+            "Soluzioni per professionisti e installatori"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ec51ff65-1d16-49dc-9c53-12f839707191.jpeg",
+              "title": "Recinzione a sbarre di design"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f01b8669-f352-4f46-bd60-c81caa4e00b5.jpeg",
+              "title": "Recinzione piena in alluminio"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e331ab9d-2f66-45a1-adb7-bb3f9d906a50.jpeg",
+              "title": "Recinzione in alluminio a giorno"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/edc8b0ec-659f-4b18-94e9-8b1299c31830.png",
+              "title": "Recinzione in pannelli saldati"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/quaglia-diffusion-22171432"
+        },
+        {
+          "company_id": "3036025",
+          "name": "CYVECAR VALLAS Y CERCADOS S. L.",
+          "cpp_url": "https://www.europages.it/CYVECAR-VALLAS-Y-CERCADOS-S-L/00000004729140-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/dca8eb15-fc08-4a09-881e-4c33d77fbd10.gif",
+          "city": "Zaragoza",
+          "country_code": "ES",
+          "country_name": "Spagna",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Fabbricazione e installazione di sistemi di recinzione metallica.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Sin dalla sua creazione, abbiamo sviluppato la nostra attività nel campo della fabbricazione, commercializzazione e installazione di sistemi di recinzioni metalliche, cancelli, grate e porte, ottenendo un'ampia gamma di prodotti e offrendo solidità e design in base al campo di applicazione: fabbriche, impianti industriali, amministrazioni, opere pubbliche, impianti sportivi, scuole, giardini, autostrade, aeroporti, ferrovie, ecc. La nostra azienda ha sviluppato la sua attività nel campo della fabbricazione e installazione di sistemi di recinzioni metalliche, cancelli, grate e porte, così come articoli di forgiatura, ottenendo un'ampia gamma di prodotti per privati, comunità e professionisti, e offrendo solidità e design in base al campo di applicazione: parchi e giardini, urbanizzazioni, scuole, piscine e impianti sportivi, aziende agricole e zootecniche, impianti industriali, opere pubbliche, depuratori, autostrade, aeroporti, ferrovie, ecc. Disponiamo di un grande team tecnico a sua disposizione per studiare ogni tipo di progetto e consigliare quali elementi siano più utili per la sua installazione, sempre garantendo la migliore qualità e sicurezza.",
+          "homepage": "http://www.cyvecar.com/",
+          "fit_points": [
+            "Fabbricazione e installazione recinzioni metalliche",
+            "Cancelli, grate e porte industriali",
+            "Applicazioni in opere pubbliche e aeroporti"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/CYVECAR-VALLAS-Y-CERCADOS-S-L/00000004729140-001.html"
+        },
+        {
+          "company_id": "20123327",
+          "name": "AVANTGATES - SMOES S.R.L",
+          "cpp_url": "https://www.europages.it/it/company/avantgates-smoes-s-r-l-20123327",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7331a1ee-ca75-4e34-ae93-15603802eedc.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Cancelli verticali brevettati a movimentazione oleodinamica.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Avantgates è un marchio registrato del GRUPPO GENTILI che identifica la produzione di CANCELLI e BARRIERE AD ALZATA VERTICALE a movimentazione oleodinamica. Le nostre aziende sono da 50 anni fortemente impegnate nello sviluppo del settore idraulico, che negli anni hanno fortemente investito nella ricerca, sviluppo e produzione del CANCELLO VERTICALE: un prodotto brevettato e dalle caratteristiche uniche, che riteniamo possa essere già oggi la vera rivoluzione delle chiusure automatiche di abitazioni civili e complessi industriali. Da sempre ci contraddistigue la continua ricerca in: INNOVAZION",
+          "homepage": "",
+          "fit_points": [
+            "Prodotto brevettato per chiusure automatiche",
+            "Ricerca e sviluppo nel settore idraulico"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/avantgates-smoes-s-r-l-20123327"
+        },
+        {
+          "company_id": "22291454",
+          "name": "Mandalari Group",
+          "cpp_url": "https://www.europages.it/it/company/mandalari-group-22291454",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fcd75170-6103-444d-9170-281511f6fe39.png",
+          "city": "CONDOFURI",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate": 0.15,
+          "response_rate_label": "15 %",
+          "response_time": "> 72 ore",
+          "response_time_label": "> 72 ore",
+          "product_count": 57,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1981,
+          "employees_label": "20–49",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Produzione di serrande avvolgibili e manufatti in ferro.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Mandalari Group, con sede a Condofuri in provincia di Reggio Calabria, è nata nel 1981 producendo infissi in alluminio, ma grazie alla serietà e alla professionalità che la contraddistingue successivamente ha ampliato la sua produzione con portoni blindati, serrande avvolgibili, zanzariere, manufatti in ferro e lattoneria.Crescita e cambiamento sono le linee guida di Mandalari Group, uniti alla continua ricerca dell’innovazione del processo produttivo operazione fondamentale per soddisfare le esigenze del cliente sotto l’aspetto qualitativo, del contenuto tecnologico e delle prestazioni. Mandalari Group si sta affermando per la sua produzione come azienda riferimento di eccellenza. La qualità, l’affidabilità e l’organizzazione industriale sono le sue principali caratteristiche. Un’azienda altamente tecnologica e specializzata, capace di credere ed investire sempre più nell’innovazione dei macchinari, del processo produttivo ma anche delle fasi di organizzazione, sino allo studio di design. Ricerca ed assoluta cura dei particolari, sono la base per la creazione di prodotti di grande qualità.",
+          "homepage": "https://mandalarigroup.it/",
+          "fit_points": [
+            "Infissi alluminio e portoni blindati",
+            "Serrande avvolgibili e manufatti in ferro",
+            "Lattoneria e zanzariere"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/mandalari-group-22291454"
+        },
+        {
+          "company_id": "21825",
+          "name": "GÖBAU Gesellschaft für Bau- und Verkehrstechnik mbH",
+          "cpp_url": "https://www.europages.it/it/company/goebau-gesellschaft-fuer-bau-und-verkehrstechnik-mbh-1042362",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5058eac8-0dc7-4e6a-afa7-232dc1397fca.jpeg",
+          "city": "Wilkau-Haßlau",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": 1990,
+          "employees_label": "10–19",
+          "roles": [
+            "Produttore",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Leader regionale in tecnologia del traffico e barriere.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "L'azienda Göbau è leader di mercato a livello regionale e sovraregionale per l'organizzazione e la tecnologia del traffico, in particolare per barriere elettroniche, barriere per parcheggi, cancelli per persone e controlli di accesso. Siamo un'azienda specializzata nella tecnologia del traffico nelle regioni della Sassonia, Turingia e Baviera. Dalla colonnina di delimitazione alla sicurezza dei cantieri, barriere, segnali fino alla sicurezza stradale - da noi troverete una soluzione per tutto. Con laboratori propri produciamo in modo personalizzato, ripariamo, manuteniamo e montiamo con un team interno - in modo rapido ed economico. Siamo il vostro punto di riferimento per domande su - pali per bandiere - accessori per pali per bandiere - contenitori per rifiuti - portabiciclette in vari design - telai tubolari - segnali e accessori per segnali - tubi di fondazione - supporti per segnali - lampade in acciaio inox - barriere stradali girevoli e fisse - paletti di delimitazione - corrimano a tubo di sistema - barre di parcheggio - sistemi a catena e a nastro - barriere - tornelli - e colonne di chiusura a scomparsa L'offerta comprende anche produzioni speciali (ad es. portabiciclette, barriere manuali) ma anche modelli standard (ad es. segnali stradali e pubblicitari, segnali aggiuntivi e segnali speciali) in diverse varianti e materiali. Grazie alla produzione interna, i prodotti dell'azienda Göbau sono soggetti a un costante controllo di qualità.",
+          "homepage": "http://www.goebau.com/",
+          "fit_points": [
+            "Barriere elettroniche e controlli di accesso",
+            "Laboratori propri per produzione personalizzata",
+            "Manutenzione e montaggio con team proprio"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/goebau-gesellschaft-fuer-bau-und-verkehrstechnik-mbh-1042362"
+        },
+        {
+          "company_id": "1603306",
+          "name": "Novoferm Vertriebs GmbH",
+          "cpp_url": "https://www.europages.it/it/company/novoferm-vertriebs-gmbh-1603306",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ecf8735d-4130-4727-bc89-70e20bb843a1.jpeg",
+          "city": "Isselburg",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 46,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1955,
+          "employees_label": "MoreThan1000",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [
+            "ISO 14001"
+          ],
+          "pitch": "Principale fornitore europeo di porte, cancelli e azionamenti.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Produzione di porte da garage, azionamenti, porte, telai, porte industriali, sistemi di carico. Novoferm - il professionista per porte, cancelli e porte da garage moderne e attraenti. Il gruppo Novoferm è uno dei principali fornitori di sistemi in Europa per porte, cancelli, porte da garage, telai e azionamenti. Offriamo un'ampia gamma di prodotti e servizi per l'uso privato, commerciale e industriale.",
+          "homepage": "http://www.novoferm.de/",
+          "fit_points": [
+            "Porte da garage, industriali e telai",
+            "Azionamenti e sistemi di carico",
+            "Soluzioni per uso privato e commerciale"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5b05ba7f-d086-4cab-be1a-7eb1fb61e4d3.jpeg",
+              "title": "Porta del garage"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d07bc89f-1b15-455e-8f54-6dfcf2f99b31.jpeg",
+              "title": "Porta sezionale"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/33656478-a931-4e6e-9dab-cceaafe0d328.jpeg",
+              "title": "Punto di carico ISO"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/008027b6-d105-403d-9618-95b7c5b5586f.jpeg",
+              "title": "Porta Laterale del Garage"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/novoferm-vertriebs-gmbh-1603306"
+        },
+        {
+          "company_id": "21196497",
+          "name": "TF METALS",
+          "cpp_url": "https://www.europages.it/it/company/tf-metals-21196497",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d893a3f0-ef8c-4a49-855e-a674910707a5.png",
+          "city": "Agueda",
+          "country_code": "PT",
+          "country_name": "PT",
+          "response_rate": 0.05,
+          "response_rate_label": "5 %",
+          "response_time": "48–72 ore",
+          "response_time_label": "48–72 ore",
+          "product_count": 35,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1997,
+          "employees_label": "20–49",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [
+            "BS EN ISO 9001:2015",
+            "DIN EN 1090 EXC2"
+          ],
+          "pitch": "Produzione di strutture metalliche, cancelli e ringhiere su misura.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "TF METALS appartiene all'azienda metallurgica, TRIBUNAS & FIGUEIREDO, LDA. TRIBUNAS & FIGUEIREDO LDA è stata fondata nel 1997 nella città di Águeda. Produciamo strutture metalliche, costruzioni metalliche, ringhiere, porte e cancelli. Progettiamo padiglioni industriali. Abbiamo anche la capacità di realizzare progetti di lavorazione dei metalli, come cancelli di varie dimensioni, ringhiere e piccole coperture. L'azienda ha diversi anni di esperienza sia nei mercati nazionali che internazionali: Spagna, Francia, Angola, Mozambico, tra gli altri. Eseguiamo tutti i tipi di lavori in ferro, alluminio saldato o acciaio inossidabile. Abbiamo un dipartimento tecnico con diversi progettisti e ingegneri, e realizziamo modelli tridimensionali (3D). Investiamo nell'eccellenza e utilizziamo i migliori materiali, attrezzature, metodi e processi, e abbiamo un team competente e motivato per eseguire i vostri progetti. Utilizziamo il taglio laser, macchine piegatrici, macchine da taglio e foratura, e saldatura. Possediamo certificazione secondo gli standard EN1090 e ISO9001.",
+          "homepage": "https://www.tfmetals.pt/",
+          "fit_points": [
+            "Strutture metalliche e cancelli vari",
+            "Lavorazioni ferro e alluminio",
+            "Esperienza in mercati internazionali"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/954d7f91-ac03-4777-b3cc-c78af08c1966.jpeg",
+              "title": "Immagine"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/86a76533-fc02-4588-bbfe-bfc47a3234f4.jpeg",
+              "title": "Immagine"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/47b99169-5dbc-4d48-9dd3-0af47adcbfe4.jpeg",
+              "title": "Immagine"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6d679a50-f819-401f-a699-1666ac43ebdf.jpeg",
+              "title": "Immagine"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/tf-metals-21196497"
+        },
+        {
+          "company_id": "2457921",
+          "name": "TECHNIMETAL PROTECT",
+          "cpp_url": "https://www.europages.it/TECHNIMETAL-PROTECT/BEL078052-000020366001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/17f54dca-5b66-4173-b491-10835d43a5a1.gif",
+          "city": "Marchienne-Au-Pont",
+          "country_code": "BE",
+          "country_name": "Belgio",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "employees_label": "",
+          "roles": [
+            "Produttore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Venti anni di esperienza nella fabbricazione di porte metalliche.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Con un'esperienza di 20 anni, Technimetal Protect si occupa della fabbricazione e dell'installazione di porte metalliche di ogni tipo (porte tagliafuoco, porte blindate, porte anti-effrazione, porte acustiche, ecc.). Progettista di soluzioni su misura, Technimetal Protect parte dal presupposto che tutto è realizzabile in fabbrica. Possono essere porte normali, blindate, impermeabili, tagliafuoco 30', 60', 90', 120', con blindatura radiologica, anti-effrazione, acustiche. L'azienda offre anche un servizio di montaggio delle porte, eseguito da montatori autorizzati e qualificati, che hanno acquisito una solida esperienza nell'installazione di complessi metallici di alta complessità. Technimetal Protect lavora sia per privati che per aziende di fama nazionale e internazionale, oltre che per istituzioni pubbliche.",
+          "homepage": "http://www.technimetal-protect.com/",
+          "fit_points": [
+            "Porte metalliche tagliafuoco e blindate",
+            "Soluzioni su misura in fabbrica",
+            "Servizio di montaggio qualificato incluso"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/TECHNIMETAL-PROTECT/BEL078052-000020366001.html"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "20024610",
+            "name": "Krapp Zaungroßhandel GmbH",
+            "paid": true,
+            "owner_company_id": "20024610",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/dac4ce64-e47a-4656-9e34-45a84e9b9957.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/krapp-zaungrosshandel-gmbh-20024610"
+          },
+          {
+            "company_id": "170591",
+            "name": "hermetec GmbH",
+            "paid": true,
+            "owner_company_id": "170591",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c21dd6dd-3c99-43f3-b377-7b2aa5b9883d.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/hermetec-gmbh-1397627"
+          },
+          {
+            "company_id": "22171432",
+            "name": "QUAGLIA DIFFUSION",
+            "paid": true,
+            "owner_company_id": "22171432",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/286e702a-faf4-40fd-9b58-e8432acf3837.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/quaglia-diffusion-22171432"
+          }
+        ],
+        "seats": [
+          "20024610",
+          "170591",
+          "22171432"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasso di risposta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tempo di risposta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Prodotti",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona di consegna",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "20024610",
+            "Name": "Krapp Zaungroßhandel GmbH",
+            "Standort (Ort, Land)": "Bad Laer, Germania",
+            "Antwortquote": "100 %",
+            "Antwortzeit": "< 24 ore",
+            "Produkte": 17,
+            "Liefergebiet": "Nazionale",
+            "Gegründet": 1897,
+            "Rollen": [
+              "Produttore",
+              "Distributore",
+              "Grossista"
+            ]
+          },
+          {
+            "company_id": "170591",
+            "Name": "hermetec GmbH",
+            "Standort (Ort, Land)": "Krefeld, Germania",
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2005,
+            "Rollen": [
+              "Distributore",
+              "Servizio"
+            ]
+          },
+          {
+            "company_id": "22171432",
+            "Name": "QUAGLIA DIFFUSION",
+            "Standort (Ort, Land)": "AUTERIVE, Francia",
+            "Antwortquote": "100 %",
+            "Antwortzeit": "< 24 ore",
+            "Produkte": 89,
+            "Liefergebiet": "Nazionale",
+            "Gegründet": 1989,
+            "Rollen": [
+              "Distributore",
+              "Produttore",
+              "Produzione su misura"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "20024610",
+            "points": [
+              "Grossista specializzato in recinzioni e cancelli",
+              "Ampio assortimento per professionisti del settore",
+              "Materiali di alta qualità e durevolezza"
+            ]
+          },
+          {
+            "company_id": "170591",
+            "points": [
+              "Specializzata in sicurezza aree esterne",
+              "Tornelli, barriere e cancelli scorrevoli",
+              "Oltre mezzo secolo di esperienza nel settore"
+            ]
+          },
+          {
+            "company_id": "22171432",
+            "points": [
+              "Produzione francese di recinzioni e cancelli",
+              "Prodotti standard e su misura",
+              "Soluzioni per professionisti e installatori"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Cancelli verticali a scomparsa con azionamento oleodinamico brevettato",
+          "company_id": "20123327",
+          "name": "AVANTGATES - SMOES S.R.L",
+          "url": "https://www.europages.it/it/company/avantgates-smoes-s-r-l-20123327",
+          "points": [
+            "Movimentazione idraulica per chiusure automatiche",
+            "Rivoluzione nel settore cancelli verticali"
+          ]
+        },
+        {
+          "if": "Recinzioni decorative e privacy in stile giardino",
+          "company_id": "20024610",
+          "name": "Krapp Zaungroßhandel GmbH",
+          "url": "https://www.europages.it/it/company/krapp-zaungrosshandel-gmbh-20024610",
+          "points": [
+            "Strisce per la privacy estetiche",
+            "Recinzioni decorative per giardinieri"
+          ]
+        },
+        {
+          "if": "Sistemi di sicurezza perimetrale con tornelli e barriere",
+          "company_id": "170591",
+          "name": "hermetec GmbH",
+          "url": "https://www.europages.it/it/company/hermetec-gmbh-1397627",
+          "points": [
+            "Gestione accessi tramite tornelli",
+            "Barriere per aree sensibili"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali certificati hanno i fornitori?",
+          "a": "TF METALS dispone di 2 certificati, tra cui BS EN ISO 9001:2015, DIN EN 1090 EXC2."
+        },
+        {
+          "q": "Quali fornitori hanno la quota di risposta più alta?",
+          "a": "Krapp Zaungroßhandel GmbH ha una quota di risposta del 100 %."
+        },
+        {
+          "q": "Da dove vengono i fornitori?",
+          "a": "I fornitori provengono da Germania (8), Francia (2), Italia (2), Spagna (1), PT (1), Belgio (1), Austria (1)."
+        },
+        {
+          "q": "Come vengono selezionati i fornitori?",
+          "a": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "20024610",
+          "name": "Krapp Zaungroßhandel GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ca17bee2-19b3-4ea9-bf0a-dae6c3556e72.jpeg",
+          "title": "Vista aerea del magazzino di Lohne",
+          "cpp_url": "https://www.europages.it/it/company/krapp-zaungrosshandel-gmbh-20024610"
+        },
+        {
+          "company_id": "22171432",
+          "name": "QUAGLIA DIFFUSION",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ec51ff65-1d16-49dc-9c53-12f839707191.jpeg",
+          "title": "Recinzione a sbarre di design",
+          "cpp_url": "https://www.europages.it/it/company/quaglia-diffusion-22171432"
+        },
+        {
+          "company_id": "1603306",
+          "name": "Novoferm Vertriebs GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5b05ba7f-d086-4cab-be1a-7eb1fb61e4d3.jpeg",
+          "title": "Porta del garage",
+          "cpp_url": "https://www.europages.it/it/company/novoferm-vertriebs-gmbh-1603306"
+        },
+        {
+          "company_id": "21196497",
+          "name": "TF METALS",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/954d7f91-ac03-4777-b3cc-c78af08c1966.jpeg",
+          "title": "Immagine",
+          "cpp_url": "https://www.europages.it/it/company/tf-metals-21196497"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "Cancelli a scomparsa e a ventaglio: guida e scelta",
+        "slug": "cancelli-a-scomparsa-e-a-ventaglio-guida-e-scelta",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestsupplier/cancelli-a-scomparsa-e-a-ventaglio-guida-e-scelta",
+        "og_title": "Cancelli a scomparsa e a ventaglio: Fornitori B2B",
+        "og_description": "Confronta i fornitori di cancelli a scomparsa e a ventaglio. 10 aziende certificate ISO 9001 e DIN EN 1090 in 6 paesi UE ti aspettano per la tua richiesta.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestsupplier/cancelli-a-scomparsa-e-a-ventaglio-guida-e-scelta",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali certificati hanno i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "TF METALS dispone di 2 certificati, tra cui BS EN ISO 9001:2015, DIN EN 1090 EXC2."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quali fornitori hanno la quota di risposta più alta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Krapp Zaungroßhandel GmbH ha una quota di risposta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Da dove vengono i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori provengono da Germania (8), Francia (2), Italia (2), Spagna (1), PT (1), Belgio (1), Austria (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come vengono selezionati i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Krapp Zaungroßhandel GmbH",
+                "url": "https://www.europages.it/it/company/krapp-zaungrosshandel-gmbh-20024610"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "hermetec GmbH",
+                "url": "https://www.europages.it/it/company/hermetec-gmbh-1397627"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "QUAGLIA DIFFUSION",
+                "url": "https://www.europages.it/it/company/quaglia-diffusion-22171432"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "CYVECAR VALLAS Y CERCADOS S. L.",
+                "url": "https://www.europages.it/CYVECAR-VALLAS-Y-CERCADOS-S-L/00000004729140-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "AVANTGATES - SMOES S.R.L",
+                "url": "https://www.europages.it/it/company/avantgates-smoes-s-r-l-20123327"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Mandalari Group",
+                "url": "https://www.europages.it/it/company/mandalari-group-22291454"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "GÖBAU Gesellschaft für Bau- und Verkehrstechnik mbH",
+                "url": "https://www.europages.it/it/company/goebau-gesellschaft-fuer-bau-und-verkehrstechnik-mbh-1042362"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Novoferm Vertriebs GmbH",
+                "url": "https://www.europages.it/it/company/novoferm-vertriebs-gmbh-1603306"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "TF METALS",
+                "url": "https://www.europages.it/it/company/tf-metals-21196497"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "TECHNIMETAL PROTECT",
+                "url": "https://www.europages.it/TECHNIMETAL-PROTECT/BEL078052-000020366001.html"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Cancelli a scomparsa e a ventaglio: guida e scelta",
+                "item": "https://www.europages.it/it/bestsupplier/cancelli-a-scomparsa-e-a-ventaglio-guida-e-scelta"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "Cancelli a scomparsa e a ventaglio: guida e scelta",
+            "url": ""
+          }
+        ],
+        "title": "Cancelli a scomparsa e a ventaglio: guida alla scelta",
+        "description": "Confronta fornitori di cancelli a scomparsa e a ventaglio. Trova partner in Italia e Germania per soluzioni su misura. Richiedi preventivi ora.",
+        "h1": "Cancelli a scomparsa e a ventaglio"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/it/showroom/contenitori-forniture-per-la-logistica-e-lo-stoccaggio",
+          "name": "contenitori, forniture per la logistica e lo stoccaggio",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/nike-air-vapormax",
+          "name": "nike air vapormax",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/assistenza-frattari",
+          "name": "assistenza frattari",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/termometro-de-mercurio",
+          "name": "Termômetro de Mercúrio",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/raccordi-ottone",
+          "name": "raccordi-ottone",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/studio-legale-paniz",
+          "name": "studio legale Paniz",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/frontpro-per-cani",
+          "name": "frontpro per cani",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/copridito-in-silicone",
+          "name": "copridito in silicone",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/parfum-de-marly-delina",
+          "name": "parfum de marly delina",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/comparators",
+          "name": "Comparators",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/giubbotto-bomboogie-uomo",
+          "name": "giubbotto bomboogie uomo",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/ventilaotri-industriali",
+          "name": "ventilaotri industriali",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/stampe-su-tessuti",
+          "name": "stampe-su-tessuti",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/trinciargini.html",
+          "name": "trinciargini",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/davines-energizing-superactive",
+          "name": "davines energizing superactive",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/frontpro-compresse-masticabili",
+          "name": "frontpro compresse masticabili",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/mancera-profumo-piu-venduto",
+          "name": "mancera profumo più venduto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/pistacchiotto",
+          "name": "pistacchiotto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/colorant",
+          "name": "Colorant",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/bookservice",
+          "name": "bookservice",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

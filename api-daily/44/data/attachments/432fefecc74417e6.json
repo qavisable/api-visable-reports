@@ -1,0 +1,910 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 530,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:01 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestsupplier",
+      "slug": "3m-edelstahlpflege-produkte-angebote-de",
+      "topic": "3M Edelstahlpflege – Produkte & Angebote (DE)",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Finden Sie spezialisierte Anbieter für die professionelle Edelstahlpflege und Oberflächenbearbeitung. Diese Dienstleister bieten Lösungen von der chemischen Reinigung bis zum hochglanzpolierten Finish für industrielle Anwendungen.",
+        "summary": "Der Markt für Edelstahlpflege in Deutschland umfasst zehn aktive Anbieter mit unterschiedlichen Schwerpunkten, von spezialisiertem Beiz-Service über technischen Handel bis hin zu fertigungsnaher Oberflächentechnik. Die Unternehmen sind überwiegend im Inland angesiedelt, wobei mehrere Akteure auch internationale oder europäische Liefergebiete bedienen. Ein hoher Anteil der Anbieter verfügt über zertifizierte Qualitätsmanagementsysteme nach ISO-Normen, was die Zuverlässigkeit der Prozesse unterstreicht. Die Antwortquoten variieren zwischen 67 % und 98 %, was auf eine generelle Erreichbarkeit und Reaktionsbereitschaft der angebotenen Partner hindeutet."
+      },
+      "entities": [
+        {
+          "company_id": "215273",
+          "name": "E. Mogge Beiz- und Reinigungs-Service für Industrieanlagen GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/e-mogge-beiz-und-reinigungs-service-fuer-industrieanlagen-gmbh-334633",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/49d4b336-af89-4f60-9f2c-16ab04a34c9e.jpeg",
+          "city": "Willich",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "10–19",
+          "roles": [
+            "Dienstleister"
+          ],
+          "certificates": [
+            "SCC"
+          ],
+          "pitch": "Beiz- und Reinigungsservice für Edelstahl-Rohrleitungen mit Clean & Save Systemen.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Entfetten, beizen oder reinigen von Rohrleitungen, Apparate und Ausrüstungsteile aus Edelstahl. Schutz, Pflege und Prävention für Ihre Industrieanlagen Mit den Clean & Save-Systemen von der Firma Mogge GmbH können Sie Ihren Geschäften etwas entspannter entgegensehen. Bei allen Fragestellungen, welche rund um das Beizen, der chem. Reinigung von Anlagen aller Größen, Werkstoffe und Bauarten, wie auch das Behandeln von Anlagen und Systemen für den späteren Betrieb mit Sauerstoff, sowie dem Beizen, Ölspülen und Konservieren hydraulischer Regelkreise auftreten können. Denn mit den Clean & Save-Systemen wird nicht nur eine perfekte und optimale, auf Ihre Bedürfnisse zugeschnittene Vorbehandlung, Beizung und anschließende Prävention gegen Korrosion und somit gegen Verschleiß erzielt. Mit beachtlichen Kosten- und Zeitersparnissen sind Ihre Anlagen und Systeme preiswerter und schneller einsatzbereit und im Tagesgeschäft wesentlich effizienter. Seit 40 Jahren vertrauen weltweit namhafte Unternehmen und Konzerne den Spezialisten von der Clean & Save - Systeme E. Mogge Beiz- und Reinigungsservice für Industrieanlagen GmbH. Die Behandlung Ihrer Anlagen und Ausrüstungsteile kann an ausgebauten, transportablen Teilen von unseren Spezialmonteuren in unserem Betrieb in Willich durchgeführt werden. Nicht ausbaufähige Teile bis zu gesamten Anlagen behandeln wir mit unseren mobilen Ausrüstungen bei Ihnen weltweit vor Ort.",
+          "homepage": "http://www.e-mogge.de/home-d.htm",
+          "fit_points": [
+            "Beizen chemischer Anlagen aller Größen",
+            "Ölspülen hydraulischer Regelkreise",
+            "Konservierung für späteren Betrieb"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/e-mogge-beiz-und-reinigungs-service-fuer-industrieanlagen-gmbh-334633"
+        },
+        {
+          "company_id": "1919708",
+          "name": "Kirchhoff GmbH & Co. KG",
+          "cpp_url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a6720ad6-2e69-463b-aafc-def702cf8d96.jpeg",
+          "city": "Senden-Bösensell",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.88,
+          "response_rate_label": "88 %",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 1656,
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 1929,
+          "employees_label": "50–99",
+          "roles": [
+            "Großhändler",
+            "Vertrieb/Händler",
+            "Dienstleister",
+            "kundenindividuelle Fertigung"
+          ],
+          "certificates": [
+            "AVPQ"
+          ],
+          "pitch": "Familienunternehmen seit 1929 bietet ganzheitliche Hygiene- und Reinigungskonzepte aus einer Hand.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Kirchhoff – Wir kümmern uns um Sauberkeit, Hygiene und Wohlbefinden. Für Sie, Ihre Kunden, Mitarbeitenden und Gäste. Mit Know-how, Produkten und Dienstleistungen aus einer Hand. 1929 in Münster gegründet, sind wir bis heute ein Familienunternehmen in dritter Generation, regional verwurzelt in Senden-Bösensell. Ganz konkret: # Wir planen. Reinigungskonzepte, die Personalmangel, Umweltanforderungen und Robotik von Anfang an mitdenken. Schon bei Bau und Materialwahl, damit die Reinigung später nicht aufwendiger wird als nötig. # Wir reinigen. Als Meisterbetrieb Ihre Räume und Liegenschaften. Wir waschen Trockentücher, Duschvorhänge und Reinigungstextilien hygienisch sicher. Und wir begleiten Sie, wenn Sie selbst reinigen wollen. # Wir automatisieren. Mit Servicerobotik für Reinigung, Logistik, Gastronomie, Marketing und Rasenpflege: Beratung, Live-Demo in unserem Showroom, Testphase, Einführung und Service. # Wir liefern. Chemie, Equipment, Maschinen und Schutzmaterial – genau das, was Sie wirklich brauchen. Dazu fertig bestückte Reinigungswagen und unsere Eigenmarken. # Wir übernehmen den Rest. Wir stellen Artikelpakete für Filialen und Standorte zusammen, lagern, prüfen, montieren und versenden. Elektrische Geräte wie Staubsauger prüfen und bereiten wir auf. … und überall dort, wo Mitdenken und Zuverlässigkeit gefragt sind.",
+          "homepage": "http://www.kirchhoff-muenster.de/shop/",
+          "fit_points": [
+            "Planung integrierter Reinigungskonzepte",
+            "Berücksichtigung von Robotik-Anforderungen",
+            "Meisterbetrieb für Raumreinigung"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, CPT, DPU"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/78a13c50-cf23-4e8f-8fb8-09213be4b4bd.jpeg",
+              "title": "Kirchhoff GmbH & Co. KG"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/35ca23f6-c6a7-4c65-9380-afe782eee0f4.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/38f142a2-79b5-4ed3-9923-6d3585164eca.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8b74b6ec-28ac-43be-ae67-355d09cabacd.jpeg",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708"
+        },
+        {
+          "company_id": "22375202",
+          "name": "Werkstattschmiede24",
+          "cpp_url": "https://www.wlw.de/de/firma/werkstattschmiede24-22375202",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/24e0a776-5708-44f0-9013-6c6fd31ff033.png",
+          "city": "Delbrück",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.98,
+          "response_rate_label": "98 %",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 5000,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2026,
+          "employees_label": "1–4",
+          "roles": [
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Zentrale Onlineplattform für professionelle Werkzeuge und Betriebsausstattung im Handwerk.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Werkstattschmiede24 – Ihre zentrale Plattform für Handwerk, Industrie und Gewerbe Werkstattschmiede24 ist der Onlineshop für professionelle Anwender, die Qualität, Effizienz und einfache Beschaffung schätzen. Unser Sortiment umfasst hochwertige Werkzeuge, Betriebsausstattung, technische Produkte und Speziallösungen für alle Handwerks- und Industriebereiche. Ob für laufende Projekte, geplante Instandsetzungen oder umfangreiche Vorhaben – wir bieten alles, was Profis benötigen, an einem Ort. Unsere Plattform verbindet eine große Produktauswahl mit transparenter Preisgestaltung, schnellen Bestell- und Lieferprozessen sowie praxisnahen Produktinformationen. Kunden profitieren von einer intuitiven Bedienung, die Einkauf und Lieferung reibungslos miteinander verknüpft. Werkstattschmiede24 verfolgt das Ziel, den Einkauf für Unternehmen effizienter und wirtschaftlicher zu gestalten. Mit Fokus auf Verfügbarkeit, schnelle Lieferung und digitale Infrastruktur schaffen wir nachhaltigen Mehrwert für Handwerksbetriebe, Industrieunternehmen und Dienstleister. Unsere Philosophie basiert auf Zuverlässigkeit, Kundenorientierung und praxisnahen Lösungen. Wir erleichtern Arbeitsprozesse, optimieren Ressourcen und unterstützen Projekte effizient. Werkstattschmiede24 ist mehr als ein Shop – wir sind Partner für professionelle Beschaffung, verlässliche Produkte und wirtschaftliche Arbeitsabläufe.",
+          "homepage": "http://werkstattschmiede24.de/",
+          "fit_points": [
+            "Plattform für Handwerk und Industrie",
+            "Sortiment an Werkzeugen und Betriebsausstattung",
+            "Speziallösungen für technische Produkte"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6b047fa0-716b-492a-8f78-9f55beb97b26.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/81c80929-1332-4210-9598-d4bde8dad713.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9484dbd5-5496-4acd-8275-6f774d08d12b.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fc742922-5382-4ea2-9385-d4f6cfb7fe15.webp",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/werkstattschmiede24-22375202"
+        },
+        {
+          "company_id": "291288",
+          "name": "Vink König Deutschland GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/vink-koenig-deutschland-gmbh-1288025",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ea2b8849-4f31-45d5-b949-461ddb163b0a.jpeg",
+          "city": "Hamburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1929,
+          "employees_label": "10–19",
+          "roles": [
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Großhandel für Klebetechnik mit über 40 Jahren Erfahrung in der Branche.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Großhandel für Klebebänder, Klebstoffe, Industrieprodukte, Klettbänder, Schleifmittel, Arbeitsschutz. Hersteller und Marken, 3M, Scotch, Tesa, Hakofix, Cyberbond, ACC Silicones, Monta, Advance, Scapa. Fritz Bossert bietet ein umfangreiches Sortiment an Hochleistungsklebstoffen und Spezialklebebändern. Durch seine über 40-jährige Erfahrung in der Klebetechnik ermöglicht das Unternehmen die sichere Verbindung von Metallen, Kunststoffen, Glas und vielen anderen Werkstoffen. Bossert ist autorisierter Partner führender Klebeband- und Klebstoff-Hersteller wie etwa 3M, ACC Silicones, Tesa, oder Cyberbond.",
+          "homepage": "https://www.bossert-hamburg.de/",
+          "fit_points": [
+            "Großhandel für Klebebänder und Klebstoffe",
+            "Hochleistungsklebstoffe für Metall und Glas",
+            "Autorisierter Partner führender Hersteller"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/vink-koenig-deutschland-gmbh-1288025"
+        },
+        {
+          "company_id": "18443",
+          "name": "Markmann Oberflächentechnik GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/markmann-oberflaechentechnik-gmbh-1346869",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/302d31bb-6914-484e-92ef-b85f6c5ab775.jpeg",
+          "city": "Salzgitter",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 1990,
+          "employees_label": "50–99",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "3M Premiumpartner und autorisierter Konfektionär für Schleifmittel und Filtrationslösungen.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die Firma Markmann Oberflächentechnik GmbH ist „3M Premiumpartner Industrie“ für Schleifmittel, Klebebänder, Arbeitsschutz und Elektroprodukte sowie für anwendungsbezogene Filtrationslösungen. Als autorisierter „3M Konfektionär“ für Schleifmittel, Scotch-Brite, Microfinishing und Diamantprodukte präsentiert sich das Unternehmen mit modernen Fertigungsmöglichkeiten und steht für Innovation und einer hohen Leistungsfähigkeit. Über 35 Jahre Erfahrung und ein qualifizierter Mitarbeiterstab machen das Unternehmen zu einem zuverlässigen und kompetenten Partner für Handwerk und Industrie",
+          "homepage": "http://www.markmann.de/",
+          "fit_points": [
+            "Konfektionär für Schleifmittel und Microfinishing",
+            "Filtrationslösungen für Anwendungen",
+            "Diamantprodukte für Oberflächenbearbeitung"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/markmann-oberflaechentechnik-gmbh-1346869"
+        },
+        {
+          "company_id": "905529",
+          "name": "Hirschler Oberflächentechnik GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/hirschler-oberflaechentechnik-gmbh-926255",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5e8b9a90-e435-42f4-979e-92a46b06c5f2.gif",
+          "city": "Buchholz",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "employees_label": "10–19",
+          "roles": [
+            "Großhändler"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015",
+            "ISO 9001:2015"
+          ],
+          "pitch": "Autorisierter Depothändler für 3M Schleifsysteme und Polierbedarf im Fachhandel.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Technischer Fachhandel für Schleifbedarf und Polierbedarf, Autorisierter Depothändler 3M Schleifsysteme und Poliersysteme. Wir liefern Schleif- und Polierbedarf - schnell und zuverlässig Hirschler Oberflächentechnik ist Ihr technischer Großhändler, wenn es um Oberflächenbearbeitung geht. Der Fokus unserer Produkte liegt auf den Bereichen Entgraten, Schleifen, Bürsten und Polieren. Dafür liefern wir Schleifmittel, Polierbedarf, Maschinen und Arbeitsschutz. Produkte zum Entgraten, Schleifen, Bürsten, Polieren - dafür sind wir Spezialisten Als ISO-zertifizierter Vollsortimenter liefern wir Schleif- und Poliermaterial für die Oberflächenbearbeitung sowie alles, was darüber hinaus benötigt wird - von Atemschutzmasken über Klebebänder bis hin zu Absauganlagen. Durch unser umfangreiches Lager garantieren wir höchste Liefersicherheit und kurze Lieferzeit. Auf Wunsch vereinbaren wir mit Ihnen auch auf Ihren Bedarf abgestimmte Abrufaufträge oder Bevorratungssysteme. Einige Produkte wie z.B. Polierscheiben oder bestimmte Schleifbänder werden individuell für Sie angefertigt. Wir entwickeln Lösungen - kompetent und individuell Hirschler Oberflächentechnik ist Ihr Lieferant erstklassiger Produkte und individueller Lösungen bei der Herstellung qualitativ hochwertiger Oberflächen und der Bearbeitung schwieriger Materialien. Unser Schwerpunkt liegt in den Bereichen Entgraten, Schleifen, Bürsten und Polieren. Aber: Kein Schleifprozess gleicht dem anderen. Das Zusammenwirken von Werkstückgeometrie, Material, Eingangs- und Ausgangsrauigkeit sowie Schleifwerkzeug, Anpressdruck und Bearbeitungsdauer bestimmt das Ergebnis. Unsere spezialisierten Mitarbeiter beraten Sie daher gern zum Thema Produktauswahl, um Ihren Schleifprozess so effektiv und wirtschaftlich wie möglich zu gestalten.",
+          "homepage": "https://hirschler-schleiftechnik.de/",
+          "fit_points": [
+            "Fachhandel für Entgraten und Polieren",
+            "Lieferung von Schleif- und Polierbedarf",
+            "Vollsortimenter für Maschinen und Zubehör"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/hirschler-oberflaechentechnik-gmbh-926255"
+        },
+        {
+          "company_id": "1650637",
+          "name": "SSYD-Nord Stainless Steel Yacht Design GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/ssyd-nord-stainless-steel-yacht-design-gmbh-1650637",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f5e8648b-34cc-4165-bbd1-c4fd74fc7744.png",
+          "city": "Schwanewede",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.67,
+          "response_rate_label": "67 %",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 6,
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 1999,
+          "employees_label": "10–19",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "Spezialist für Hochglanzpolieren von Edelstahloberflächen im Yacht- und Möbelbau.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Hersteller von Edelstahlkonstruktionen für den Yachtbau und exklusiven Möbelbau. Spezialist für Edelstahloberflächenbearbeitung. Schleifen, Bürsten und Hochglanzpolieren im höchsten Yachtstandard. Exklusivität und höchster Anspruch im Bereich Edelstahlbe- und verarbeitung Wir, die SSYD-Nord GmbH, haben uns auf die Konstruktion und Fertigung von hochwertigen Edelstahlbauteilen im Bereich der Superyacht-Industrie sowie des gehobenen Möbel- und Innenausbaus spezialisiert. Seit der Gründung 1999 fertigen wir individuelle Sonderkonstruktionen und verzerrungsfreie Oberflächen im höchsten Yacht-standard. Unsere Arbeiten erfüllen dabei stets die hohen Qualitätsansprüche unserer Kunden und verbinden Präzision und Funktionalität mit optischer Exklusivität. Die umfangreiche maschinelle Ausstattung unseres Betriebes ermöglicht ein breites Bearbeitungsspektrum. Dazu gehört das Lohnschleifen und Polieren von Rohren an Schleifautomaten führender Hersteller sowie das Schleifen und Hochglanzpolieren von kompletten Fertigungsteilen mit handgeführten Maschinen im Stufenschliff. Wir produzieren Einzigartigkeit Unsere Mitarbeiter messen sich gerne an hohen Anforderungen, sind kreativ, engagiert und erstklassig ausgebildet. Mit diesen Voraussetzungen fertigen wir technisch und optisch anspruchsvolle Bauteile für die Decksausrüstung und den Innenausbau bei Yachten und Kreuzfahrtschiffen. Erweiternd dazu gehören selbstverständlich flexible Montageeinsätze und Refits im In- und Ausland zu unserem Leistungsspektrum. Leistungen im Überblick Schleifen und Polieren: von Edelstahl und Edelmetallen Spiegelglanz im Yachtstandard Rohre und Profile Fertigung: Schweißkonstruktionen nach DIN Poller und Klüsen Spezialanfertigungen für den Yachtbau Montage und Refits: Einsätze im In-und Ausland Flexible Terminplanung Refits vor Ort",
+          "homepage": "http://www.ssyd-nord.de/",
+          "fit_points": [
+            "Edelstahlkonstruktionen für Yachtbau",
+            "Hochglanzpolieren im Yachtstandard",
+            "Verzerrungsfreie Oberflächenbearbeitung"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/ssyd-nord-stainless-steel-yacht-design-gmbh-1650637"
+        },
+        {
+          "company_id": "18380",
+          "name": "Stadler Online GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/stadler-online-gmbh-1826732",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/57bc8612-a1fd-4be0-ae23-243ec73f41d0.png",
+          "city": "Wehrheim",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "employees_label": "5–9",
+          "roles": [
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Technischer Großhandel für Klebstoffe und Arbeitsschutz mit B2B-Onlineshop.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Technischer Großhandel für Industrieklebstoffe, Klebeband, Schleifmittel und Arbeitsschutz - Technische Beratung + b2b Online Shop - dieser bietet Ihnen ein Fenster zu unseren Möglichkeiten INDUSTRIE KLEBSTOFFE, KLEBEBÄNDER, SCHLEIFMITTEL UND ARBEITSSCHUTZ VON STADLER ONLINE Klebstoff, Klebeband, Schleifmittel und Arbeitsschutzprodukte sind Produkte, die in unserer heutigen modernen industriellen Zeit in jedem Industriezweig und in jedem Handwerk spezifisch genutzt werden – Es hat sich in den letzten Jahren eine Produktvielfalt entwickelt, welche nahezu jeden Einsatzbereich - von der einfachen bis zur spezialisierten Anwendung in der Automobilindustrie, Flugzeugindustrie und Handwerk abdecken kann. Wir von der Stadler Online GmbH bieten Ihnen durch persönliche Beratung und unserem Online Shop ein sehr großes Produktportfolio, welches alle oben genannten Bereiche in Industrie und Handwerk abdeckt. Die Produkte der unten genannten namentlichen Hersteller bieten eine hochwertige Produktauswahl. Unser Shop beinhaltet derzeit ca. 3000 Artikel. In jedem Quartal 2016 werden wir die Produktepalette stetig erweitern. Unser Ziel ist es, Ihnen Ende 2016 ein Produktportfolio von ca. 9000 Artikel transparent im Stadler Online Shop präsentieren zu können. Insgesamt verfügen wir über ein Produktportfolio von ca. 100.000 Artikeln. Selbstverständlich werden wir auch über das Jahr 2016 hinaus unser Produktportfolio im Shop stätig erweitern. Auch alle nicht eingepflegten Produkte der aufgeführten Hersteller können bei uns bezogen bezogen werden. Klebstoff wird im Allgemeinen als Prozesswerkstoff bezeichnet, mit dem unterschiedliche Werkstücke miteinander verklebt werden. Im Laufe der Zeit entwickelte sich aus dem wohl ersten Klebstoff aus Baumharzen unterschiedliche Klebstoffe für eine Vielzahl von Anwendungen in unserer modernen Welt. So gibt es z.B. Dispersionsklebstoffe, Schmelzklebstoffe, chemisch härtende Klebstoffe die in jedem Bereich unserer Industrie und im Handwerk Ihre Anwendung finden. Als Klebeband bezeichnet man ein- oder beidseitig mit Haftklebstoffen beschichtete Trägermaterialien auf Rolle.Die Trägermaterialien können z.B. Kunststofffolien, Metallfolien,",
+          "homepage": "https://www.stadler-industrie.com/",
+          "fit_points": [
+            "Technischer Großhandel für Industrieklebstoffe",
+            "B2B Online Shop mit Beratung",
+            "Sortiment für alle Industriezweige"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/stadler-online-gmbh-1826732"
+        },
+        {
+          "company_id": "293062",
+          "name": "OTH Oberflächentechnik Hagen GmbH & Co. KG",
+          "cpp_url": "https://www.wlw.de/de/firma/oth-oberflaechentechnik-hagen-gmbh-co-kg-661610",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d050d2b1-19e7-4f87-a934-d3728551162c.jpeg",
+          "city": "Hagen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 1996,
+          "employees_label": "20–49",
+          "roles": [
+            "Dienstleister"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015",
+            "DIN EN ISO 14001:2015",
+            "ISO 14001",
+            "ISO 9001",
+            "DIN EN 9100"
+          ],
+          "pitch": "Dienstleister für Edelstahlbeizen, Elektropolieren und chemisches Entgraten.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "OTH Oberflächentechnik Hagen - Ihr Partner für Gestell- & Trommelverzinken, Edelstahl -, Kupfer -, Aluminium , Titan beizen, Zink- & Manganphosphatieren, Chemisch entgraten, elektropolieren Die OTH ist ein Familienunternehmen, das seinen Auftrag als Dienstleister ernst nimmt. Uns ist wichtig Sie ausführlich und individuell zu beraten, auch unter dem Gesichtspunkt der anfallenden Kosten. So erhalten Sie die optimale Lösung für Ihren Bedarf. Die zuverlässige Abwicklung Ihrer Aufträge liegt in den Händen von regelmäßig geschulten Mitarbeitern. Unserem eigenen Anspruch beständig die Wirksamkeit unseres Qualitätsmanagement-Systems zu verbessern, haben wir uns verpflichtet: für uns selbst, für Sie und für Ihre Kunden. Ein weiterer Wert, dem wir uns verpflichtet fühlen, ist der aktive Umweltschutz. Bitte schauen Sie in die Chronik einer starken Leistung. Wir bemühen uns bereits heute schon, die zukünftigen Anforderungen aus der REACH Verordnung nach besten Wissen und Gewissen umzusetzen.",
+          "homepage": "http://www.oth-hagen.de/",
+          "fit_points": [
+            "Chemisch entgraten und elektropolieren",
+            "Beizen von Edelstahl und Titan",
+            "Zink- und Manganphosphatieren"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/oth-oberflaechentechnik-hagen-gmbh-co-kg-661610"
+        },
+        {
+          "company_id": "70269335",
+          "name": "Risse Industriebedarf UG (haftungsbeschränkt)",
+          "cpp_url": "https://www.wlw.de/de/firma/risse-industriebedarf-ug-haftungsbeschraenkt-22287405",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3e71537c-83b7-48b2-bdf5-cda3ab8af1da.jpeg",
+          "city": "Werl",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 2021,
+          "employees_label": "1–4",
+          "roles": [
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "Anbieter von Gebrauchs- und Verbrauchsgütern für Industrie und Handwerk.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Willkommen bei Risse Industriebedarf – Ihrem zuverlässigen Anbieter für Gebrauchs- und Verbrauchsgüter in Werl, Westfalen. Unser Online-Shop bietet ein umfassendes Sortiment für Industrie, Handwerk, Speditionen, Bauunternehmen, Arztpraxen und öffentliche Einrichtungen. Mit unserem breiten Angebot stellen wir sicher, dass Ihr Betrieb reibungslos läuft – von hochwertigen Arbeitsmaterialien bis hin zu effizienter Schutz- und Sicherheitsausrüstung. Unser Sortiment umfasst: -Arbeitskleidung und Schutzkleidung: Hochwertige Arbeitsjacken, Hosen und Schutzanzüge, die Komfort und Sicherheit vereinen. Hier führen wir qualitativ hochwertige Markenartikel von promodoro, Jack & Jones, B&C, Fruit of the loom, 4Protect und andere -Industriereiniger: Alkalische Reiniger, Fettlöser und Geruchsbinder -Schutzausrüstung: FFP2- und FFP3-Masken, Schutzbrillen (z. B. Vollschutzbrillen) sowie Arbeitshandschuhe für Montage, Chemikalien und mehr. -Malerbedarf: Pinsel, Rollen, Abdeckvlies und Spachtel -Werkzeuge und Elektroartikel: Arbeitsleuchten, Drehstromkabeltrommeln, Verlängerungskabel und vieles mehr. -Speziallösungen: Förderbänder und Monster Airless-Geräte Entdecken Sie jetzt unser umfangreiches Sortiment und zahlreiche Sonderaktionen an Industriebedarf und finden Sie die perfekten Produkte für Ihre Anforderungen. Besuchen Sie unseren Shop und sichern Sie sich Qualität, Sicherheit und Effizienz – alles aus einer Hand!",
+          "homepage": "https://risse-industriebedarf.de/",
+          "fit_points": [
+            "Anbieter von Gebrauchs- und Verbrauchsgütern",
+            "Schutzkleidung für Industrie und Bau",
+            "Arbeitsmaterialien für diverse Branchen"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, CIF, DPU, DAP"
+          },
+          "pdp_url": "https://www.wlw.de/de/firma/risse-industriebedarf-ug-haftungsbeschraenkt-22287405"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "215273",
+            "name": "E. Mogge Beiz- und Reinigungs-Service für Industrieanlagen GmbH",
+            "paid": true,
+            "owner_company_id": "170493",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/49d4b336-af89-4f60-9f2c-16ab04a34c9e.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/e-mogge-beiz-und-reinigungs-service-fuer-industrieanlagen-gmbh-334633"
+          },
+          {
+            "company_id": "1919708",
+            "name": "Kirchhoff GmbH & Co. KG",
+            "paid": true,
+            "owner_company_id": "2387215",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a6720ad6-2e69-463b-aafc-def702cf8d96.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708"
+          },
+          {
+            "company_id": "22375202",
+            "name": "Werkstattschmiede24",
+            "paid": true,
+            "owner_company_id": "22375202",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/24e0a776-5708-44f0-9013-6c6fd31ff033.png",
+            "cpp_url": "https://www.wlw.de/de/firma/werkstattschmiede24-22375202"
+          }
+        ],
+        "seats": [
+          "215273",
+          "1919708",
+          "22375202"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Zertifikate",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Antwortquote (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Antwortzeit (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produkte",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Liefergebiet",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "215273",
+            "Name": "E. Mogge Beiz- und Reinigungs-Service für Industrieanlagen GmbH",
+            "Standort (Ort, Land)": "Willich, Deutschland",
+            "Zertifikate": [
+              "SCC"
+            ],
+            "Liefergebiet": "International",
+            "Rollen": [
+              "Dienstleister"
+            ]
+          },
+          {
+            "company_id": "1919708",
+            "Name": "Kirchhoff GmbH & Co. KG",
+            "Standort (Ort, Land)": "Senden-Bösensell, Deutschland",
+            "Zertifikate": [
+              "AVPQ"
+            ],
+            "Antwortquote": "88 %",
+            "Antwortzeit": "< 24 Stunden",
+            "Produkte": 1656,
+            "Liefergebiet": "National",
+            "Gegründet": 1929,
+            "Rollen": [
+              "Großhändler",
+              "Vertrieb/Händler",
+              "Dienstleister",
+              "kundenindividuelle Fertigung"
+            ]
+          },
+          {
+            "company_id": "22375202",
+            "Name": "Werkstattschmiede24",
+            "Standort (Ort, Land)": "Delbrück, Deutschland",
+            "Zertifikate": [],
+            "Antwortquote": "98 %",
+            "Antwortzeit": "< 24 Stunden",
+            "Produkte": 5000,
+            "Liefergebiet": "Europaweit",
+            "Gegründet": 2026,
+            "Rollen": [
+              "Vertrieb/Händler"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "215273",
+            "points": [
+              "Beizen chemischer Anlagen aller Größen",
+              "Ölspülen hydraulischer Regelkreise",
+              "Konservierung für späteren Betrieb"
+            ]
+          },
+          {
+            "company_id": "1919708",
+            "points": [
+              "Planung integrierter Reinigungskonzepte",
+              "Berücksichtigung von Robotik-Anforderungen",
+              "Meisterbetrieb für Raumreinigung"
+            ]
+          },
+          {
+            "company_id": "22375202",
+            "points": [
+              "Plattform für Handwerk und Industrie",
+              "Sortiment an Werkzeugen und Betriebsausstattung",
+              "Speziallösungen für technische Produkte"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Sie benötigen spezialisierte Pflege für Edelstahl in Industrieanlagen.",
+          "company_id": "215273",
+          "name": "E. Mogge Beiz- und Reinigungs-Service für Industrieanlagen GmbH",
+          "url": "https://www.wlw.de/de/firma/e-mogge-beiz-und-reinigungs-service-fuer-industrieanlagen-gmbh-334633",
+          "points": [
+            "Entfetten von Rohrleitungen und Apparaten",
+            "Schutz und Prävention für Anlagen"
+          ]
+        },
+        {
+          "if": "Sie suchen Konfektionierung von 3M Schleifmitteln für die Oberfläche.",
+          "company_id": "18443",
+          "name": "Markmann Oberflächentechnik GmbH",
+          "url": "https://www.wlw.de/de/firma/markmann-oberflaechentechnik-gmbh-1346869",
+          "points": [
+            "Autorisierter 3M Konfektionär",
+            "Anwendungsbezogene Filtrationslösungen"
+          ]
+        },
+        {
+          "if": "Sie brauchen Polierbedarf zur Oberflächenbearbeitung im Fachhandel.",
+          "company_id": "905529",
+          "name": "Hirschler Oberflächentechnik GmbH",
+          "url": "https://www.wlw.de/de/firma/hirschler-oberflaechentechnik-gmbh-926255",
+          "points": [
+            "Depothändler für 3M Poliersysteme",
+            "Fokus auf Bürsten und Polieren"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Zertifikate haben die Anbieter?",
+          "a": "AM Industriemontage e.K. weist 6 Zertifikate auf, darunter SCC, DIN EN 1090-2, DIN EN ISO 9001:2008."
+        },
+        {
+          "q": "Welche Anbieter haben die höchste Antwortquote?",
+          "a": "own water hat eine Antwortquote von 100 %."
+        },
+        {
+          "q": "Woher kommen die Anbieter?",
+          "a": "Die Anbieter kommen aus Deutschland (20)."
+        },
+        {
+          "q": "Wie werden die Anbieter ausgewählt?",
+          "a": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "1919708",
+          "name": "Kirchhoff GmbH & Co. KG",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/78a13c50-cf23-4e8f-8fb8-09213be4b4bd.jpeg",
+          "title": "Kirchhoff GmbH & Co. KG",
+          "cpp_url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708"
+        },
+        {
+          "company_id": "22375202",
+          "name": "Werkstattschmiede24",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6b047fa0-716b-492a-8f78-9f55beb97b26.jpeg",
+          "title": "",
+          "cpp_url": "https://www.wlw.de/de/firma/werkstattschmiede24-22375202"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "3M Edelstahlpflege – Produkte & Angebote (DE)",
+        "slug": "3m-edelstahlpflege-produkte-angebote-de",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestsupplier/3m-edelstahlpflege-produkte-angebote-de",
+        "og_title": "3M Edelstahlpflege: Top-Anbieter im Vergleich 2026",
+        "og_description": "Vergleichen Sie Anbieter für 3M Edelstahlpflege. Viele Lieferanten in Deutschland sind nach ISO 9001 zertifiziert. Jetzt passende Partner finden.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestsupplier/3m-edelstahlpflege-produkte-angebote-de",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Zertifikate haben die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "AM Industriemontage e.K. weist 6 Zertifikate auf, darunter SCC, DIN EN 1090-2, DIN EN ISO 9001:2008."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Anbieter haben die höchste Antwortquote?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "own water hat eine Antwortquote von 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Woher kommen die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Anbieter kommen aus Deutschland (20)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie werden die Anbieter ausgewählt?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "E. Mogge Beiz- und Reinigungs-Service für Industrieanlagen GmbH",
+                "url": "https://www.wlw.de/de/firma/e-mogge-beiz-und-reinigungs-service-fuer-industrieanlagen-gmbh-334633"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Kirchhoff GmbH & Co. KG",
+                "url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Werkstattschmiede24",
+                "url": "https://www.wlw.de/de/firma/werkstattschmiede24-22375202"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Vink König Deutschland GmbH",
+                "url": "https://www.wlw.de/de/firma/vink-koenig-deutschland-gmbh-1288025"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Markmann Oberflächentechnik GmbH",
+                "url": "https://www.wlw.de/de/firma/markmann-oberflaechentechnik-gmbh-1346869"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Hirschler Oberflächentechnik GmbH",
+                "url": "https://www.wlw.de/de/firma/hirschler-oberflaechentechnik-gmbh-926255"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "SSYD-Nord Stainless Steel Yacht Design GmbH",
+                "url": "https://www.wlw.de/de/firma/ssyd-nord-stainless-steel-yacht-design-gmbh-1650637"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Stadler Online GmbH",
+                "url": "https://www.wlw.de/de/firma/stadler-online-gmbh-1826732"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "OTH Oberflächentechnik Hagen GmbH & Co. KG",
+                "url": "https://www.wlw.de/de/firma/oth-oberflaechentechnik-hagen-gmbh-co-kg-661610"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Risse Industriebedarf UG (haftungsbeschränkt)",
+                "url": "https://www.wlw.de/de/firma/risse-industriebedarf-ug-haftungsbeschraenkt-22287405"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "3M Edelstahlpflege – Produkte & Angebote (DE)",
+                "item": "https://www.wlw.de/de/bestsupplier/3m-edelstahlpflege-produkte-angebote-de"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "3M Edelstahlpflege – Produkte & Angebote (DE)",
+            "url": ""
+          }
+        ],
+        "title": "3M Edelstahlpflege: Anbieter & Produkte für Industrie",
+        "description": "Vergleichen Sie Lieferanten für 3M Edelstahlpflege. Mit Zertifikaten wie DIN 4102 und FSC aus DE/ES. Jetzt passende Angebote anfragen. Anbieter im Überblick.",
+        "h1": "3M Edelstahlpflege Anbieter"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/de/showroom/aldi-sued-3m-edelstahlpflege",
+          "name": "aldi süd 3m edelstahlpflege",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlpflege-spray",
+          "name": "Edelstahlpflege Spray",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlpflege",
+          "name": "Edelstahlpflege",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlpflegemittel",
+          "name": "Edelstahlpflegemittel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-600-mm-durchmesser",
+          "name": "edelstahlrohr 600 mm durchmesser",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-durchmesser-200-mm",
+          "name": "edelstahlrohr durchmesser 200 mm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlpool-selber-bauen",
+          "name": "edelstahlpool selber bauen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/1-zoll-edelstahlrohr-mit-gewinde",
+          "name": "1 zoll edelstahlrohr mit gewinde",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlflansche",
+          "name": "edelstahlflansche",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-250-mm",
+          "name": "edelstahlrohr 250 mm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-120-mm-durchmesser",
+          "name": "edelstahlrohr 120 mm durchmesser",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-25-mm-obi",
+          "name": "edelstahlrohr 25 mm obi",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-1-2-zoll-mit-gewinde-1000-mm",
+          "name": "edelstahlrohr 1 2 zoll mit gewinde 1000 mm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/verstellbare-edelstahlfuesse",
+          "name": "verstellbare edelstahlfuesse",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/edelstahlfuesse",
+          "name": "edelstahlfuesse",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlplatte-1-4301",
+          "name": "Edelstahlplatte 1.4301",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahl-rahmen",
+          "name": "edelstahl-rahmen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahl-wellrohr-dn-25",
+          "name": "edelstahl-wellrohr dn 25",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlschale-rechteckig-klein",
+          "name": "edelstahlschale rechteckig klein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-100-mm",
+          "name": "Edelstahlrohr 100 mm",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

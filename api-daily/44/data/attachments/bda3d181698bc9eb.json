@@ -1,0 +1,1240 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 145,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:04 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestproduct",
+      "slug": "3d-cad-parts-hubs",
+      "topic": "3D CAD Parts Hubs",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "Il catalogo include componenti tecnici ad alta precisione in acciaio inossidabile e titanio, prototipi di stampa 3D per lo sviluppo rapido delle idee e ricambi personalizzati per il settore del trasporto. Questi prodotti rispondono alle esigenze di settori come aerospaziale, medicale e automotive, garantendo soluzioni affidabili per la produzione industriale.",
+        "summary": "La selezione presenta una vasta gamma di servizi di produzione meccanica e progettazione CAD, spaziando dalla lavorazione CNC di piccole serie alla modellazione 3D con strumenti avanzati. I fornitori offrono supporto completo dall'idea al prodotto finito, coprendo materiali come alluminio, ottone e plastiche ingegneristiche. L'offerta è focalizzata su clienti B2B che richiedono precisione, tempi rapidi di prototipazione e conformità agli standard industriali nei settori della robotica, navale e ferroviario."
+      },
+      "entities": [
+        {
+          "company_id": "4615291",
+          "name": "CAD Design for Sheet Metal Parts and Assemblies",
+          "cpp_url": "https://www.europages.it/it/company/elektrobud-psa-22389344",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a62cdc8a-1f5e-4756-9840-d123ac0c8bb7.jpeg",
+          "city": "Wschowa",
+          "country_code": "PL",
+          "country_name": "Polonia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "2001",
+          "employees_label": "20–49",
+          "roles": [
+            "Produzione su misura",
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Progettazione CAD lamiera pronta per produzione da idee o schizzi.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4615291",
+          "description": "Progettazione CAD per parti e assiemi in lamiera Avete un'idea di prodotto, uno schizzo, un componente esistente o della documentazione da preparare per la produzione? Realizziamo progetti CAD per parti, involucri, strutture e assiemi in lamiera, tenendo conto della tecnologia necessaria per la successiva produzione. Il progetto può partire da un'idea, un disegno, un modello 3D, un dettaglio esistente o una documentazione da modificare. L'obiettivo è quello di preparare una soluzione che possa",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/134342e6-c1e7-4a86-b8c9-0901ef28a519.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/elektrobud-psa-22389344/products/cad-design-for-sheet-metal-parts-and-assemblies-38340084",
+          "owner_name": "ELEKTROBUD PSA",
+          "owner_company_id": "152265909",
+          "owner_slug": "38340084",
+          "sparse_attrs": {
+            "Standort": "Wschowa",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2001",
+            "Rollen": "Produzione su misura, Produttore"
+          },
+          "fit_points": [
+            "Progettazione CAD per parti e assiemi in lamiera",
+            "Preparazione documentazione per la produzione",
+            "Partenza da idea, schizzo o modello esistente"
+          ]
+        },
+        {
+          "company_id": "2445292",
+          "name": "CAD-Modellierung mit SolidWorks, Creo oder Inventor",
+          "cpp_url": "https://www.europages.it/it/company/ulf-goepfert-engineering-design-22325465",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b7bbcbeb-5803-4f47-96c1-4fca21123da5.jpeg",
+          "city": "Rostock",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2022",
+          "employees_label": "1–4",
+          "roles": [
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Modellazione CAD con SolidWorks, Creo e Inventor per nuovi progetti.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2445292",
+          "description": "Creazione, ottimizzazione, modifica e aggiornamento di modelli CAD e assemblaggi CAD dei vostri prodotti e componenti con SolidWorks, PTC Creo e Autodesk Inventor. Avete un'idea o già un progetto - io fornisco i dati CAD! Possono trattarsi di nuove progettazioni, modifiche progettuali, adattamenti di versione, rimodellazioni (ad es. Reverse Engineering) o altro. - Parti (Parts) - grandi e complessi assemblaggi (Assemblies) - Layout, scheletro - Superfici, superfici libere - Parti in lamiera,",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1c2f20af-568d-11f0-b69f-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/ulf-g-pfert-engineering-design-22325465/products/cad-modellierung-mit-solidworks-creo-oder-inventor-36289102",
+          "owner_name": "Ulf Göpfert Engineering & Design",
+          "owner_company_id": "132311669",
+          "owner_slug": "36289102",
+          "sparse_attrs": {
+            "Standort": "Rostock",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2022",
+            "Rollen": "Servizio"
+          },
+          "fit_points": [
+            "Modellazione con SolidWorks, Creo, Inventor",
+            "Reverse Engineering e rimodellazioni",
+            "Gestione di grandi assemblaggi e superfici libere"
+          ]
+        },
+        {
+          "company_id": "2541824",
+          "name": "CAD-Datenkonvertierung mit 2D-zu-3D-Modellierung und vielfältigen Dateiformaten",
+          "cpp_url": "https://www.europages.it/it/company/owm-ingenieurdienstleistungs-u-industrievertretungs-gmbh-1146632",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ca7f155e-8f97-48e1-b3c3-44f17885a418.jpeg",
+          "city": "Elztal",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "1994",
+          "employees_label": "5–9",
+          "roles": [
+            "Servizio",
+            "Produttore",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Conversione dati CAD: trasformiamo disegni 2D in modelli 3D.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2541824",
+          "description": "Il nostro servizio di conversione dei dati CAD offre la possibilità di trasformare disegni 2D esistenti in modelli 3D di alta qualità. Lavoriamo con una varietà di formati di file, tra cui DXF e DWG, per garantire che i vostri dati siano a prova di futuro e ottimizzati per l'uso. Creando Parts, Assemblies e Drawings, riceverete modelli 3D personalizzati, che possono essere forniti come disegni di assemblaggio, di singolo pezzo, prospettici o esplosi. Questo servizio vi consente di concentrarvi s",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b9c119cf-0c06-11f1-abf8-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.it/it/company/owm-ingenieurdienstleistungs-u-industrievertretungs-gmbh-1146632/products/cad-datenkonvertierung-mit-2d-zu-3d-modellierung-und-vielf-ltigen-dateiformaten-36367877",
+          "owner_name": "OWM Ingenieurdienstleistungs- u. Industrievertretungs GmbH",
+          "owner_company_id": "4886303",
+          "owner_slug": "36367877",
+          "sparse_attrs": {
+            "Standort": "Elztal",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1994",
+            "Rollen": "Servizio, Produttore, Produzione su misura"
+          },
+          "fit_points": [
+            "Conversione disegni 2D in modelli 3D",
+            "Supporto formati DXF e DWG",
+            "Creazione Parts, Assemblies e Drawings"
+          ]
+        },
+        {
+          "company_id": "744949",
+          "name": "CAD-Entwicklungskonstruktionen, 3D-CAD Konstruktion",
+          "cpp_url": "https://www.europages.it/it/company/fiore-technologies-by-borghi-group-20024055",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/84c309a6-358c-40a7-a4a9-91a5c25408da.jpeg",
+          "city": "Klagenfurt",
+          "country_code": "AT",
+          "country_name": "Austria",
+          "response_rate_label": "",
+          "response_time": "> 72 ore",
+          "response_time_label": "> 72 ore",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "1948",
+          "employees_label": "200–499",
+          "roles": [
+            "Produttore",
+            "Produzione su misura",
+            "Servizio"
+          ],
+          "certificates": [
+            "ASME U",
+            "ASME Section VIII, Division 1",
+            "ASME U2",
+            "DGRL 97/12/EG",
+            "DGRL 97/23/EG Mod H1",
+            "DIN EN 1090 EXC1",
+            "DIN EN 1090 EXC2",
+            "DIN EN 1090-1",
+            "DIN EN 3834-2",
+            "AD 2000",
+            "AD 2000-Merkblatt",
+            "AD 2000-Merkblatt HP 0",
+            "DIN EN 13445"
+          ],
+          "pitch": "Sviluppo CAD 3D parametrico e superfici libere con software avanzati.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "744949",
+          "description": "Sviluppo CAD, progettazione 3D-CAD, lavoriamo con software all'avanguardia nel settore CAD: - Progettazione di parti e assemblaggi 3D - Creazione automatica di disegni 2D - Progettazione parametrica e a superficie libera - Gestione degli assemblaggi e prestazioni - Progettazione di meccanismi - Progettazione di plastica - Modellazione diretta (modellazione flessibile) - Fabbricazione additiva - Realtà aumentata - Progettazione di lamiere - Disegni esplosi - Distinte base",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/d4de31a2-10eb-11ee-8f16-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.it/it/company/fiore-technologies-by-borghi-group-20024055/products/cad-entwicklungskonstruktionen-3d-cad-konstruktion-33407845",
+          "owner_name": "Fiore Technologies by Borghi Group",
+          "owner_company_id": "19659",
+          "owner_slug": "33407845",
+          "sparse_attrs": {
+            "Standort": "Klagenfurt",
+            "Mitarbeiter": "200–499",
+            "Gegründet": "1948",
+            "Rollen": "Produttore, Produzione su misura, Servizio"
+          },
+          "fit_points": [
+            "Progettazione parametrica e a superficie libera",
+            "Fabbricazione additiva e realtà aumentata",
+            "Progettazione di plastica e lamiere"
+          ]
+        },
+        {
+          "company_id": "4795550",
+          "name": "CAD-Teilemanagement für Maschinenbau | 3D-CAD-Daten zentral verwalten und weltweit bereitstellen",
+          "cpp_url": "https://www.europages.it/it/company/partsolutions-gmbh-20005564",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/94ac31ac-65ff-49e8-8eb8-543b331b1c56.png",
+          "city": "Herisau",
+          "country_code": "CH",
+          "country_name": "Svizzera",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2019",
+          "employees_label": "5–9",
+          "roles": [
+            "Distributore",
+            "Servizio"
+          ],
+          "certificates": [
+            "ISO 9001:2015"
+          ],
+          "pitch": "Gestione centralizzata componenti CAD riduce tempi ricerca nel meccanico.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4795550",
+          "description": "Gestione dei componenti CAD per l'ingegneria meccanica La gestione dei componenti CAD di PARTsolutions supporta le aziende di ingegneria meccanica nella gestione centrale, classificazione e fornitura di dati tecnici sui prodotti. I progettisti, gli acquisti, le vendite e il servizio accedono a una base dati unificata, riducendo i tempi di ricerca e le progettazioni duplicate. La soluzione consente la gestione di componenti standard, componenti acquistati e progettazioni interne, inclusi modelli",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/22b55472-001d-4989-b70a-b4eabc69922f.webp",
+          "pdp_url": "https://www.europages.it/it/company/part-solutions-gmbh-20005564/products/cad-teilemanagement-f-r-maschinenbau-3d-cad-daten-zentral-verwalten-und-weltweit-38523370",
+          "owner_name": "part.solutions GmbH",
+          "owner_company_id": "850426",
+          "owner_slug": "38523370",
+          "sparse_attrs": {
+            "Standort": "Herisau",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2019",
+            "Rollen": "Distributore, Servizio"
+          },
+          "fit_points": [
+            "Gestione componenti CAD per ingegneria meccanica",
+            "Classificazione e fornitura dati tecnici unificati",
+            "Riduzione tempi ricerca e progettazioni duplicate"
+          ]
+        },
+        {
+          "company_id": "2402622",
+          "name": "CAD-Konstruktion Kunststoffteile – 3D-gestützte Entwicklung für Thermoformen & Spritzguss",
+          "cpp_url": "https://www.europages.it/it/company/sk-schmidt-kunststofftechnik-gmbh-369151",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/dfc64141-b5be-4a92-a652-7a73a869d8d5.gif",
+          "city": "Oberasbach",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time": "48–72 ore",
+          "response_time_label": "48–72 ore",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "1974",
+          "employees_label": "20–49",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "Design CAD parti plastica ottimizzato per stampaggio a iniezione.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2402622",
+          "description": "Con la progettazione supportata da CAD, SK Schmidt Kunststofftechnik GmbH offre una base tecnica per la produzione precisa ed economica di componenti in plastica. Il nostro dipartimento di progettazione utilizza software all'avanguardia per trasformare la tua idea di componente in una soluzione pronta per la produzione in serie – inclusa l'ottimizzazione dello stampo, la verifica di fattibilità e la pianificazione delle tolleranze. Che si tratti di un componente visibile nel settore del design",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cea6c026-3fc3-11f0-af74-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/sk-schmidt-kunststofftechnik-gmbh-369151/products/cad-konstruktion-kunststoffteile-3d-gestuetzte-entwicklung-fuer-thermoformen-spritzguss-36253886",
+          "owner_name": "SK Schmidt Kunststofftechnik GmbH",
+          "owner_company_id": "167855",
+          "owner_slug": "36253886",
+          "sparse_attrs": {
+            "Standort": "Oberasbach",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1974",
+            "Rollen": "Produttore"
+          },
+          "fit_points": [
+            "Sviluppo per Thermoformen e Spritzguss",
+            "Ottimizzazione stampo e verifica fattibilità",
+            "Pianificazione tolleranze per produzione serie"
+          ]
+        },
+        {
+          "company_id": "2555428",
+          "name": "CAD Konstruktion 2D / 3D – digitale Produktentwicklung bei OTS",
+          "cpp_url": "https://www.europages.it/it/company/ots-ostermaier-technical-service-ek-853751",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/95b8efb0-acd9-491c-9872-59aea108829f.jpeg",
+          "city": "Sudwalde",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time": "48–72 ore",
+          "response_time_label": "48–72 ore",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "1993",
+          "employees_label": "1–4",
+          "roles": [
+            "Produttore",
+            "Servizio",
+            "Produzione su misura",
+            "Distributore"
+          ],
+          "certificates": [
+            "ISO 9001:2015"
+          ],
+          "pitch": "Progettazione CAD 2D/3D con simulazione e montaggio virtuale presso OTS.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2555428",
+          "description": "La progettazione CAD 2D / 3D presso OTS Ostermaier Technical Service è il cuore dello sviluppo tecnico del prodotto. Creiamo disegni tecnici dettagliati in 2D, che includono tutte le misure, le tolleranze e i criteri di verifica. Parallelamente, progettiamo modelli 3D per visualizzazione, simulazione, test di adattamento e montaggio virtuale. Con questi dati digitali, i clienti possono già avere un'idea del prodotto finito in una fase precoce. Inoltre, servono come base per la produzione, la co",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/d833c45b-9554-11f0-a8cd-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/ots-ostermaier-technical-service-ek-853751/products/cad-konstruktion-2d-3d-digitale-produktentwicklung-bei-ots-36378025",
+          "owner_name": "OTS Ostermaier Technical Service e.K.",
+          "owner_company_id": "73668",
+          "owner_slug": "36378025",
+          "sparse_attrs": {
+            "Standort": "Sudwalde",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "1993",
+            "Rollen": "Produttore, Servizio, Produzione su misura, Distributore"
+          },
+          "fit_points": [
+            "Disegni tecnici 2D con misure e tolleranze",
+            "Modelli 3D per simulazione e montaggio virtuale",
+            "Base digitale per sviluppo prodotto precoce"
+          ]
+        },
+        {
+          "company_id": "2974062",
+          "name": "High-precision 3D mechanical modeling – Detailed parts and assemblies",
+          "cpp_url": "https://www.europages.it/it/company/layer-tech-sp-z-oo-22305785",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cef45f9c-89a8-4618-bac9-ed58513f8682.png",
+          "city": "Rumia",
+          "country_code": "PL",
+          "country_name": "Polonia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2024",
+          "employees_label": "1–4",
+          "roles": [
+            "Produttore",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Modellazione 3D precisa per automotive, elettronica e dispositivi medici.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2974062",
+          "description": "Servizi professionali di modellazione 3D e design CAD – Layer Tech Presso Layer Tech, offriamo servizi completi di modellazione 3D e CAD (Computer-Aided Design) progettati per soddisfare le esigenze dell'ingegneria moderna, dello sviluppo prodotto e della produzione. Con anni di esperienza in settori come elettronica, automotive, attrezzature industriali, dispositivi medici e prodotti di consumo, forniamo progetti precisi e pronti per la produzione, allineati con i vostri obiettivi tecnici e com",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a943baf1-2547-11f0-8753-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/layer-tech-sp-z-o-o-22305785/products/high-precision-3d-mechanical-modeling-detailed-parts-and-assemblies-36730232",
+          "owner_name": "Layer Tech Sp. z o.o.",
+          "owner_company_id": "99598386",
+          "owner_slug": "36730232",
+          "sparse_attrs": {
+            "Standort": "Rumia",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2024",
+            "Rollen": "Produttore, Servizio"
+          },
+          "fit_points": [
+            "Modellazione 3D per elettronica e automotive",
+            "Settori: dispositivi medici, beni consumo",
+            "Progetti precisi pronti per la produzione"
+          ]
+        },
+        {
+          "company_id": "2726425",
+          "name": "Sheet Metal Design Services | Precision CAD Sheet Metal Engineering, Fabrication-Ready Parts & Industrial Metal Components",
+          "cpp_url": "https://www.europages.it/PROING-INDUSTRIAL-SRL/00000005479913-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/136d53c6-2627-4b61-9266-6f58de67d12a.jpeg",
+          "city": "Satu Mare",
+          "country_code": "RO",
+          "country_name": "RO",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "2012",
+          "employees_label": "1–4",
+          "roles": [
+            "Servizio",
+            "Produttore",
+            "Produzione su misura",
+            "Distributore"
+          ],
+          "certificates": [],
+          "pitch": "Engineering lamiera di precisione pronto per fabbricazione dal 2012.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2726425",
+          "description": "Proing Industrial offre servizi esperti di progettazione della lamiera, realizzati per supportare le aziende industriali e manifatturiere nella creazione di componenti metallici pronti per la produzione con alta precisione ed efficienza. Come fornitore di servizi ingegneristici esperto dal 2012, ci specializziamo nella trasformazione di idee concettuali in parti e assemblaggi di lamiera dettagliati e realizzabili, utilizzando strumenti CAD all'avanguardia e metodologie comprovate nel settore. I",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/74872624-f4af-11f0-bd37-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/proing-industrial-srl-22217745/products/sheet-metal-design-services-precision-cad-sheet-metal-engineering-fabrication-ready-parts-industrial-metal-components-36505295",
+          "owner_name": "PROING INDUSTRIAL SRL",
+          "owner_company_id": "1879657",
+          "owner_slug": "36505295",
+          "sparse_attrs": {
+            "Standort": "Satu Mare",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2012",
+            "Rollen": "Servizio, Produttore, Produzione su misura, Distributore"
+          },
+          "fit_points": [
+            "Servizi progettazione lamiera industriale",
+            "Componenti metallici pronti per produzione",
+            "Specializzazione dal 2012 in CAD metallico"
+          ]
+        },
+        {
+          "company_id": "2611162",
+          "name": "Progettazione CAD 3D con Autodesk Inventor e Catia V5 per modelli precisi e soluzioni efficienti",
+          "cpp_url": "https://www.europages.it/it/company/mvkd-gmbh-22317156",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/999399b9-ef2a-49d6-b858-14395fc3e68e.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": "2020",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Modelli 3D precisi realizzati con Autodesk Inventor e Catia V5.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "2611162",
+          "description": "Con strumenti potenti come Autodesk Inventor e Catia V5, creiamo modelli 3D-CAD precisi come base per la produzione. Progettisti esperti lavorano a ...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/3103dea0-af4c-11f0-92ce-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.it/it/company/mvkd-gmbh-22317156/products/3d-cad-konstruktion-mit-autodesk-inventor-und-catia-v5-fuer-praezise-modelle-und-effiziente-loesungen-36431921",
+          "owner_name": "MVKD GmbH",
+          "owner_company_id": "125133406",
+          "owner_slug": "mvkd-gmbh-22317156",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Utilizzo Autodesk Inventor e Catia V5",
+            "Creazione modelli 3D-CAD precisi",
+            "Soluzioni efficienti per base produttiva"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "4615291",
+            "name": "CAD Design for Sheet Metal Parts and Assemblies",
+            "paid": true,
+            "owner_company_id": "152265909",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a62cdc8a-1f5e-4756-9840-d123ac0c8bb7.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/elektrobud-psa-22389344",
+            "pdp_url": "https://www.europages.it/it/company/elektrobud-psa-22389344/products/cad-design-for-sheet-metal-parts-and-assemblies-38340084"
+          },
+          {
+            "company_id": "2445292",
+            "name": "CAD-Modellierung mit SolidWorks, Creo oder Inventor",
+            "paid": true,
+            "owner_company_id": "132311669",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b7bbcbeb-5803-4f47-96c1-4fca21123da5.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/ulf-goepfert-engineering-design-22325465",
+            "pdp_url": "https://www.europages.it/it/company/ulf-g-pfert-engineering-design-22325465/products/cad-modellierung-mit-solidworks-creo-oder-inventor-36289102"
+          },
+          {
+            "company_id": "2541824",
+            "name": "CAD-Datenkonvertierung mit 2D-zu-3D-Modellierung und vielfältigen Dateiformaten",
+            "paid": true,
+            "owner_company_id": "4886303",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ca7f155e-8f97-48e1-b3c3-44f17885a418.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/owm-ingenieurdienstleistungs-u-industrievertretungs-gmbh-1146632",
+            "pdp_url": "https://www.europages.it/it/company/owm-ingenieurdienstleistungs-u-industrievertretungs-gmbh-1146632/products/cad-datenkonvertierung-mit-2d-zu-3d-modellierung-und-vielf-ltigen-dateiformaten-36367877"
+          }
+        ],
+        "seats": [
+          "4615291",
+          "2445292",
+          "2541824"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Fornitore",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "4615291",
+            "Name": "CAD Design for Sheet Metal Parts and Assemblies",
+            "Anbieter": "ELEKTROBUD PSA",
+            "Gegründet": "2001",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Produzione su misura, Produttore",
+            "Standort": "Wschowa"
+          },
+          {
+            "company_id": "2445292",
+            "Name": "CAD-Modellierung mit SolidWorks, Creo oder Inventor",
+            "Anbieter": "Ulf Göpfert Engineering & Design",
+            "Gegründet": "2022",
+            "Mitarbeiter": "1–4",
+            "Rollen": "Servizio",
+            "Standort": "Rostock"
+          },
+          {
+            "company_id": "2541824",
+            "Name": "CAD-Datenkonvertierung mit 2D-zu-3D-Modellierung und vielfältigen Dateiformaten",
+            "Anbieter": "OWM Ingenieurdienstleistungs- u. Industrievertretungs GmbH",
+            "Gegründet": "1994",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Servizio, Produttore, Produzione su misura",
+            "Standort": "Elztal"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "4615291",
+            "points": [
+              "Progettazione CAD per parti e assiemi in lamiera",
+              "Preparazione documentazione per la produzione",
+              "Partenza da idea, schizzo o modello esistente"
+            ]
+          },
+          {
+            "company_id": "2445292",
+            "points": [
+              "Modellazione con SolidWorks, Creo, Inventor",
+              "Reverse Engineering e rimodellazioni",
+              "Gestione di grandi assemblaggi e superfici libere"
+            ]
+          },
+          {
+            "company_id": "2541824",
+            "points": [
+              "Conversione disegni 2D in modelli 3D",
+              "Supporto formati DXF e DWG",
+              "Creazione Parts, Assemblies e Drawings"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Se si desidera convertire disegni 2D legacy in modelli 3D moderni.",
+          "company_id": "2541824",
+          "name": "CAD-Datenkonvertierung mit 2D-zu-3D-Modellierung und vielfältigen Dateiformaten",
+          "url": "https://www.europages.it/it/company/owm-ingenieurdienstleistungs-u-industrievertretungs-gmbh-1146632",
+          "points": [
+            "Disegni di assemblaggio, singolo pezzo o esplosi",
+            "Garantire dati a prova di futuro"
+          ]
+        },
+        {
+          "if": "Per la gestione centralizzata e classificazione dei componenti CAD standard.",
+          "company_id": "4795550",
+          "name": "CAD-Teilemanagement für Maschinenbau | 3D-CAD-Daten zentral verwalten und weltweit bereitstellen",
+          "url": "https://www.europages.it/it/company/partsolutions-gmbh-20005564",
+          "points": [
+            "Accesso unificato per acquisti e vendite",
+            "Gestione componenti standard e acquistati"
+          ]
+        },
+        {
+          "if": "Quando serve modellazione diretta flessibile con disegni esplosi automatici.",
+          "company_id": "744949",
+          "name": "CAD-Entwicklungskonstruktionen, 3D-CAD Konstruktion",
+          "url": "https://www.europages.it/it/company/fiore-technologies-by-borghi-group-20024055",
+          "points": [
+            "Modellazione diretta per massima flessibilità",
+            "Creazione automatica di disegni 2D"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali materiali sono disponibili per la lavorazione CNC?",
+          "a": "I fornitori offrono lavorazioni su acciaio inossidabile, alluminio, ottone, materie plastiche ingegneristiche e titanio."
+        },
+        {
+          "q": "In quali settori operano i produttori di parti tecniche?",
+          "a": "Le aziende servono principalmente i settori aerospaziale, navale, spaziale, ferroviario, della robotica, della tecnologia medica e dell'ingegneria dei semiconduttori."
+        },
+        {
+          "q": "Quali software vengono utilizzati per la progettazione CAD 3D?",
+          "a": "Per la creazione di modelli precisi vengono utilizzati strumenti come Autodesk Inventor e Catia V5."
+        },
+        {
+          "q": "È possibile ottenere prototipi rapidi tramite stampa 3D?",
+          "a": "Sì, alcuni fornitori offrono servizi di stampa 3D per prototipi che permettono di realizzare rapidamente e con precisione le idee di prodotto."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Parti tecniche ad alta precisione",
+          "material": "Acciaio inossidabile, Titanio",
+          "ideal": "Aerospaziale, Navale, Spaziale",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Parti tornite e fresate CNC",
+          "material": "Materiali comuni",
+          "ideal": "Tecnologia medica, Ingegneria elettrica",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Modelli CAD 3D",
+          "material": "Digitale (Autodesk Inventor, Catia V5)",
+          "ideal": "Progettazione per produzione",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Prototipi di stampa 3D",
+          "material": "Non specificato",
+          "ideal": "Sviluppo rapido di idee di prodotto",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Ricambi per veicoli",
+          "material": "Non specificato",
+          "ideal": "Trasporto merci, Auto, Trattori",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Componenti HVAC",
+          "material": "Non specificato",
+          "ideal": "Processi industriali, Controllo climatico",
+          "pdp_url": ""
+        }
+      ],
+      "norms": {
+        "intro": "Norme e verifiche registrate in questa selezione:",
+        "items": [
+          "AD 2000",
+          "AD 2000-Merkblatt",
+          "AD 2000-Merkblatt HP 0",
+          "ASME Section VIII, Division 1",
+          "ASME U",
+          "ASME U2",
+          "DGRL 97/12/EG",
+          "DGRL 97/23/EG Mod H1",
+          "DIN EN 1090 EXC1",
+          "DIN EN 1090 EXC2",
+          "DIN EN 1090-1",
+          "DIN EN 13445",
+          "DIN EN 3834-2",
+          "DIN EN ISO 9001:2015",
+          "ISO 9001:2015"
+        ]
+      },
+      "portfolio": null,
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "3D CAD Parts Hubs",
+        "slug": "3d-cad-parts-hubs",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestproduct/3d-cad-parts-hubs",
+        "og_title": "Componenti CAD 3D: Hubs e fornitori B2B nel 2026",
+        "og_description": "Confrontate i migliori hub per componenti CAD 3D. Supportiamo la conversione da 2D a 3D e l'uso di software come SolidWorks o Creo. Richiedete offerte.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestproduct/3d-cad-parts-hubs",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali materiali sono disponibili per la lavorazione CNC?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori offrono lavorazioni su acciaio inossidabile, alluminio, ottone, materie plastiche ingegneristiche e titanio."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "In quali settori operano i produttori di parti tecniche?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Le aziende servono principalmente i settori aerospaziale, navale, spaziale, ferroviario, della robotica, della tecnologia medica e dell'ingegneria dei semiconduttori."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quali software vengono utilizzati per la progettazione CAD 3D?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Per la creazione di modelli precisi vengono utilizzati strumenti come Autodesk Inventor e Catia V5."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "È possibile ottenere prototipi rapidi tramite stampa 3D?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sì, alcuni fornitori offrono servizi di stampa 3D per prototipi che permettono di realizzare rapidamente e con precisione le idee di prodotto."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "CAD Design for Sheet Metal Parts and Assemblies",
+                "url": "https://www.europages.it/it/company/elektrobud-psa-22389344"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "CAD-Modellierung mit SolidWorks, Creo oder Inventor",
+                "url": "https://www.europages.it/it/company/ulf-goepfert-engineering-design-22325465"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "CAD-Datenkonvertierung mit 2D-zu-3D-Modellierung und vielfältigen Dateiformaten",
+                "url": "https://www.europages.it/it/company/owm-ingenieurdienstleistungs-u-industrievertretungs-gmbh-1146632"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "CAD-Entwicklungskonstruktionen, 3D-CAD Konstruktion",
+                "url": "https://www.europages.it/it/company/fiore-technologies-by-borghi-group-20024055"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "CAD-Teilemanagement für Maschinenbau | 3D-CAD-Daten zentral verwalten und weltweit bereitstellen",
+                "url": "https://www.europages.it/it/company/partsolutions-gmbh-20005564"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "CAD-Konstruktion Kunststoffteile – 3D-gestützte Entwicklung für Thermoformen & Spritzguss",
+                "url": "https://www.europages.it/it/company/sk-schmidt-kunststofftechnik-gmbh-369151"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "CAD Konstruktion 2D / 3D – digitale Produktentwicklung bei OTS",
+                "url": "https://www.europages.it/it/company/ots-ostermaier-technical-service-ek-853751"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "High-precision 3D mechanical modeling – Detailed parts and assemblies",
+                "url": "https://www.europages.it/it/company/layer-tech-sp-z-oo-22305785"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Sheet Metal Design Services | Precision CAD Sheet Metal Engineering, Fabrication-Ready Parts & Industrial Metal Components",
+                "url": "https://www.europages.it/PROING-INDUSTRIAL-SRL/00000005479913-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Progettazione CAD 3D con Autodesk Inventor e Catia V5 per modelli precisi e soluzioni efficienti",
+                "url": "https://www.europages.it/it/company/mvkd-gmbh-22317156"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "3D CAD Parts Hubs",
+                "item": "https://www.europages.it/it/bestproduct/3d-cad-parts-hubs"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "3D CAD Parts Hubs",
+            "url": ""
+          }
+        ],
+        "title": "Componenti CAD 3D: Hubs e fornitori B2B nel 2026",
+        "description": "Confrontate i migliori hub per componenti CAD 3D. Supportiamo la conversione da 2D a 3D e l'uso di software come SolidWorks o Creo. Richiedete offerte.",
+        "h1": "Hub per Componenti CAD 3D"
+      },
+      "products": [
+        {
+          "auction_id": "4615291",
+          "name": "CAD Design for Sheet Metal Parts and Assemblies",
+          "pdp_url": "https://www.europages.it/it/company/elektrobud-psa-22389344/products/cad-design-for-sheet-metal-parts-and-assemblies-38340084",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/134342e6-c1e7-4a86-b8c9-0901ef28a519.jpeg",
+          "owner_company_id": "152265909",
+          "owner_name": "ELEKTROBUD PSA",
+          "owner_slug": "38340084",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Progettazione CAD per parti e assiemi in lamiera",
+            "Preparazione documentazione per la produzione",
+            "Partenza da idea, schizzo o modello esistente"
+          ],
+          "pitch": "Progettazione CAD lamiera pronta per produzione da idee o schizzi.",
+          "sparse_attrs": {
+            "Standort": "Wschowa",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2001",
+            "Rollen": "Produzione su misura, Produttore"
+          }
+        },
+        {
+          "auction_id": "2445292",
+          "name": "CAD-Modellierung mit SolidWorks, Creo oder Inventor",
+          "pdp_url": "https://www.europages.it/it/company/ulf-g-pfert-engineering-design-22325465/products/cad-modellierung-mit-solidworks-creo-oder-inventor-36289102",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1c2f20af-568d-11f0-b69f-0a58a9feac02.jpeg",
+          "owner_company_id": "132311669",
+          "owner_name": "Ulf Göpfert Engineering & Design",
+          "owner_slug": "36289102",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Modellazione con SolidWorks, Creo, Inventor",
+            "Reverse Engineering e rimodellazioni",
+            "Gestione di grandi assemblaggi e superfici libere"
+          ],
+          "pitch": "Modellazione CAD con SolidWorks, Creo e Inventor per nuovi progetti.",
+          "sparse_attrs": {
+            "Standort": "Rostock",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2022",
+            "Rollen": "Servizio"
+          }
+        },
+        {
+          "auction_id": "2541824",
+          "name": "CAD-Datenkonvertierung mit 2D-zu-3D-Modellierung und vielfältigen Dateiformaten",
+          "pdp_url": "https://www.europages.it/it/company/owm-ingenieurdienstleistungs-u-industrievertretungs-gmbh-1146632/products/cad-datenkonvertierung-mit-2d-zu-3d-modellierung-und-vielf-ltigen-dateiformaten-36367877",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b9c119cf-0c06-11f1-abf8-0a58a9feac02.png",
+          "owner_company_id": "4886303",
+          "owner_name": "OWM Ingenieurdienstleistungs- u. Industrievertretungs GmbH",
+          "owner_slug": "36367877",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Conversione disegni 2D in modelli 3D",
+            "Supporto formati DXF e DWG",
+            "Creazione Parts, Assemblies e Drawings"
+          ],
+          "pitch": "Conversione dati CAD: trasformiamo disegni 2D in modelli 3D.",
+          "sparse_attrs": {
+            "Standort": "Elztal",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1994",
+            "Rollen": "Servizio, Produttore, Produzione su misura"
+          }
+        },
+        {
+          "auction_id": "744949",
+          "name": "CAD-Entwicklungskonstruktionen, 3D-CAD Konstruktion",
+          "pdp_url": "https://www.europages.it/it/company/fiore-technologies-by-borghi-group-20024055/products/cad-entwicklungskonstruktionen-3d-cad-konstruktion-33407845",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/d4de31a2-10eb-11ee-8f16-0a58a9feac02.png",
+          "owner_company_id": "19659",
+          "owner_name": "Fiore Technologies by Borghi Group",
+          "owner_slug": "33407845",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Progettazione parametrica e a superficie libera",
+            "Fabbricazione additiva e realtà aumentata",
+            "Progettazione di plastica e lamiere"
+          ],
+          "pitch": "Sviluppo CAD 3D parametrico e superfici libere con software avanzati.",
+          "sparse_attrs": {
+            "Standort": "Klagenfurt",
+            "Mitarbeiter": "200–499",
+            "Gegründet": "1948",
+            "Rollen": "Produttore, Produzione su misura, Servizio"
+          }
+        },
+        {
+          "auction_id": "4795550",
+          "name": "CAD-Teilemanagement für Maschinenbau | 3D-CAD-Daten zentral verwalten und weltweit bereitstellen",
+          "pdp_url": "https://www.europages.it/it/company/part-solutions-gmbh-20005564/products/cad-teilemanagement-f-r-maschinenbau-3d-cad-daten-zentral-verwalten-und-weltweit-38523370",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/22b55472-001d-4989-b70a-b4eabc69922f.webp",
+          "owner_company_id": "850426",
+          "owner_name": "part.solutions GmbH",
+          "owner_slug": "38523370",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Gestione componenti CAD per ingegneria meccanica",
+            "Classificazione e fornitura dati tecnici unificati",
+            "Riduzione tempi ricerca e progettazioni duplicate"
+          ],
+          "pitch": "Gestione centralizzata componenti CAD riduce tempi ricerca nel meccanico.",
+          "sparse_attrs": {
+            "Standort": "Herisau",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2019",
+            "Rollen": "Distributore, Servizio"
+          }
+        },
+        {
+          "auction_id": "2402622",
+          "name": "CAD-Konstruktion Kunststoffteile – 3D-gestützte Entwicklung für Thermoformen & Spritzguss",
+          "pdp_url": "https://www.europages.it/it/company/sk-schmidt-kunststofftechnik-gmbh-369151/products/cad-konstruktion-kunststoffteile-3d-gestuetzte-entwicklung-fuer-thermoformen-spritzguss-36253886",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cea6c026-3fc3-11f0-af74-0a58a9feac02.jpeg",
+          "owner_company_id": "167855",
+          "owner_name": "SK Schmidt Kunststofftechnik GmbH",
+          "owner_slug": "36253886",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Sviluppo per Thermoformen e Spritzguss",
+            "Ottimizzazione stampo e verifica fattibilità",
+            "Pianificazione tolleranze per produzione serie"
+          ],
+          "pitch": "Design CAD parti plastica ottimizzato per stampaggio a iniezione.",
+          "sparse_attrs": {
+            "Standort": "Oberasbach",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1974",
+            "Rollen": "Produttore"
+          }
+        },
+        {
+          "auction_id": "2555428",
+          "name": "CAD Konstruktion 2D / 3D – digitale Produktentwicklung bei OTS",
+          "pdp_url": "https://www.europages.it/it/company/ots-ostermaier-technical-service-ek-853751/products/cad-konstruktion-2d-3d-digitale-produktentwicklung-bei-ots-36378025",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/d833c45b-9554-11f0-a8cd-0a58a9feac02.jpeg",
+          "owner_company_id": "73668",
+          "owner_name": "OTS Ostermaier Technical Service e.K.",
+          "owner_slug": "36378025",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Disegni tecnici 2D con misure e tolleranze",
+            "Modelli 3D per simulazione e montaggio virtuale",
+            "Base digitale per sviluppo prodotto precoce"
+          ],
+          "pitch": "Progettazione CAD 2D/3D con simulazione e montaggio virtuale presso OTS.",
+          "sparse_attrs": {
+            "Standort": "Sudwalde",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "1993",
+            "Rollen": "Produttore, Servizio, Produzione su misura, Distributore"
+          }
+        },
+        {
+          "auction_id": "2974062",
+          "name": "High-precision 3D mechanical modeling – Detailed parts and assemblies",
+          "pdp_url": "https://www.europages.it/it/company/layer-tech-sp-z-o-o-22305785/products/high-precision-3d-mechanical-modeling-detailed-parts-and-assemblies-36730232",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a943baf1-2547-11f0-8753-0a58a9feac02.jpeg",
+          "owner_company_id": "99598386",
+          "owner_name": "Layer Tech Sp. z o.o.",
+          "owner_slug": "36730232",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Modellazione 3D per elettronica e automotive",
+            "Settori: dispositivi medici, beni consumo",
+            "Progetti precisi pronti per la produzione"
+          ],
+          "pitch": "Modellazione 3D precisa per automotive, elettronica e dispositivi medici.",
+          "sparse_attrs": {
+            "Standort": "Rumia",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2024",
+            "Rollen": "Produttore, Servizio"
+          }
+        },
+        {
+          "auction_id": "2726425",
+          "name": "Sheet Metal Design Services | Precision CAD Sheet Metal Engineering, Fabrication-Ready Parts & Industrial Metal Components",
+          "pdp_url": "https://www.europages.it/it/company/proing-industrial-srl-22217745/products/sheet-metal-design-services-precision-cad-sheet-metal-engineering-fabrication-ready-parts-industrial-metal-components-36505295",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/74872624-f4af-11f0-bd37-0a58a9feac02.jpeg",
+          "owner_company_id": "1879657",
+          "owner_name": "PROING INDUSTRIAL SRL",
+          "owner_slug": "36505295",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Servizi progettazione lamiera industriale",
+            "Componenti metallici pronti per produzione",
+            "Specializzazione dal 2012 in CAD metallico"
+          ],
+          "pitch": "Engineering lamiera di precisione pronto per fabbricazione dal 2012.",
+          "sparse_attrs": {
+            "Standort": "Satu Mare",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2012",
+            "Rollen": "Servizio, Produttore, Produzione su misura, Distributore"
+          }
+        },
+        {
+          "auction_id": "2611162",
+          "name": "Progettazione CAD 3D con Autodesk Inventor e Catia V5 per modelli precisi e soluzioni efficienti",
+          "pdp_url": "https://www.europages.it/it/company/mvkd-gmbh-22317156/products/3d-cad-konstruktion-mit-autodesk-inventor-und-catia-v5-fuer-praezise-modelle-und-effiziente-loesungen-36431921",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/3103dea0-af4c-11f0-92ce-0a58a9feac02.png",
+          "owner_company_id": "125133406",
+          "owner_name": "MVKD GmbH",
+          "owner_slug": "mvkd-gmbh-22317156",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Utilizzo Autodesk Inventor e Catia V5",
+            "Creazione modelli 3D-CAD precisi",
+            "Soluzioni efficienti per base produttiva"
+          ],
+          "pitch": "Modelli 3D precisi realizzati con Autodesk Inventor e Catia V5.",
+          "sparse_attrs": {}
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/it/bestsupplier/3d-cad-parts-hubs",
+          "name": "3D CAD Parts Hubs",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/hub-viaggi.html",
+          "name": "hub viaggi",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/robotic-cables.html",
+          "name": "robotic cables",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/cnc-parts",
+          "name": "cnc parts",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/power-relays.html",
+          "name": "power relays",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/car-parts",
+          "name": "car parts",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/huawei-network-switches",
+          "name": "Huawei network switches",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/electronic-parts-reference-codes",
+          "name": "Electronic parts reference codes",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/plastic-cable-ties.html",
+          "name": "plastic cable ties",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/toyota-oem-parts",
+          "name": "toyota oem parts",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/iec-electrical-connectors",
+          "name": "IEC Electrical Connectors",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/electronic-components-suppliers",
+          "name": "Electronic Components Suppliers",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/truck-companies",
+          "name": "Truck Companies",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/cable-ties",
+          "name": "Cable Ties",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/hex-bolts-and-hex-screws",
+          "name": "Hex bolts and hex screws",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/woven-fabric-labels",
+          "name": "Woven Fabric Labels",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/cloud-gateway-fiber.html",
+          "name": "cloud gateway fiber",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/cables-and-harnesses.html",
+          "name": "cables and harnesses",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/call-centres.html",
+          "name": "call centres",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/voltage-sensing-relays",
+          "name": "Voltage sensing relays",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/wholesale-nike-distributors",
+          "name": "Wholesale Nike Distributors",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/containers-trasporti-aerei.html",
+          "name": "containers trasporti aerei",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/loose-leaf-tea",
+          "name": "loose leaf tea",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/yanmar-generators",
+          "name": "Yanmar Generators",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/wholesale-clothing-suppliers",
+          "name": "wholesale clothing suppliers",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/smd-components.html",
+          "name": "smd components",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/woven-clothing-labels",
+          "name": "Woven clothing labels",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/hose-clamps.html",
+          "name": "hose clamps",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/tube-pliers.html",
+          "name": "tube pliers",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

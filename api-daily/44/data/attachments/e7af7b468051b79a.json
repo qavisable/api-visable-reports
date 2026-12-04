@@ -1,0 +1,1118 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 150,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestproduct",
+      "slug": "apicultura-en-los-pedroches",
+      "topic": "Apicultura en Los Pedroches",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "La apicultura en Los Pedroches requiere equipamiento especializado que garantice la seguridad del apicultor y la eficiencia de las colmenas. Esta selección presenta productos esenciales, desde trajes protectores hasta maquinaria de extracción, adaptados a las necesidades profesionales del sector.",
+        "summary": "El mercado ofrece una variedad de suministros apícolas, incluyendo guantes de nitrilo con manguito largo, chaquetas profesionales con sombrero desmontable y equipos completos para la cría de abejas. Se disponen soluciones tanto para principiantes como para expertos, abarcando desde kits de inicio hasta líneas industriales de extracción de miel y moldeado de cera. La oferta incluye también materiales específicos como cera de abeja natural y sistemas especializados para la cría de reinas."
+      },
+      "entities": [
+        {
+          "company_id": "1343811",
+          "name": "Imkereibedarf",
+          "cpp_url": "https://www.europages.es/es/company/kunesa-gmbh-342604",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bb5490e8-d557-495f-90fe-7dc8c9f4cdfe.jpeg",
+          "city": "Weiskirchen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1912",
+          "employees_label": "20–49",
+          "roles": [
+            "Distribuidor",
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Más de 40 años de experiencia en kits iniciales de apicultura.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1343811",
+          "description": "El equipo de apicultura es esencial para apoyar a las abejas y mantener el suministro de alimentos. Durante más de 40 años, nos hemos comprometido apasionadamente con la apicultura. Descubra con nosotros el kit de inicio adecuado y aprenda más sobre la importancia de las abejas para nuestro medio ambiente y agricultura.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/48322bb8-fc6d-470a-ae95-b4f03173dfd1.png",
+          "pdp_url": "https://www.europages.es/es/company/kunesa-gmbh-342604/products/imkereibedarf-35183316",
+          "owner_name": "Kunesa GmbH",
+          "owner_company_id": "217778",
+          "owner_slug": "35183316",
+          "sparse_attrs": {
+            "Standort": "Weiskirchen",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1912",
+            "Rollen": "Distribuidor, Fabricante"
+          },
+          "fit_points": [
+            "Más de 40 años en apicultura",
+            "Kits de inicio para principiantes",
+            "Enfoque ambiental y agrícola"
+          ]
+        },
+        {
+          "company_id": "3106093",
+          "name": "GUANTES NITRILO AMARILLOS 8 AMARILLOS",
+          "cpp_url": "https://www.europages.es/FORTEA-CERAS-Y-MIELES-SL/00000005310882-616450001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7def8401-9348-41c9-8e6c-fb0c449ba7ad.gif",
+          "city": "Barbastro (huesca)",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1929",
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Guantes nitrilo amarillos, talla 8, con manguito largo de algodón.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3106093",
+          "description": "Guantes de nitrilo amarillo de calidad extra, especial para apicultura, cómodos y resistentes con manguito largo en algodón. Talla 8 ¿Para qué sirven los guantes de apicultor? Los guantes de apicultor sirven evitar posibles picaduras de las abejas al manipular las colmenas. Medidas: 11 cm de ancho x 43 cm de largo",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4586ec4b-4883-11f1-913a-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/fortea-ceras-y-mieles-sl-20142211/products/guantes-nitrilo-amarillos-8-amarillos-36867587",
+          "owner_name": "FORTEA CERAS Y MIELES SL",
+          "owner_company_id": "2609299",
+          "owner_slug": "36867587",
+          "sparse_attrs": {
+            "Standort": "Barbastro (huesca)",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1929",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Guantes nitrilo con manguito algodón",
+            "Protección contra picaduras al manipular colmenas",
+            "Medidas específicas 11x43 cm"
+          ]
+        },
+        {
+          "company_id": "5648686",
+          "name": "Custom Beekeeping Suits Manufacturer | OEM Bee Suits & Private Label Protective Beekeeping Clothing Supplier",
+          "cpp_url": "https://www.europages.es/es/company/focus-sports-22285702",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8b433d4e-7f05-4103-bfc3-b41c6f4b861d.png",
+          "city": "San Giuliano Milanese",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "2009",
+          "employees_label": "100–199",
+          "roles": [
+            "Distribuidor",
+            "Fabricación a medida",
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [
+            "GOTS",
+            "EN ISO 9001",
+            "OEKO-TEX® STANDARD 100",
+            "WRAS",
+            "BSCI",
+            "SMETA",
+            "DIN EN ISO 14001",
+            "REACH"
+          ],
+          "pitch": "Fabricante italiano de trajes personalizados con producción en Pakistán.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5648686",
+          "description": "Focus Sports es un fabricante de trajes de apicultura personalizados registrado en Italia y proveedor de ropa protectora OEM con producción en Sialkot, Pakistán. Fabricamos trajes de apicultura y ropa protectora para marcas de equipos de apicultura, productores de miel, negocios agrícolas, apiarios, apicultores profesionales y empresas de ropa de marca privada. Nuestros trajes de apicultura personalizados están diseñados para proporcionar una cobertura práctica, comodidad y facilidad de movimie",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/bbb2a4b0-78a1-4b3c-9693-818e5a732268.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/focus-sports-22285702/products/custom-beekeeping-suits-manufacturer-oem-bee-suits-private-label-protective-beekeeping-clothing-supplier-39814417",
+          "owner_name": "Focus Sports",
+          "owner_company_id": "70192044",
+          "owner_slug": "39814417",
+          "sparse_attrs": {
+            "Standort": "San Giuliano Milanese",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "2009",
+            "Rollen": "Distribuidor, Fabricación a medida, Fabricante, Servicio"
+          },
+          "fit_points": [
+            "Fabricante OEM trajes personalizados",
+            "Producción en Sialkot Pakistán",
+            "Ropa protectora marca privada"
+          ]
+        },
+        {
+          "company_id": "8e4ab8e7-769b-5523-8618-331aa8c0b6ff",
+          "name": "Chaqueta de apicultura - disponible en tallas M-3XL",
+          "cpp_url": "https://www.europages.es/BEE-ART-IKE/00000005538464-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3fc191c3-72b8-4320-ac93-05cae9bf2456.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2016",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Chaqueta profesional Bee Art con sombrero desmontable, tallas M-3XL.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "8e4ab8e7-769b-5523-8618-331aa8c0b6ff",
+          "description": "La chaqueta profesional de apicultura de Bee Art se convertirá en tu prenda de trabajo favorita. Con un sombrero protector desmontable y confeccionada...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a0806d5c-896d-4cec-90a7-db3475cd66c0.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/bee-art-ike-22257928/products/-m-3xl-35526849",
+          "owner_name": "BEE ART IKE",
+          "owner_company_id": "27233811",
+          "owner_slug": "bee-art-ike-22257928",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Chaqueta profesional con sombrero desmontable",
+            "Disponibilidad tallas M a 3XL",
+            "Prenda de trabajo favorita Bee Art"
+          ]
+        },
+        {
+          "company_id": "4fde1824-52a2-5d82-a38a-8e69c26666fe",
+          "name": "Suministros de Apicultura - Suministros de Apicultura",
+          "cpp_url": "https://www.europages.es/es/company/rund-um-die-biene-22131051",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4723a8f9-f38f-4888-81da-ef69a85753c9.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "2019",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Suministros para cría de abejas, colmenas y ropa protectora.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "4fde1824-52a2-5d82-a38a-8e69c26666fe",
+          "description": "Aquí, los apicultores pueden encontrar productos de apicultura para la cría de abejas. Desde colmenas, ropa de protección, alimentos y equipos amigabl...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/887cb39e-6cc0-11ef-aa54-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/rund-um-die-biene-22131051/products/imkereibedarf-imkereibedarf-35486308",
+          "owner_name": "RUND UM DIE BIENE",
+          "owner_company_id": "899627",
+          "owner_slug": "rund-um-die-biene-22131051",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Productos cría abejas y colmenas",
+            "Ropa protección y alimentos específicos",
+            "Equipos amigables para apicultores"
+          ]
+        },
+        {
+          "company_id": "1157dfcb-9b26-57a1-a2c4-e3ebd5bde1bc",
+          "name": "Equipo de apicultura - Apiarios",
+          "cpp_url": "https://www.europages.es/es/company/ecoapis-unipessoal-lda-20813723",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0b67d779-c297-42dc-9f9f-9101958d679b.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Regional",
+          "distribution_area_label": "Regional",
+          "founding_year": "2011",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Equipos completos: extracción de miel, moldeado de cera y llenado.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1157dfcb-9b26-57a1-a2c4-e3ebd5bde1bc",
+          "description": "Vendemos todo tipo de equipo apícola. Tenemos líneas de extracción de miel, extracción y moldeado de cera, y líneas de llenado de miel.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/19774643-6c95-11ef-bfdc-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/ecoapis-unipessoal-lda-20813723/products/equipamento-apicola-apiarios-35268855",
+          "owner_name": "ECOAPIS UNIPESSOAL LDA",
+          "owner_company_id": "1420248",
+          "owner_slug": "ecoapis-unipessoal-lda-20813723",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Líneas extracción miel y cera",
+            "Moldeado cera y llenado miel",
+            "Todo tipo equipo apícola"
+          ]
+        },
+        {
+          "company_id": "1525012",
+          "name": "Máquinas de miel y apicultura",
+          "cpp_url": "https://www.europages.es/es/company/kermak-machinery-22194229",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7856e2dd-2122-4fee-adad-25abf329ee17.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Máquinas especializadas para procesos de miel y apicultura.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1525012",
+          "description": "Máquinas de miel y apicultura...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/e3e88e07-6cc3-11ef-8913-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/kermak-machinery-22194229/products/honey-and-beekeeping-machines-35502298",
+          "owner_name": "KERMAK MACHINERY",
+          "owner_company_id": "2776649",
+          "owner_slug": "kermak-machinery-22194229",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Máquinas especializadas miel apicultura",
+            "Equipamiento industrial sector apícola",
+            "Soluciones maquinaria producción miel"
+          ]
+        },
+        {
+          "company_id": "1989017",
+          "name": "Equipo de apicultura",
+          "cpp_url": "https://www.europages.es/es/company/pocquet-apiculture-22274042",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f2c7cdd7-04e3-4678-b570-0a8687821d36.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Material Pocquet Apiculture para principiantes y apicultores experimentados.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1989017",
+          "description": "El material de apicultura de Pocquet Apiculture está diseñado para satisfacer las necesidades de los apicultores, ya sean principiantes o experimentad...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/304a6c01-5358-11f1-996b-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/pocquet-apiculture-22274042/products/materiel-dapiculture-35872142",
+          "owner_name": "POCQUET APICULTURE",
+          "owner_company_id": "43474148",
+          "owner_slug": "pocquet-apiculture-22274042",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Material Pocquet Apiculture diseñado",
+            "Necesidades principiantes y experimentados",
+            "Equipo adaptado nivel experiencia"
+          ]
+        },
+        {
+          "company_id": "1953383",
+          "name": "Apidea - Cría de reinas de abejas",
+          "cpp_url": "https://www.europages.es/APIS-MATERIALE-APISTICO/SEAC011503514-002.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6afec644-750c-4ff8-ad22-d5e7a8c670c2.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Sistema Apidea diseñado específicamente para la cría de reinas.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1953383",
+          "description": "INSTRUCCIÓN Y PREPARACIÓN: - Composición de los marcos: sostenga con la mano izquierda la pieza superior (el texto \"Apidea\" hacia arriba) y con la man...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/da56e287-8c9a-11ef-b44b-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/apis-materiale-apistico-22275791/products/apidea-allevamento-api-regine-35838098",
+          "owner_name": "APIS MATERIALE APISTICO",
+          "owner_company_id": "44511916",
+          "owner_slug": "apis-materiale-apistico-22275791",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Cría reinas abejas Apidea",
+            "Instrucción preparación marcos específicos",
+            "Herramientas manejo colmenas técnicas"
+          ]
+        },
+        {
+          "company_id": "1630860",
+          "name": "Cera Apihurdes",
+          "cpp_url": "https://www.europages.es/SOCIEDAD-COOPERATIVA-APIHURDES/00000003753255-000017345001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/27b0af63-ab9e-45cd-a960-a5f2d61c6b4c.gif",
+          "city": "Pinofranqueado-Cáceres",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "founding_year": "1992",
+          "employees_label": "",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Cera Apihurdes para cosmética, farmacia e impermeabilización tradicional.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1630860",
+          "description": "La cera de abeja tiene muchos usos tradicionales. Los más conocidos son como agente impermeabilizante, medicinas, jabones y betunes, tratamiento de muebles y elaboración de cosméticos y candelas o velas. Las industrias de cosméticos y farmacéuticas son los principales consumidores del mercado mundial, aunque hay que tener muy en cuenta el consumo en el propio sector de la apicultura.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/de8223f0-57a5-4795-895c-ca618c40b416.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/sociedad-cooperativa-apihurdes-22123795/products/cera-apihurdes-35478054",
+          "owner_name": "SOCIEDAD COOPERATIVA APIHURDES",
+          "owner_company_id": "277833",
+          "owner_slug": "35478054",
+          "sparse_attrs": {
+            "Standort": "Pinofranqueado-Cáceres",
+            "Gegründet": "1992",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Cera usos cosméticos farmacéuticos",
+            "Agente impermeabilizante tratamiento muebles",
+            "Elaboración velas jabones medicinas"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "1343811",
+            "name": "Imkereibedarf",
+            "paid": true,
+            "owner_company_id": "217778",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bb5490e8-d557-495f-90fe-7dc8c9f4cdfe.jpeg",
+            "cpp_url": "https://www.europages.es/es/company/kunesa-gmbh-342604",
+            "pdp_url": "https://www.europages.es/es/company/kunesa-gmbh-342604/products/imkereibedarf-35183316"
+          },
+          {
+            "company_id": "3106093",
+            "name": "GUANTES NITRILO AMARILLOS 8 AMARILLOS",
+            "paid": true,
+            "owner_company_id": "2609299",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7def8401-9348-41c9-8e6c-fb0c449ba7ad.gif",
+            "cpp_url": "https://www.europages.es/FORTEA-CERAS-Y-MIELES-SL/00000005310882-616450001.html",
+            "pdp_url": "https://www.europages.es/es/company/fortea-ceras-y-mieles-sl-20142211/products/guantes-nitrilo-amarillos-8-amarillos-36867587"
+          },
+          {
+            "company_id": "5648686",
+            "name": "Custom Beekeeping Suits Manufacturer | OEM Bee Suits & Private Label Protective Beekeeping Clothing Supplier",
+            "paid": true,
+            "owner_company_id": "70192044",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8b433d4e-7f05-4103-bfc3-b41c6f4b861d.png",
+            "cpp_url": "https://www.europages.es/es/company/focus-sports-22285702",
+            "pdp_url": "https://www.europages.es/es/company/focus-sports-22285702/products/custom-beekeeping-suits-manufacturer-oem-bee-suits-private-label-protective-beekeeping-clothing-supplier-39814417"
+          }
+        ],
+        "seats": [
+          "1343811",
+          "3106093",
+          "5648686"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Proveedor",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "1343811",
+            "Name": "Imkereibedarf",
+            "Anbieter": "Kunesa GmbH",
+            "Gegründet": "1912",
+            "Rollen": "Distribuidor, Fabricante",
+            "Standort": "Weiskirchen",
+            "Mitarbeiter": "20–49"
+          },
+          {
+            "company_id": "3106093",
+            "Name": "GUANTES NITRILO AMARILLOS 8 AMARILLOS",
+            "Anbieter": "FORTEA CERAS Y MIELES SL",
+            "Gegründet": "1929",
+            "Rollen": "Fabricante",
+            "Standort": "Barbastro (huesca)",
+            "Mitarbeiter": "10–19"
+          },
+          {
+            "company_id": "5648686",
+            "Name": "Custom Beekeeping Suits Manufacturer | OEM Bee Suits & Private Label Protective Beekeeping Clothing Supplier",
+            "Anbieter": "Focus Sports",
+            "Gegründet": "2009",
+            "Rollen": "Distribuidor, Fabricación a medida, Fabricante, Servicio",
+            "Standort": "San Giuliano Milanese",
+            "Mitarbeiter": "100–199"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "1343811",
+            "points": [
+              "Más de 40 años en apicultura",
+              "Kits de inicio para principiantes",
+              "Enfoque ambiental y agrícola"
+            ]
+          },
+          {
+            "company_id": "3106093",
+            "points": [
+              "Guantes nitrilo con manguito algodón",
+              "Protección contra picaduras al manipular colmenas",
+              "Medidas específicas 11x43 cm"
+            ]
+          },
+          {
+            "company_id": "5648686",
+            "points": [
+              "Fabricante OEM trajes personalizados",
+              "Producción en Sialkot Pakistán",
+              "Ropa protectora marca privada"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Si necesita maquinaria industrial para extraer y envasar miel a gran escala",
+          "company_id": "1525012",
+          "name": "Máquinas de miel y apicultura",
+          "url": "https://www.europages.es/es/company/kermak-machinery-22194229",
+          "points": [
+            "Máquinas de miel y apicultura",
+            "Equipamiento especializado producción"
+          ]
+        },
+        {
+          "if": "Si busca herramientas específicas para la cría técnica de reinas abejas",
+          "company_id": "1953383",
+          "name": "Apidea - Cría de reinas de abejas",
+          "url": "https://www.europages.es/APIS-MATERIALE-APISTICO/SEAC011503514-002.html",
+          "points": [
+            "Preparación marcos Apidea",
+            "Herramientas manejo colmenas"
+          ]
+        },
+        {
+          "if": "Si requiere materia prima cera de abeja para cosmética o velas",
+          "company_id": "1630860",
+          "name": "Cera Apihurdes",
+          "url": "https://www.europages.es/SOCIEDAD-COOPERATIVA-APIHURDES/00000003753255-000017345001.html",
+          "points": [
+            "Cera Apihurdes tradicional",
+            "Consumo sector apícola"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué medidas tienen los guantes de nitrilo recomendados para apicultura?",
+          "a": "Los guantes especificados miden 11 cm de ancho por 43 cm de largo."
+        },
+        {
+          "q": "¿Para qué industrias es principal consumidor la cera de abeja según los datos?",
+          "a": "Las industrias de cosméticos y farmacéuticas son los principales consumidores del mercado mundial."
+        },
+        {
+          "q": "¿Qué tipo de maquinaria se ofrece para el procesamiento de la miel?",
+          "a": "Se ofrecen líneas de extracción de miel, así como equipos para la extracción y moldeado de cera y líneas de llenado de miel."
+        },
+        {
+          "q": "¿Qué características tiene la chaqueta de apicultura mencionada?",
+          "a": "Es una prenda profesional que cuenta con un sombrero protector desmontable."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Guantes de apicultura",
+          "material": "Nitrilo amarillo y algodón",
+          "ideal": "Manipulación de colmenas y protección contra picaduras",
+          "anbieter": "GUANTES NITRILO AMARILLOS 8 AMARILLOS",
+          "company_id": "3106093",
+          "pdp_url": "https://www.europages.es/es/company/fortea-ceras-y-mieles-sl-20142211/products/guantes-nitrilo-amarillos-8-amarillos-36867587"
+        },
+        {
+          "typ": "Traje de apicultura personalizado",
+          "material": "Ropa protectora OEM",
+          "ideal": "Marcas de equipos apícolas, apiarios y apicultores profesionales",
+          "anbieter": "Custom Beekeeping Suits Manufacturer | OEM Bee Suits & Private Label Protective Beekeeping Clothing Supplier",
+          "company_id": "5648686",
+          "pdp_url": "https://www.europages.es/es/company/focus-sports-22285702/products/custom-beekeeping-suits-manufacturer-oem-bee-suits-private-label-protective-beekeeping-clothing-supplier-39814417"
+        },
+        {
+          "typ": "Chaqueta de apicultura",
+          "material": "Tejido profesional con sombrero desmontable",
+          "ideal": "Trabajo diario en el apiario",
+          "anbieter": "Chaqueta de apicultura - disponible en tallas M-3XL",
+          "company_id": "8e4ab8e7-769b-5523-8618-331aa8c0b6ff",
+          "pdp_url": "https://www.europages.es/es/company/bee-art-ike-22257928/products/-m-3xl-35526849"
+        },
+        {
+          "typ": "Equipo de extracción de miel",
+          "material": "Maquinaria industrial",
+          "ideal": "Extracción, moldeado de cera y llenado de miel",
+          "anbieter": "Equipo de apicultura - Apiarios",
+          "company_id": "1157dfcb-9b26-57a1-a2c4-e3ebd5bde1bc",
+          "pdp_url": "https://www.europages.es/es/company/ecoapis-unipessoal-lda-20813723/products/equipamento-apicola-apiarios-35268855"
+        },
+        {
+          "typ": "Cera de abeja",
+          "material": "Cera natural",
+          "ideal": "Cosmética, farmacéutica, impermeabilización y elaboración de velas",
+          "anbieter": "Cera Apihurdes",
+          "company_id": "1630860",
+          "pdp_url": "https://www.europages.es/es/company/sociedad-cooperativa-apihurdes-22123795/products/cera-apihurdes-35478054"
+        },
+        {
+          "typ": "Kit de inicio apícola",
+          "material": "Suministros básicos de apicultura",
+          "ideal": "Apicultores principiantes y mantenimiento ambiental",
+          "anbieter": "Imkereibedarf",
+          "company_id": "1343811",
+          "pdp_url": "https://www.europages.es/es/company/kunesa-gmbh-342604/products/imkereibedarf-35183316"
+        }
+      ],
+      "norms": {
+        "intro": "Normas y pruebas registradas en esta selección:",
+        "items": [
+          "BSCI",
+          "DIN EN ISO 14001",
+          "EN ISO 9001",
+          "GOTS",
+          "OEKO-TEX® STANDARD 100",
+          "REACH",
+          "SMETA",
+          "WRAS"
+        ]
+      },
+      "portfolio": null,
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "Apicultura en Los Pedroches",
+        "slug": "apicultura-en-los-pedroches",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestproduct/apicultura-en-los-pedroches",
+        "og_title": "Apicultura en Los Pedroches: Proveedores y Equipos",
+        "og_description": "Compare proveedores de apicultura en Los Pedroches. Encuentre trajes, guantes y kits con estándares de calidad certificados para su colmenar.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestproduct/apicultura-en-los-pedroches",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué medidas tienen los guantes de nitrilo recomendados para apicultura?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los guantes especificados miden 11 cm de ancho por 43 cm de largo."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Para qué industrias es principal consumidor la cera de abeja según los datos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Las industrias de cosméticos y farmacéuticas son los principales consumidores del mercado mundial."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué tipo de maquinaria se ofrece para el procesamiento de la miel?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Se ofrecen líneas de extracción de miel, así como equipos para la extracción y moldeado de cera y líneas de llenado de miel."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué características tiene la chaqueta de apicultura mencionada?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Es una prenda profesional que cuenta con un sombrero protector desmontable."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Imkereibedarf",
+                "url": "https://www.europages.es/es/company/kunesa-gmbh-342604"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "GUANTES NITRILO AMARILLOS 8 AMARILLOS",
+                "url": "https://www.europages.es/FORTEA-CERAS-Y-MIELES-SL/00000005310882-616450001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Custom Beekeeping Suits Manufacturer | OEM Bee Suits & Private Label Protective Beekeeping Clothing Supplier",
+                "url": "https://www.europages.es/es/company/focus-sports-22285702"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Chaqueta de apicultura - disponible en tallas M-3XL",
+                "url": "https://www.europages.es/BEE-ART-IKE/00000005538464-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Suministros de Apicultura - Suministros de Apicultura",
+                "url": "https://www.europages.es/es/company/rund-um-die-biene-22131051"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Equipo de apicultura - Apiarios",
+                "url": "https://www.europages.es/es/company/ecoapis-unipessoal-lda-20813723"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Máquinas de miel y apicultura",
+                "url": "https://www.europages.es/es/company/kermak-machinery-22194229"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Equipo de apicultura",
+                "url": "https://www.europages.es/es/company/pocquet-apiculture-22274042"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Apidea - Cría de reinas de abejas",
+                "url": "https://www.europages.es/APIS-MATERIALE-APISTICO/SEAC011503514-002.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Cera Apihurdes",
+                "url": "https://www.europages.es/SOCIEDAD-COOPERATIVA-APIHURDES/00000003753255-000017345001.html"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Apicultura en Los Pedroches",
+                "item": "https://www.europages.es/es/bestproduct/apicultura-en-los-pedroches"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "Apicultura en Los Pedroches",
+            "url": ""
+          }
+        ],
+        "title": "Apicultura en Los Pedroches: Proveedores y Materiales",
+        "description": "Encuentre proveedores de apicultura en Los Pedroches. La cera de abeja es clave para cosmética e impermeabilización. Solicite presupuestos hoy mismo.",
+        "h1": "Apicultura en Los Pedroches"
+      },
+      "products": [
+        {
+          "auction_id": "1343811",
+          "name": "Imkereibedarf",
+          "pdp_url": "https://www.europages.es/es/company/kunesa-gmbh-342604/products/imkereibedarf-35183316",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/48322bb8-fc6d-470a-ae95-b4f03173dfd1.png",
+          "owner_company_id": "217778",
+          "owner_name": "Kunesa GmbH",
+          "owner_slug": "35183316",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Más de 40 años en apicultura",
+            "Kits de inicio para principiantes",
+            "Enfoque ambiental y agrícola"
+          ],
+          "pitch": "Más de 40 años de experiencia en kits iniciales de apicultura.",
+          "sparse_attrs": {
+            "Standort": "Weiskirchen",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1912",
+            "Rollen": "Distribuidor, Fabricante"
+          }
+        },
+        {
+          "auction_id": "3106093",
+          "name": "GUANTES NITRILO AMARILLOS 8 AMARILLOS",
+          "pdp_url": "https://www.europages.es/es/company/fortea-ceras-y-mieles-sl-20142211/products/guantes-nitrilo-amarillos-8-amarillos-36867587",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4586ec4b-4883-11f1-913a-0a58a9feac02.jpeg",
+          "owner_company_id": "2609299",
+          "owner_name": "FORTEA CERAS Y MIELES SL",
+          "owner_slug": "36867587",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Guantes nitrilo con manguito algodón",
+            "Protección contra picaduras al manipular colmenas",
+            "Medidas específicas 11x43 cm"
+          ],
+          "pitch": "Guantes nitrilo amarillos, talla 8, con manguito largo de algodón.",
+          "sparse_attrs": {
+            "Standort": "Barbastro (huesca)",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1929",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "5648686",
+          "name": "Custom Beekeeping Suits Manufacturer | OEM Bee Suits & Private Label Protective Beekeeping Clothing Supplier",
+          "pdp_url": "https://www.europages.es/es/company/focus-sports-22285702/products/custom-beekeeping-suits-manufacturer-oem-bee-suits-private-label-protective-beekeeping-clothing-supplier-39814417",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/bbb2a4b0-78a1-4b3c-9693-818e5a732268.jpeg",
+          "owner_company_id": "70192044",
+          "owner_name": "Focus Sports",
+          "owner_slug": "39814417",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Fabricante OEM trajes personalizados",
+            "Producción en Sialkot Pakistán",
+            "Ropa protectora marca privada"
+          ],
+          "pitch": "Fabricante italiano de trajes personalizados con producción en Pakistán.",
+          "sparse_attrs": {
+            "Standort": "San Giuliano Milanese",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "2009",
+            "Rollen": "Distribuidor, Fabricación a medida, Fabricante, Servicio"
+          }
+        },
+        {
+          "auction_id": "8e4ab8e7-769b-5523-8618-331aa8c0b6ff",
+          "name": "Chaqueta de apicultura - disponible en tallas M-3XL",
+          "pdp_url": "https://www.europages.es/es/company/bee-art-ike-22257928/products/-m-3xl-35526849",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a0806d5c-896d-4cec-90a7-db3475cd66c0.jpeg",
+          "owner_company_id": "27233811",
+          "owner_name": "BEE ART IKE",
+          "owner_slug": "bee-art-ike-22257928",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Chaqueta profesional con sombrero desmontable",
+            "Disponibilidad tallas M a 3XL",
+            "Prenda de trabajo favorita Bee Art"
+          ],
+          "pitch": "Chaqueta profesional Bee Art con sombrero desmontable, tallas M-3XL.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "4fde1824-52a2-5d82-a38a-8e69c26666fe",
+          "name": "Suministros de Apicultura - Suministros de Apicultura",
+          "pdp_url": "https://www.europages.es/es/company/rund-um-die-biene-22131051/products/imkereibedarf-imkereibedarf-35486308",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/887cb39e-6cc0-11ef-aa54-0a58a9feac02.jpeg",
+          "owner_company_id": "899627",
+          "owner_name": "RUND UM DIE BIENE",
+          "owner_slug": "rund-um-die-biene-22131051",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Productos cría abejas y colmenas",
+            "Ropa protección y alimentos específicos",
+            "Equipos amigables para apicultores"
+          ],
+          "pitch": "Suministros para cría de abejas, colmenas y ropa protectora.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1157dfcb-9b26-57a1-a2c4-e3ebd5bde1bc",
+          "name": "Equipo de apicultura - Apiarios",
+          "pdp_url": "https://www.europages.es/es/company/ecoapis-unipessoal-lda-20813723/products/equipamento-apicola-apiarios-35268855",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/19774643-6c95-11ef-bfdc-0a58a9feac02.jpeg",
+          "owner_company_id": "1420248",
+          "owner_name": "ECOAPIS UNIPESSOAL LDA",
+          "owner_slug": "ecoapis-unipessoal-lda-20813723",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Líneas extracción miel y cera",
+            "Moldeado cera y llenado miel",
+            "Todo tipo equipo apícola"
+          ],
+          "pitch": "Equipos completos: extracción de miel, moldeado de cera y llenado.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1525012",
+          "name": "Máquinas de miel y apicultura",
+          "pdp_url": "https://www.europages.es/es/company/kermak-machinery-22194229/products/honey-and-beekeeping-machines-35502298",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/e3e88e07-6cc3-11ef-8913-0a58a9feac02.jpeg",
+          "owner_company_id": "2776649",
+          "owner_name": "KERMAK MACHINERY",
+          "owner_slug": "kermak-machinery-22194229",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Máquinas especializadas miel apicultura",
+            "Equipamiento industrial sector apícola",
+            "Soluciones maquinaria producción miel"
+          ],
+          "pitch": "Máquinas especializadas para procesos de miel y apicultura.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1989017",
+          "name": "Equipo de apicultura",
+          "pdp_url": "https://www.europages.es/es/company/pocquet-apiculture-22274042/products/materiel-dapiculture-35872142",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/304a6c01-5358-11f1-996b-0a58a9feac02.jpeg",
+          "owner_company_id": "43474148",
+          "owner_name": "POCQUET APICULTURE",
+          "owner_slug": "pocquet-apiculture-22274042",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Material Pocquet Apiculture diseñado",
+            "Necesidades principiantes y experimentados",
+            "Equipo adaptado nivel experiencia"
+          ],
+          "pitch": "Material Pocquet Apiculture para principiantes y apicultores experimentados.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1953383",
+          "name": "Apidea - Cría de reinas de abejas",
+          "pdp_url": "https://www.europages.es/es/company/apis-materiale-apistico-22275791/products/apidea-allevamento-api-regine-35838098",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/da56e287-8c9a-11ef-b44b-0a58a9feac02.jpeg",
+          "owner_company_id": "44511916",
+          "owner_name": "APIS MATERIALE APISTICO",
+          "owner_slug": "apis-materiale-apistico-22275791",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Cría reinas abejas Apidea",
+            "Instrucción preparación marcos específicos",
+            "Herramientas manejo colmenas técnicas"
+          ],
+          "pitch": "Sistema Apidea diseñado específicamente para la cría de reinas.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1630860",
+          "name": "Cera Apihurdes",
+          "pdp_url": "https://www.europages.es/es/company/sociedad-cooperativa-apihurdes-22123795/products/cera-apihurdes-35478054",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/de8223f0-57a5-4795-895c-ca618c40b416.jpeg",
+          "owner_company_id": "277833",
+          "owner_name": "SOCIEDAD COOPERATIVA APIHURDES",
+          "owner_slug": "35478054",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Cera usos cosméticos farmacéuticos",
+            "Agente impermeabilizante tratamiento muebles",
+            "Elaboración velas jabones medicinas"
+          ],
+          "pitch": "Cera Apihurdes para cosmética, farmacia e impermeabilización tradicional.",
+          "sparse_attrs": {
+            "Standort": "Pinofranqueado-Cáceres",
+            "Gegründet": "1992",
+            "Rollen": "Fabricante"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/es/bestsupplier/apicultura-en-los-pedroches",
+          "name": "Apicultura en Los Pedroches",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/jamon-de-los-pedroches",
+          "name": "jamon de los pedroches",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/jamon-iberico-dop-los-pedroches",
+          "name": "Jamón Ibérico DOP Los Pedroches",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/montellos-betanzos",
+          "name": "montellos betanzos",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/fabricas-de-jamones-en-guijuelo.html",
+          "name": "fabricas de jamones en guijuelo",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/aceitunas-guadalquivir-moron-de-la-frontera",
+          "name": "aceitunas guadalquivir morón de la frontera",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/apicultura.html",
+          "name": "apicultura",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/castuera-badajoz",
+          "name": "castuera badajoz",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/apicultura-maquinas-y-equipos.html",
+          "name": "apicultura maquinas y equipos",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/jamones-ibericos-de-bellota.html",
+          "name": "jamones ibericos de bellota",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/fabricas-de-embutidos-en-el-bierzo.html",
+          "name": "fabricas de embutidos en el bierzo",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/queso-dehesa-de-los-llanos",
+          "name": "queso dehesa de los llanos",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/libros-de-apicultura",
+          "name": "Libros de apicultura",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/jamones-ibericos.html",
+          "name": "jamones ibericos",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/postes-para-vinedos.html",
+          "name": "postes para vinedos",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/recambios-paco-soria",
+          "name": "recambios Paco Soria",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/embutidos-de-guijuelo.html",
+          "name": "embutidos de guijuelo",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/colmenas.html",
+          "name": "colmenas",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/crema-de-cacao-soria-natural",
+          "name": "crema de cacao soria natural",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/plasticos-invernadero-valladolid",
+          "name": "plasticos invernadero valladolid",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/queso-flor-de-esgueva",
+          "name": "queso flor de esgueva",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/azulejos-mijares.html",
+          "name": "azulejos mijares",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

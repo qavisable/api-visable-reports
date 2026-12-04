@@ -1,0 +1,852 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 159,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestsupplier",
+      "slug": "bsh-gruppe-bosch-siemens-hausger-te",
+      "topic": "BSH-Gruppe: Bosch Siemens Hausgeräte",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "Encuentre proveedores especializados en componentes y soluciones para la industria de electrodomésticos, con énfasis en el ecosistema Bosch Siemens Hausgeräte. Esta categoría reúne distribuidores y fabricantes que ofrecen piezas técnicas, electrónica y servicios de suministro para el sector.",
+        "summary": "Los proveedores de esta categoría incluyen empresas alemanas y austriacas con certificaciones ISO relevantes como DIN EN ISO 9001:2008 y DIN EN ISO 14001. Chief Enterprises Europe GmbH destaca por su distribución de componentes electromecánicos de marcas como Bosch, mientras que Deisenhammer GmbH ofrece soluciones de goma y plástico para electrodomésticos. La red de suministro abarca desde Alemania hasta Austria, cubriendo necesidades industriales específicas del mercado de aparatos domésticos."
+      },
+      "entities": [
+        {
+          "company_id": "1442975",
+          "name": "Chief Enterprises Europe GmbH",
+          "cpp_url": "https://www.europages.es/es/company/chief-enterprises-europe-gmbh-1442975",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cfb5bc70-c981-47c7-8a67-8838c994849a.jpeg",
+          "city": "Ubstadt-Weiher",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 0.5,
+          "response_rate_label": "50 %",
+          "response_time": "48–72 horas",
+          "response_time_label": "48–72 horas",
+          "product_count": 40,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2001,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2008"
+          ],
+          "pitch": "Distribuidor europeo de componentes electromecánicos con más de 30 años.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Chief Enterprises es un distribuidor de componentes electromecánicos y electrónicos. Desde hace más de 30 años, somos socios de la industria en Europa y EE. UU. Como representación de fabricantes para Honeywell, Bosch y otros, suministramos a clientes de diversas industrias componentes de la más alta calidad. El enfoque está en - Interruptores - Sensores - Conectores - Relés - Contactores - Electrónica automotriz Además, fabricamos nuestra propia línea de módulos de distribución de energía para vehículos especiales. Junto con los componentes puros, ofrecemos a nuestros clientes el montaje específico de conjuntos en pequeñas series.",
+          "homepage": "http://www.chiefent.com/",
+          "fit_points": [
+            "Distribución componentes electromecánicos y electrónicos",
+            "Representación Honeywell, Bosch y otros",
+            "Fabricación módulos distribución energía vehículos especiales"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/34e47bb6-3d0e-4f0d-9290-e28552ebac39.jpeg",
+              "title": "Sensor de Fuerza FSS"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9e317e5b-807f-4bb6-995c-28c261364f73.jpeg",
+              "title": "Interruptor de seguridad GKME"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f566ba12-df96-47a1-8d24-503e1f26d6ff.jpeg",
+              "title": "Drucksensor TruStability"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4341daa1-d021-4425-8ead-2c4267f1772e.jpeg",
+              "title": "Hallsensor SS361RT/461RT"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/chief-enterprises-europe-gmbh-1442975"
+        },
+        {
+          "company_id": "131530",
+          "name": "Deisenhammer GmbH",
+          "cpp_url": "https://www.europages.es/es/company/deisenhammer-gmbh-131530",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a7220cd9-b016-4be5-b704-797cd1ee88d5.png",
+          "city": "Gunskirchen",
+          "country_code": "AT",
+          "country_name": "Austria",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 9,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1989,
+          "employees_label": "100–199",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [
+            "DIN EN ISO 14001",
+            "DIN EN ISO 9000"
+          ],
+          "pitch": "Soluciones globales de goma y plástico para electrodomésticos desde Austria.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "El Grupo Deisenhammer (DHG) es una empresa familiar de ámbito internacional, especializada en soluciones de goma y plástico para las industrias de electrodomésticos, movilidad e industrial. Con centros de producción en Austria, Eslovenia, Turquía y México, DHG ofrece una red de suministro global con fabricación local y su propia planta de mezcla. El portafolio incluye juntas, piezas moldeadas y componentes técnicos de goma, así como mezclas desarrolladas a medida que cumplen con los más altos estándares de la industria. Con más de 40 años de experiencia, DHG combina competencia en materiales, fabricación flexible y presencia internacional para proporcionar soluciones confiables para aplicaciones exigentes en todo el mundo.",
+          "homepage": "http://www.deisenhammer.at/",
+          "fit_points": [
+            "Soluciones goma y plástico electrodomésticos",
+            "Juntas piezas moldeadas componentes técnicos",
+            "Mezclas desarrolladas a medida industria"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7c583249-aca7-4065-9440-381bf21fc392.jpeg",
+              "title": "Diseño de herramientas y desarrollo de materiales"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/04793b98-ed8d-4fd8-8a74-cd436c2737a9.jpeg",
+              "title": "Entregas a nivel mundial"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/71f0de13-eea5-4045-8890-47aa8c996d6f.jpeg",
+              "title": "Series pequeñas a grandes"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/69d1132f-adbb-4122-9575-73d306275b80.jpeg",
+              "title": "Producción de ensamblaje"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/deisenhammer-gmbh-131530"
+        },
+        {
+          "company_id": "22387425",
+          "name": "Horus Trading GmbH",
+          "cpp_url": "https://www.europages.es/es/company/horus-trading-gmbh-22387425",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9d203dc5-48c0-48f0-90cb-9177232f10b9.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Mayorista B2B de electrodomésticos Bosch en Dortmund, Alemania.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Horus Trading GmbH es su socio B2B de confianza para la venta al por mayor de electrodomésticos de marcas globales líderes. Nuestra sede y almacén están en Dortmund, Alemania. Nuestra gama de productos incluye pequeños electrodomésticos (SDA), grandes electrodomésticos (MDA), dispositivos de cuidado personal, televisores y aires acondicionados de marcas como Bosch, Philips, Dyson, Samsung, Braun, OralB, DeLonghi, Siemens, Miele, Tefal, Ninja, Kitchenaid, Rowenta, iRobot, Roborock, Karcher y más de 50 más. Gracias a contratos logísticos especiales, ofrecemos envíos rápidos y rentables desde t",
+          "homepage": "",
+          "fit_points": [
+            "Venta al por mayor electrodomésticos globales",
+            "Pequeños grandes electrodomésticos cuidado personal"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/horus-trading-gmbh-22387425"
+        },
+        {
+          "company_id": "22377138",
+          "name": "SİENERJİ MEKATRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+          "cpp_url": "https://www.europages.es/es/company/si̇enerji̇-mekatroni̇k-sanayi̇-ve-ti̇caret-anoni̇m-şi̇rketi̇-22377138",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bd397e6a-5bff-488f-b243-1f99e03fb7a8.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Distribuidor turco especializado en productos Siemens de automatización industrial.",
+          "paid": false,
+          "src": "deapi",
+          "description": "SIENERJI MEKATRONIK AS es un distribuidor y exportador con sede en Turquía de componentes eléctricos y de automatización industrial, con un fuerte enfoque en los productos de Siemens. Fundada en 2016, nuestra empresa suministra una amplia gama de productos originales de Siemens de baja tensión, incluyendo contactores, interruptores automáticos, sistemas PLC (serie S7), relés y fuentes de alimentación. Apoyamos a mayoristas, empresas industriales y vendedores de comercio electrónico en toda Europa al proporcionar precios competitivos, entrega rápida y abastecimiento confiable. SIENERJI se co",
+          "homepage": "",
+          "fit_points": [
+            "Distribuidor componentes eléctricos automatización industrial",
+            "Productos originales Siemens baja tensión",
+            "Contactores PLC relés fuentes alimentación"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/si̇enerji̇-mekatroni̇k-sanayi̇-ve-ti̇caret-anoni̇m-şi̇rketi̇-22377138"
+        },
+        {
+          "company_id": "20163855",
+          "name": "DUEG STORE SRLS",
+          "cpp_url": "https://www.europages.es/es/company/dueg-store-srls-20163855",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/83e947a7-76f3-46ff-8297-7ad1038b9e59.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Tienda online de electrodomésticos enfocada en calidad y adaptación.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Duegstore.com La tienda online de electrodomésticos que siempre se adapta a sus necesidades Comprar un electrodoméstico no es una tarea sencilla: los electrodomésticos, tanto pequeños como grandes, son partes fundamentales de un hogar, alrededor de las cuales gira todo lo demás. Nuestra tienda online de electrodomésticos está a su disposición para garantizarle la máxima calidad a precios realmente convenientes. Al comprar con nosotros, podrá contar no solo con productos originales seleccionados según sus necesidades específicas, sino también con un servicio de asistencia técnica especializada",
+          "homepage": "",
+          "fit_points": [
+            "Tienda online electrodomésticos calidad precios",
+            "Asistencia técnica especializada productos originales"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/dueg-store-srls-20163855"
+        },
+        {
+          "company_id": "22183831",
+          "name": "ELVINCI.DE GMBH",
+          "cpp_url": "https://www.europages.es/es/company/elvinci-de-gmbh-22183831",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9f47a289-074f-40af-8ce2-f65d4266fc07.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Mayorista de retornos de electrodomésticos activo desde 1989 en Núremberg.",
+          "paid": false,
+          "src": "deapi",
+          "description": "elvinci GmbH es un mayorista B2B de mercancía de retorno clasificada con sede en Núremberg. Desde 1989, elvinci compra excedentes de electrónica, lotes especiales, sobreproducciones y mercancía de retorno en el área de electrodomésticos, pequeños electrodomésticos y multimedia de fabricantes, comerciantes en línea y proveedores de logística. Los comerciantes B2B registrados compran las paletas clasificadas en toda Europa a través de un canal B2B cerrado. Cliente en elvinci: Los compradores se benefician de total transparencia: Cada dispositivo se clasifica visualmente según el elvinci 7-Stufe",
+          "homepage": "",
+          "fit_points": [
+            "Mayorista B2B mercancía retorno clasificada",
+            "Excedentes electrónica lotes especiales sobreproducciones",
+            "Electrodomésticos multimedia paletas transparencia total"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/elvinci-de-gmbh-22183831"
+        },
+        {
+          "company_id": "22207370",
+          "name": "SABAF SPA",
+          "cpp_url": "https://www.europages.es/es/company/sabaf-spa-22207370",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d77a84e6-221e-4036-984b-174845a917d5.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Grupo italiano con 1.500 empleados y 13 plantas de producción.",
+          "paid": false,
+          "src": "deapi",
+          "description": "A partir de principios de la década de 2000, Sabaf, tradicionalmente especializada en el diseño y la producción de componentes para el sector de electrodomésticos de cocina a gas, comenzó a expandir continuamente su gama de productos. Actualmente, el Grupo Sabaf opera con más de 1,500 personas en 13 plantas de producción ubicadas en Italia, Polonia, Brasil, Turquía y China. Diseñamos y fabricamos grifos de gas y termostatos, quemadores tanto para uso doméstico como profesional, bisagras (para hornos, lavavajillas, lavadoras, microondas), temporizadores y controles electrónicos para hornos, cam",
+          "homepage": "",
+          "fit_points": [
+            "Componentes cocina gas diseño producción",
+            "Grifos termostatos quemadores bisagras temporizadores",
+            "Controles electrónicos hornos campanas extractoras"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/sabaf-spa-22207370"
+        },
+        {
+          "company_id": "20047456",
+          "name": "BOSCH INDUSTRIEKESSEL GMBH - INDUSTRIAL BOILERS",
+          "cpp_url": "https://www.europages.es/es/company/bosch-industriekessel-gmbh-industrial-boilers-20047456",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/108396d2-9191-4c0f-9319-02b883ec4b82.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Fabricante de calderas industriales con más de 150 años de historia.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Bosch Industriekessel GmbH, una empresa del Grupo Bosch Home Comfort, ha estado desarrollando y fabricando sistemas de calefacción y calor de proceso específicos para proyectos durante más de 150 años. En línea con su principio \"Inventado para la vida\", Bosch Industriekessel crea sistemas energéticos a prueba de futuro. Las calderas de vapor y agua caliente aumentan la eficiencia energética en la producción, edificios y redes de calefacción urbana, mediante el uso sostenible de la energía y la integración perfecta de aplicaciones de la Industria 4.0. Las soluciones de calefacción y calor de pr",
+          "homepage": "",
+          "fit_points": [
+            "Sistemas calefacción calor proceso proyectos",
+            "Calderas vapor agua caliente eficiencia",
+            "Integración Industria 4.0 aplicaciones sostenibles"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/bosch-industriekessel-gmbh-industrial-boilers-20047456"
+        },
+        {
+          "company_id": "20590984",
+          "name": "MÜLLER HAUSGERÄTE GMBH",
+          "cpp_url": "https://www.europages.es/es/company/m-ller-hausger-te-gmbh-20590984",
+          "logo_url": "",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Sin datos suficientes para generar una propuesta basada en hechos.",
+          "paid": false,
+          "src": "register",
+          "description": "",
+          "homepage": "",
+          "fit_points": [
+            "Sin datos suficientes para generar una propuesta basada en hechos."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/m-ller-hausger-te-gmbh-20590984"
+        },
+        {
+          "company_id": "22334524",
+          "name": "Elfi̇o Group İthalat İhracat Danişmanlik Sanayi̇ Ve Ti̇caret Li̇mited Şi̇rketi",
+          "cpp_url": "https://www.europages.es/es/company/elfio-group-ithalat-ihracat-danişmanlik-sanayi-ve-ticaret-limited-şirketi-22334524",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d2c152a7-7596-42c8-b7b4-6260071e410d.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Sin datos suficientes para generar una propuesta basada en hechos.",
+          "paid": false,
+          "src": "register",
+          "description": "En Elfio Group Company, estamos dando pasos firmes hacia adelante para alcanzar nuestros nuevos objetivos y aumentar el reconocimiento de nuestra marca en el campo de los \"Heating Elements\", \"Rocker Switches\", \"Power Sparks\" y \"Gas Armatures\" en Turquía. La satisfacción del cliente es nuestro principio principal, y la calidad sostenible en cada etapa. Como empresa, especialmente para la exportación, siempre estamos listos para ser su socio de soluciones con nuestro equipo experimentado. Nuestro objetivo es realizar cambios revolucionarios en algunos temas que son estándar. Estamos extremadamente seguros como personal e infraestructura. Damos importancia a nuestros clientes como principios de trabajo frente a nuestros competidores en las condiciones del mercado, siendo principios, honestos, abiertos y consistentes. Respetamos y valoramos el cumplimiento de nuestro negocio con la ley y la ética empresarial general. Ofrecemos el mejor servicio a nuestros valiosos socios comerciales con nuestra experiencia en nuestro campo de negocio. Continuamos avanzando en el mercado con nuestro personal experimentado sin comprometer la calidad. Proporcionamos la solución más precisa a las necesidades de nuestros clientes con nuestro enfoque de socio de soluciones. De esta manera, creemos que se pueden establecer asociaciones comerciales sostenibles durante muchos años. Nuestros productos tienen una gran demanda en los mercados de exportación. Nuestra intención es ser conocidos por vender solo productos de calidad. Conscientes de esta situación, estamos constantemente tratando de mejorar la calidad de nuestros productos.",
+          "homepage": "",
+          "fit_points": [
+            "Sin datos suficientes para generar una propuesta basada en hechos."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/elfio-group-ithalat-ihracat-danişmanlik-sanayi-ve-ticaret-limited-şirketi-22334524"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "1442975",
+            "name": "Chief Enterprises Europe GmbH",
+            "paid": true,
+            "owner_company_id": "805872",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cfb5bc70-c981-47c7-8a67-8838c994849a.jpeg",
+            "cpp_url": "https://www.europages.es/es/company/chief-enterprises-europe-gmbh-1442975"
+          },
+          {
+            "company_id": "131530",
+            "name": "Deisenhammer GmbH",
+            "paid": true,
+            "owner_company_id": "131530",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a7220cd9-b016-4be5-b704-797cd1ee88d5.png",
+            "cpp_url": "https://www.europages.es/es/company/deisenhammer-gmbh-131530"
+          },
+          {
+            "company_id": "132220643",
+            "name": "Multitech-Trading GmbH",
+            "paid": true,
+            "owner_company_id": "132220643",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/61f1461a-ccc6-4aee-af89-a2823840cf74.jpeg",
+            "cpp_url": "https://www.europages.es/es/company/multitech-trading-gmbh-22322684"
+          }
+        ],
+        "seats": [
+          "1442975",
+          "131530",
+          "132220643"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certificados",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasa de respuesta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tiempo de respuesta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Productos",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona de suministro",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "1442975",
+            "Name": "Chief Enterprises Europe GmbH",
+            "Standort (Ort, Land)": "Ubstadt-Weiher, Alemania",
+            "Zertifikate": [
+              "DIN EN ISO 9001:2008"
+            ],
+            "Antwortquote": "50 %",
+            "Antwortzeit": "48–72 horas",
+            "Produkte": 40,
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2001,
+            "Rollen": [
+              "Fabricante",
+              "Fabricación a medida",
+              "Distribuidor",
+              "Mayorista"
+            ]
+          },
+          {
+            "company_id": "131530",
+            "Name": "Deisenhammer GmbH",
+            "Standort (Ort, Land)": "Gunskirchen, Austria",
+            "Zertifikate": [
+              "DIN EN ISO 14001",
+              "DIN EN ISO 9000"
+            ],
+            "Produkte": 9,
+            "Liefergebiet": "Internacional",
+            "Gegründet": 1989,
+            "Rollen": [
+              "Fabricante"
+            ]
+          },
+          {
+            "company_id": "132220643",
+            "Name": "Multitech-Trading GmbH",
+            "Standort (Ort, Land)": "Allershausen, Alemania",
+            "Zertifikate": [],
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2001,
+            "Rollen": [
+              "Distribuidor",
+              "Mayorista",
+              "Servicio"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "1442975",
+            "points": [
+              "Distribución componentes electromecánicos y electrónicos",
+              "Representación Honeywell, Bosch y otros",
+              "Fabricación módulos distribución energía vehículos especiales"
+            ]
+          },
+          {
+            "company_id": "131530",
+            "points": [
+              "Soluciones goma y plástico electrodomésticos",
+              "Juntas piezas moldeadas componentes técnicos",
+              "Mezclas desarrolladas a medida industria"
+            ]
+          },
+          {
+            "company_id": "132220643",
+            "points": [
+              "Somos su proveedor especializado B2B de materiales de instalación de alta calidad y tecnología de automatización moderna en el ámbito de la electricidad y la electrónica. Nuestro enfoque está en el suministro confiable de empresas industriales, talleres, fabricantes de armarios de control e integradores de sistemas con componentes de marca de los principales fabricantes, entre ellos SIEMENS, WAGO, Phoenix Contact, Harting, Lapp, Weidmüller, HellermannTyton, Hager, Finder, ABB, DEHN, Schneider Electric, entre otros. Ofrecemos tanto productos en stock para necesidades inmediatas como entregas personalizadas según los requisitos del proyecto: de manera eficiente, flexible y a través de múltiples fabricantes. Nuestra gama incluye, entre otros: ➤ Material de instalación y tecnología de cableado ➤ Tecnología de control y componentes de PLC ➤ Bornes de conexión, relés, productos para rieles DIN ➤ Cables, conductores, conectores, terminales ➤ Dispositivos de protección y conmutación, protección contra sobretensiones Tiempos de entrega cortos, asesoramiento personal y alta disponibilidad: su comercio mayorista técnico para electrónica industrial con sistema."
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Necesita componentes electromecánicos y electrónicos para automoción",
+          "company_id": "1442975",
+          "name": "Chief Enterprises Europe GmbH",
+          "url": "https://www.europages.es/es/company/chief-enterprises-europe-gmbh-1442975",
+          "points": [
+            "Interruptores, sensores y conectores",
+            "Relés y contactores industriales",
+            "Electrónica automotriz de alta calidad"
+          ]
+        },
+        {
+          "if": "Busca soluciones técnicas de goma y plástico a medida",
+          "company_id": "131530",
+          "name": "Deisenhammer GmbH",
+          "url": "https://www.europages.es/es/company/deisenhammer-gmbh-131530",
+          "points": [
+            "Red de suministro global con fabricación local",
+            "Propia planta de mezcla de materiales",
+            "Piezas moldeadas para movilidad e industrial"
+          ]
+        },
+        {
+          "if": "Requiere distribución mayorista B2B de electrodomésticos nuevos",
+          "company_id": "22387425",
+          "name": "Horus Trading GmbH",
+          "url": "https://www.europages.es/es/company/horus-trading-gmbh-22387425",
+          "points": [
+            "Sede y almacén en Dortmund, Alemania",
+            "Televisores y aires acondicionados disponibles",
+            "Marcas líderes como Philips y Dyson"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué certificados tienen los proveedores?",
+          "a": "Gustav Ehlert GmbH & Co. KG cuenta con 3 certificados, entre ellos FSSC 22000, DE-ÖKO, ISO 22000."
+        },
+        {
+          "q": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+          "a": "Chief Enterprises Europe GmbH tiene una tasa de respuesta del 50 %."
+        },
+        {
+          "q": "¿De dónde vienen los proveedores?",
+          "a": "Los proveedores provienen de Alemania (9), Austria (1)."
+        },
+        {
+          "q": "¿Cómo se seleccionan los proveedores?",
+          "a": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "1442975",
+          "name": "Chief Enterprises Europe GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/34e47bb6-3d0e-4f0d-9290-e28552ebac39.jpeg",
+          "title": "Sensor de Fuerza FSS",
+          "cpp_url": "https://www.europages.es/es/company/chief-enterprises-europe-gmbh-1442975"
+        },
+        {
+          "company_id": "131530",
+          "name": "Deisenhammer GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7c583249-aca7-4065-9440-381bf21fc392.jpeg",
+          "title": "Diseño de herramientas y desarrollo de materiales",
+          "cpp_url": "https://www.europages.es/es/company/deisenhammer-gmbh-131530"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "BSH-Gruppe: Bosch Siemens Hausgeräte",
+        "slug": "bsh-gruppe-bosch-siemens-hausger-te",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestsupplier/bsh-gruppe-bosch-siemens-hausger-te",
+        "og_title": "Proveedores de la BSH-Gruppe: Bosch Siemens Hausgeräte",
+        "og_description": "Compare proveedores para BSH. Empresas con certificaciones ISO y presencia en Alemania y Austria. Encuentre socios verificados ahora. Proveedores comparados.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestsupplier/bsh-gruppe-bosch-siemens-hausger-te",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué certificados tienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Gustav Ehlert GmbH & Co. KG cuenta con 3 certificados, entre ellos FSSC 22000, DE-ÖKO, ISO 22000."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Chief Enterprises Europe GmbH tiene una tasa de respuesta del 50 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿De dónde vienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los proveedores provienen de Alemania (9), Austria (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se seleccionan los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Chief Enterprises Europe GmbH",
+                "url": "https://www.europages.es/es/company/chief-enterprises-europe-gmbh-1442975"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Deisenhammer GmbH",
+                "url": "https://www.europages.es/es/company/deisenhammer-gmbh-131530"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Horus Trading GmbH",
+                "url": "https://www.europages.es/es/company/horus-trading-gmbh-22387425"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "SİENERJİ MEKATRONİK SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+                "url": "https://www.europages.es/es/company/si̇enerji̇-mekatroni̇k-sanayi̇-ve-ti̇caret-anoni̇m-şi̇rketi̇-22377138"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "DUEG STORE SRLS",
+                "url": "https://www.europages.es/es/company/dueg-store-srls-20163855"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "ELVINCI.DE GMBH",
+                "url": "https://www.europages.es/es/company/elvinci-de-gmbh-22183831"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "SABAF SPA",
+                "url": "https://www.europages.es/es/company/sabaf-spa-22207370"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "BOSCH INDUSTRIEKESSEL GMBH - INDUSTRIAL BOILERS",
+                "url": "https://www.europages.es/es/company/bosch-industriekessel-gmbh-industrial-boilers-20047456"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "MÜLLER HAUSGERÄTE GMBH",
+                "url": "https://www.europages.es/es/company/m-ller-hausger-te-gmbh-20590984"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Elfi̇o Group İthalat İhracat Danişmanlik Sanayi̇ Ve Ti̇caret Li̇mited Şi̇rketi",
+                "url": "https://www.europages.es/es/company/elfio-group-ithalat-ihracat-danişmanlik-sanayi-ve-ticaret-limited-şirketi-22334524"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "BSH-Gruppe: Bosch Siemens Hausgeräte",
+                "item": "https://www.europages.es/es/bestsupplier/bsh-gruppe-bosch-siemens-hausger-te"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "BSH-Gruppe: Bosch Siemens Hausgeräte",
+            "url": ""
+          }
+        ],
+        "title": "Proveedores BSH: Bosch Siemens Hausgeräte – proveedores B2B comparados",
+        "description": "Compare proveedores para BSH. Datos de AT y DE con certificaciones ISO 9001/14001. Solicite presupuestos a los mejores socios industriales hoy mismo.",
+        "h1": "Proveedores para BSH (Bosch Siemens)"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/es/showroom/jysk-beistelltisch",
+          "name": "Jysk Beistelltisch",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/immobilien-anwalt-mallorca",
+          "name": "immobilien anwalt mallorca",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/sofa-haus-elche",
+          "name": "sofa haus elche",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/dewit-2000",
+          "name": "Dewit 2000",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/littmann-stethoskop",
+          "name": "littmann stethoskop",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/grupo-electrogeno-10kva.html",
+          "name": "grupo electrogeno 10kva",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/jysk-cestas",
+          "name": "jysk cestas",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/mesa-redonda-extensible-jysk",
+          "name": "mesa redonda extensible jysk",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/hhc-vape-lisbon",
+          "name": "hhc vape lisbon",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/industrielle-staubsauger.html",
+          "name": "industrielle staubsauger",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/vallas-preis-laufmeter",
+          "name": "vallas preis laufmeter",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/esim-china",
+          "name": "eSIM China",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/venum-boxhandschuhe-15-oz",
+          "name": "venum boxhandschuhe 15 oz",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/jungheinrich.html",
+          "name": "jungheinrich",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/ducray-dexyane-med",
+          "name": "ducray dexyane med",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/beste-elektro-scooter",
+          "name": "beste elektro scooter",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/knapp-iberica.html",
+          "name": "knapp iberica",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/knapp-iberica",
+          "name": "Knapp Ibérica",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/reebok-zigtech.html",
+          "name": "reebok zigtech",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/dali-spektor-1",
+          "name": "dali spektor 1",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

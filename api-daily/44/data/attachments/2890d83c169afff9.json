@@ -1,0 +1,961 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 161,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestsupplier",
+      "slug": "aceros-e-hierros-de-hispania",
+      "topic": "Aceros e Hierros de Hispania",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "Esta página presenta proveedores especializados en acero e hierro de Hispania y sus regiones vecinas. Descubre distribuidores y fabricantes con amplia experiencia en materiales siderúrgicos certificados.",
+        "summary": "Los proveedores listados ofrecen una variedad de productos que incluyen aceros inoxidables, especiales y materiales de alto rendimiento como titanio y aleaciones de níquel. Las empresas operan desde almacenes modernos con servicios de corte a medida y distribución internacional. Se destaca la disponibilidad de certificaciones de calidad como ISO 9001 y normas específicas para sectores exigentes como la aviación."
+      },
+      "entities": [
+        {
+          "company_id": "541524",
+          "name": "Inox Stahlgesellschaft mbH",
+          "cpp_url": "https://www.europages.es/es/company/inox-stahlgesellschaft-mbh-541524",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e21b33a4-95cf-49e8-b60d-466cb2a6d673.gif",
+          "city": "Nürtingen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 0.6,
+          "response_rate_label": "60 %",
+          "response_time": "> 72 horas",
+          "response_time_label": "> 72 horas",
+          "product_count": 4,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1977,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Distribuye aceros certificados con servicio de corte y reetiquetado TÜV.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Comercio de aceros inoxidables certificados y materiales especiales como titanio, Hastelloy, tungsteno, tantalio, etc. Servicio de corte para aceros inoxidables. Reetiquetado con certificado TÜV. También normas extranjeras. INOX es distribuidor de aceros inoxidables de alta calidad y certificados. Ofrecemos asesoramiento independiente y resolvemos sus problemas en todas las cuestiones de adquisición y aplicación de materiales resistentes a la corrosión y ácidos. Ofrecemos una gama única de dimensiones y variedad de aceros. Nuestros productos en stock están certificados y equipados con certificados de aceptación. El reetiquetado se realiza con certificado TÜV.",
+          "homepage": "http://www.inox-stahl.de/",
+          "fit_points": [
+            "Distribución de aceros inoxidables y materiales especiales",
+            "Servicio de corte para aceros inoxidables",
+            "Asesoramiento en materiales resistentes a corrosión"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5e990838-3dbe-44c6-ae30-855a28eac09a.jpeg",
+              "title": "Empresa"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/57ed5ed1-9eab-4cd2-b69f-87246724e495.jpeg",
+              "title": "Ejemplo de producto Inox"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/inox-stahlgesellschaft-mbh-541524"
+        },
+        {
+          "company_id": "20041657",
+          "name": "FUNSAN FUNDICIONES SAN ANTONIO DE URKIOLA",
+          "cpp_url": "https://www.europages.es/es/company/funsan-fundiciones-san-antonio-de-urkiola-20041657",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9941e5b8-f64e-4799-9096-73615185e69e.gif",
+          "city": "Durango-Vizcaya",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 8,
+          "distribution_area": "",
+          "distribution_area_label": "",
+          "founding_year": 1958,
+          "employees_label": "",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Fundición de hierro gris hasta 35.000 kg mediante moldeo manual.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Empresa fundada en 1958, localizada en Durango (Bizkaia), con una superficie total de 30.000 m², dedicada a la producción de hierro gris laminar y nodular mediante moldeo manual. Piezas de moldeo manual para componentes de máquinas, con modelos de madera y poliestireno. Desde 1.000 Kg. hasta 35.000 Kg. Productos principales: bancadas de centros de mecanizado, bancadas y columnas, mesas...",
+          "homepage": "http://www.funsan.com/",
+          "fit_points": [
+            "Producción de hierro gris laminar y nodular",
+            "Moldeo manual de piezas grandes hasta 35 toneladas",
+            "Fabricación de bancadas y columnas de máquinas"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7bfd4c52-c85f-41a3-b275-1f96218b28c9.jpeg",
+              "title": "Fundiciones en bruto y especiales"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/59a23a51-86c9-4d6e-b93f-ab16dd52586c.jpeg",
+              "title": "Fundiciones en bruto y especiales"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f677a83e-3aa9-4f67-9f3e-f6136b635719.jpeg",
+              "title": "Fundiciones en bruto y especiales"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9796d932-d41e-49d7-886b-30b862f67fb7.jpeg",
+              "title": "Fundiciones en bruto y especiales"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/funsan-fundiciones-san-antonio-de-urkiola-20041657"
+        },
+        {
+          "company_id": "3202781",
+          "name": "HIERROS Y TUBOS LORCA SL",
+          "cpp_url": "https://www.europages.es/HIERROS-Y-TUBOS-LORCA-SL/ESP188478-000020661001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8c6860ad-e512-41bc-af2b-7090f30ab32b.gif",
+          "city": "Humanes-Madrid",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [
+            "Distribuidor"
+          ],
+          "certificates": [],
+          "pitch": "Comercializa materiales siderúrgicos desde almacén activo en Madrid desde 1988.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Somos Hierros y Tubos Lorca S.L, una empresa especializada en la comercialización y distribución de materiales siderúrgicos desde nuestro almacén en Humanes de Madrid, abierto en 1988 y desde el que realizamos nuestra actividad empresarial ampliando nuestra actividad, infraestructuras y centros de almacenamiento para ofrecer un servicio de calidad a nuestros clientes. En la actualidad Hierros y Tubos Lorca cuenta con unas modernas instalaciones de 9000 metros cuadrados. Se distingue por tener una enorme diversidad de productos y por mantener un gran volumen de stock, consiguiendo así una gran rapidez en el suministro y solución de sus necesidades. Nos adaptamos a lo que requiera el mercado para buscar el incremento de nuestra eficacia, para lo que disponemos de 2 líneas de corte para vigas y perfiles, línea de corte con cizalla, plegado y punzonado, así como corte en oxicorte y plasma. Para la distribución de los productos en Hierros y Tubos Lorca disponemos de una flota de camiones con grúa, garantizando de este modo la máxima prontitud y agilidad en la entrega de los mismos. Efectuamos el reparto a diario, tanto para pequeños pedidos, como para pedidos de gran tonelaje, alcanzando así un alto nivel de satisfacción de nuestros clientes. En Hierros y Tubos Lorca S.L no sólo nos limitamos a la comercialización y distribución de nuestros productos, sino que también le ofrecemos una atención personalizada mediante profesionales altamente cualificados. Contáctenos.",
+          "homepage": "https://www.hytlorca.com/",
+          "fit_points": [
+            "Comercialización y distribución de materiales siderúrgicos",
+            "Gran volumen de stock con diversidad de productos",
+            "Instalaciones modernas de almacenamiento amplias"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/HIERROS-Y-TUBOS-LORCA-SL/ESP188478-000020661001.html"
+        },
+        {
+          "company_id": "168606",
+          "name": "tk accelis Materials GmbH, Zweigniederlassung Eisenmetall",
+          "cpp_url": "https://www.europages.es/es/company/tk-accelis-materials-gmbh-zweigniederlassung-eisenmetall-1667970",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6f614fd1-83ea-44dc-9704-91fe763a94fe.jpeg",
+          "city": "Stuttgart",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1955,
+          "employees_label": "50–99",
+          "roles": [
+            "Fabricante",
+            "Servicio",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [
+            "ISO 9001:2015",
+            "ISO 45001",
+            "Cleanrom Certification"
+          ],
+          "pitch": "Ofrece semielaborados metálicos gracias a décadas de experiencia comercial.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Como uno de los principales comerciantes de metales, no solo contamos con décadas de experiencia en metales no ferrosos, sino también con una amplia gama de semielaborados de metal. Gracias a la colaboración a largo plazo con fábricas manufactureras y socios del comercio de metales, tenemos excelentes contactos en el mercado de aprovisionamiento. Por lo tanto, soluciones especiales y necesidades urgentes pueden realizarse a corto plazo. Un pensamiento de servicio contemporáneo es más que la provisión y el comercio de materiales. Como buenos asesores y solucionadores de problemas, consideramos sus requisitos como nuestra tarea. A menudo, es la combinación perfecta la que convierte el servicio en un rendimiento de calidad: tener el producto deseado con la calidad adecuada en el momento correcto y al precio correcto. Le suministramos aluminio, cobre, latón, bronce, alpaca, acero inoxidable y muchos otros materiales o aleaciones especiales en forma de bandas, chapas, placas, barras, tubos, perfiles, entre otros. No solo ofrecemos productos estándar, sino también diámetros menos comunes, delgados y gruesos, dimensiones intermedias y especiales, formatos especiales, así como productos especiales. Aproveche el servicio de asesoramiento de nuestros experimentados especialistas en metales, ya sea que se trate de aleaciones sin plomo o de las aplicaciones de diferentes aleaciones o resistencias. La elección del material adecuado le ayuda a optimizar sus procesos de procesamiento.",
+          "homepage": "http://www.eisenmetall.de/",
+          "fit_points": [
+            "Comercio de metales no ferrosos y semielaborados",
+            "Soluciones especiales mediante red de proveedores",
+            "Asesoramiento técnico para necesidades urgentes"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/tk-accelis-materials-gmbh-zweigniederlassung-eisenmetall-1667970"
+        },
+        {
+          "company_id": "2920137",
+          "name": "BETTINELLI ACCIAI SRL",
+          "cpp_url": "https://www.europages.es/BETTINELLI-ACCIAI-SRL/SEAC000325094-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b637fafc-c531-4655-84ef-2efaf69111b9.jpeg",
+          "city": "Jerago Con Orago",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "founding_year": 1958,
+          "employees_label": "",
+          "roles": [
+            "Distribuidor"
+          ],
+          "certificates": [],
+          "pitch": "Especialista en aceros forjados y tubos mecánicos con entrega inmediata.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La empresa Bettinelli Acciai srl está especializada en el comercio de aceros comunes, especiales, inoxidables y tubos para trabajos mecánicos. Desde 1958, opera con éxito en este sector. Dispone, en su almacén, de una amplia gama dimensional de barras forjadas, laminadas, trefiladas y rectificadas; disponibles para entrega inmediata, también tubos mecánicos SS y barras cromadas. La empresa cuenta con un departamento de corte a medida completamente automatizado, capaz de proporcionar al cliente cortes individuales y en serie. Todos los materiales son de primera calidad y están acompañados de certificaciones originales de las principales acerías italianas y europeas; estos son rigurosamente controlados y rastreados a través de un sistema organizado de etiquetado mediante códigos de barras.",
+          "homepage": "https://www.bettinelliacciai.com/azienda/",
+          "fit_points": [
+            "Comercio de aceros comunes, especiales e inoxidables",
+            "Barras forjadas, laminadas, trefiladas y cromadas",
+            "Corte a medida automatizado individual o serie"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/BETTINELLI-ACCIAI-SRL/SEAC000325094-001.html"
+        },
+        {
+          "company_id": "1726584",
+          "name": "FER & NOX",
+          "cpp_url": "https://www.europages.es/FER-NOX/00000004771505-544269001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9e87326a-5889-47bc-8ad9-fea3def74e55.gif",
+          "city": "Evere",
+          "country_code": "BE",
+          "country_name": "Bélgica",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nacional",
+          "distribution_area_label": "Nacional",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Realiza trabajos artesanales en acero e inox para construcción metálica.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La empresa FER&NOX siempre ha puesto un gran énfasis en transmitir un saber hacer artesanal, especialmente en el trabajo de la ferronería y la construcción metálica. Gracias a esto, podemos realizar todo tipo de trabajos a la antigua, hechos a mano. También hemos evolucionado para adaptarnos y utilizar los materiales y formas actuales. Por lo tanto, realizaremos para usted en acero, inox: - Barandillas, - Portones, - Vitrinas, - Distribución, - Mobiliario, - Mezzaninas, - Escaleras, - Lámparas, - Jardín de invierno, - Construcciones metálicas, - Tabiques y ventanales. Visítenos en: www.fer-inox.be",
+          "homepage": "http://fer-inox.be/",
+          "fit_points": [
+            "Ferronería artesanal y construcción metálica",
+            "Fabricación a mano de barandillas y portones",
+            "Mobiliario y estructuras en acero e inox"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/FER-NOX/00000004771505-544269001.html"
+        },
+        {
+          "company_id": "22295973",
+          "name": "METALYNS",
+          "cpp_url": "https://www.europages.es/es/company/metalyns-22295973",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e2b20278-82a4-4036-a6ea-79fbfc4cfbd0.jpeg",
+          "city": "LIEGE",
+          "country_code": "BE",
+          "country_name": "Bélgica",
+          "response_rate": 0.95,
+          "response_rate_label": "95 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 26,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [],
+          "pitch": "Distribuye aceros inoxidables y aleaciones especiales con oficinas internacionales.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Metalyns es una empresa belga especializada en el almacenamiento y la distribución de aceros inoxidables y aleaciones especiales: 304L, 316L, 316Ti, 904L, duplex 1.4462, super duplex 1.4410/1.4501, aleaciones de níquel, titanio, bronce, y aceros anti-desgaste (HB 400, 450, 500) y refractarios (309, 310S). Contamos con oficinas en Bélgica, en el Magreb y en Oriente Medio, lo que nos permite atender las necesidades de nuestros clientes a nivel internacional. Realizamos entregas en Europa, así como en Egipto, Túnez, Argelia, Marruecos y en otras partes de África y Oriente Medio. Disponemos de una amplia gama de productos en stock y fabricados a medida • Tubos soldados (1/2'' hasta 48''/DN 15 hasta DN 1200) • Tubos sin soldadura (1/2'' hasta 12''/DN 15 hasta DN 300) • Barras macizas estiradas, laminadas y forjadas hasta un diámetro de 650 • Preformas huecas sin soldadura • Codos 45°, 90°, 180° • Bridas y accesorios según normas EN y ASTM • Planchas y cintas Lista no exhaustiva de calidades ofrecidas • Inox refractarios 1.4828 (309/X15CrNiSi20-12), 1.4845 (310S/X12CrNi25-21) • Inox super austeníticos 904L (UB6/1.4539), SMO254 (1.4547/X1CrNiMoCuN 20-18-7) • Bronce CuSn12 • Aleaciones de Titanio según B265 Gr.2, B381 F.2 • Duplex 1.4462 (S31803/X2CrNiMoN22-5-3), y Super Duplex 1.4410 (F53/S32750/X2CrNiMoN25-7-4), 1.4501 (F55/X2CrNiMoCuWN25-7-4) • Inconel® 600/625 (2.4816/2.4856) • Hastelloy® C276 y C22 (2.4819/2.4602) • Hardox® 400, 450, 500",
+          "homepage": "https://metalyns.be/",
+          "fit_points": [
+            "Almacenamiento de aceros inoxidables y aleaciones especiales",
+            "Suministro de titanio, bronce y aceros refractarios",
+            "Distribución internacional en Europa, África y Oriente Medio"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, DDP, DAP, EXW, FOB"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1399c832-6ef3-4323-9e3b-d27f8ac98283.jpeg",
+              "title": "Barras de acero inoxidable"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d5e29508-a827-408b-aa81-2336c0d4e7f9.jpeg",
+              "title": "Tuberías sin costura"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bc72afb0-7fa9-4947-a82e-cda882c6f9ad.png",
+              "title": "Tuberías"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6ba39418-88f9-45fd-8c84-fed17538e474.jpeg",
+              "title": "Tubo soldado"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/metalyns-22295973"
+        },
+        {
+          "company_id": "546989",
+          "name": "S+D METALS GmbH",
+          "cpp_url": "https://www.europages.es/es/company/sd-metals-gmbh-546989",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/62a6eebc-62e9-4a28-8fc6-14dfba451bf0.png",
+          "city": "Stelle",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 27,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1997,
+          "employees_label": "20–49",
+          "roles": [
+            "Servicio",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [
+            "QSF-D",
+            "DIN EN ISO 14001:2015",
+            "ISO 9001",
+            "DIN EN 9120",
+            "Umstempelbescheinigung",
+            "EN 10204-3.1",
+            "DIN EN 764-5",
+            "ISO 14001"
+          ],
+          "pitch": "Provee titanio, níquel y cobalto para aviación, medicina y energía.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "S+D METALS – Su especialista en almacenamiento y servicios para materiales de alto rendimiento S+D es uno de los mayores proveedores europeos de materiales metálicos de alto rendimiento. Mantenemos un amplio programa de titanio y aleaciones de titanio, aleaciones de níquel y cobalto, así como aceros inoxidables especiales para la aviación, medicina, industria, automovilismo y energía del hidrógeno. Diversidad de sectores: Aviación y espacio, automovilismo, tecnología médica, tecnología de defensa, química/ingeniería de procesos, offshore y petroquímica, generación de energía, industria automotriz, construcción de plantas, así como universidades y centros de investigación. Entrega rápida y servicio de corte Gracias a nuestro gran almacén de aleaciones de titanio y níquel, garantizamos un suministro just-in-time y tiempos de entrega extremadamente cortos. En nuestros centros de servicio, cortamos varillas y placas de manera precisa a medida; a través de socios, realizamos semielaborados cortados por chorro de agua según DXF/CAD, así como cortes de banda. Calidad certificada Nuestros clientes se benefician de especialistas en productos experimentados y procesos certificados: ISO 9001, EN 9120 (aviación), ISO 14001 (gestión ambiental). Presencia internacional Sede y almacén: Stelle cerca de Hamburgo, segunda sucursal: Düsseldorf. Otras ubicaciones: Reino Unido, Francia, Italia, República Checa y Vietnam – para cadenas de suministro confiables en toda Europa.",
+          "homepage": "https://www.sd-metals.com/de",
+          "fit_points": [
+            "Proveedores de materiales metálicos de alto rendimiento",
+            "Aplicaciones en aviación, medicina y energía"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/98d1c5cf-b490-4eaf-91a4-364d3ae20e10.jpeg",
+              "title": "Acero inoxidable especial para aviación|industria"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f59ae674-d6bb-4574-80f2-2ade65466e7e.jpeg",
+              "title": "Imagen"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d25d9efe-aded-4d3a-bd0f-5a6d1a523002.jpeg",
+              "title": "Aleaciones de níquel y cobalto"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/00983c49-9169-424b-9d3f-e90ca13385fa.jpeg",
+              "title": "Aleaciones de Titanio para Aeroespacial"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/sd-metals-gmbh-546989"
+        },
+        {
+          "company_id": "22402222",
+          "name": "Aquitaine de Commerce International SAS",
+          "cpp_url": "https://www.europages.es/es/company/aquitaine-de-commerce-international-sas-22402222",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/de48afba-4bc5-421b-833f-1da4f9372ac1.webp",
+          "city": "Andernos les Bains",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate": 0.72,
+          "response_rate_label": "72 %",
+          "response_time": "24–48 horas",
+          "response_time_label": "24–48 horas",
+          "product_count": 50,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2003,
+          "employees_label": "5–9",
+          "roles": [
+            "Mayorista",
+            "Distribuidor",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Exporta aceros de construcción a 58 países desde su fundación.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fundada en 2003, ACI (Aquitaine de Commerce International) se especializa en el comercio internacional y la exportación de aceros para la construcción hacia territorios lejanos o de difícil acceso. Desde hace más de 20 años, comerciantes, ferreterías y empresas de la construcción de 58 países confían en su experiencia, especialmente en los DOM-TOM, islas y diferentes destinos internacionales. Gracias a una red estructurada de proveedores y socios, ACI ofrece un servicio de sourcing multiproducto completamente personalizado. Más allá de los aceros de construcción, la empresa puede proporcionar herramientas, equipos de protección individual (EPI), ferretería, materiales aislantes, equipos de obra y numerosos productos complementarios adaptados a las necesidades de cada cliente. ACI se encarga tanto de pequeños pedidos como de aprovisionamientos a gran escala, desde el contenedor de 20 pies multirreferencias hasta programas de compra plurianuales. Su experiencia en optimización de carga permite agrupar el acero y otras mercancías en un mismo contenedor para reducir los costos logísticos por tonelada o por pedido. Desde la búsqueda de productos hasta el envío consolidado, ACI acompaña a sus clientes en la seguridad de sus aprovisionamientos internacionales.",
+          "homepage": "https://aci-steel.com/",
+          "fit_points": [
+            "Exportación de aceros para la construcción",
+            "Sourcing multiproducto personalizado internacional",
+            "Enfoque en territorios lejanos y difíciles acceso"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CIF, FOB, FCA"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a6a0ec62-96fb-4f00-a32e-914b51c82f04.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f5634574-a8a2-412d-a5b5-bbd54119b168.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1db61232-0980-4833-8496-361d35a58ce8.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/02247102-853e-4dc9-9c75-1e5904ee9972.jpeg",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/aquitaine-de-commerce-international-sas-22402222"
+        },
+        {
+          "company_id": "55278",
+          "name": "Bandstahlhandel A.F. Hofmann",
+          "cpp_url": "https://www.europages.es/es/company/bandstahlhandel-af-hofmann-657690",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6b2396a4-fcb1-481b-8720-3942aa3b59f3.gif",
+          "city": "Kaufbeuren",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2002,
+          "employees_label": "1–4",
+          "roles": [
+            "Distribuidor",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Suministra cintas y barras de acero inoxidable en cantidades pequeñas.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "CINTAS – BARRAS – ALAMBRE – PLANCHAS Cintas, barras, alambre y planchas de: •Acero inoxidable •Acero de uso – Acero tratado – Acero para resortes •Banda fría también con acabado superficial •Metales no ferrosos Nos consideramos un comerciante y socio regional para toda la industria de procesamiento de metales. Nuestras fortalezas radican en la provisión de cantidades pequeñas y de prueba, entrega de la más alta calidad, cercanía al cliente y cumplimiento de plazos.",
+          "homepage": "http://www.bandstahlhandel.de/",
+          "fit_points": [
+            "Venta de cintas, barras, alambre y planchas",
+            "Acero inoxidable, tratado y para resortes",
+            "Provisión de cantidades pequeñas y prueba"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/bandstahlhandel-af-hofmann-657690"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "541524",
+            "name": "Inox Stahlgesellschaft mbH",
+            "paid": true,
+            "owner_company_id": "541524",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e21b33a4-95cf-49e8-b60d-466cb2a6d673.gif",
+            "cpp_url": "https://www.europages.es/es/company/inox-stahlgesellschaft-mbh-541524"
+          },
+          {
+            "company_id": "20041657",
+            "name": "FUNSAN FUNDICIONES SAN ANTONIO DE URKIOLA",
+            "paid": true,
+            "owner_company_id": "20041657",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9941e5b8-f64e-4799-9096-73615185e69e.gif",
+            "cpp_url": "https://www.europages.es/es/company/funsan-fundiciones-san-antonio-de-urkiola-20041657"
+          },
+          {
+            "company_id": "3202781",
+            "name": "HIERROS Y TUBOS LORCA SL",
+            "paid": true,
+            "owner_company_id": "817780",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8c6860ad-e512-41bc-af2b-7090f30ab32b.gif",
+            "cpp_url": "https://www.europages.es/HIERROS-Y-TUBOS-LORCA-SL/ESP188478-000020661001.html"
+          }
+        ],
+        "seats": [
+          "541524",
+          "20041657",
+          "3202781"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasa de respuesta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tiempo de respuesta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Productos",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona de suministro",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "541524",
+            "Name": "Inox Stahlgesellschaft mbH",
+            "Standort (Ort, Land)": "Nürtingen, Alemania",
+            "Antwortquote": "60 %",
+            "Antwortzeit": "> 72 horas",
+            "Produkte": 4,
+            "Liefergebiet": "Internacional",
+            "Gegründet": 1977,
+            "Rollen": [
+              "Fabricante"
+            ]
+          },
+          {
+            "company_id": "20041657",
+            "Name": "FUNSAN FUNDICIONES SAN ANTONIO DE URKIOLA",
+            "Standort (Ort, Land)": "Durango-Vizcaya, España",
+            "Produkte": 8,
+            "Liefergebiet": "",
+            "Gegründet": 1958,
+            "Rollen": [
+              "Fabricante"
+            ]
+          },
+          {
+            "company_id": "3202781",
+            "Name": "HIERROS Y TUBOS LORCA SL",
+            "Standort (Ort, Land)": "Humanes-Madrid, España",
+            "Rollen": [
+              "Distribuidor"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "541524",
+            "points": [
+              "Distribución de aceros inoxidables y materiales especiales",
+              "Servicio de corte para aceros inoxidables",
+              "Asesoramiento en materiales resistentes a corrosión"
+            ]
+          },
+          {
+            "company_id": "20041657",
+            "points": [
+              "Producción de hierro gris laminar y nodular",
+              "Moldeo manual de piezas grandes hasta 35 toneladas",
+              "Fabricación de bancadas y columnas de máquinas"
+            ]
+          },
+          {
+            "company_id": "3202781",
+            "points": [
+              "Comercialización y distribución de materiales siderúrgicos",
+              "Gran volumen de stock con diversidad de productos",
+              "Instalaciones modernas de almacenamiento amplias"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Necesito titanio y aleaciones para sector médico o hidrógeno.",
+          "company_id": "546989",
+          "name": "S+D METALS GmbH",
+          "url": "https://www.europages.es/es/company/sd-metals-gmbh-546989",
+          "points": [
+            "Materiales de alto rendimiento metálicos",
+            "Especialista en tecnología médica"
+          ]
+        },
+        {
+          "if": "Requiero barras cromadas con entrega inmediata desde almacén.",
+          "company_id": "2920137",
+          "name": "BETTINELLI ACCIAI SRL",
+          "url": "https://www.europages.es/BETTINELLI-ACCIAI-SRL/SEAC000325094-001.html",
+          "points": [
+            "Disponibilidad inmediata de stock",
+            "Tubos mecánicos SS disponibles"
+          ]
+        },
+        {
+          "if": "Busco fundición manual de piezas grandes hasta 35 toneladas.",
+          "company_id": "20041657",
+          "name": "FUNSAN FUNDICIONES SAN ANTONIO DE URKIOLA",
+          "url": "https://www.europages.es/es/company/funsan-fundiciones-san-antonio-de-urkiola-20041657",
+          "points": [
+            "Modelos de madera y poliestireno",
+            "Componentes para máquinas industriales"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué certificados tienen los proveedores?",
+          "a": "S+D METALS GmbH cuenta con 8 certificados, entre ellos QSF-D, DIN EN ISO 14001:2015, ISO 9001."
+        },
+        {
+          "q": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+          "a": "CROMOMED, S.A. tiene una tasa de respuesta del 100 %."
+        },
+        {
+          "q": "¿De dónde vienen los proveedores?",
+          "a": "Los proveedores provienen de Alemania (10), España (3), Francia (3), Bélgica (2), Italia (1), TR (1)."
+        },
+        {
+          "q": "¿Cómo se seleccionan los proveedores?",
+          "a": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "541524",
+          "name": "Inox Stahlgesellschaft mbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5e990838-3dbe-44c6-ae30-855a28eac09a.jpeg",
+          "title": "Empresa",
+          "cpp_url": "https://www.europages.es/es/company/inox-stahlgesellschaft-mbh-541524"
+        },
+        {
+          "company_id": "20041657",
+          "name": "FUNSAN FUNDICIONES SAN ANTONIO DE URKIOLA",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7bfd4c52-c85f-41a3-b275-1f96218b28c9.jpeg",
+          "title": "Fundiciones en bruto y especiales",
+          "cpp_url": "https://www.europages.es/es/company/funsan-fundiciones-san-antonio-de-urkiola-20041657"
+        },
+        {
+          "company_id": "22295973",
+          "name": "METALYNS",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1399c832-6ef3-4323-9e3b-d27f8ac98283.jpeg",
+          "title": "Barras de acero inoxidable",
+          "cpp_url": "https://www.europages.es/es/company/metalyns-22295973"
+        },
+        {
+          "company_id": "546989",
+          "name": "S+D METALS GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/98d1c5cf-b490-4eaf-91a4-364d3ae20e10.jpeg",
+          "title": "Acero inoxidable especial para aviación|industria",
+          "cpp_url": "https://www.europages.es/es/company/sd-metals-gmbh-546989"
+        },
+        {
+          "company_id": "22402222",
+          "name": "Aquitaine de Commerce International SAS",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a6a0ec62-96fb-4f00-a32e-914b51c82f04.jpeg",
+          "title": "",
+          "cpp_url": "https://www.europages.es/es/company/aquitaine-de-commerce-international-sas-22402222"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "Aceros e Hierros de Hispania",
+        "slug": "aceros-e-hierros-de-hispania",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestsupplier/aceros-e-hierros-de-hispania",
+        "og_title": "Acero e Hierro de Hispania: Proveedores B2B 2026",
+        "og_description": "Compare proveedores de acero y hierro en Hispania. Empresas certificadas ISO 14001 y EN 10204, con presencia en ES, DE y FR. Solicite presupuestos hoy.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestsupplier/aceros-e-hierros-de-hispania",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué certificados tienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "S+D METALS GmbH cuenta con 8 certificados, entre ellos QSF-D, DIN EN ISO 14001:2015, ISO 9001."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "CROMOMED, S.A. tiene una tasa de respuesta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿De dónde vienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los proveedores provienen de Alemania (10), España (3), Francia (3), Bélgica (2), Italia (1), TR (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se seleccionan los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inox Stahlgesellschaft mbH",
+                "url": "https://www.europages.es/es/company/inox-stahlgesellschaft-mbh-541524"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "FUNSAN FUNDICIONES SAN ANTONIO DE URKIOLA",
+                "url": "https://www.europages.es/es/company/funsan-fundiciones-san-antonio-de-urkiola-20041657"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "HIERROS Y TUBOS LORCA SL",
+                "url": "https://www.europages.es/HIERROS-Y-TUBOS-LORCA-SL/ESP188478-000020661001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "tk accelis Materials GmbH, Zweigniederlassung Eisenmetall",
+                "url": "https://www.europages.es/es/company/tk-accelis-materials-gmbh-zweigniederlassung-eisenmetall-1667970"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "BETTINELLI ACCIAI SRL",
+                "url": "https://www.europages.es/BETTINELLI-ACCIAI-SRL/SEAC000325094-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "FER & NOX",
+                "url": "https://www.europages.es/FER-NOX/00000004771505-544269001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "METALYNS",
+                "url": "https://www.europages.es/es/company/metalyns-22295973"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "S+D METALS GmbH",
+                "url": "https://www.europages.es/es/company/sd-metals-gmbh-546989"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Aquitaine de Commerce International SAS",
+                "url": "https://www.europages.es/es/company/aquitaine-de-commerce-international-sas-22402222"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Bandstahlhandel A.F. Hofmann",
+                "url": "https://www.europages.es/es/company/bandstahlhandel-af-hofmann-657690"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Aceros e Hierros de Hispania",
+                "item": "https://www.europages.es/es/bestsupplier/aceros-e-hierros-de-hispania"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "Aceros e Hierros de Hispania",
+            "url": ""
+          }
+        ],
+        "title": "Aceros e Hierros de Hispania: Proveedores y Catálogo 2026",
+        "description": "Compare proveedores de aceros e hierros de Hispania. El mercado incluye empresas con certificaciones ISO 9001 y CE, ofreciendo una amplia gama de materiales.",
+        "h1": "Proveedores de Aceros e Hierros de Hispania"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/es/bestproduct/aceros-e-hierros-de-hispania",
+          "name": "Aceros e Hierros de Hispania",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/renolit-hispania.html",
+          "name": "renolit hispania",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/polyplast-hispania.html",
+          "name": "polyplast hispania",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/piensos-la-galia",
+          "name": "piensos La Galia",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/pizza-romana.html",
+          "name": "pizza romana",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/manzanilla-romana.html",
+          "name": "manzanilla romana",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/agencia-de-viajes-iberia",
+          "name": "agencia de viajes Iberia",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/silla-romana.html",
+          "name": "silla romana",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/vestido-romana-mujer",
+          "name": "vestido romana mujer",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/manzanilla-romana-aceite-esencial.html",
+          "name": "manzanilla romana aceite esencial",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/iber-resinas.html",
+          "name": "iber resinas",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/iberica-de-repuestos",
+          "name": "Iberica de Repuestos",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/fotos-del-matadero-iberiano-de-merida-s-l",
+          "name": "fotos del matadero iberiano de mérida s l",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/pescado-mauritania.html",
+          "name": "pescado mauritania",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/perfumes-arabes-en-murcia",
+          "name": "Perfumes Árabes en Murcia",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/caviar-de-aquitania.html",
+          "name": "caviar de aquitania",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/rc-celta-tienda",
+          "name": "rc celta tienda",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/vinos-cataluna.html",
+          "name": "vinos cataluna",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/jamones-ibericos-de-bellota.html",
+          "name": "jamones ibericos de bellota",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/sal-celtica-mercadona",
+          "name": "sal celtica mercadona",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/samsung-iberia",
+          "name": "Samsung Iberia",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

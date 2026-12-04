@@ -1,0 +1,1155 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 169,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:04 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestproduct",
+      "slug": "edicole-e-cartoleria-all-ingrosso",
+      "topic": "Edicole e Cartoleria all'Ingrosso",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "Il mercato all'ingrosso di edicole e cartoleria offre soluzioni diversificate, dalle fustelle professionali in acciaio per la cartotecnica di Fustellificio Lombardo ai set regalo di cancelleria gotica con quaderno A5. Le aziende possono inoltre approvvigionarsi di forniture personalizzate come notizbuchi con copertina in sughero o carta da copia Chamex A4, ideali per scuole e uffici.",
+        "summary": "La categoria comprende una vasta gamma di prodotti, dall'attrezzatura tecnica alle forniture d'ufficio standard. Si trovano soluzioni su misura per la stampa aziendale, come carta intestata e blocchi note, accanto a articoli promozionali con logo. L'offerta include anche materiali di consumo essenziali, come rotoli per registratori di cassa e carta da copia, oltre a prodotti di nicchia come cartoline esoteriche e giocattoli. I fornitori garantiscono qualità e personalizzazione per rivenditori, tipografie e grandi clienti corporate."
+      },
+      "entities": [
+        {
+          "company_id": "2268494",
+          "name": "Carte de Vœux dorant et gaufrant",
+          "cpp_url": "https://www.europages.it/it/company/dorure-de-la-prairie-22303226",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/de9dfb86-d8ef-4746-a8c2-de6c46c3cc27.jpeg",
+          "city": "Villebon-Sur-Yvette",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": "1999",
+          "employees_label": "10–19",
+          "roles": [
+            "Produttore",
+            "Servizio",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Carte di auguri in carta Zuber con rilievo e doratura a caldo.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2268494",
+          "description": "La Carte de Vœux 2024 in carta Zuber Pure Coton Smoke White è un esempio di cartoleria elegante e raffinata, progettata per celebrare le occasioni speciali con stile. Realizzata in carta di alta qualità, questa carta offre una texture morbida e sofisticata. I decori includono un paesaggio realizzato in rilievo multinivello e alcuni elementi in doratura a caldo, creando un design armonioso e attraente. Il taglio è realizzato con cura, garantendo una presentazione impeccabile e durevole. Questa c",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/fb8ddcc3-0bd2-11f0-a00c-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.it/it/company/dorure-de-la-prairie-22303226/products/carte-de-v-ux-dorant-et-gaufrant-36107029",
+          "owner_name": "Dorure De La Prairie",
+          "owner_company_id": "92295973",
+          "owner_slug": "36107029",
+          "sparse_attrs": {
+            "Standort": "Villebon-Sur-Yvette",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1999",
+            "Rollen": "Produttore, Servizio, Produzione su misura"
+          },
+          "fit_points": [
+            "Rilievo multinivello e doratura a caldo",
+            "Carta Zuber Pure Coton Smoke White"
+          ]
+        },
+        {
+          "company_id": "5248471",
+          "name": "Notizbücher, Schreibwaren und Büroartikel mit Logo beschaffen",
+          "cpp_url": "https://www.europages.it/it/company/kaiserberg-international-trading-gmbh-1929012",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bc496b30-f085-4958-8d78-8f33533ee767.png",
+          "city": "Schwäbisch Gmünd",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 85,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "",
+          "founding_year": 2017,
+          "employees_label": "1–4",
+          "roles": [
+            "Produttore",
+            "Servizio",
+            "Distributore",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Cancelleria personalizzabile con logo per aziende, marchi e commercio.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5248471",
+          "description": "Kaiserberg Trading si occupa di fornire quaderni, penne a sfera, pianificatori, cartelle e articoli di cancelleria con logo per aziende, marchi di cartoleria e commercio. Caratteristiche personalizzabili: - Qualità della carta, rigatura e numero di pagine - Copertina in PU, lino, cartone o sughero - Rilegatura, elastico e segnalibro - Logo tramite stampa a caldo, stampa o incisione - Set e confezioni regalo - Quantità per campagne e inizio scolastico All'inizio c'è la vostra richiesta con spe",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1a9d55a9-fbd1-4bd8-8ed4-cd53656a20e7.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/kaiserberg-international-trading-gmbh-1929012/products/notizbuecher-schreibwaren-und-bueroartikel-mit-logo-beschaffen-38979579",
+          "owner_name": "Kaiserberg International Trading GmbH",
+          "owner_company_id": "2197943",
+          "owner_slug": "38979579",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4d14bf08-fc82-4787-b48f-9a09167529ad.jpeg",
+              "title": "La nostra sede"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6e2402cf-6169-4ca7-adb3-007d62207e4d.jpeg",
+              "title": "La nostra sede"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b1849951-95d6-4304-bd73-a761df10541e.jpeg",
+              "title": "Su Kaiserberg"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/35f0ef4a-ddf4-4fc6-b7bb-e946a9e7bf74.jpeg",
+              "title": "Su Kaiserberg"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Schwäbisch Gmünd",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2017",
+            "Rollen": "Produttore, Servizio, Distributore, Produzione su misura"
+          },
+          "fit_points": [
+            "Personalizzazione logo con stampa o incisione",
+            "Copertine in PU, lino, cartone o sughero"
+          ]
+        },
+        {
+          "company_id": "4021488",
+          "name": "Black Cat Magic Book of Spells A5 Notebook with Pen Wholesale | Gothic Stationery Gift Set",
+          "cpp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ad229811-2864-4bc4-b8a5-0d17cd39930e.jpeg",
+          "city": "Rotterdam",
+          "country_code": "GB",
+          "country_name": "GB",
+          "response_rate_label": "",
+          "response_time": "24–48 ore",
+          "response_time_label": "24–48 ore",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "1999",
+          "employees_label": "50–99",
+          "roles": [
+            "Grossista",
+            "Distributore",
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Set regalo gotico A5 con quaderno e penna coordinata.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4021488",
+          "description": "Il Black Cat Magic Book of Spells A5 Notebook con Penna è un set regalo di cancelleria distintivo progettato per i clienti che apprezzano l'estetica gotica, i temi mistici e gli accessori per la scrittura creativa. Combinando un quaderno decorativo con una penna coordinata, questo prodotto offre ai rivenditori un articolo altamente regalabile che si allinea con alcune delle tendenze più forti nello stile di vita alternativo, nell'accademia oscura e nei prodotti ispirati alla fantasia. Il concet",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/669ac03c-9614-42df-95c9-05c0fe4c2f5b.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445/products/black-cat-magic-book-of-spells-a5-notebook-with-pen-wholesale-gothic-stationery-gift-set-37773107",
+          "owner_name": "Something Different Wholesale",
+          "owner_company_id": "110472593",
+          "owner_slug": "37773107",
+          "sparse_attrs": {
+            "Standort": "Rotterdam",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1999",
+            "Rollen": "Grossista, Distributore, Produttore"
+          },
+          "fit_points": [
+            "Set regalo estetica gotica e mistica"
+          ]
+        },
+        {
+          "company_id": "2626351",
+          "name": "Fournitures de bureau avec sélection large et livraison rapide",
+          "cpp_url": "https://www.europages.it/it/company/optymea-22286318",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/acac8386-a535-4927-81e1-bcce79584184.jpeg",
+          "city": "Paris",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": "2015",
+          "employees_label": "5–9",
+          "roles": [
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Forniture ufficio complete tramite partner MAJUSCULE/OFFICE DEPOT.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2626351",
+          "description": "Approfittate delle condizioni negoziate con il nostro partner MAJUSCULE/OFFICE DEPOT. La nostra offerta copre tutte le esigenze essenziali della vostra azienda, dagli articoli di cancelleria alle attrezzature per ufficio. Questa offerta vi consente di rifornirvi di prodotti di qualità a prezzi competitivi, garantendo così il buon funzionamento delle vostre attività quotidiane. Approfittate di un'ampia selezione di forniture per attrezzare i vostri uffici in modo efficace. Con il nostro partner",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0b03a159-c374-11ef-92a0-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/optymea-22286318/products/fournitures-de-bureau-avec-selection-large-et-livraison-rapide-36446215",
+          "owner_name": "OPTYMEA",
+          "owner_company_id": "70227904",
+          "owner_slug": "36446215",
+          "sparse_attrs": {
+            "Standort": "Paris",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2015",
+            "Rollen": "Servizio"
+          },
+          "fit_points": [
+            "Partnership MAJUSCULE/OFFICE DEPOT",
+            "Ampia selezione forniture ufficio"
+          ]
+        },
+        {
+          "company_id": "ab21f495-1778-59cb-a245-2cd18b8d31c6",
+          "name": "Forniture per ufficio: Cancelleria, accessori per stampanti, raccoglitori, cartelle, carta, buste, rotoli per registratori di cassa e materiale organizzativo",
+          "cpp_url": "https://www.europages.it/it/company/soworka-buerosysteme-1869802",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cb0f0473-930b-46e2-b873-e0980eb1aeeb.jpeg",
+          "city": "Übach-Palenberg",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "",
+          "founding_year": 1999,
+          "employees_label": "1-4",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Vasta selezione di articoli per ufficio di alta qualità.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "ab21f495-1778-59cb-a245-2cd18b8d31c6",
+          "description": "Bürosysteme Soworka offre una vasta selezione di articoli per ufficio di alta qualità, per rendere la vostra giornata lavorativa efficiente, organizza...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f6e7d9e4-538c-11f1-8b83-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/soworka-buerosysteme-1869802/products/buerobedarf-schreibwaren-druckerzubehoer-ordner-mappen-papier-umschlaege-kassenrollen-und-organisationsmaterial-23158657",
+          "owner_name": "Soworka Bürosysteme",
+          "owner_company_id": "16439",
+          "owner_slug": "soworka-buerosysteme-1869802",
+          "sparse_attrs": {
+            "Standort": "Übach-Palenberg, DE",
+            "Gegründet": "1999",
+            "Mitarbeiter": "1-4",
+            "Liefergebiet": "Nazionale"
+          },
+          "fit_points": [
+            "Accessori stampanti e rotoli cassa",
+            "Materiale organizzativo per uffici"
+          ]
+        },
+        {
+          "company_id": "57c515fa-cd2d-4d54-b30b-3a97d7d4af67",
+          "name": "Carta personalizzata e forniture per ufficio con logo di Veldboer Werbeartikel – elegante e stampata su misura",
+          "cpp_url": "https://www.europages.it/it/company/veldboer-werbeartikel-gmbh-co-kg-1445539",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f8405172-5bb6-477f-b019-e1781ea46267.jpeg",
+          "city": "Nordhorn",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "",
+          "founding_year": 1971,
+          "employees_label": "10-19",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Cancelleria personalizzata stampata su misura da Veldboer Werbeartikel.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "57c515fa-cd2d-4d54-b30b-3a97d7d4af67",
+          "description": "Scopri articoli di cancelleria e forniture per ufficio personalizzati e di alta qualità da Veldboer Werbeartikel GmbH & Co. KG – il tuo partner espert...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/850847db-534e-11f1-b4ac-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/veldboer-werbeartikel-gmbh-co-kg-1445539/products/personalized-stationery-office-supplies-with-logo-from-veldboer-werbeartikel-stylish-custom-printed-36098030",
+          "owner_name": "Veldboer Werbeartikel GmbH & Co. KG",
+          "owner_company_id": "3790418",
+          "owner_slug": "veldboer-werbeartikel-gmbh-co-kg-1445539",
+          "sparse_attrs": {
+            "Standort": "Nordhorn, DE",
+            "Gegründet": "1971",
+            "Mitarbeiter": "10-19",
+            "Liefergebiet": "Europeo"
+          },
+          "fit_points": [
+            "Forniture ufficio personalizzate con logo",
+            "Stampa su misura elegante"
+          ]
+        },
+        {
+          "company_id": "7907bcf3-fc55-5eac-9c1b-1c7b44117852",
+          "name": "Fornitore all'Ingrosso di Cancelleria | Ingrosso di Cartoline",
+          "cpp_url": "https://www.europages.it/it/company/editions-des-fees-22135015",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2a9f2a39-8c45-47de-8b88-b6e583717f0b.gif",
+          "city": "Cruseilles",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "",
+          "founding_year": 2012,
+          "employees_label": "5-9",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Ingrosso cartoline fantasiose ed esoteriche originali.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "7907bcf3-fc55-5eac-9c1b-1c7b44117852",
+          "description": "Cartoleria online, cartoline, fornitore di cartoleria unica e originale! - Fornitore di cartoleria / cartoline fantasiose ~ Scopri cartoline esoterich...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/696b6897-6a4d-4c42-a255-b40e0d21f114.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/editions-des-fees-22135015/products/fournisseur-grossiste-carterie-grossiste-cartes-postales-35584344",
+          "owner_name": "EDITIONS DES FÉES",
+          "owner_company_id": "4917784",
+          "owner_slug": "editions-des-fees-22135015",
+          "sparse_attrs": {
+            "Standort": "Cruseilles, FR",
+            "Gegründet": "2012",
+            "Mitarbeiter": "5-9",
+            "Liefergebiet": "Internazionale"
+          },
+          "fit_points": [
+            "Cartoline fantasiose ed esoteriche",
+            "Fornitore cancelleria originale online"
+          ]
+        },
+        {
+          "company_id": "6c2d29c1-ba73-4192-b038-b070a1514620",
+          "name": "Cancelleria aziendale: soluzioni di stampa di alta qualità per la tua azienda",
+          "cpp_url": "https://www.europages.it/it/company/erni-druck-media-ag-1591156",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e4d4262f-578b-4295-a354-e384a6d99b34.jpeg",
+          "city": "Kaltbrunn",
+          "country_code": "CH",
+          "country_name": "Svizzera",
+          "response_rate_label": "",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "",
+          "founding_year": 1887,
+          "employees_label": "20-49",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Stampa professionale per cancelleria aziendale: fatture, moduli, blocchi note.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "6c2d29c1-ba73-4192-b038-b070a1514620",
+          "description": "La nostra cancelleria aziendale è sinonimo di professionalità e qualità. Che si tratti di carta intestata, fatture, moduli o blocchi note, progettiamo...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ce149e85-b789-11ef-9e5c-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/erni-druck-media-ag-1591156/products/geschaeftsdrucksachen-hochwertige-druckloesungen-fuer-ihr-unternehmen-35976083",
+          "owner_name": "erni druck + media AG",
+          "owner_company_id": "4562209",
+          "owner_slug": "erni-druck-media-ag-1591156",
+          "sparse_attrs": {
+            "Standort": "Kaltbrunn, CH",
+            "Gegründet": "1887",
+            "Mitarbeiter": "20-49",
+            "Liefergebiet": "Nazionale"
+          },
+          "fit_points": [
+            "Soluzioni stampa alta qualità aziendale",
+            "Carta intestata fatture e moduli"
+          ]
+        },
+        {
+          "company_id": "5674620",
+          "name": "Giocattoli, Libri, Cancelleria, Regali e Prodotti per la Casa all'Ingrosso",
+          "cpp_url": "https://www.europages.it/it/company/sia-jupitera-dvanas-22434891",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/dc77f212-8c84-418b-8689-d7a4ccb0f269.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Fornitore lettone Jupitera dāvanas con ampia gamma prodotti.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "5674620",
+          "description": "Jupitera dāvanas è un fornitore al dettaglio e all'ingrosso lettone con sede a Riga, che offre un'ampia gamma di prodotti per negozi, rivenditori onli...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7585c96f-182c-4f8f-a208-d8fd1c1bed66.png",
+          "pdp_url": "https://www.europages.it/it/company/sia-jupitera-dvanas-22434891/products/wholesale-toys-books-stationery-gifts-household-products-39838495",
+          "owner_name": "SIA Jupitera Dāvanas",
+          "owner_company_id": "154102437",
+          "owner_slug": "sia-jupitera-dvanas-22434891",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Fornitore lettone dettaglio e ingrosso",
+            "Gamma prodotti casa regali libri"
+          ]
+        },
+        {
+          "company_id": "2655701",
+          "name": "Premium A4 Copy Paper Wholesale for Offices, Retailers & Bulk Importers",
+          "cpp_url": "https://www.europages.it/it/company/m-mckenzie-old-pentland-llp-22344288",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/64058567-fc73-499e-8b95-9686dd524db1.jpeg",
+          "city": "Midlothian",
+          "country_code": "GB",
+          "country_name": "GB",
+          "response_rate_label": "",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "2004",
+          "employees_label": "200–499",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Carta copia A4 premium ad alta bianchezza e affidabilità.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2655701",
+          "description": "La nostra carta da copia A4 di alta qualità offre una superiorità in termini di bianchezza, luminosità e finitura liscia, garantendo risultati di stampa nitidi e prestazioni senza inceppamenti su tutte le principali macchine per fotocopie, laser e inkjet. Progettata per l'affidabilità e l'uso ad alto volume, è la scelta ideale per uffici aziendali, tipografie, istituzioni educative, programmi di approvvigionamento governativo e distributori di cancelleria che cercano soluzioni cartacee affidabil",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7b74efdd-d9f2-11f0-ac9e-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/m-mckenzie-old-pentland-llp-22344288/products/premium-a4-copy-paper-wholesale-for-offices-retailers-bulk-importers-36470980",
+          "owner_name": "M. McKenzie Old Pentland LLP",
+          "owner_company_id": "138171426",
+          "owner_slug": "36470980",
+          "sparse_attrs": {
+            "Standort": "Midlothian",
+            "Mitarbeiter": "200–499",
+            "Gegründet": "2004",
+            "Rollen": "Distributore, Grossista"
+          },
+          "fit_points": [
+            "Carta copia A4 alta bianchezza",
+            "Compatibile laser inkjet fotocopiatrici"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "2268494",
+            "name": "Carte de Vœux dorant et gaufrant",
+            "paid": true,
+            "owner_company_id": "92295973",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/de9dfb86-d8ef-4746-a8c2-de6c46c3cc27.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/dorure-de-la-prairie-22303226",
+            "pdp_url": "https://www.europages.it/it/company/dorure-de-la-prairie-22303226/products/carte-de-v-ux-dorant-et-gaufrant-36107029"
+          },
+          {
+            "company_id": "5248471",
+            "name": "Notizbücher, Schreibwaren und Büroartikel mit Logo beschaffen",
+            "paid": true,
+            "owner_company_id": "2197943",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bc496b30-f085-4958-8d78-8f33533ee767.png",
+            "cpp_url": "https://www.europages.it/it/company/kaiserberg-international-trading-gmbh-1929012",
+            "pdp_url": "https://www.europages.it/it/company/kaiserberg-international-trading-gmbh-1929012/products/notizbuecher-schreibwaren-und-bueroartikel-mit-logo-beschaffen-38979579"
+          },
+          {
+            "company_id": "4021488",
+            "name": "Black Cat Magic Book of Spells A5 Notebook with Pen Wholesale | Gothic Stationery Gift Set",
+            "paid": true,
+            "owner_company_id": "110472593",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ad229811-2864-4bc4-b8a5-0d17cd39930e.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445",
+            "pdp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445/products/black-cat-magic-book-of-spells-a5-notebook-with-pen-wholesale-gothic-stationery-gift-set-37773107"
+          }
+        ],
+        "seats": [
+          "2268494",
+          "5248471",
+          "4021488"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Fornitore",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "2268494",
+            "Name": "Carte de Vœux dorant et gaufrant",
+            "Anbieter": "Dorure De La Prairie",
+            "Gegründet": "1999",
+            "Mitarbeiter": "10–19",
+            "Standort": "Villebon-Sur-Yvette",
+            "Rollen": "Produttore, Servizio, Produzione su misura"
+          },
+          {
+            "company_id": "5248471",
+            "Name": "Notizbücher, Schreibwaren und Büroartikel mit Logo beschaffen",
+            "Anbieter": "Kaiserberg International Trading GmbH",
+            "Gegründet": "2017",
+            "Mitarbeiter": "1–4",
+            "Standort": "Schwäbisch Gmünd",
+            "Rollen": "Produttore, Servizio, Distributore, Produzione su misura"
+          },
+          {
+            "company_id": "4021488",
+            "Name": "Black Cat Magic Book of Spells A5 Notebook with Pen Wholesale | Gothic Stationery Gift Set",
+            "Anbieter": "Something Different Wholesale",
+            "Gegründet": "1999",
+            "Mitarbeiter": "50–99",
+            "Standort": "Rotterdam",
+            "Rollen": "Grossista, Distributore, Produttore"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "2268494",
+            "points": [
+              "Rilievo multinivello e doratura a caldo",
+              "Carta Zuber Pure Coton Smoke White"
+            ]
+          },
+          {
+            "company_id": "5248471",
+            "points": [
+              "Personalizzazione logo con stampa o incisione",
+              "Copertine in PU, lino, cartone o sughero"
+            ]
+          },
+          {
+            "company_id": "4021488",
+            "points": [
+              "Set regalo estetica gotica e mistica"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Per aziende che necessitano di quaderni e penne con logo personalizzabile",
+          "company_id": "5248471",
+          "name": "Notizbücher, Schreibwaren und Büroartikel mit Logo beschaffen",
+          "url": "https://www.europages.it/it/company/kaiserberg-international-trading-gmbh-1929012",
+          "points": [
+            "Copertine in sughero o lino",
+            "Rilegatura con elastico integrato"
+          ]
+        },
+        {
+          "if": "Per rivenditori di articoli regalo a tema gotico e fantasy",
+          "company_id": "4021488",
+          "name": "Black Cat Magic Book of Spells A5 Notebook with Pen Wholesale | Gothic Stationery Gift Set",
+          "url": "https://www.europages.it/it/company/something-different-wholesale-22308445",
+          "points": [
+            "Quaderno A5 con penna coordinata",
+            "Tendenza dark academia alternativa"
+          ]
+        },
+        {
+          "if": "Per uffici che cercano carta da copia ad alto volume",
+          "company_id": "2655701",
+          "name": "Premium A4 Copy Paper Wholesale for Offices, Retailers & Bulk Importers",
+          "url": "https://www.europages.it/it/company/m-mckenzie-old-pentland-llp-22344288",
+          "points": [
+            "Finitura liscia senza inceppamenti",
+            "Ideale per tipografie istituzionali"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali materiali sono disponibili per le copertine dei notizbuchi personalizzati?",
+          "a": "Secondo Kaiserberg Trading, le copertine possono essere realizzate in PU, lino, cartone o sughero, offrendo diverse opzioni tattili e visive per il branding aziendale."
+        },
+        {
+          "q": "Per quali settori sono destinate le fustelle professionali?",
+          "a": "Le fustelle di Fustellificio Lombardo sono progettate per cartotecniche, tipografie e produttori di articoli promozionali, utilizzandole per creare sagome personalizzate in carta e cartone."
+        },
+        {
+          "q": "È possibile ottenere forniture d'ufficio con il proprio logo?",
+          "a": "Sì, fornitori come Veldboer Werbeartikel e Kaiserberg Trading offrono penne, quaderni e altri articoli con personalizzazione tramite stampa a caldo, incisione o stampa diretta."
+        },
+        {
+          "q": "Che tipo di carta da copia è adatta per acquisti all'ingrosso?",
+          "a": "La carta Chamex A4 viene indicata come scelta pratica per scuole, aziende di stampa e distributori che cercano forniture di alta qualità a livello wholesale."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Fustelle professionali",
+          "material": "Acciaio (ricavato dal pieno)",
+          "ideal": "Cartotecniche, tipografie, produzione etichette",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Notizbuchi e pianificatori",
+          "material": "PU, lino, cartone, sughero",
+          "ideal": "Aziende, marchi di cartoleria, campagne regalo",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Set regalo cancelleria gotica",
+          "material": "Non specificato",
+          "ideal": "Clienti con estetica distintiva, regali",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Carta da copia A4",
+          "material": "Chamex",
+          "ideal": "Scuole, uffici, grossisti di cancelleria",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Cancelleria aziendale stampata",
+          "material": "Carta",
+          "ideal": "Fatture, moduli, carta intestata",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Articoli di cancelleria con logo",
+          "material": "Vari (carta, plastica, metallo)",
+          "ideal": "Promozione aziendale, fine anno scolastico",
+          "anbieter": "Carta personalizzata e forniture per ufficio con logo di Veldboer Werbeartikel – elegante e stampata su misura",
+          "company_id": "57c515fa-cd2d-4d54-b30b-3a97d7d4af67",
+          "pdp_url": "https://www.europages.it/it/company/veldboer-werbeartikel-gmbh-co-kg-1445539/products/personalized-stationery-office-supplies-with-logo-from-veldboer-werbeartikel-stylish-custom-printed-36098030"
+        }
+      ],
+      "norms": {
+        "intro": "Norme e verifiche registrate in questa selezione:",
+        "items": []
+      },
+      "portfolio": [
+        {
+          "company_id": "5248471",
+          "name": "Notizbücher, Schreibwaren und Büroartikel mit Logo beschaffen",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4d14bf08-fc82-4787-b48f-9a09167529ad.jpeg",
+          "title": "La nostra sede",
+          "cpp_url": "https://www.europages.it/it/company/kaiserberg-international-trading-gmbh-1929012"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "Edicole e Cartoleria all'Ingrosso",
+        "slug": "edicole-e-cartoleria-all-ingrosso",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestproduct/edicole-e-cartoleria-all-ingrosso",
+        "og_title": "Edicole e cartoleria all'ingrosso: fornitori B2B 2026",
+        "og_description": "Confronta edicole e cartoleria all'ingrosso. Ampia gamma di prodotti per ufficio e regalo, dalle agende ai quaderni personalizzabili. Richiedi offerte ora.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestproduct/edicole-e-cartoleria-all-ingrosso",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali materiali sono disponibili per le copertine dei notizbuchi personalizzati?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Secondo Kaiserberg Trading, le copertine possono essere realizzate in PU, lino, cartone o sughero, offrendo diverse opzioni tattili e visive per il branding aziendale."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Per quali settori sono destinate le fustelle professionali?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Le fustelle di Fustellificio Lombardo sono progettate per cartotecniche, tipografie e produttori di articoli promozionali, utilizzandole per creare sagome personalizzate in carta e cartone."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "È possibile ottenere forniture d'ufficio con il proprio logo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sì, fornitori come Veldboer Werbeartikel e Kaiserberg Trading offrono penne, quaderni e altri articoli con personalizzazione tramite stampa a caldo, incisione o stampa diretta."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Che tipo di carta da copia è adatta per acquisti all'ingrosso?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La carta Chamex A4 viene indicata come scelta pratica per scuole, aziende di stampa e distributori che cercano forniture di alta qualità a livello wholesale."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Carte de Vœux dorant et gaufrant",
+                "url": "https://www.europages.it/it/company/dorure-de-la-prairie-22303226"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Notizbücher, Schreibwaren und Büroartikel mit Logo beschaffen",
+                "url": "https://www.europages.it/it/company/kaiserberg-international-trading-gmbh-1929012"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Black Cat Magic Book of Spells A5 Notebook with Pen Wholesale | Gothic Stationery Gift Set",
+                "url": "https://www.europages.it/it/company/something-different-wholesale-22308445"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Fournitures de bureau avec sélection large et livraison rapide",
+                "url": "https://www.europages.it/it/company/optymea-22286318"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Forniture per ufficio: Cancelleria, accessori per stampanti, raccoglitori, cartelle, carta, buste, rotoli per registratori di cassa e materiale organizzativo",
+                "url": "https://www.europages.it/it/company/soworka-buerosysteme-1869802"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Carta personalizzata e forniture per ufficio con logo di Veldboer Werbeartikel – elegante e stampata su misura",
+                "url": "https://www.europages.it/it/company/veldboer-werbeartikel-gmbh-co-kg-1445539"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Fornitore all'Ingrosso di Cancelleria | Ingrosso di Cartoline",
+                "url": "https://www.europages.it/it/company/editions-des-fees-22135015"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Cancelleria aziendale: soluzioni di stampa di alta qualità per la tua azienda",
+                "url": "https://www.europages.it/it/company/erni-druck-media-ag-1591156"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Giocattoli, Libri, Cancelleria, Regali e Prodotti per la Casa all'Ingrosso",
+                "url": "https://www.europages.it/it/company/sia-jupitera-dvanas-22434891"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Premium A4 Copy Paper Wholesale for Offices, Retailers & Bulk Importers",
+                "url": "https://www.europages.it/it/company/m-mckenzie-old-pentland-llp-22344288"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Edicole e Cartoleria all'Ingrosso",
+                "item": "https://www.europages.it/it/bestproduct/edicole-e-cartoleria-all-ingrosso"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "Edicole e Cartoleria all'Ingrosso",
+            "url": ""
+          }
+        ],
+        "title": "Edicole e Cartoleria all'Ingrosso: Fornitori B2B 2026",
+        "description": "Trova i migliori fornitori di edicole e cartoleria all'ingrosso. Ampia scelta di prodotti per negozi e uffici. Richiedi preventivi gratuiti ora.",
+        "h1": "Edicole e Cartoleria all'Ingrosso"
+      },
+      "products": [
+        {
+          "auction_id": "2268494",
+          "name": "Carte de Vœux dorant et gaufrant",
+          "pdp_url": "https://www.europages.it/it/company/dorure-de-la-prairie-22303226/products/carte-de-v-ux-dorant-et-gaufrant-36107029",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/fb8ddcc3-0bd2-11f0-a00c-0a58a9feac02.png",
+          "owner_company_id": "92295973",
+          "owner_name": "Dorure De La Prairie",
+          "owner_slug": "36107029",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Rilievo multinivello e doratura a caldo",
+            "Carta Zuber Pure Coton Smoke White"
+          ],
+          "pitch": "Carte di auguri in carta Zuber con rilievo e doratura a caldo.",
+          "sparse_attrs": {
+            "Standort": "Villebon-Sur-Yvette",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1999",
+            "Rollen": "Produttore, Servizio, Produzione su misura"
+          }
+        },
+        {
+          "auction_id": "5248471",
+          "name": "Notizbücher, Schreibwaren und Büroartikel mit Logo beschaffen",
+          "pdp_url": "https://www.europages.it/it/company/kaiserberg-international-trading-gmbh-1929012/products/notizbuecher-schreibwaren-und-bueroartikel-mit-logo-beschaffen-38979579",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1a9d55a9-fbd1-4bd8-8ed4-cd53656a20e7.jpeg",
+          "owner_company_id": "2197943",
+          "owner_name": "Kaiserberg International Trading GmbH",
+          "owner_slug": "38979579",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Personalizzazione logo con stampa o incisione",
+            "Copertine in PU, lino, cartone o sughero"
+          ],
+          "pitch": "Cancelleria personalizzabile con logo per aziende, marchi e commercio.",
+          "sparse_attrs": {
+            "Standort": "Schwäbisch Gmünd",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2017",
+            "Rollen": "Produttore, Servizio, Distributore, Produzione su misura"
+          }
+        },
+        {
+          "auction_id": "4021488",
+          "name": "Black Cat Magic Book of Spells A5 Notebook with Pen Wholesale | Gothic Stationery Gift Set",
+          "pdp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445/products/black-cat-magic-book-of-spells-a5-notebook-with-pen-wholesale-gothic-stationery-gift-set-37773107",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/669ac03c-9614-42df-95c9-05c0fe4c2f5b.jpeg",
+          "owner_company_id": "110472593",
+          "owner_name": "Something Different Wholesale",
+          "owner_slug": "37773107",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Set regalo estetica gotica e mistica"
+          ],
+          "pitch": "Set regalo gotico A5 con quaderno e penna coordinata.",
+          "sparse_attrs": {
+            "Standort": "Rotterdam",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1999",
+            "Rollen": "Grossista, Distributore, Produttore"
+          }
+        },
+        {
+          "auction_id": "2626351",
+          "name": "Fournitures de bureau avec sélection large et livraison rapide",
+          "pdp_url": "https://www.europages.it/it/company/optymea-22286318/products/fournitures-de-bureau-avec-selection-large-et-livraison-rapide-36446215",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0b03a159-c374-11ef-92a0-0a58a9feac02.jpeg",
+          "owner_company_id": "70227904",
+          "owner_name": "OPTYMEA",
+          "owner_slug": "36446215",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Partnership MAJUSCULE/OFFICE DEPOT",
+            "Ampia selezione forniture ufficio"
+          ],
+          "pitch": "Forniture ufficio complete tramite partner MAJUSCULE/OFFICE DEPOT.",
+          "sparse_attrs": {
+            "Standort": "Paris",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2015",
+            "Rollen": "Servizio"
+          }
+        },
+        {
+          "auction_id": "ab21f495-1778-59cb-a245-2cd18b8d31c6",
+          "name": "Forniture per ufficio: Cancelleria, accessori per stampanti, raccoglitori, cartelle, carta, buste, rotoli per registratori di cassa e materiale organizzativo",
+          "pdp_url": "https://www.europages.it/it/company/soworka-buerosysteme-1869802/products/buerobedarf-schreibwaren-druckerzubehoer-ordner-mappen-papier-umschlaege-kassenrollen-und-organisationsmaterial-23158657",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f6e7d9e4-538c-11f1-8b83-0a58a9feac02.jpeg",
+          "owner_company_id": "16439",
+          "owner_name": "Soworka Bürosysteme",
+          "owner_slug": "soworka-buerosysteme-1869802",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Accessori stampanti e rotoli cassa",
+            "Materiale organizzativo per uffici"
+          ],
+          "pitch": "Vasta selezione di articoli per ufficio di alta qualità.",
+          "sparse_attrs": {
+            "Standort": "Übach-Palenberg, DE",
+            "Gegründet": "1999",
+            "Mitarbeiter": "1-4",
+            "Liefergebiet": "Nazionale"
+          }
+        },
+        {
+          "auction_id": "57c515fa-cd2d-4d54-b30b-3a97d7d4af67",
+          "name": "Carta personalizzata e forniture per ufficio con logo di Veldboer Werbeartikel – elegante e stampata su misura",
+          "pdp_url": "https://www.europages.it/it/company/veldboer-werbeartikel-gmbh-co-kg-1445539/products/personalized-stationery-office-supplies-with-logo-from-veldboer-werbeartikel-stylish-custom-printed-36098030",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/850847db-534e-11f1-b4ac-0a58a9feac02.jpeg",
+          "owner_company_id": "3790418",
+          "owner_name": "Veldboer Werbeartikel GmbH & Co. KG",
+          "owner_slug": "veldboer-werbeartikel-gmbh-co-kg-1445539",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Forniture ufficio personalizzate con logo",
+            "Stampa su misura elegante"
+          ],
+          "pitch": "Cancelleria personalizzata stampata su misura da Veldboer Werbeartikel.",
+          "sparse_attrs": {
+            "Standort": "Nordhorn, DE",
+            "Gegründet": "1971",
+            "Mitarbeiter": "10-19",
+            "Liefergebiet": "Europeo"
+          }
+        },
+        {
+          "auction_id": "7907bcf3-fc55-5eac-9c1b-1c7b44117852",
+          "name": "Fornitore all'Ingrosso di Cancelleria | Ingrosso di Cartoline",
+          "pdp_url": "https://www.europages.it/it/company/editions-des-fees-22135015/products/fournisseur-grossiste-carterie-grossiste-cartes-postales-35584344",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/696b6897-6a4d-4c42-a255-b40e0d21f114.jpeg",
+          "owner_company_id": "4917784",
+          "owner_name": "EDITIONS DES FÉES",
+          "owner_slug": "editions-des-fees-22135015",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Cartoline fantasiose ed esoteriche",
+            "Fornitore cancelleria originale online"
+          ],
+          "pitch": "Ingrosso cartoline fantasiose ed esoteriche originali.",
+          "sparse_attrs": {
+            "Standort": "Cruseilles, FR",
+            "Gegründet": "2012",
+            "Mitarbeiter": "5-9",
+            "Liefergebiet": "Internazionale"
+          }
+        },
+        {
+          "auction_id": "6c2d29c1-ba73-4192-b038-b070a1514620",
+          "name": "Cancelleria aziendale: soluzioni di stampa di alta qualità per la tua azienda",
+          "pdp_url": "https://www.europages.it/it/company/erni-druck-media-ag-1591156/products/geschaeftsdrucksachen-hochwertige-druckloesungen-fuer-ihr-unternehmen-35976083",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ce149e85-b789-11ef-9e5c-0a58a9feac02.jpeg",
+          "owner_company_id": "4562209",
+          "owner_name": "erni druck + media AG",
+          "owner_slug": "erni-druck-media-ag-1591156",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Soluzioni stampa alta qualità aziendale",
+            "Carta intestata fatture e moduli"
+          ],
+          "pitch": "Stampa professionale per cancelleria aziendale: fatture, moduli, blocchi note.",
+          "sparse_attrs": {
+            "Standort": "Kaltbrunn, CH",
+            "Gegründet": "1887",
+            "Mitarbeiter": "20-49",
+            "Liefergebiet": "Nazionale"
+          }
+        },
+        {
+          "auction_id": "5674620",
+          "name": "Giocattoli, Libri, Cancelleria, Regali e Prodotti per la Casa all'Ingrosso",
+          "pdp_url": "https://www.europages.it/it/company/sia-jupitera-dvanas-22434891/products/wholesale-toys-books-stationery-gifts-household-products-39838495",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7585c96f-182c-4f8f-a208-d8fd1c1bed66.png",
+          "owner_company_id": "154102437",
+          "owner_name": "SIA Jupitera Dāvanas",
+          "owner_slug": "sia-jupitera-dvanas-22434891",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Fornitore lettone dettaglio e ingrosso",
+            "Gamma prodotti casa regali libri"
+          ],
+          "pitch": "Fornitore lettone Jupitera dāvanas con ampia gamma prodotti.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "2655701",
+          "name": "Premium A4 Copy Paper Wholesale for Offices, Retailers & Bulk Importers",
+          "pdp_url": "https://www.europages.it/it/company/m-mckenzie-old-pentland-llp-22344288/products/premium-a4-copy-paper-wholesale-for-offices-retailers-bulk-importers-36470980",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7b74efdd-d9f2-11f0-ac9e-0a58a9feac02.jpeg",
+          "owner_company_id": "138171426",
+          "owner_name": "M. McKenzie Old Pentland LLP",
+          "owner_slug": "36470980",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Carta copia A4 alta bianchezza",
+            "Compatibile laser inkjet fotocopiatrici"
+          ],
+          "pitch": "Carta copia A4 premium ad alta bianchezza e affidabilità.",
+          "sparse_attrs": {
+            "Standort": "Midlothian",
+            "Mitarbeiter": "200–499",
+            "Gegründet": "2004",
+            "Rollen": "Distributore, Grossista"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/it/bestsupplier/edicole-e-cartoleria-all-ingrosso",
+          "name": "Edicole e Cartoleria all'Ingrosso",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/edicole.html",
+          "name": "edicole",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/ingrosso-per-edicole",
+          "name": "ingrosso per edicole",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/arredamento-edicole.html",
+          "name": "arredamento edicole",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/edicola-vicino-a-me-aperte",
+          "name": "edicola vicino a me aperte",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/edicola-2000",
+          "name": "edicola 2000",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/edicola-vicini-a-me",
+          "name": "edicola vicini a me",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/ingrosso-cartolerie",
+          "name": "ingrosso cartolerie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/cartolerie.html",
+          "name": "cartolerie",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/edicola-vicina-a-me",
+          "name": "edicola vicina a me",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/librerie-e-scaffalature.html",
+          "name": "librerie e scaffalature",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/allestimenti-di-tabaccherie.html",
+          "name": "allestimenti di tabaccherie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/arredamenti-per-tabaccherie.html",
+          "name": "arredamenti per tabaccherie",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/arredamento-tabaccherie",
+          "name": "Arredamento tabaccherie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/articoli-per-tabaccherie.html",
+          "name": "articoli per tabaccherie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/tabaccherie.html",
+          "name": "tabaccherie",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/librerie-da-salotto",
+          "name": "librerie da salotto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/librerie-moderne-soggiorno",
+          "name": "librerie moderne soggiorno",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/librerie-per-negozi.html",
+          "name": "librerie per negozi",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/librerie-per-ufficio.html",
+          "name": "librerie per ufficio",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/librerie-da-parete",
+          "name": "librerie da parete",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

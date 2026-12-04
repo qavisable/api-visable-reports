@@ -1,0 +1,955 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 176,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestsupplier",
+      "slug": "apicultura-en-los-pedroches",
+      "topic": "Apicultura en Los Pedroches",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "Explore proveedores de apicultura en Los Pedroches y regiones cercanas que ofrecen miel natural, productos derivados de la colmena y soluciones sostenibles. Esta categoría reúne empresas especializadas en la producción tradicional e innovadora de mieles monoflorales, polen, jalea real y cosmética apícola para el mercado B2B.",
+        "summary": "El sector presenta una mezcla de fabricantes familiares con décadas de experiencia y nuevas iniciativas agrícolas enfocadas en la trazabilidad y la calidad orgánica. Las empresas operan desde España, Italia y Francia, ofreciendo catálogos que van desde la venta al por mayor de miel a granel hasta productos gourmet certificados como Bio o ECOCERT. La mayoría gestiona sus propias colmenas para garantizar un control integral del proceso, asegurando pureza y respeto por la biodiversidad en cada producto entregado."
+      },
+      "entities": [
+        {
+          "company_id": "22338869",
+          "name": "Apícola Laparra S.L.U. (Miel La Orza)",
+          "cpp_url": "https://www.europages.es/es/company/apicola-laparra-slu-miel-la-orza-22338869",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d77ae42f-1ef3-4818-aee4-292d61f1ce7a.png",
+          "city": "Fuenlabrada de los Montes (Badajoz)",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate": 0.77,
+          "response_rate_label": "77 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 36,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2013,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Producción de miel natural en Extremadura desde 1941.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Desde 1941, Apícola Laparra se dedica a la producción de miel 100% natural en Extremadura, una región reconocida por su biodiversidad y sus condiciones ideales para la apicultura. Nuestra empresa combina tradición y tecnología para ofrecer una miel pura, sin aditivos ni procesos industriales que alteren su sabor o sus propiedades naturales. En Apícola Laparra, cuidamos cada detalle del proceso productivo, desde la recolección hasta el envasado, garantizando que cada gota de miel conserve toda su esencia. Nuestras colmenas se ubican en zonas silvestres y floridas de Extremadura, donde las abejas producen una miel de alta calidad, rica en aromas y nutrientes. Cada variedad de miel —de romero, eucalipto, tomillo o milflores— refleja la riqueza natural de su entorno. El resultado es un producto auténtico, con un sabor único y un alto valor nutricional, ideal para quienes buscan una alimentación saludable y sostenible. El respeto por el medio ambiente y las abejas es el pilar de nuestra filosofía. En Apícola Laparra, aplicamos prácticas sostenibles que garantizan el bienestar de las colmenas y la conservación del ecosistema. Apostamos por una apicultura responsable, que protege la biodiversidad y contribuye al equilibrio natural. Toda nuestra miel es cosechada y envasada directamente por apicultores expertos, sin intermediarios. Así aseguramos un producto fresco, natural y con todas las propiedades que la naturaleza ofrece.",
+          "homepage": "https://miellaorza.com/",
+          "fit_points": [
+            "Miel natural sin aditivos ni procesos industriales",
+            "Producción en zonas silvestres de Extremadura",
+            "Control total del proceso productivo"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f61d58da-7e7a-4128-8461-f2617daa0c82.png",
+              "title": "apicultura tradicional"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7fac39a4-9c4b-4041-88b0-c67cbaab312e.png",
+              "title": "miel natural artesanal"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fe9ffd01-9122-4287-8459-4fa4f1e2d17a.png",
+              "title": "miel pura de abeja"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5b7c4c29-3758-480d-a972-e41edea03c1b.png",
+              "title": "productos de la colmena"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/apicola-laparra-slu-miel-la-orza-22338869"
+        },
+        {
+          "company_id": "22390002",
+          "name": "Miel Sierraflor",
+          "cpp_url": "https://www.europages.es/es/company/miel-sierraflor-22390002",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/62bbcb04-d440-4bc8-b885-989b9d804e42.png",
+          "city": "Los Corrales De Utiel, Valencia",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate": 0.75,
+          "response_rate_label": "75 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 92,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1982,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida"
+          ],
+          "certificates": [],
+          "pitch": "Gestiona 1.500 colmenas para mieles monoflorales B2B.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "MIEL SIERRAFLOR es un productor y proveedor español especializado en la producción, envasado y comercialización de miel natural y productos apícolas de alta calidad para el mercado B2B. Con aproximadamente 1.500 colmenas gestionadas mediante apicultura trashumante en diferentes regiones de España, la empresa obtiene una amplia variedad de mieles monoflorales y multiflorales, garantizando una excelente trazabilidad, pureza y calidad en cada producto. Su catálogo incluye miel de romero, tomillo, eucalipto, albaida, mil flores, además de miel gourmet, polen de abeja, jalea real pura, propóleos y otros derivados de la colmena. MIEL SIERRAFLOR suministra soluciones adaptadas a distribuidores, importadores, supermercados, tiendas gourmet, herbolarios, farmacias, mayoristas y profesionales del canal HORECA, ofreciendo formatos flexibles para la venta al por mayor y la exportación internacional. Gracias a un control integral del proceso, desde la gestión de las colmenas hasta el envasado final, la empresa garantiza productos naturales que cumplen con los más altos estándares de calidad y seguridad alimentaria, convirtiéndose en un socio de confianza para clientes B2B de todo el mundo.",
+          "homepage": "https://mielsierraflor.es/",
+          "fit_points": [
+            "Apicultura trashumante para trazabilidad y pureza",
+            "Catálogo B2B de mieles monoflorales y multiflorales",
+            "Productos apícolas como polen, jalea real y propóleos"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5d64417c-27f3-4815-b84a-c3bdfd19c350.webp",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a2b384d3-1acc-4eb2-94e6-2b99d069cac8.webp",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/752181aa-7649-4ba1-a059-a2797ccd481b.webp",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5c9ea94b-76d7-4711-b4ec-6c5c1e22415f.webp",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/miel-sierraflor-22390002"
+        },
+        {
+          "company_id": "151675931",
+          "name": "Agricola Appennino di Carubbi Emanuele",
+          "cpp_url": "https://www.europages.es/es/company/agricola-appennino-di-carubbi-emanuele-22374617",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b4a9922f-05ec-4a8d-801f-0282db659335.png",
+          "city": "Marola (RE)",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2015,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Empresa italiana con productos apícolas naturales y tradicionales.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Agricola Appennino es una empresa italiana especializada en la producción de productos naturales relacionados con el mundo de la apicultura, con un fuerte enfoque en la calidad, autenticidad y procesos tradicionales. El corazón de la oferta está representado por los productos de la colmena, obtenidos respetando los ciclos naturales y sin procesos industriales invasivos. La gama incluye diversas variedades de miel, como acacia, castaño y mil flores, cada una caracterizada por sabores y propiedades específicas. Estos productos son valorados por su pureza y por el vínculo directo con el territorio de origen. Junto a la miel, la empresa también ofrece propóleos, jalea real y polen, ingredientes naturales utilizados para el bienestar diario gracias a sus propiedades nutritivas y protectoras. Otra área importante está representada por los cosméticos naturales, desarrollados a partir de derivados de la colmena. Cremas, bálsamos y tratamientos para la piel combinan ingredientes como miel y propóleos con formulaciones delicadas, pensadas para nutrir, proteger y regenerar la piel de manera natural. Los productos se distinguen por la simplicidad de las composiciones, la ausencia de sustancias superfluas y la atención a la calidad de las materias primas. El objetivo es ofrecer soluciones efectivas y naturales, tanto para la alimentación como para el cuidado del cuerpo, manteniendo un fuerte vínculo con la tradición y con el medio ambiente.",
+          "homepage": "https://agricola-appennino.com/",
+          "fit_points": [
+            "Productos naturales con enfoque tradicional y auténtico",
+            "Variedades de miel acacia, castaño y mil flores",
+            "Respeto por ciclos naturales sin procesos invasivos"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/agricola-appennino-di-carubbi-emanuele-22374617"
+        },
+        {
+          "company_id": "151782917",
+          "name": "Api e Vita – Società Semplice Agricola",
+          "cpp_url": "https://www.europages.es/es/company/api-e-vita-societa-semplice-agricola-22375295",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3dc176c8-d9d9-40c0-9ca9-a9d0cce6b919.png",
+          "city": "Montezemolo (CN)",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2016,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [
+            "Bio-Zertifikat"
+          ],
+          "pitch": "Apicultura biológica artesanal italiana con cadena controlada.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Api e Vita – Società Semplice Agricola es una empresa agrícola italiana especializada en apicultura biológica, con un fuerte enfoque en la calidad de las materias primas y el respeto al medio ambiente. La producción se basa en métodos artesanales y en una cadena de suministro controlada, con el objetivo de ofrecer productos naturales vinculados al territorio y libres de procesos industriales intensivos. La oferta se centra principalmente en los productos de la colmena. El core business está representado por diversas variedades de miel biológica, incluyendo acacia, castaño, tilo, mil flores de montaña, melaza y otras producciones estacionales, obtenidas en contextos naturales inmaculados. A estos se suman polen y propóleos, valorados por sus propiedades nutritivas y funcionales. La empresa también ofrece una gama de productos transformados a base de miel, como caramelos, chocolate, turrón y cremas para untar, además de soluciones dedicadas al bienestar, incluyendo suplementos naturales formulados con ingredientes de la colmena. Completa la oferta la cera de abejas, paquetes de regalo y servicios personalizados también en private label. Toda la gama refleja un posicionamiento orientado a la naturalidad, la sostenibilidad y la valorización de los productos apícolas.",
+          "homepage": "https://www.edenbee.it/",
+          "fit_points": [
+            "Apicultura biológica con métodos artesanales",
+            "Cadena de suministro controlada y libre de industria intensiva",
+            "Miel biológica de acacia, castaño, tilo y mil flores"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "pdp_url": "https://www.europages.es/es/company/api-e-vita-societa-semplice-agricola-22375295"
+        },
+        {
+          "company_id": "153485583",
+          "name": "AZIENDA AGRICOLA PUGLIESE",
+          "cpp_url": "https://www.europages.es/es/company/azienda-agricola-pugliese-22412624",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5d4c0c49-c899-4d7b-b6a7-93fd39802bd0.jpeg",
+          "city": "Putignano",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2007,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Productor de miel orgánica en Putignano, Bari.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Azienda Agricola Pugliese di Francesco Pugliese, con sede en Putignano, en la provincia de Bari, es una realidad especializada en la producción y comercialización de miel orgánica y productos de la colmena, nacida de la pasión por la apicultura y del profundo vínculo con el territorio. La actividad tuvo su origen en un pequeño enjambre de abejas y se ha desarrollado progresivamente a lo largo de más de veinte años de experiencia, manteniendo como objetivo principal la búsqueda de la calidad. Hoy en día, la empresa gestiona más de 500 colmenas y practica la apicultura nómada, trasladando las colmenas en función de las mejores floraciones presentes en los diferentes territorios de Puglia y Basilicata. Esta práctica permite valorar las características botánicas de las diferentes áreas y obtener diferentes variedades de miel vinculadas a las floraciones del territorio. Se presta especial atención a la producción orgánica: la empresa ha obtenido la certificación orgánica y está indicada en su sitio como operador controlado por el ente certificador IT BIO 008. La oferta incluye diferentes tipos de miel orgánica, además de otros productos derivados de la actividad apícola, como propóleos, cera de abejas, productos a base de miel y jalea real fresca. El objetivo es llevar al consumidor productos que valoren la apicultura, la biodiversidad y las producciones típicas del Sur de Italia.",
+          "homepage": "https://www.aziendaagricolapugliese.it/",
+          "fit_points": [
+            "Miel orgánica y productos de la colmena",
+            "Práctica de apicultura nómada con traslados",
+            "Gestión de más de 500 colmenas"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/azienda-agricola-pugliese-22412624"
+        },
+        {
+          "company_id": "2609299",
+          "name": "FORTEA CERAS Y MIELES SL",
+          "cpp_url": "https://www.europages.es/FORTEA-CERAS-Y-MIELES-SL/00000005310882-616450001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7def8401-9348-41c9-8e6c-fb0c449ba7ad.gif",
+          "city": "Barbastro (huesca)",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1929,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Exportación de mieles monoflorales desde Barbastro desde 1929.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "En Fortea Ceras y Mieles nos dirigimos a usted como un socio de confianza en el sector apícola, combinando tradición, calidad y capacidad de exportación desde 1929. Ubicados en Barbastro, en el norte de España, somos una empresa familiar con más de cuatro generaciones de experiencia, especializada en la producción, envasado y comercialización de mieles monoflorales de alta calidad como limón, naranja, romero, tomillo, lavanda, brezo y miel de bosque, así como mieles multiflorales de origen nacional e internacional. Le ofrecemos soluciones flexibles de envasado adaptadas a sus necesidades, desde pequeños tarros hasta bidones metálicos de 300 kg y contenedores IBC de aproximadamente 1000 kg. Nuestra calidad está respaldada por laboratorios internacionales como QSI, Intertek y Eurofins, garantizando productos seguros y certificados. Además, ponemos a su disposición una amplia gama de productos apícolas, cera estampada, colmenas y cosmética derivada de la miel. Trabajamos estrechamente con apicultores y clientes para asegurar resultados óptimos y una colaboración duradera. Confíe en nuestra experiencia y compromiso con la excelencia: póngase en contacto con nosotros y descubra cómo podemos impulsar su negocio.",
+          "homepage": "https://fortea.com/",
+          "fit_points": [
+            "Soluciones flexibles de envasado adaptadas",
+            "Mieles monoflorales limón, naranja, romero y bosque"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, DDP, DAP, EXW, FOB"
+          },
+          "pdp_url": "https://www.europages.es/FORTEA-CERAS-Y-MIELES-SL/00000005310882-616450001.html"
+        },
+        {
+          "company_id": "22420504",
+          "name": "TERRA IN VENA",
+          "cpp_url": "https://www.europages.es/es/company/terra-in-vena-22420504",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c6ac87e6-56f5-4082-b2ff-bb285c81fbe2.png",
+          "city": "San Basile (CS)",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 14,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2017,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricación a medida",
+            "Fabricante",
+            "Distribuidor"
+          ],
+          "certificates": [],
+          "pitch": "Empresa calabresa enfocada en divulgación apícola rural.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Terra in Vena es una empresa agrícola calabresa que complementa su actividad agrícola con iniciativas dedicadas al conocimiento de las abejas y al descubrimiento del mundo rural. Su trayectoria incluye experiencias divulgativas y colaboraciones orientadas a la valorización de los recursos del territorio, estableciendo relaciones entre agricultura, investigación y participación. A través de actividades como el taller \"Incontriamo le api\", la empresa acompaña al público en el descubrimiento de la apicultura. La observación de las abejas y la narración del trabajo del apicultor se convierten en oportunidades para comprender la vida de la colmena, acercarse a la miel y conocer el papel de los polinizadores en el medio ambiente. Una experiencia que hace accesibles incluso a los más pequeños temas relacionados con la naturaleza y la biodiversidad. Terra in Vena también figura entre los socios del proyecto Re.Cer.Cal, dedicado a la recuperación y caracterización de los recursos cerealísticos tradicionales calabreses. Esta participación inserta a la empresa en una red que involucra empresas agrícolas, entidades de investigación e instituciones comprometidas con el estudio y desarrollo de las cadenas locales. El encuentro entre la actividad agrícola, la divulgación y la colaboración científica define una realidad vinculada al patrimonio rural calabrese. Terra in Vena contribuye así a contar la historia del territorio a través del trabajo agrícola y las experiencias compartidas, ofreciendo oportunidades para redescubrir la relación entre las personas, las producciones y el medio ambiente.",
+          "homepage": "https://www.terrainvena.it/shop/",
+          "fit_points": [
+            "Actividades divulgativas sobre apicultura y mundo rural",
+            "Talleres de observación de abejas y trabajo apícola",
+            "Valorización de recursos del territorio calabrés"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/terra-in-vena-22420504"
+        },
+        {
+          "company_id": "21331717",
+          "name": "PROPOLIA – APIMAB LABORATOIRES",
+          "cpp_url": "https://www.europages.es/es/company/propolia-apimab-laboratoires-21331717",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9f28de88-d231-4a1f-a05c-06568b18a76b.png",
+          "city": "Clermont L'hérault",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate": 0.97,
+          "response_rate_label": "97 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 106,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1979,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [
+            "ECOCERT",
+            "AB - Agriculture Biologique"
+          ],
+          "pitch": "Pionera francesa en transformación de propóleo desde 1979.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Desde 1979, Propolia® revela toda la riqueza de los tesoros de la colmena para acompañar el bienestar de toda la familia. Nacida de la pasión de un apicultor cerca del lago del Salagou, la marca se ha construido en torno a un saber hacer único en la extracción, purificación y transformación de la propolis, ingrediente emblemático con propiedades reconocidas. Pionera en este campo, Propolia® ha marcado su historia con la creación de las famosas Gommes de Propolis®, que se han convertido en una referencia natural para la garganta. Hoy en día, la marca ofrece una gama completa de más de 150 productos que combinan bienestar y belleza, formulados a partir de activos naturales rigurosamente seleccionados: propolis, miel, gelatina real, polen y cera de abeja. Cada fórmula se desarrolla y fabrica en Francia, en el corazón de Occitania, en el laboratorio integrado de la marca. Este dominio garantiza productos concentrados, eficaces y respetuosos de los valores de lo natural y de lo Bio. En el día a día, Propolia® responde a todas las necesidades esenciales: inmunidad, tono, digestión, confort de la garganta, serenidad, cuidados de la piel y del cabello. Comprometida y familiar, la marca coloca a las abejas y la naturaleza en el centro de su enfoque, para ofrecer soluciones auténticas, sostenibles y accesibles para todos.",
+          "homepage": "https://propolia.com/en",
+          "fit_points": [
+            "Especialistas en extracción y purificación de propóleo",
+            "Más de 150 productos derivados de la colmena",
+            "Pioneros en gomitas de propóleo para bienestar"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bbc03b55-2588-4e04-b966-40b82f436566.jpeg",
+              "title": "Laboratoire Clermont l'Hérault"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c9b3b4d4-ec3c-4eee-aa80-77313ba12882.png",
+              "title": "Propolis marrón y verde"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/33afdcc2-136f-4231-9b1b-6d89ae0aceec.jpeg",
+              "title": "Embalaje"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/540c3ace-96ea-4537-93d1-b002f0627f8c.png",
+              "title": "Más vendidos"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/propolia-apimab-laboratoires-21331717"
+        },
+        {
+          "company_id": "20047687",
+          "name": "MIEL TIO JUAN CRUZ",
+          "cpp_url": "https://www.europages.es/es/company/miel-tio-juan-cruz-20047687",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a631c10d-2e15-44b0-a76f-3ca276793788.gif",
+          "city": "Fuendejalon-Zaragoza",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate": 0.71,
+          "response_rate_label": "71 %",
+          "response_time": "> 72 horas",
+          "response_time_label": "> 72 horas",
+          "product_count": 26,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "employees_label": "",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Más de 3.000 colmenas al pie del Moncayo.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Es el resultado del trabajo de Apícola Cuartero, una empresa familiar nacida hace tres generaciones y ubicada al abrigo de las faldas del Moncayo. Con más de 3.000 colmenas, estas mieles producidas al cien por cien en España son obtenidas de las más excelentes floraciones de la geografía española. Sus más de veinte productos diferentes se elaboran de forma natural, sin pesticidas alrededor de las flores, y siguiendo el proceso tradicional, por lo que cada miel será diferente, incluso dentro de un mismo tipo. De esta forma Mieles del Tío Juan Cruz logra revivir en los paladares el antiguo sabor de la miel, cuando se adquiría directamente de casa del apicultor. Aquí se pueden encontrar todos los productos de Mieles del Tío Juan Cruz. Cuentan con envases grandes (940 gr) y pequeños (470 gr) y la botella de vinagre de miel tiene una capacidad de 250 ml. Además, todas las etiquetas están escritas en cinco idiomas diferentes (español, inglés, francés, alemán y árabe clásico). Las más de 3.000 colmenas que Apícola Cuartero tiene distribuidas por gran parte de la geografía española hacen que las Mieles del Tío Juan Cruz abarquen una gran variedad de floraciones de los más diversos ecosistemas para que las abejas las polinicen. Del territorio aragonés, se aprovechan flores como el romero y el tomillo rosa, la primera produce miel de color muy claro, sabor suave y con un agradable final aromático; y la segunda de un color ámbar y de sabor dulce con notas ácidas.",
+          "homepage": "https://mieltiojuancruz.com/en/",
+          "fit_points": [
+            "Producción cien por cien española sin pesticidas",
+            "Más de veinte productos elaborados de forma natural",
+            "Proceso tradicional que preserva sabor antiguo"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/80dc2071-bb46-4897-858c-6940980cf1f1.jpeg",
+              "title": "Apicultura"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9a21117c-353f-48bc-a89e-bf09465e2bbf.jpeg",
+              "title": "Apicultura"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/da858d72-8e16-4e81-9d4c-0ba6b0ede2e5.jpeg",
+              "title": "Apicultura"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ccd99143-0a9d-4f3e-99bb-3b9dfd822d49.jpeg",
+              "title": "Apicultura"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/miel-tio-juan-cruz-20047687"
+        },
+        {
+          "company_id": "138342156",
+          "name": "L'ABELLA MEL SL",
+          "cpp_url": "https://www.europages.es/es/company/labella-mel-sl-22352486",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/eff9b736-2d9c-45dd-b8de-d769e010ede2.webp",
+          "city": "Alicante",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2000,
+          "employees_label": "5–9",
+          "roles": [
+            "Distribuidor",
+            "Fabricante",
+            "Fabricación a medida",
+            "Mayorista"
+          ],
+          "certificates": [],
+          "pitch": "Cuarta generación familiar dedicada a miel y derivados.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "L'abella Mel es la cuarta generación de apicultores/as y la segunda generación como empresa apícola. Dedicados a la producción de miel y derivados. Somos una familia que nos apasiona este sector y gracias a los conocimientos que hemos ido adquiriendo de generación en generación decidimos envasar y comercializar nuestros productos. Necesitábamos saber qué siente el cliente final cuando prueba alguno de ellos. Queríamos ser directamente responsables del resultado final de cada producto. Ofrecemos una amplia gama de mieles monoflorales y multiflorales, como miel de romero, azahar, bosque, tomillo o eucalipto, cada una con un aroma y un carácter únicos que evocan los paisajes donde las abejas recolectan el néctar. Además, producimos miel con panal, combinaciones con frutos secos y presentaciones especiales que unen tradición e innovación. Nuestra oferta se amplía con productos derivados de la colmena como polen, jalea real y propóleo, reconocidos por sus propiedades beneficiosas para la salud. También contamos con una línea de cosmética natural elaborada con ingredientes apícolas: cremas, bálsamos y jabones que nutren y protegen la piel de manera natural. En L’abella Miel trabajamos con respeto hacia las abejas y la naturaleza, convencidos de que cuanto mejor cuidemos nuestro entorno, mejor será la calidad de lo que obtenemos. Cada frasco de miel representa honestidad, esfuerzo y amor por la tierra.",
+          "homepage": "https://labellamiel.com/",
+          "fit_points": [
+            "Cuarta generación de apicultores familiares",
+            "Amplia gama de mieles monoflorales y multiflorales",
+            "Responsabilidad directa sobre resultado final del producto"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, DAP"
+          },
+          "pdp_url": "https://www.europages.es/es/company/labella-mel-sl-22352486"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22338869",
+            "name": "Apícola Laparra S.L.U. (Miel La Orza)",
+            "paid": true,
+            "owner_company_id": "22338869",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d77ae42f-1ef3-4818-aee4-292d61f1ce7a.png",
+            "cpp_url": "https://www.europages.es/es/company/apicola-laparra-slu-miel-la-orza-22338869"
+          },
+          {
+            "company_id": "22390002",
+            "name": "Miel Sierraflor",
+            "paid": true,
+            "owner_company_id": "22390002",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/62bbcb04-d440-4bc8-b885-989b9d804e42.png",
+            "cpp_url": "https://www.europages.es/es/company/miel-sierraflor-22390002"
+          },
+          {
+            "company_id": "151675931",
+            "name": "Agricola Appennino di Carubbi Emanuele",
+            "paid": true,
+            "owner_company_id": "151675931",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b4a9922f-05ec-4a8d-801f-0282db659335.png",
+            "cpp_url": "https://www.europages.es/es/company/agricola-appennino-di-carubbi-emanuele-22374617"
+          }
+        ],
+        "seats": [
+          "22338869",
+          "22390002",
+          "151675931"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasa de respuesta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tiempo de respuesta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Productos",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona de suministro",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22338869",
+            "Name": "Apícola Laparra S.L.U. (Miel La Orza)",
+            "Standort (Ort, Land)": "Fuenlabrada de los Montes (Badajoz), España",
+            "Antwortquote": "77 %",
+            "Antwortzeit": "< 24 horas",
+            "Produkte": 36,
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2013,
+            "Rollen": [
+              "Fabricante"
+            ]
+          },
+          {
+            "company_id": "22390002",
+            "Name": "Miel Sierraflor",
+            "Standort (Ort, Land)": "Los Corrales De Utiel, Valencia, España",
+            "Antwortquote": "75 %",
+            "Antwortzeit": "< 24 horas",
+            "Produkte": 92,
+            "Liefergebiet": "Europeo",
+            "Gegründet": 1982,
+            "Rollen": [
+              "Fabricante",
+              "Fabricación a medida"
+            ]
+          },
+          {
+            "company_id": "151675931",
+            "Name": "Agricola Appennino di Carubbi Emanuele",
+            "Standort (Ort, Land)": "Marola (RE), Italia",
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2015,
+            "Rollen": [
+              "Fabricante"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22338869",
+            "points": [
+              "Miel natural sin aditivos ni procesos industriales",
+              "Producción en zonas silvestres de Extremadura",
+              "Control total del proceso productivo"
+            ]
+          },
+          {
+            "company_id": "22390002",
+            "points": [
+              "Apicultura trashumante para trazabilidad y pureza",
+              "Catálogo B2B de mieles monoflorales y multiflorales",
+              "Productos apícolas como polen, jalea real y propóleos"
+            ]
+          },
+          {
+            "company_id": "151675931",
+            "points": [
+              "Productos naturales con enfoque tradicional y auténtico",
+              "Variedades de miel acacia, castaño y mil flores",
+              "Respeto por ciclos naturales sin procesos invasivos"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Necesitas miel extremeña tradicional sin aditivos",
+          "company_id": "22338869",
+          "name": "Apícola Laparra S.L.U. (Miel La Orza)",
+          "url": "https://www.europages.es/es/company/apicola-laparra-slu-miel-la-orza-22338869",
+          "points": [
+            "Tradición familiar desde 1941 en Extremadura",
+            "Miel pura conservando propiedades naturales intactas"
+          ]
+        },
+        {
+          "if": "Buscas proveedor B2B con apicultura trashumante",
+          "company_id": "22390002",
+          "name": "Miel Sierraflor",
+          "url": "https://www.europages.es/es/company/miel-sierraflor-22390002",
+          "points": [
+            "Gestión de 1.500 colmenas en España",
+            "Excelente trazabilidad y pureza garantizada"
+          ]
+        },
+        {
+          "if": "Requieres especialista en propóleo para bienestar",
+          "company_id": "21331717",
+          "name": "PROPOLIA – APIMAB LABORATOIRES",
+          "url": "https://www.europages.es/es/company/propolia-apimab-laboratoires-21331717",
+          "points": [
+            "Saber hacer único en transformación de propolis",
+            "Marca pionera fundada cerca del lago Salagou"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué certificados tienen los proveedores?",
+          "a": "PROPOLIA – APIMAB LABORATOIRES cuenta con 2 certificados, entre ellos ECOCERT, AB - Agriculture Biologique."
+        },
+        {
+          "q": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+          "a": "TERRA IN VENA tiene una tasa de respuesta del 100 %."
+        },
+        {
+          "q": "¿De dónde vienen los proveedores?",
+          "a": "Los proveedores provienen de España (7), Italia (6), Francia (1)."
+        },
+        {
+          "q": "¿Cómo se seleccionan los proveedores?",
+          "a": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22338869",
+          "name": "Apícola Laparra S.L.U. (Miel La Orza)",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f61d58da-7e7a-4128-8461-f2617daa0c82.png",
+          "title": "apicultura tradicional",
+          "cpp_url": "https://www.europages.es/es/company/apicola-laparra-slu-miel-la-orza-22338869"
+        },
+        {
+          "company_id": "22390002",
+          "name": "Miel Sierraflor",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5d64417c-27f3-4815-b84a-c3bdfd19c350.webp",
+          "title": "",
+          "cpp_url": "https://www.europages.es/es/company/miel-sierraflor-22390002"
+        },
+        {
+          "company_id": "21331717",
+          "name": "PROPOLIA – APIMAB LABORATOIRES",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bbc03b55-2588-4e04-b966-40b82f436566.jpeg",
+          "title": "Laboratoire Clermont l'Hérault",
+          "cpp_url": "https://www.europages.es/es/company/propolia-apimab-laboratoires-21331717"
+        },
+        {
+          "company_id": "20047687",
+          "name": "MIEL TIO JUAN CRUZ",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/80dc2071-bb46-4897-858c-6940980cf1f1.jpeg",
+          "title": "Apicultura",
+          "cpp_url": "https://www.europages.es/es/company/miel-tio-juan-cruz-20047687"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "Apicultura en Los Pedroches",
+        "slug": "apicultura-en-los-pedroches",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestsupplier/apicultura-en-los-pedroches",
+        "og_title": "Apicultura en Los Pedroches: Proveedores de miel B2B",
+        "og_description": "Compare proveedores de apicultura en Los Pedroches. El sector destaca por certificaciones bio como AB y ECOCERT, con presencia en España, Francia e Italia.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestsupplier/apicultura-en-los-pedroches",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué certificados tienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "PROPOLIA – APIMAB LABORATOIRES cuenta con 2 certificados, entre ellos ECOCERT, AB - Agriculture Biologique."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "TERRA IN VENA tiene una tasa de respuesta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿De dónde vienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los proveedores provienen de España (7), Italia (6), Francia (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se seleccionan los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Apícola Laparra S.L.U. (Miel La Orza)",
+                "url": "https://www.europages.es/es/company/apicola-laparra-slu-miel-la-orza-22338869"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Miel Sierraflor",
+                "url": "https://www.europages.es/es/company/miel-sierraflor-22390002"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Agricola Appennino di Carubbi Emanuele",
+                "url": "https://www.europages.es/es/company/agricola-appennino-di-carubbi-emanuele-22374617"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Api e Vita – Società Semplice Agricola",
+                "url": "https://www.europages.es/es/company/api-e-vita-societa-semplice-agricola-22375295"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "AZIENDA AGRICOLA PUGLIESE",
+                "url": "https://www.europages.es/es/company/azienda-agricola-pugliese-22412624"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "FORTEA CERAS Y MIELES SL",
+                "url": "https://www.europages.es/FORTEA-CERAS-Y-MIELES-SL/00000005310882-616450001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "TERRA IN VENA",
+                "url": "https://www.europages.es/es/company/terra-in-vena-22420504"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "PROPOLIA – APIMAB LABORATOIRES",
+                "url": "https://www.europages.es/es/company/propolia-apimab-laboratoires-21331717"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "MIEL TIO JUAN CRUZ",
+                "url": "https://www.europages.es/es/company/miel-tio-juan-cruz-20047687"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "L'ABELLA MEL SL",
+                "url": "https://www.europages.es/es/company/labella-mel-sl-22352486"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Apicultura en Los Pedroches",
+                "item": "https://www.europages.es/es/bestsupplier/apicultura-en-los-pedroches"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "Apicultura en Los Pedroches",
+            "url": ""
+          }
+        ],
+        "title": "Apicultura en Los Pedroches: Proveedores B2B de Miel",
+        "description": "Compare proveedores de apicultura en Los Pedroches. Certificación IFS Food disponible para garantizar la calidad y seguridad alimentaria de su miel.",
+        "h1": "Apicultura en Los Pedroches"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/es/bestproduct/apicultura-en-los-pedroches",
+          "name": "Apicultura en Los Pedroches",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/jamon-de-los-pedroches",
+          "name": "jamon de los pedroches",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/jamon-iberico-dop-los-pedroches",
+          "name": "Jamón Ibérico DOP Los Pedroches",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/montellos-betanzos",
+          "name": "montellos betanzos",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/fabricas-de-jamones-en-guijuelo.html",
+          "name": "fabricas de jamones en guijuelo",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/aceitunas-guadalquivir-moron-de-la-frontera",
+          "name": "aceitunas guadalquivir morón de la frontera",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/apicultura.html",
+          "name": "apicultura",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/castuera-badajoz",
+          "name": "castuera badajoz",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/apicultura-maquinas-y-equipos.html",
+          "name": "apicultura maquinas y equipos",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/jamones-ibericos-de-bellota.html",
+          "name": "jamones ibericos de bellota",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/fabricas-de-embutidos-en-el-bierzo.html",
+          "name": "fabricas de embutidos en el bierzo",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/queso-dehesa-de-los-llanos",
+          "name": "queso dehesa de los llanos",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/libros-de-apicultura",
+          "name": "Libros de apicultura",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/jamones-ibericos.html",
+          "name": "jamones ibericos",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/postes-para-vinedos.html",
+          "name": "postes para vinedos",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/recambios-paco-soria",
+          "name": "recambios Paco Soria",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/embutidos-de-guijuelo.html",
+          "name": "embutidos de guijuelo",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/colmenas.html",
+          "name": "colmenas",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/crema-de-cacao-soria-natural",
+          "name": "crema de cacao soria natural",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/plasticos-invernadero-valladolid",
+          "name": "plasticos invernadero valladolid",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/queso-flor-de-esgueva",
+          "name": "queso flor de esgueva",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/azulejos-mijares.html",
+          "name": "azulejos mijares",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

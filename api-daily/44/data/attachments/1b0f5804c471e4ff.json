@@ -1,0 +1,983 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 160,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:21:57 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.fr",
+      "pageType": "bestsupplier",
+      "slug": "b2b-marketplace",
+      "topic": "B2B Marketplace",
+      "lang": "fr",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+      "intro": {
+        "lede": "Découvrez les places de marché B2B et plateformes d'approvisionnement professionnelles en Europe. Cette catégorie regroupe des acteurs spécialisés dans la mise en relation commerciale, le déstockage et la distribution internationale.",
+        "summary": "Les fournisseurs présentés offrent des solutions variées allant du conseil en exportation à la vente de gros produits de consommation courante. Ils opèrent principalement depuis l'Allemagne, la France, la Pologne et la Turquie, couvrant des zones de livraison européennes et internationales. Certaines entités disposent de certifications qualité comme ISO 9001 ou ISO 27001, garantissant des processus standardisés pour les acheteurs professionnels."
+      },
+      "entities": [
+        {
+          "company_id": "342776",
+          "name": "Visable GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/visable-gmbh-342776",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a87c2b76-a471-467a-9f83-f0bdee563f49.png",
+          "city": "Hamburg",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate": 0.8,
+          "response_rate_label": "80 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 19,
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1932,
+          "employees_label": "200–499",
+          "roles": [
+            "Service"
+          ],
+          "certificates": [
+            "DIN EN ISO 27001:2015",
+            "CSN EN ISO 12543:2022",
+            "CEN ISO/TR 15608",
+            "DIN EN 10111"
+          ],
+          "pitch": "Visable étend la portée internationale des PME via ses places de marché B2B.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Visable permet aux petites et moyennes entreprises de rendre leurs produits et services accessibles à l'international pour les acheteurs. Visable propose une large gamme de services spécialement adaptés aux clients professionnels pour augmenter leur portée en ligne. Cela inclut une combinaison de places de marché B2B détenues par l'entreprise et de services de marketing en ligne, tels que Google Ads. Les places de marché B2B opérées par la Visable GmbH incluent \"wer liefert was\" (wlw), qui est la principale place de marché B2B dans la région D-A-CH, ainsi que la place de marché B2B européenne \"europages\". Avec les principales places de marché B2B et les services de marketing en ligne, les entreprises disposent de produits solides pour élargir leur réseau avec des acheteurs professionnels et construire leur visibilité numérique. Depuis 1995, Visable aide les PME à augmenter leur portée en ligne et à optimiser leurs ventes numériques grâce à des opportunités de marketing en ligne intelligentes. La société Visable a été créée en réponse aux défis de l'internationalisation et de la numérisation sur le marché B2B et emploie aujourd'hui plus de 500 personnes dans ses locaux à Hambourg, Berlin, Münster, Paris, Madrid, Milan et Hangzhou. Visable représente le chapeau pour les marques \"wer liefert was\" (wlw) et \"europages\" et continue d'élargir ses places de marché B2B et ses services de marketing en ligne. Plus d'articles, d'informations et de communiqués de presse sont disponibles sur www.visable.com.",
+          "homepage": "https://www.visable.com/de_de",
+          "fit_points": [
+            "Portail international produits et services PME",
+            "Services marketing en ligne intégrés"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, CPT, DAP, FAS"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8ac8bf9f-ee0a-4bec-ba09-d91a41784c1d.jpeg",
+              "title": "Bonjour le monde"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9118f0a8-738a-439e-970b-cb4421c8f949.jpeg",
+              "title": "Bonjour le monde"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/432f7d8d-3eab-4c9c-ae30-f753cdca0b16.jpeg",
+              "title": "Bonjour le monde"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/visable-gmbh-342776"
+        },
+        {
+          "company_id": "146214",
+          "name": "STOCKLEAR",
+          "cpp_url": "https://www.europages.fr/STOCKLEAR/00000005454512-799594001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1c4f1258-a80a-4a29-9581-535326322a40.gif",
+          "city": "Villeneuve D'ascq",
+          "country_code": "FR",
+          "country_name": "France",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 2017,
+          "employees_label": "20–49",
+          "roles": [
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Stocklear offre une seconde vie aux invendus non-alimentaires sur sa marketplace professionnelle.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Bienvenue chez Stocklear, la marketplace professionnelle dédiée au déstockage. Chez Stocklear, le déstockage, les invendus, la seconde vie des produits, c'est ce qui nous anime chaque jour. Notre mission est claire : donner aux invendus non-alimentaires une seconde vie, une opportunité de briller après avoir été délaissés. Comment accomplissons-nous cela ? Grâce à notre plateforme novatrice et à nos ventes aux enchères de déstockage, nous digitalisons les transactions du marché, apportant ainsi une touche moderne et efficace à l'écosystème du déstockage. Nous ne considérons pas simplement les invendus comme des surplus oubliés, mais plutôt comme des actifs à part entière, prêts à trouver leur place sur le marché. Il est vrai que l'on associe souvent la vente des invendus aux grossistes en déstockage, mais chez Stocklear, nous allons au-delà de cette vision traditionnelle. Nous modernisons ce marché en exploitant la puissance de la technologie pour connecter les vendeurs et les acheteurs de manière transparente et efficiente. Ainsi, les invendus retrouvent une valeur qu'ils sont en mesure d'avoir : celle d'être un actif précieux dans le cycle économique. Rejoignez-nous dans notre mission passionnante de redonner vie aux produits délaissés. Avec Stocklear, chaque invendu a la chance de trouver sa place et de contribuer pleinement à l'économie, transformant ainsi le déstockage en une expérience moderne et bénéfique pour tous.",
+          "homepage": "https://stocklear.fr/",
+          "fit_points": [
+            "Marketplace professionnelle dédiée au déstockage",
+            "Ventes aux enchères d'invendus non-alimentaires",
+            "Digitalisation des transactions de déstockage"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/STOCKLEAR/00000005454512-799594001.html"
+        },
+        {
+          "company_id": "22422866",
+          "name": "YP Commerce & Marketing, Inh. Yannick Plehwe",
+          "cpp_url": "https://www.europages.fr/fr/company/yp-commerce-marketing-inh-yannick-plehwe-22422866",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/02298e19-f878-40e1-85a9-98ae654df07e.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "YP Commerce optimise les ventes B2B et marketplaces depuis Stuttgart.",
+          "paid": false,
+          "src": "deapi",
+          "description": "YP Commerce & Marketing est une agence de commerce basée à Stuttgart spécialisée dans la création de marketplaces, le commerce de gros B2B et la coordination logistique. Nous aidons les entreprises à établir et à optimiser leurs structures de vente sur Amazon, eBay, Kaufland et OTTO. Cela inclut les données produit, les listings, les autorisations de marque et de produit, la structure Seller-Central, le support marketplace et la mise en œuvre opérationnelle. De plus, YP Commerce & Marketing est actif dans le commerce de gros B2B et propose aux clients professionnels des parfums de luxe, des",
+          "homepage": "",
+          "fit_points": [
+            "Création de marketplaces et gros B2B",
+            "Optimisation structures vente Amazon eBay OTTO"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/yp-commerce-marketing-inh-yannick-plehwe-22422866"
+        },
+        {
+          "company_id": "22358136",
+          "name": "Antesy",
+          "cpp_url": "https://www.europages.fr/fr/company/antesy-22358136",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c2e8f7f8-9987-4076-8954-94c072e26263.jpeg",
+          "city": "Baillonville",
+          "country_code": "BE",
+          "country_name": "Belgique",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 27,
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 2024,
+          "employees_label": "1–4",
+          "roles": [
+            "Service"
+          ],
+          "certificates": [],
+          "pitch": "Antesy conçoit des solutions numériques sur mesure pour la transformation digitale B2B.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Antesy est une entreprise spécialisée dans la conception et le développement de solutions numériques sur mesure. Nous accompagnons les entreprises B2B, PME, startups et organisations dans leurs projets de transformation digitale, en France et en Europe. Nous proposons une offre complète de services digitaux, adaptée aux besoins métiers de nos clients : • Développement d’applications mobiles iOS & Android, fiables et simples d’utilisation, • Développement d’applications web sur mesure, performantes et optimisées, • Création de logiciels métiers (ERP / CRM) pour automatiser les processus et améliorer la productivité, • Solutions d’intelligence artificielle, assistants et agents IA pour l’automatisation et l’aide à la décision, • Stratégies de croissance et de monétisation digitale pour générer des revenus récurrents, • Expériences 3D, branding et solutions immersives pour valoriser les produits et les marques. Nous intervenons dans les secteurs des start-up, de la santé, de l’éducation, de la logistique, de la culture, de l’immobilier B2B et de l’énergie. De l’analyse des besoins à la conception UX/UI, en passant par le développement, l’intégration, le déploiement et la maintenance évolutive, Antesy propose un accompagnement global et personnalisé. Notre approche agile, orientée performance, garantit des solutions fiables, évolutives et sécurisées, centrées sur l’expérience utilisateur et la création de valeur durable. Contactez-nous pour concrétiser votre",
+          "homepage": "https://www.antesy.io/",
+          "fit_points": [
+            "Solutions numériques sur mesure pour B2B",
+            "Développement applications mobiles iOS Android",
+            "Logiciels métiers ERP CRM personnalisés"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/antesy-22358136"
+        },
+        {
+          "company_id": "22394832",
+          "name": "ADAMANTA",
+          "cpp_url": "https://www.europages.fr/fr/company/adamanta-22394832",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1f779032-f0ee-4e8a-bc56-79dd0983047e.png",
+          "city": "Lublin",
+          "country_code": "PL",
+          "country_name": "Pologne",
+          "response_rate": 0.86,
+          "response_rate_label": "86 %",
+          "response_time": "24–48 h",
+          "response_time_label": "24–48 h",
+          "product_count": 368,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2018,
+          "employees_label": "200–499",
+          "roles": [
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Adamanta expédie sous 24h depuis son entrepôt polonais de 20 000 m².",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Adamanta est un grossiste B2B en pleine croissance basé en Pologne, fournissant des détaillants, des distributeurs, des entreprises de commerce électronique et des vendeurs de places de marché à travers l'Europe. Depuis notre entrepôt moderne de 20 000 m², nous proposons un catalogue de plus de 3 000 références de produits dans les domaines de l'électronique grand public, de la maison et de la cuisine, des outils de bricolage, des produits de jardin, des accessoires pour animaux de compagnie et des meilleures ventes saisonnières. Notre objectif est d'aider nos partenaires à se développer grâce à des prix de gros compétitifs, une disponibilité de stock fiable et une livraison rapide depuis notre entrepôt de l'UE. Nous élargissons continuellement notre assortiment en suivant les tendances du marché et en sélectionnant des produits avec un fort potentiel de vente. Pourquoi choisir Adamanta ? • Centre logistique de 20 000 m² en Pologne • Plus de 3 000 produits dans un seul catalogue • Expédition rapide à travers l'Europe • Flux constant de nouvelles arrivées et de meilleures ventes • Tarification de gros B2B compétitive • Support dédié pour les partenaires internationaux Que vous soyez un détaillant, un importateur, un distributeur ou un vendeur en ligne, Adamanta est votre partenaire de gros fiable pour une croissance commerciale à long terme. Parcourez notre catalogue complet et inscrivez-vous pour un compte B2B sur : trade.adamanta.eu",
+          "homepage": "https://trade.adamanta.eu/?utm_source=europages&utm_medium=social&utm_campaign=campaign&utm_term=bio",
+          "fit_points": [
+            "Entrepôt moderne 20 000 m² Pologne",
+            "Expédition rapide UE sous 24 heures"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, DAP"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4c4c43c1-410c-4985-ad69-c54444ad4719.jpeg",
+              "title": "Vente en gros d'appareils électroménagers"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d0c18856-2d76-4636-b33a-2a3e84a2b680.jpeg",
+              "title": "Outils électriques en gros"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bf8f8606-376b-47fb-8af0-dce78d868060.jpeg",
+              "title": "Fournisseur d'Outils de Jardin"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6ca4e655-b311-4e0d-be1e-60fda4812e3e.webp",
+              "title": "Outils électriques sans fil"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/adamanta-22394832"
+        },
+        {
+          "company_id": "153811656",
+          "name": "E&A trade and services B.V.",
+          "cpp_url": "https://www.europages.fr/fr/company/ea-trade-and-services-bv-22423044",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d714c4c9-6521-4867-9760-b72126aca79b.png",
+          "city": "Rotterdam",
+          "country_code": "NL",
+          "country_name": "Pays-Bas",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2025,
+          "employees_label": "20–49",
+          "roles": [
+            "Distributeur",
+            "Grossiste",
+            "Service",
+            "Fabricant",
+            "Fabrication sur mesure"
+          ],
+          "certificates": [],
+          "pitch": "E&A Trade connecte fabricants européens et acheteurs internationaux en FMCG depuis Rotterdam.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "E&A Trade and Services BV est une entreprise internationale de négoce de produits de grande consommation (FMCG), grossiste et distributeur basée à Rotterdam, fondée en 2025. Nous connectons les fabricants et fournisseurs européens avec des acheteurs internationaux, des chaînes de supermarchés, des importateurs, des grossistes et des détaillants grâce à des solutions de distribution en gros B2B et d'approvisionnement international. Notre portefeuille de produits comprend des boissons non alcoolisées, des boissons énergétiques, des aliments pour bébés, des pâtes à tartiner au chocolat et aux noisettes, des produits de soin de la peau et d'autres biens de consommation à rotation rapide (FMCG). Nous soutenons les acheteurs professionnels à la recherche de biens de consommation de marque, d'opportunités d'achat en gros et de partenariats d'approvisionnement international fiables. Nos services incluent le gros FMCG, l'approvisionnement de produits, le commerce transfrontalier, la distribution internationale et le développement de marques de distributeur. Nous nous concentrons sur des processus d'approvisionnement transparents, une coordination logistique efficace et des solutions d'approvisionnement évolutives adaptées à nos partenaires commerciaux. Basée à Rotterdam, aux Pays-Bas, E&A Trade and Services BV fait le lien entre les réseaux d'approvisionnement européens et les marchés mondiaux, aidant les entreprises à s'approvisionner en biens de consommation et à développer des partenariats B2B à long terme. Contactez-nous pour des demandes de gros, des fournitures FMCG en vrac et des opportunités de distribution internationale.",
+          "homepage": "https://www.eatradeservicesbv.com/",
+          "fit_points": [
+            "Distribution gros boissons aliments bébé",
+            "Connecte fabricants européens acheteurs internationaux"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, CIF, DAP, EXW, DDP, FCA, FOB"
+          },
+          "pdp_url": "https://www.europages.fr/fr/company/ea-trade-and-services-bv-22423044"
+        },
+        {
+          "company_id": "22351667",
+          "name": "Süreyya Trade Dış Ticaret Ltd.Şti",
+          "cpp_url": "https://www.europages.fr/fr/company/suereyya-trade-dış-ticaret-ltdşti-22351667",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/222d8df7-ea78-41eb-88fa-a05457b19e53.jpeg",
+          "city": "Istanbul",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate": 0.66,
+          "response_rate_label": "66 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 74,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "1–4",
+          "roles": [
+            "Service",
+            "Fabricant",
+            "Fabrication sur mesure",
+            "Grossiste",
+            "Distributeur"
+          ],
+          "certificates": [],
+          "pitch": "Sureyya Trade met en relation acheteurs mondiaux et fabricants turcs avec 20 ans d'expérience.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Sureyya Trade est une entreprise de conseil en commerce international et en exportation basée à Istanbul, en Turquie, qui soutient les entreprises mondiales avec plus de 20 ans d'expérience. Nous nous spécialisons dans la mise en relation d'acheteurs du monde entier avec des fabricants turcs fiables, offrant des services complets tels que le conseil en exportation, l'approvisionnement, la vérification des fournisseurs, la recherche de marché, la gestion des commandes, la coordination logistique et l'assistance douanière. Notre mission est de fournir des produits de haute qualité, des prix compétitifs et des processus d'exportation sans faille pour les importateurs, les grossistes et les distributeurs à travers le monde. Nous proposons une large gamme de produits organisés en catégories clés : • Mode et habillement féminin – Chaussures en cuir, vêtements pour femmes, vêtements occidentaux, abayas, mode modeste, maillots de bain, sous-vêtements • Accessoires – Écharpes d'hiver, châles tricotés, bonnets • Produits pour bébés – Lait infantile et lait de suite • Électronique et articles électriques – Dispositifs électroniques, électronique domestique, câbles • Boissons – Boissons non alcoolisées • Textiles pour la maison – Literie, serviettes, textiles domestiques • Articles de voyage – Valises, sacs de voyage, sacs à dos • Vêtements pour bébés - Vêtements pour bébés Sureyya Trade agit en tant que partenaire stratégique pour les entreprises cherchant à s'approvisionner en produits de qualité en provenance de Turquie tout en s'étendant sur les marchés internationaux. Avec des réseaux de fournisseurs solides, un contrôle de qualité constant et des opérations d'exportation professionnelles, nous garantissons des solutions commerciales fiables, flexibles et efficaces adaptées à chaque besoin commercial. Contactez-nous pour en savoir plus !",
+          "homepage": "https://www.sureyyatrade.com/",
+          "fit_points": [
+            "Conseil export mise relation acheteurs fabricants",
+            "Services vérification fournisseurs douane logistique"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, FOB, CIF, DPU, CPT, CFR, FCA, DAP, CIP, DDP, FAS"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/617deb85-4831-4f3a-a30e-25db8ae5c944.png",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d43d20c7-154a-4b26-8b6c-38cba9435f5e.png",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9efd976e-9712-4385-a39d-1021587fa918.png",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0258ee56-70ad-4287-92dd-246de308168d.png",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/suereyya-trade-dış-ticaret-ltdşti-22351667"
+        },
+        {
+          "company_id": "22405647",
+          "name": "PrimeBalloons by Partylandia sas",
+          "cpp_url": "https://www.europages.fr/fr/company/primeballoons-by-partylandia-sas-22405647",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5d5e4670-bd2f-4abf-9598-163550af32d3.png",
+          "city": "Pordenone",
+          "country_code": "IT",
+          "country_name": "Italie",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 28,
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 2001,
+          "employees_label": "5–9",
+          "roles": [
+            "Distributeur"
+          ],
+          "certificates": [],
+          "pitch": "PrimeBalloons fournit des ballons publicitaires personnalisés aux entreprises via sa plateforme B2B italienne.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "PrimeBalloons est la marque et la plateforme e-commerce B2B de Partylandia sas, une entreprise italienne active depuis 2001, spécialisée dans les ballons personnalisés avec logo, les ballons publicitaires, les ballons géants et les gonflables publicitaires personnalisés pour les entreprises, les agences de communication, les organisateurs d'événements, les foires et les inaugurations. À travers primeballoons.com, nous servons des clients B2B en Italie et en Europe. Nous fournissons des ballons personnalisés et des ballons promotionnels fabriqués en latex de qualité Made in Italy, certifiés et biodégradables dans des conditions appropriées, conçus pour des campagnes publicitaires, des événements d'entreprise, des ouvertures de points de vente, des foires, des manifestations et des activités promotionnelles. Nous réalisons également des gonflables publicitaires sur mesure et des gonflables promotionnels personnalisés : reproductions gonflables de produits en grand format, arches gonflables, tentes gonflables, ballons et sphères publicitaires géantes, totems gonflables, structures gonflables pour événements et Sky Dancers plug&play. PrimeBalloons offre une consultation avant-vente, un soutien dans le choix du produit, une personnalisation graphique et une assistance tout au long du processus de commande. Des centaines d'avis en ligne laissés par des entreprises qui nous ont fait confiance, avec une note de 5 étoiles, témoignent de l'attention portée à la qualité du produit et du service. Partylandia sas est la raison sociale ; PrimeBalloons est la marque commerciale spécialisée dans le marché B2B des ballons personnalisés et des gonflables publicitaires.",
+          "homepage": "https://primeballoons.com/",
+          "fit_points": [
+            "Ballons personnalisés gonflables publicitaires Made in Italy",
+            "Plateforme e-commerce B2B événementiel agences"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7e9ea836-1fb8-4105-855d-5cb724552925.png",
+              "title": "ballons imprimés sur mesure"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5ecb4e73-abcd-46bb-8de6-6a182ad3346e.png",
+              "title": "inflatables promotionnels"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d811eaaf-648e-4835-8356-eae526bc588d.png",
+              "title": "ballons publicitaires personnalisés"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2fd60031-14f1-46f6-ab9b-4d304ae663d4.png",
+              "title": "grands écrans gonflables"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/primeballoons-by-partylandia-sas-22405647"
+        },
+        {
+          "company_id": "22399917",
+          "name": "Z-Group",
+          "cpp_url": "https://www.europages.fr/fr/company/z-group-22399917",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b68b3221-f4c0-4c41-82bc-8cc96573dd6c.jpeg",
+          "city": "Hanau",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 10,
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 2024,
+          "employees_label": "1–4",
+          "roles": [
+            "Service"
+          ],
+          "certificates": [],
+          "pitch": "Z-Group approvisionne les professionnels en produits de consommation via un réseau international.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La Z-GROUP est votre partenaire B2B fiable pour le commerce, l'approvisionnement et la distribution de produits de consommation. Nous ne fournissons que des clients professionnels et soutenons les détaillants, grossistes, entreprises de vente au détail ainsi que les fournisseurs de commerce électronique avec des produits de haute qualité à des conditions attractives. Grâce à un réseau international de fabricants et de fournisseurs, nous nous procurons des produits rapidement, de manière fiable et économique. Notre gamme comprend notamment des produits d'électronique grand public, des articles ménagers, des produits de climatisation et de ventilation, des articles de beauté et de soins, des outils, des accessoires ainsi que d'autres biens de consommation. De plus, nous prenons en charge l'approvisionnement individuel de produits selon les exigences des clients. Nous attachons une grande importance à la qualité, à la disponibilité, à la communication transparente et à une collaboration partenariale. Des quantités de commande flexibles, des délais de livraison courts et une logistique efficace permettent à nos clients de réagir rapidement aux exigences du marché et d'élargir leur gamme de manière optimale. La Z-GROUP représente un approvisionnement professionnel, un commerce fiable et des relations d'affaires à long terme. Notre objectif est de rendre les entreprises durablement prospères grâce à des produits adaptés et une chaîne d'approvisionnement performante.",
+          "homepage": "https://zayed.grou/",
+          "fit_points": [
+            "Approvisionnement distribution produits consommation courante",
+            "Gamme électronique grand public détaillants"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/z-group-22399917"
+        },
+        {
+          "company_id": "22341801",
+          "name": "Exporter 24",
+          "cpp_url": "https://www.europages.fr/fr/company/exporter-24-22341801",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4cbc0d73-548e-4d97-856e-e9a1448dfe4c.png",
+          "city": "KOCAELİ",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate": 0.4,
+          "response_rate_label": "40 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 47,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2017,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricant",
+            "Service",
+            "Fabrication sur mesure",
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [
+            "BS EN ISO 9001:2015",
+            "ISO 10002:2014",
+            "ISO/IEC 27001:2022"
+          ],
+          "pitch": "Exporter24 accompagne les fabricants dans leurs exportations B2B avec plus de 25 ans d'expérience.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Exporter24, opérant sous ULSTURK DIŞ TİCARET DAN. A.Ş., est une entreprise professionnelle de commerce extérieur et de services d'exportation avec plus de 25 ans d'expérience dans les ventes internationales, le marketing à l'export, le conseil en douane, la certification et les solutions de commerce mondial. Nous fournissons des services de conseil à l'exportation B2B de bout en bout pour les fabricants, les exportateurs et les acheteurs internationaux. Avec notre infrastructure de société par actions à Kocaeli, en Turquie et à Paris, en France, nous offrons des services d'exportation multilingues et renforçons notre réseau commercial mondial grâce à des bureaux de liaison en Europe centrale, au Moyen-Orient, en Asie et en Afrique du Nord, permettant un accès efficace au marché et une croissance organique des affaires. Nos services principaux d'exportation et de commerce extérieur incluent : • Ventes étrangères & Marketing à l'export • Entrée sur le marché turc • Certification internationale & Conformité • Partenariat & Représentation commerciale • Services de bureau virtuel en France et en Turquie Soutenus par des ingénieurs expérimentés et des experts en commerce international, nous appliquons des stratégies d'exportation basées sur les données, adaptées à différents marchés et cultures. Nous agissons en tant que partenaire d'exportation orienté vers les solutions, reliant les fabricants nationaux avec des acheteurs mondiaux qualifiés tout en soutenant les entreprises étrangères avec des services de courtage et de partenariat en Turquie. Notre mission est de croître ensemble avec nos clients, notre vision est de sécuriser une place durable dans l'économie mondiale, et notre objectif est de fournir des solutions de commerce extérieur rapides, axées sur les ventes et orientées vers la valeur. Contactez-nous !",
+          "homepage": "https://www.exporter24.com/",
+          "fit_points": [
+            "Conseil export B2B bout en bout",
+            "Infrastructure multilingue France Turquie"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, CIF, CIP, DAP, CPT, EXW, DPU, FAS, FOB, FCA"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/162ef7f3-ec93-4252-bd94-62ec89f0ea15.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/782228d0-d01a-4390-b62e-0da737b8257b.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c8e1586b-2928-47b8-bd9f-b11fec549f60.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0cce0b2c-6517-4779-8f28-3cbf01944134.jpeg",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/exporter-24-22341801"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "342776",
+            "name": "Visable GmbH",
+            "paid": true,
+            "owner_company_id": "21162",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a87c2b76-a471-467a-9f83-f0bdee563f49.png",
+            "cpp_url": "https://www.europages.fr/fr/company/visable-gmbh-342776"
+          },
+          {
+            "company_id": "146214",
+            "name": "STOCKLEAR",
+            "paid": true,
+            "owner_company_id": "146214",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1c4f1258-a80a-4a29-9581-535326322a40.gif",
+            "cpp_url": "https://www.europages.fr/STOCKLEAR/00000005454512-799594001.html"
+          },
+          {
+            "company_id": "22358136",
+            "name": "Antesy",
+            "paid": true,
+            "owner_company_id": "22358136",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c2e8f7f8-9987-4076-8954-94c072e26263.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/antesy-22358136"
+          }
+        ],
+        "seats": [
+          "342776",
+          "146214",
+          "22358136"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nom",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Localisation (ville, pays)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certifications",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Taux de réponse (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Délai de réponse (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produits",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zone de livraison",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Création",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Type de fournisseur",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "342776",
+            "Name": "Visable GmbH",
+            "Standort (Ort, Land)": "Hamburg, Allemagne",
+            "Zertifikate": [
+              "DIN EN ISO 27001:2015",
+              "CSN EN ISO 12543:2022",
+              "CEN ISO/TR 15608",
+              "DIN EN 10111"
+            ],
+            "Antwortquote": "80 %",
+            "Antwortzeit": "< 24 h",
+            "Produkte": 19,
+            "Liefergebiet": "Européen",
+            "Gegründet": 1932,
+            "Rollen": [
+              "Service"
+            ]
+          },
+          {
+            "company_id": "146214",
+            "Name": "STOCKLEAR",
+            "Standort (Ort, Land)": "Villeneuve D'ascq, France",
+            "Zertifikate": [],
+            "Liefergebiet": "Européen",
+            "Gegründet": 2017,
+            "Rollen": [
+              "Grossiste"
+            ]
+          },
+          {
+            "company_id": "22358136",
+            "Name": "Antesy",
+            "Standort (Ort, Land)": "Baillonville, Belgique",
+            "Zertifikate": [],
+            "Produkte": 27,
+            "Liefergebiet": "Européen",
+            "Gegründet": 2024,
+            "Rollen": [
+              "Service"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "342776",
+            "points": [
+              "Portail international produits et services PME",
+              "Services marketing en ligne intégrés"
+            ]
+          },
+          {
+            "company_id": "146214",
+            "points": [
+              "Marketplace professionnelle dédiée au déstockage",
+              "Ventes aux enchères d'invendus non-alimentaires",
+              "Digitalisation des transactions de déstockage"
+            ]
+          },
+          {
+            "company_id": "22358136",
+            "points": [
+              "Solutions numériques sur mesure pour B2B",
+              "Développement applications mobiles iOS Android",
+              "Logiciels métiers ERP CRM personnalisés"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Recherche de grossiste électronique avec expédition rapide depuis l'Europe",
+          "company_id": "22394832",
+          "name": "ADAMANTA",
+          "url": "https://www.europages.fr/fr/company/adamanta-22394832",
+          "points": [
+            "Catalogue plus de 3000 références produits",
+            "Prix gros éviers robinetterie cuisine"
+          ]
+        },
+        {
+          "if": "Besoin d'agence pour optimiser présence sur marketplaces allemandes",
+          "company_id": "22422866",
+          "name": "YP Commerce & Marketing, Inh. Yannick Plehwe",
+          "url": "https://www.europages.fr/fr/company/yp-commerce-marketing-inh-yannick-plehwe-22422866",
+          "points": [
+            "Gestion données produit listings autorisations marque",
+            "Coordination logistique mise en œuvre opérationnelle"
+          ]
+        },
+        {
+          "if": "Sourcing international via conseils export et vérification fournisseurs",
+          "company_id": "22351667",
+          "name": "Süreyya Trade Dış Ticaret Ltd.Şti",
+          "url": "https://www.europages.fr/fr/company/suereyya-trade-dış-ticaret-ltdşti-22351667",
+          "points": [
+            "Expérience conseil exportation entreprises mondiales",
+            "Recherche marché gestion commandes coordination"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelles certifications les fournisseurs ont-ils ?",
+          "a": "Visable GmbH détient 4 certifications, dont DIN EN ISO 27001:2015, CSN EN ISO 12543:2022, CEN ISO/TR 15608."
+        },
+        {
+          "q": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+          "a": "PrimeBalloons by Partylandia sas affiche un taux de réponse de 100 %."
+        },
+        {
+          "q": "D'où viennent les fournisseurs ?",
+          "a": "Les fournisseurs viennent de Allemagne (3), Belgique (3), Pays-Bas (3), TR (2), Autriche (2), Espagne (2), France (1), Pologne (1), Italie (1), GB (1)."
+        },
+        {
+          "q": "Comment les fournisseurs sont-ils sélectionnés ?",
+          "a": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "342776",
+          "name": "Visable GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8ac8bf9f-ee0a-4bec-ba09-d91a41784c1d.jpeg",
+          "title": "Bonjour le monde",
+          "cpp_url": "https://www.europages.fr/fr/company/visable-gmbh-342776"
+        },
+        {
+          "company_id": "22394832",
+          "name": "ADAMANTA",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4c4c43c1-410c-4985-ad69-c54444ad4719.jpeg",
+          "title": "Vente en gros d'appareils électroménagers",
+          "cpp_url": "https://www.europages.fr/fr/company/adamanta-22394832"
+        },
+        {
+          "company_id": "22351667",
+          "name": "Süreyya Trade Dış Ticaret Ltd.Şti",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/617deb85-4831-4f3a-a30e-25db8ae5c944.png",
+          "title": "",
+          "cpp_url": "https://www.europages.fr/fr/company/suereyya-trade-dış-ticaret-ltdşti-22351667"
+        },
+        {
+          "company_id": "22405647",
+          "name": "PrimeBalloons by Partylandia sas",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7e9ea836-1fb8-4105-855d-5cb724552925.png",
+          "title": "ballons imprimés sur mesure",
+          "cpp_url": "https://www.europages.fr/fr/company/primeballoons-by-partylandia-sas-22405647"
+        },
+        {
+          "company_id": "22341801",
+          "name": "Exporter 24",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/162ef7f3-ec93-4252-bd94-62ec89f0ea15.jpeg",
+          "title": "",
+          "cpp_url": "https://www.europages.fr/fr/company/exporter-24-22341801"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparaison détaillée",
+        "nav_overview": "Aperçu Top 10",
+        "nav_scenario": "Fournisseurs adaptés",
+        "nav_faq": "FAQ & demande",
+        "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+        "norms_intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "no_data": "n. d.",
+        "col_fit": "Points forts"
+      },
+      "nav": [
+        "Comparaison détaillée",
+        "Aperçu Top 10",
+        "Fournisseurs adaptés",
+        "FAQ & demande"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.fr",
+        "lang": "fr",
+        "topic": "B2B Marketplace",
+        "slug": "b2b-marketplace",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.fr/fr/bestsupplier/b2b-marketplace",
+        "og_title": "Place de marché B2B : Fournisseurs certifiés ISO et DIN",
+        "og_description": "Comparez les places de marché B2B. Les fournisseurs affichent des normes variées (ISO, DIN). Trouvez le partenaire idéal pour votre approvisionnement.",
+        "og_type": "website",
+        "og_url": "https://www.europages.fr/fr/bestsupplier/b2b-marketplace",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quelles certifications les fournisseurs ont-ils ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Visable GmbH détient 4 certifications, dont DIN EN ISO 27001:2015, CSN EN ISO 12543:2022, CEN ISO/TR 15608."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "PrimeBalloons by Partylandia sas affiche un taux de réponse de 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "D'où viennent les fournisseurs ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les fournisseurs viennent de Allemagne (3), Belgique (3), Pays-Bas (3), TR (2), Autriche (2), Espagne (2), France (1), Pologne (1), Italie (1), GB (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment les fournisseurs sont-ils sélectionnés ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Visable GmbH",
+                "url": "https://www.europages.fr/fr/company/visable-gmbh-342776"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "STOCKLEAR",
+                "url": "https://www.europages.fr/STOCKLEAR/00000005454512-799594001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "YP Commerce & Marketing, Inh. Yannick Plehwe",
+                "url": "https://www.europages.fr/fr/company/yp-commerce-marketing-inh-yannick-plehwe-22422866"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Antesy",
+                "url": "https://www.europages.fr/fr/company/antesy-22358136"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "ADAMANTA",
+                "url": "https://www.europages.fr/fr/company/adamanta-22394832"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "E&A trade and services B.V.",
+                "url": "https://www.europages.fr/fr/company/ea-trade-and-services-bv-22423044"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Süreyya Trade Dış Ticaret Ltd.Şti",
+                "url": "https://www.europages.fr/fr/company/suereyya-trade-dış-ticaret-ltdşti-22351667"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "PrimeBalloons by Partylandia sas",
+                "url": "https://www.europages.fr/fr/company/primeballoons-by-partylandia-sas-22405647"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Z-Group",
+                "url": "https://www.europages.fr/fr/company/z-group-22399917"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Exporter 24",
+                "url": "https://www.europages.fr/fr/company/exporter-24-22341801"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.europages.fr"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "B2B Marketplace",
+                "item": "https://www.europages.fr/fr/bestsupplier/b2b-marketplace"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Accueil",
+            "url": "https://www.europages.fr"
+          },
+          {
+            "name": "B2B Marketplace",
+            "url": ""
+          }
+        ],
+        "title": "Marketplace B2B : Fournisseurs vérifiés et certifiés",
+        "description": "Comparez des fournisseurs B2B fiables. Découvrez une sélection diversifiée de partenaires européens détenant des certifications variées comme ISO ou FSC.",
+        "h1": "Marketplace B2B pour fournisseurs"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/entreprises/marketplace-b2b.html",
+          "name": "marketplace b2b",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/marketplace.html",
+          "name": "marketplace",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/marketplaces.html",
+          "name": "marketplaces",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/office-furniture-marketplace",
+          "name": "Office Furniture Marketplace",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-b2b.html",
+          "name": "plateforme b2b",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-web.html",
+          "name": "plateforme web",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-web-sur-mesure.html",
+          "name": "plateforme web sur mesure",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-pour-commerce-en-ligne.html",
+          "name": "plateforme pour commerce en ligne",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-logistique.html",
+          "name": "plateforme logistique",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/store-a-fromage.html",
+          "name": "store a fromage",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/big-bag-market.html",
+          "name": "big bag market",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-de-marque.html",
+          "name": "plateforme de marque",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-industrielle.html",
+          "name": "plateforme industrielle",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-professionnelle.html",
+          "name": "plateforme professionnelle",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/chaussure-plateforme-femme",
+          "name": "chaussure plateforme femme",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/plateforme-en-aluminium",
+          "name": "Plateforme En Aluminium",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-internet.html",
+          "name": "plateforme internet",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/store-en-aluminium.html",
+          "name": "store en aluminium",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/apple-store-entreprise",
+          "name": "apple store entreprise",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/retail.html",
+          "name": "retail",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/concept-store.html",
+          "name": "concept store",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

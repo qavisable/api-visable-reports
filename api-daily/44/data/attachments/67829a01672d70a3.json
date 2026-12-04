@@ -1,0 +1,932 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 166,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:03 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.fr",
+      "pageType": "bestsupplier",
+      "slug": "bernachtung-in-deutschland",
+      "topic": "Übernachtung in Deutschland",
+      "lang": "fr",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+      "intro": {
+        "lede": "Découvrez des fournisseurs spécialisés dans l'hébergement en Allemagne, offrant des solutions complètes pour les établissements hôteliers et de soins. Ces partenaires proposent un large éventail d'équipements, du mobilier aux textiles, avec une forte expertise locale.",
+        "summary": "Le marché de l'hébergement en Allemagne est soutenu par dix entreprises clés basées principalement en Allemagne, Autriche et Italie, couvrant la fabrication, la distribution et les services. Les acteurs majeurs disposent de certifications variées telles que GOTS, FSC et ISO 14001, garantissant des standards environnementaux et sociaux élevés. L'expérience cumulée dépasse souvent plusieurs décennies, avec des fournisseurs actifs depuis plus de 70 ans pour certains. La disponibilité des produits s'étend des sommiers à lattes aux textiles hôteliers, répondant aux besoins spécifiques du secteur professionnel."
+      },
+      "entities": [
+        {
+          "company_id": "1698644",
+          "name": "Hantermann Deutschland GmbH & Co. KG",
+          "cpp_url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d7c52e4a-30e3-4bd0-98b2-2a91bf44ca64.jpeg",
+          "city": "Wesel",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 658,
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 2011,
+          "employees_label": "5–9",
+          "roles": [
+            "Grossiste",
+            "Distributeur",
+            "Service"
+          ],
+          "certificates": [
+            "Öko-Tex-Standard 100",
+            "PEFC",
+            "FSC",
+            "EU Ecolabel",
+            "Fairtrade",
+            "GOTS",
+            "DIN ISO 45001",
+            "DIN ISO 14001"
+          ],
+          "pitch": "Plus de 50 ans d'expérience pour l'hôtellerie et les soins.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Hantermann-Deutschland GmbH & Co. KG de Wesel. Avec plus de 25 ans d'expérience à Wesel am Niederrhein et plus de 50 ans d'expérience, nous sommes votre partenaire fiable pour les établissements hôteliers, de restauration et de soins. En tant qu'entreprise familiale, nous offrons des conseils d'experts et des solutions individuelles pour les matelas d'hôtel, les lits boxspring, les systèmes de sommeil, les sommiers à lattes, les canapés-lits, les coussins et les couvertures. Notre gamme est complétée par des chaises, des tables, des meubles de terrasse ainsi que des équipements pour banquets et réunions. Des meubles adaptés aux seniors et des fauteuils de soins font également partie de notre offre – sur mesure pour les hôtels, restaurants, appartements de vacances, maisons de retraite, cliniques et municipalités. Dans notre showroom de 600 m², nous présentons des meubles et des textiles de haute qualité. De plus, nous proposons des textiles hôteliers : protège-matelas, draps-housses, linge de lit, couvertures en duvet et synthétiques ainsi que des articles en éponge. Pour une présentation parfaite dans le domaine des banquets, nous offrons des nappes, des serviettes, des jupes de table et des housses de chaise assorties. Pour rendre vos investissements flexibles, nous proposons des modèles de leasing pour l'équipement hôtelier, les matelas, les canapés-lits et les chaises de restaurant. De plus, vous bénéficiez d'offres mensuelles changeantes avec des prix spéciaux attractifs. Hantermann Deutschland représente la qualité, la fiabilité et des solutions d'équipement sur mesure – pour l'hôtellerie, la restauration et les établissements de soins, les cliniques et les municipalités, où les invités se sentent parfaitement à l'aise.",
+          "homepage": "http://hantermann-deutschland.de/",
+          "fit_points": [
+            "Solutions individuelles pour hôtels et soins",
+            "Matelas, lits boxspring, sommiers à lattes",
+            "Meubles de terrasse et équipements banquets"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CPT, DPU, FOB, EXW, DAP, CIF, CIP, DDP, FAS, CFR"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6fcd97df-2166-43a0-b4cf-381f95d60604.jpeg",
+              "title": "Lits d'hôtel, lits à ressorts"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8b9a72e1-786f-4de0-adbb-b2dc40a748d4.jpeg",
+              "title": "Mobilier de siège"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/196ccb8e-5c3e-434c-9c26-64aefe72deb7.jpeg",
+              "title": "Couettes et Oreillers"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f9ed1d86-6f97-4742-acdf-549f96ecc905.jpeg",
+              "title": "Mobilier de siège, lits et canapés"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644"
+        },
+        {
+          "company_id": "21428",
+          "name": "Hantermann - Der Hotelausstatter GmbH & Co. KG",
+          "cpp_url": "https://www.europages.fr/fr/company/hantermann-der-hotelausstatter-gmbh-co-kg-1706135",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/301ce30b-6a22-40aa-b932-5d7f9c8d0c82.png",
+          "city": "Kleinostheim",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2010,
+          "employees_label": "5–9",
+          "roles": [
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [
+            "EU Ecolabel",
+            "Fairtrade",
+            "GOTS",
+            "ISO 14001",
+            "ISO 45001"
+          ],
+          "pitch": "Grossiste et concepteur global de lits et mobilier hôtelier.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "NOUS OFFRONS : GROSSISTE : Lits d'hôtel - Lits boxspring - Matelas d'hôtel - Chaises de restaurant - Linge de lit d'hôtel DESIGN : Conception - Design - Planification RÉALISATION : Aménagement complet - Chambres d'hôtel - Salles de bains d'hôtel - Réception - Espaces de restauration. Avec expérience et compétence, nous offrons à nos clients un large portefeuille de produits. À l'échelle mondiale, Hantermann compte parmi ses clients des entreprises renommées de toutes tailles. Car ici, le service et la qualité comptent, et ce, à un excellent rapport qualité-prix. La collection complète de l'entreprise comprend les domaines de l'équipement complet, des lits et matelas, du linge de lit et de table d'hôtel, ainsi que des meubles de restaurant et de bistrot, des meubles de banquet et de la gastronomie extérieure. Dans chacun de ces domaines, la base est une très haute qualité de produit. La qualité garantie grâce à la collaboration avec des fabricants renommés est ici toujours assurée. De plus, le service exceptionnel est assuré par des employés formés et compétents. L'équipe engagée et motivée est toujours le contact personnel pour les nombreux clients et les accompagne avec conseils et assistance. Avec son large éventail de produits, sa haute qualité et ses employés compétents, Hantermann offre à ses clients dans le segment trois à cinq étoiles une diversité unique, selon la devise \"Tout d'une seule main\".",
+          "homepage": "https://www.hantermann.com/",
+          "fit_points": [
+            "Grossiste en literie et mobilier restauration",
+            "Conception, design et planification d'espaces",
+            "Aménagement complet chambres et salles de bain"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/hantermann-der-hotelausstatter-gmbh-co-kg-1706135"
+        },
+        {
+          "company_id": "15833",
+          "name": "Kreuzer International GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/kreuzer-international-gmbh-173263",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e29bad90-b153-495e-be74-d9624ea91551.jpeg",
+          "city": "Pasching",
+          "country_code": "AT",
+          "country_name": "Autriche",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1989,
+          "employees_label": "10–19",
+          "roles": [
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Fournisseur européen reconnu avec 30 ans d'expérience en équipement.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Kreuzer International est actif depuis 30 ans dans le domaine de l'équipement hôtelier sur le marché européen. Nous sommes devenus une entreprise reconnue avec les meilleures recommandations. Kreuzer International GmbH fait partie des meilleurs fournisseurs d'équipements hôteliers en Europe. Avec son siège social en Autriche et des succursales en Allemagne et en Italie, l'entreprise fournit chaque année environ 2500 hôtels. Chez Kreuzer, vous trouverez une large gamme de produits, personnalisables et adaptés à tous les budgets. Avec Kreuzer International GmbH, il est simple et pratique d'équiper une chambre d'hôtel. Notre gamme de produits, qui s'est développée de manière continue au cours des 30 dernières années, comprend plusieurs milliers d'articles et répond ainsi parfaitement aux besoins de l'industrie hôtelière.",
+          "homepage": "http://www.kreuzer-gmbh.com/",
+          "fit_points": [
+            "Fournisseur européen d'équipements hôteliers",
+            "Gamme personnalisable adaptée aux budgets",
+            "Équipement annuel de 2500 hôtels"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/kreuzer-international-gmbh-173263"
+        },
+        {
+          "company_id": "2878504",
+          "name": "Schraml Hoteltextil GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/schraml-hoteltextil-gmbh-123855",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a3b75f29-7c9c-4663-87f5-0a49619334ba.png",
+          "city": "Nüziders",
+          "country_code": "AT",
+          "country_name": "Autriche",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1955,
+          "employees_label": "20–49",
+          "roles": [
+            "Distributeur"
+          ],
+          "certificates": [],
+          "pitch": "Spécialiste autrichien du textile hôtelier haut de gamme.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Notre siège social est situé dans la belle région du Vorarlberg, où la fabrication et le traitement de textiles de haute qualité sont une tradition depuis de nombreuses décennies. La SCHRAML Hoteltextil GmbH est votre partenaire fiable pour des solutions textiles de haute qualité dans un usage professionnel. L'entreprise, basée en Autriche, est spécialisée dans l'équipement de l'hôtellerie, de la gastronomie ainsi que des établissements de soins et de santé avec des textiles durables et fonctionnels. Parmi la gamme de produits, on trouve notamment des draps, des articles en éponge, des nappes ainsi que des textiles sur mesure, spécialement adaptés aux exigences des clients professionnels. SCHRAML attache une importance particulière à la qualité, à la durabilité et à la facilité d'entretien – des facteurs décisifs pour un usage quotidien dans le secteur B2B. Grâce à une longue expérience et à un savoir-faire approfondi dans le secteur, l'entreprise offre des conseils compétents ainsi que des solutions individuelles pour différents domaines d'application. Des délais de livraison courts et un traitement fiable aident les acheteurs dans un approvisionnement efficace. SCHRAML Hoteltextil représente des solutions produits réfléchies qui allient économie et confort de manière optimale – idéales pour les entreprises qui misent sur un équipement textile professionnel.",
+          "homepage": "http://www.schraml-hoteltextil.at/",
+          "fit_points": [
+            "Textiles durables pour hôtellerie et santé",
+            "Draps, articles éponge et nappage",
+            "Fabrication textile traditionnelle autrichienne"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/schraml-hoteltextil-gmbh-123855"
+        },
+        {
+          "company_id": "87982",
+          "name": "Hansa-Holz-Kontor Horst Rückle GmbH & Co KG",
+          "cpp_url": "https://www.europages.fr/fr/company/hansa-holz-kontor-horst-rueckle-gmbh-co-kg-547060",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8445197b-0e11-4c2a-82b7-98b3465ec595.png",
+          "city": "Buxtehude",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1951,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant",
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [
+            "FSC",
+            "TÜV Rheinland",
+            "GS-Zeichen",
+            "WEEE (2002/96/EG)"
+          ],
+          "pitch": "Sommiers à lattes made in Germany depuis plus de 70 ans.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Sommiers à lattes et systèmes de lit - made in Germany. Depuis plus de 70 ans, nous sommes le partenaire fiable de l'industrie du meuble, des grossistes et des fabricants de matelas du monde entier. Depuis plus de 70 ans, Hansa Holz Kontor est spécialisé dans la production de produits de couchage de haute qualité, durables et toujours à des prix raisonnables pour les acheteurs en gros et les acteurs du commerce électronique. Nos clients apprécient la grande flexibilité, le respect des délais de livraison et la disponibilité des produits. Notre service interne de recherche et de développement travaille en permanence sur des solutions nouvelles et innovantes afin d'offrir aux clients finaux la meilleure expérience de sommeil possible. Par conséquent, nous pouvons déjà proposer plus de 30 types de produits et 2000 modèles personnalisés différents. Nous fabriquons exclusivement en Allemagne, dans plusieurs menuiseries utilisant des technologies de pointe, et nous optimisons constamment nos structures de production. Lors de nos achats, nous attachons une grande importance aux produits certifiés et contrôlés provenant de fournisseurs éprouvés. En même temps, notre réseau expérimenté et nos quantités d'achat élevées nous permettent d'acheter à des prix avantageux, ce que nous avons toujours répercuté sur nos clients. Nos cadres à lamelles réglables motorisés (électriquement) ont établi des normes sur le marché mondial. En outre, nous développons quotidiennement de nouveaux produits pour tous les segments en collaboration avec nos clients. Du simple cadre fixe au système de lit breveté pour les exigences les plus élevées. Nous nous réjouissons d'une bonne coopération. N'hésitez pas à nous contacter.",
+          "homepage": "https://www.hansa-holz-kontor.de/",
+          "fit_points": [
+            "Production allemande de sommiers à lattes",
+            "Partenaire grossistes et fabricants matelas",
+            "Service interne recherche et développement"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "DAP, EXW, FOB, CIF, DDP, DPU"
+          },
+          "pdp_url": "https://www.europages.fr/fr/company/hansa-holz-kontor-horst-rueckle-gmbh-co-kg-547060"
+        },
+        {
+          "company_id": "144296",
+          "name": "MATERMOLL SRL",
+          "cpp_url": "https://www.europages.fr/MATERMOLL-SRL/SEAC000867290-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/54324042-46d4-4e47-b353-727301bd0354.jpeg",
+          "city": "Savignone",
+          "country_code": "IT",
+          "country_name": "Italie",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Fabricant italien actif depuis 1950, expert en construction navale.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "L'entreprise opère sur les marchés nationaux et internationaux depuis 1950 et produit des matelas à ressorts, des sommiers, des oreillers, des matelas et des accessoires de lit destinés aux secteurs de la construction navale, de l'hôtellerie, du mobilier, de l'hospitalité et des collectivités. L'entreprise est spécialisée dans le secteur de la construction navale, en tant que fournisseur du Groupe Princess Cruises, NCL, Holland American Line, Fincantieri, Silver Sea, Royal Caribbean, Carnival, Azamara Cruises, Celebrity Cruises, Celtic Ferries, Grandi Navi Veloci, Moby Line, Oceania Cruises, P&O, Pullmantur Cruises, Regent Cruises, Star Cruises, Viking, V-Ships, Meyer Werft, Pikkio Words Oy, Hall Design LTD, Almaco Group, Europlan Eng. Oy, Gerolamo Scorza spa, Navaliber, Global Marine Supplies SPA, Barbagelata srl, Franco Baglietto. Déjà bien établie dans son secteur, elle a investi ces dernières années dans des technologies avancées qui lui ont permis d'atteindre un excellent niveau tant qualitatif que quantitatif, lui permettant ainsi de répondre aux demandes les plus variées du marché et de satisfaire le client le plus exigeant.",
+          "homepage": "http://www.matermoll.com/?page_id=1017",
+          "fit_points": [
+            "Spécialiste construction navale et hôtellerie",
+            "Matelas ressorts et accessoires lit",
+            "Fournisseur grandes compagnies croisières"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/MATERMOLL-SRL/SEAC000867290-001.html"
+        },
+        {
+          "company_id": "46454",
+          "name": "REGINA Schlafkomfort GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/regina-schlafkomfort-gmbh-639719",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/244a471f-95b5-41e2-9193-6c7f672464c5.png",
+          "city": "Vöcklamarkt",
+          "country_code": "AT",
+          "country_name": "Autriche",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 1977,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Matelas ergonomiques personnalisables produits en Haute-Autriche depuis 30 ans.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Depuis plus de 30 ans, Regina Schlafkomfort GmbH développe et produit en Haute-Autriche des matelas, des systèmes de sommeil et des articles de literie de haute qualité pour des clients professionnels aux exigences les plus élevées. Notre manufacture est synonyme de qualité, de durabilité et de produits ergonomiquement aboutis – personnalisables pour l'hôtellerie, les établissements de soins, les aménageurs d'espaces et les détaillants spécialisés. Notre gamme comprend des matelas à ressorts ensachés, des matelas en mousse froide, des surmatelas, des sommiers à lattes ainsi que des articles de literie adaptés aux personnes allergiques – tous fabriqués avec un accent sur la fonctionnalité, le confort de sommeil et la résistance pour un usage professionnel intensif. Avec notre propre production en Autriche, nous offrons des délais de livraison courts, des possibilités de fabrication flexibles et une qualité certifiée selon la norme Öko-Tex. Grâce à un conseil personnalisé, des solutions produits sur mesure et une grande profondeur de fabrication, nous sommes un partenaire fiable dans le secteur B2B. Nos systèmes de sommeil contribuent durablement à la qualité du sommeil de vos clients, invités ou patients – un avantage concurrentiel décisif dans un usage professionnel. Regina Schlafkomfort – Votre partenaire pour un sommeil sain en série.",
+          "homepage": "http://www.schlafkomfort.at/",
+          "fit_points": [
+            "Matelas ergonomiques pour clients professionnels",
+            "Ressorts ensachés, mousse froide, surmatelas",
+            "Personnalisation pour hôtellerie et soins"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/regina-schlafkomfort-gmbh-639719"
+        },
+        {
+          "company_id": "50536",
+          "name": "Doppelpack Handels GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/doppelpack-handels-gmbh-648293",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ad77f0f7-010a-495c-a5ab-6dbaf7756c9a.jpeg",
+          "city": "Berlin",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1998,
+          "employees_label": "20–49",
+          "roles": [
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Large assortiment logistique pour gastronomie, hôtellerie et restauration.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La Doppelpack Handels GmbH propose l'un des plus grands assortiments pour la gastronomie, l'hôtellerie, le catering, les restaurants et le commerce de détail. L'assortiment de la Doppelpack Handels GmbH comprend des emballages, des aliments et des articles de nettoyage. Pour vous offrir un service parfait ! de manière cohérente, nous avons développé avec succès nos services et nos normes logistiques au cours des dernières années. Équipés de flottes modernes, nous atteignons une logistique de livraison fiable et ponctuelle. Avec nos marchés en libre-service à Berlin, vous avez des possibilités d'achat supplémentaires à des prix de retrait avantageux et un accès à plus de 3 000 produits différents. De plus, nous livrons nos clients à Berlin avec notre propre flotte de livraison, mais nous expédions également à l'échelle nationale et européenne. Nous développons avec vous, de l'idée à la conception et à la mise en œuvre de lignes d'emballage complètes. Des gobelets à boisson aux cure-dents selon vos souhaits de design et/ou des produits liés à des promotions ou des thèmes. Cela nous semble aussi naturel que la qualité des emballages et des aliments que nous proposons. Pour obtenir le meilleur rapport qualité-prix pour vous, nous collaborons avec des partenaires commerciaux de premier plan sur les marchés mondiaux internationaux. Ainsi, nous vous garantissons toujours une qualité supérieure à des prix bas calculables.",
+          "homepage": "http://www.doppel-pack.de/",
+          "fit_points": [
+            "Assortiment large gastronomie et hôtellerie",
+            "Emballages, aliments et produits nettoyage",
+            "Logistique fiable avec flottes modernes"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/doppelpack-handels-gmbh-648293"
+        },
+        {
+          "company_id": "780584",
+          "name": "STD TREND INTERNATIONAL TEXTILE MANUFACTURER AND EXPORTER",
+          "cpp_url": "https://www.europages.fr/STD-TREND-INTERNATIONAL-TEXTILE-MANUFACTURER-AND-EXPORTER/00000005393473-715485001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/65f11e44-8f88-40e5-a770-0a5f4b1d1618.gif",
+          "city": "Denizli",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2014,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant",
+            "Fabrication sur mesure",
+            "Grossiste"
+          ],
+          "certificates": [
+            "GOTS",
+            "ECO PASSPORT by OEKO-TEX"
+          ],
+          "pitch": "Fabricant textile hôtelier avec plus de 22 ans d'expertise mondiale.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Avec plus de 22 ans d'expérience dans la fabrication de textiles pour la maison et l'hôtellerie, STD Trend se positionne comme un fournisseur de confiance offrant une qualité et un service exceptionnels dans le monde entier. Notre expertise réside dans la création de produits haut de gamme, y compris des serviettes, des draps de lit, des peignoirs et des draps, adaptés aux exigences uniques des hôtels, des détaillants de textiles pour la maison et des entreprises de commerce électronique. En tant que gestionnaire de chaîne d'approvisionnement complet, nous sommes fiers de superviser chaque étape du processus pour garantir des solutions rentables et une livraison sans faille. Ayant collaboré avec des chaînes hôtelières renommées telles que \"Four Seasons\" et \"Sheraton\", nous sommes compétents pour fournir des solutions textiles de haute qualité qui reflètent soin, précision et service centré sur le client. Notre engagement envers la qualité et les partenariats à long terme nous pousse à offrir des solutions sur mesure à des prix compétitifs. Servant des clients dans des pays européens tels que l'Islande, la Suisse, l'Allemagne et le Royaume-Uni, STD Trend continue de favoriser des relations commerciales durables basées sur la confiance et l'excellence. Laissez-nous vous aider à choisir les bons textiles pour élever votre marque et vos opérations. Contactez-nous dès aujourd'hui pour découvrir comment nous pouvons soutenir vos besoins en textiles.",
+          "homepage": "https://www.stdtrend.com/",
+          "fit_points": [
+            "Serviettes, draps et peignoirs haut gamme",
+            "Gestion complète chaîne d'approvisionnement"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/STD-TREND-INTERNATIONAL-TEXTILE-MANUFACTURER-AND-EXPORTER/00000005393473-715485001.html"
+        },
+        {
+          "company_id": "86961",
+          "name": "Matthias Reinhold e.K.DOS",
+          "cpp_url": "https://www.europages.fr/fr/company/matthias-reinhold-ekdos-1755314",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f0c94cac-310b-4ec4-8bdc-42aeb29215e2.gif",
+          "city": "Reichenbach im Vogtland",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2013,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricant",
+            "Service",
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Meubles allemands de qualité pour hôtels, écoles et bureaux.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "DOS - Deutsche Objekt- und Schulmöbel - national et international pour les meubles : Hôtel, hôpital, entreprise, bureau, collectivité, maison de retraite, école, association, église, etc. Nous sommes à la fois fabricants et revendeurs de meubles, avec un accent sur des produits allemands de haute qualité. DOS est étroitement lié à divers sites de production de meubles en Europe, ce qui nous permet d'offrir une très large gamme et de disposer d'un personnel de plus de 1000 employés. Nous équipons principalement des établissements sociaux et éducatifs, des foyers, des entreprises, des bureaux ainsi que des objets variés tels que des hôtels et des hôpitaux. Grâce à nos meubles de première qualité, soigneusement travaillés et ergonomiquement conçus, vos employés ou élèves travailleront de manière plus saine, plus concentrée et donc plus efficace. Vous, vos employés et vos clients se sentiront très bien dans un concept d'espace adapté à vos besoins ! Nous sommes votre interlocuteur idéal pour tous les meubles en bois, métal, plastique ou rembourrés. Du petit siège de jardin d'enfants au fauteuil de direction, en passant par les armoires intégrées dans votre cabinet, le mur de placards dans votre école, la cuisine dans votre salle du personnel, jusqu'aux matelas de votre maison de retraite ou de votre hôtel. Notre objectif est de concevoir vos espaces de manière à ce que vous en tiriez le maximum de bénéfices. Sur demande, nous serons ravis de vous faire des offres, y compris avec des plans d'espace en 3D. Nous sommes très heureux de vous aider à réussir dans vos projets, comme le montrent nos références.",
+          "homepage": "http://www.dos-moebel.de/",
+          "fit_points": [
+            "Meubles objets écoles, bureaux, hôpitaux",
+            "Fabricant et revendeur produits allemands",
+            "Équipement établissements sociaux et éducatifs"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/matthias-reinhold-ekdos-1755314"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "1698644",
+            "name": "Hantermann Deutschland GmbH & Co. KG",
+            "paid": true,
+            "owner_company_id": "3408965",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d7c52e4a-30e3-4bd0-98b2-2a91bf44ca64.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644"
+          },
+          {
+            "company_id": "21428",
+            "name": "Hantermann - Der Hotelausstatter GmbH & Co. KG",
+            "paid": true,
+            "owner_company_id": "15183",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/301ce30b-6a22-40aa-b932-5d7f9c8d0c82.png",
+            "cpp_url": "https://www.europages.fr/fr/company/hantermann-der-hotelausstatter-gmbh-co-kg-1706135"
+          },
+          {
+            "company_id": "15833",
+            "name": "Kreuzer International GmbH",
+            "paid": true,
+            "owner_company_id": "15833",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e29bad90-b153-495e-be74-d9624ea91551.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/kreuzer-international-gmbh-173263"
+          }
+        ],
+        "seats": [
+          "1698644",
+          "21428",
+          "15833"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nom",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Localisation (ville, pays)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certifications",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Taux de réponse (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Délai de réponse (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produits",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zone de livraison",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Création",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Type de fournisseur",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "1698644",
+            "Name": "Hantermann Deutschland GmbH & Co. KG",
+            "Standort (Ort, Land)": "Wesel, Allemagne",
+            "Zertifikate": [
+              "Öko-Tex-Standard 100",
+              "PEFC",
+              "FSC",
+              "EU Ecolabel",
+              "Fairtrade",
+              "GOTS",
+              "DIN ISO 45001",
+              "DIN ISO 14001"
+            ],
+            "Antwortquote": "100 %",
+            "Antwortzeit": "< 24 h",
+            "Produkte": 658,
+            "Liefergebiet": "National",
+            "Gegründet": 2011,
+            "Rollen": [
+              "Grossiste",
+              "Distributeur",
+              "Service"
+            ]
+          },
+          {
+            "company_id": "21428",
+            "Name": "Hantermann - Der Hotelausstatter GmbH & Co. KG",
+            "Standort (Ort, Land)": "Kleinostheim, Allemagne",
+            "Zertifikate": [
+              "EU Ecolabel",
+              "Fairtrade",
+              "GOTS",
+              "ISO 14001",
+              "ISO 45001"
+            ],
+            "Liefergebiet": "International",
+            "Gegründet": 2010,
+            "Rollen": [
+              "Distributeur",
+              "Grossiste"
+            ]
+          },
+          {
+            "company_id": "15833",
+            "Name": "Kreuzer International GmbH",
+            "Standort (Ort, Land)": "Pasching, Autriche",
+            "Zertifikate": [],
+            "Liefergebiet": "Européen",
+            "Gegründet": 1989,
+            "Rollen": [
+              "Distributeur",
+              "Grossiste"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "1698644",
+            "points": [
+              "Solutions individuelles pour hôtels et soins",
+              "Matelas, lits boxspring, sommiers à lattes",
+              "Meubles de terrasse et équipements banquets"
+            ]
+          },
+          {
+            "company_id": "21428",
+            "points": [
+              "Grossiste en literie et mobilier restauration",
+              "Conception, design et planification d'espaces",
+              "Aménagement complet chambres et salles de bain"
+            ]
+          },
+          {
+            "company_id": "15833",
+            "points": [
+              "Fournisseur européen d'équipements hôteliers",
+              "Gamme personnalisable adaptée aux budgets",
+              "Équipement annuel de 2500 hôtels"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Besoin d'équipement complet pour hôtels et maisons de retraite",
+          "company_id": "1698644",
+          "name": "Hantermann Deutschland GmbH & Co. KG",
+          "url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644",
+          "points": [
+            "Plus de 25 ans d'expérience et showroom de 600 m² à Wesel"
+          ]
+        },
+        {
+          "if": "Recherche de sommiers à lattes fabriqués exclusivement en Allemagne",
+          "company_id": "87982",
+          "name": "Hansa-Holz-Kontor Horst Rückle GmbH & Co KG",
+          "url": "https://www.europages.fr/fr/company/hansa-holz-kontor-horst-rueckle-gmbh-co-kg-547060",
+          "points": [
+            "Production made in Germany depuis plus de 70 ans"
+          ]
+        },
+        {
+          "if": "Approvisionnement en textiles durables certifiés pour l'hôtellerie",
+          "company_id": "780584",
+          "name": "STD TREND INTERNATIONAL TEXTILE MANUFACTURER AND EXPORTER",
+          "url": "https://www.europages.fr/STD-TREND-INTERNATIONAL-TEXTILE-MANUFACTURER-AND-EXPORTER/00000005393473-715485001.html",
+          "points": [
+            "Certifications GOTS et ECO PASSPORT by OEKO-TEX"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelles certifications les fournisseurs ont-ils ?",
+          "a": "Hantermann Deutschland GmbH & Co. KG détient 8 certifications, dont Öko-Tex-Standard 100, PEFC, FSC."
+        },
+        {
+          "q": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+          "a": "Hantermann Deutschland GmbH & Co. KG affiche un taux de réponse de 100 %."
+        },
+        {
+          "q": "D'où viennent les fournisseurs ?",
+          "a": "Les fournisseurs viennent de Allemagne (12), Autriche (3), Italie (3), TR (1), Belgique (1)."
+        },
+        {
+          "q": "Comment les fournisseurs sont-ils sélectionnés ?",
+          "a": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "1698644",
+          "name": "Hantermann Deutschland GmbH & Co. KG",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6fcd97df-2166-43a0-b4cf-381f95d60604.jpeg",
+          "title": "Lits d'hôtel, lits à ressorts",
+          "cpp_url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparaison détaillée",
+        "nav_overview": "Aperçu Top 10",
+        "nav_scenario": "Fournisseurs adaptés",
+        "nav_faq": "FAQ & demande",
+        "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+        "norms_intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "no_data": "n. d.",
+        "col_fit": "Points forts"
+      },
+      "nav": [
+        "Comparaison détaillée",
+        "Aperçu Top 10",
+        "Fournisseurs adaptés",
+        "FAQ & demande"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.fr",
+        "lang": "fr",
+        "topic": "Übernachtung in Deutschland",
+        "slug": "bernachtung-in-deutschland",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.fr/fr/bestsupplier/bernachtung-in-deutschland",
+        "og_title": "Hébergement en Allemagne : 10 fournisseurs B2B vérifiés",
+        "og_description": "Comparez les hébergements en Allemagne. Nos 10 fournisseurs certifiés (ISO, FSC) couvrent DE, AT, IT et TR. Trouvez votre partenaire fiable.",
+        "og_type": "website",
+        "og_url": "https://www.europages.fr/fr/bestsupplier/bernachtung-in-deutschland",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quelles certifications les fournisseurs ont-ils ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Hantermann Deutschland GmbH & Co. KG détient 8 certifications, dont Öko-Tex-Standard 100, PEFC, FSC."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Hantermann Deutschland GmbH & Co. KG affiche un taux de réponse de 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "D'où viennent les fournisseurs ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les fournisseurs viennent de Allemagne (12), Autriche (3), Italie (3), TR (1), Belgique (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment les fournisseurs sont-ils sélectionnés ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Hantermann Deutschland GmbH & Co. KG",
+                "url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Hantermann - Der Hotelausstatter GmbH & Co. KG",
+                "url": "https://www.europages.fr/fr/company/hantermann-der-hotelausstatter-gmbh-co-kg-1706135"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Kreuzer International GmbH",
+                "url": "https://www.europages.fr/fr/company/kreuzer-international-gmbh-173263"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Schraml Hoteltextil GmbH",
+                "url": "https://www.europages.fr/fr/company/schraml-hoteltextil-gmbh-123855"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Hansa-Holz-Kontor Horst Rückle GmbH & Co KG",
+                "url": "https://www.europages.fr/fr/company/hansa-holz-kontor-horst-rueckle-gmbh-co-kg-547060"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "MATERMOLL SRL",
+                "url": "https://www.europages.fr/MATERMOLL-SRL/SEAC000867290-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "REGINA Schlafkomfort GmbH",
+                "url": "https://www.europages.fr/fr/company/regina-schlafkomfort-gmbh-639719"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Doppelpack Handels GmbH",
+                "url": "https://www.europages.fr/fr/company/doppelpack-handels-gmbh-648293"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "STD TREND INTERNATIONAL TEXTILE MANUFACTURER AND EXPORTER",
+                "url": "https://www.europages.fr/STD-TREND-INTERNATIONAL-TEXTILE-MANUFACTURER-AND-EXPORTER/00000005393473-715485001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Matthias Reinhold e.K.DOS",
+                "url": "https://www.europages.fr/fr/company/matthias-reinhold-ekdos-1755314"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.europages.fr"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Übernachtung in Deutschland",
+                "item": "https://www.europages.fr/fr/bestsupplier/bernachtung-in-deutschland"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Accueil",
+            "url": "https://www.europages.fr"
+          },
+          {
+            "name": "Übernachtung in Deutschland",
+            "url": ""
+          }
+        ],
+        "title": "Hébergement en Allemagne : fournisseurs B2B et hôtels",
+        "description": "Trouvez des solutions d'hébergement professionnelles. Les fournisseurs affichent des certifications ISO variées. Comparez les offres dès maintenant.",
+        "h1": "Hébergement en Allemagne"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/fr/bestproduct/bernachtung-in-deutschland",
+          "name": "Übernachtung in Deutschland",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/deutsche-domains-berblick",
+          "name": "Deutsche Domains Überblick",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestsupplier/urlaubsreisen-pauschalangebote",
+          "name": "Urlaubsreisen & Pauschalangebote",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/steinernema-feltiae",
+          "name": "Steinernema feltiae",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/aluplast-ideal-4000",
+          "name": "Aluplast IDEAL 4000",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/oxygenotherapie.html",
+          "name": "oxygenotherapie",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/cremone.html",
+          "name": "cremone",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/cremone-de-porte.html",
+          "name": "cremone de porte",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/parfum-proben-bestellen",
+          "name": "parfum proben bestellen",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/faulhaber-motoren-und-antriebssysteme",
+          "name": "Faulhaber Motoren und Antriebssysteme",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/sonnenklar-tv-angebote-reisen",
+          "name": "Sonnenklar TV Angebote & Reisen",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/schw-mme-deutschland",
+          "name": "Schwämme Deutschland",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/tenue-peaky-blinders-homme",
+          "name": "tenue peaky blinders homme",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/installations-pour-oxygenotherapie.html",
+          "name": "installations pour oxygenotherapie",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/scubapro-seahawk",
+          "name": "Scubapro Seahawk",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/global-spedition.html",
+          "name": "global spedition",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/byphasse-solution-micellaire.html",
+          "name": "byphasse solution micellaire",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/klarfit-haushalts-und-elektronikger-te",
+          "name": "Klarfit Haushalts- und Elektronikgeräte",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/motoreducteurs-a-vis-sans-fin.html",
+          "name": "motoreducteurs a vis sans fin",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/phototherapie.html",
+          "name": "phototherapie",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/hibisque.html",
+          "name": "hibisque",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/fenetres-aluplast.html",
+          "name": "fenetres aluplast",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/tourtel-sans-alcool",
+          "name": "tourtel sans alcool",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/tables-pour-physiotherapie.html",
+          "name": "tables pour physiotherapie",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/blondme-schwarzkopf",
+          "name": "BlondMe Schwarzkopf",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/byphasse-demaquillant",
+          "name": "Byphasse démaquillant",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/nike-p-6000-homme",
+          "name": "nike p-6000 homme",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

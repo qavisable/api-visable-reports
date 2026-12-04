@@ -1,0 +1,950 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 157,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:04 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestsupplier",
+      "slug": "segherie-e-lavorazione-legno-in-italia",
+      "topic": "Segherie e lavorazione legno in Italia",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "Questa pagina offre una panoramica completa dei fornitori specializzati in segherie e lavorazione del legno, selezionati per la loro capacità di trasformare materie prime in componenti finiti. I partner elencati coprono diverse fasi della filiera, dalla segagione alla produzione su misura CNC, garantendo soluzioni adatte a progetti edilizi, di arredamento e industriali.",
+        "summary": "Il settore comprende aziende con sedi in Italia, Germania, Spagna, Austria e Bulgaria, attive nella produzione di semilavorati, parquet, legno lamellare e articoli torniti. La gamma di materiali lavorati spazia dal castagno al faggio, fino a pannelli multistrato e legni esotici, spesso supportata da certificazioni di sostenibilità come FSC e PEFC. Le imprese presenti offrono sia servizi di taglio conto terzi che produzioni standardizzate o personalizzate, rispondendo alle esigenze di settori diversi quali l'edilizia, il mobile e il design."
+      },
+      "entities": [
+        {
+          "company_id": "22203337",
+          "name": "FRATELLI SGAMBETTERRA",
+          "cpp_url": "https://www.europages.it/it/company/fratelli-sgambetterra-22203337",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f0f88be8-8013-4341-9af1-feb12a09f582.png",
+          "city": "Rizziconi",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 5,
+          "distribution_area": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Oltre 20 anni di esperienza in parquet conformi alle norme UNI EN.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "L'azienda artigiana Sgambetterra, opera nel settore della lavorazione e trattamento del legno da oltre 20 anni, nello specifico si occupa della produzione e della vendita di parquets tradizionali e prefiniti di grande qualità e bellezza con legnami selezionati provenienti da tutto il mondo, conformi alle normative di settore: UNI EN 13489 - Parquet prefinito multistrato UNI EN 13227 - Parquet massiccio senza incastro UNI EN 13226 - Parquet massiccio con incastro. La ditta è disponibile anche per fornitura e posa in opera in tutta la Regione Calabria, avendo a disposizione parchettisti specializzati presenti in varie zone della regione. La sede aziendale è a Rizziconi, provincia di Reggio Calabria, situata in un punto commerciale strategico, vicino all'uscita autostradale SA-RC ed al porto di Gioia Tauro. Ciò consente di effettuare le consegne dei prodotti a prezzi di trasporto altamente competitivi. La ditta si avvale di fornitori di legname nazionali ed esteri, riuscendo così ad offrire un'ampia gamma di prodotti ed essenze legnose varie(africane, asiatiche, europee ed americane). Inoltre, la ditta è specializzata nella realizzazione di parquets in legno d'ulivo, essenza tipica della zona, sia tradizionali che prefiniti. Altre attività e servizi offerti dall'azienda riguardano la produzione di semilavorati e tavole in legno da trattare, legna da ardere, taglio legname conto terzi nonché, in misura minore, mobili ed infissi in legno d'ulivo, castagno e noce nazionale.",
+          "homepage": "http://www.sgambetterra.eu/",
+          "fit_points": [
+            "Produzione parquet tradizionali e prefiniti",
+            "Legnami selezionati da tutto il mondo",
+            "Fornitura e posa in opera Calabria"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/820cbfd1-05a4-463e-966b-11495290b7de.jpeg",
+              "title": "deposito legno"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ab69b02f-3655-43fa-81d9-c95830e1fea0.jpeg",
+              "title": "FRATELLI SGAMBETTERRA"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7125dfdb-1729-49e7-b236-51f3690278ef.jpeg",
+              "title": "FRATELLI SGAMBETTERRA"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cab619e2-7198-49f0-b382-73c212fa6e96.jpeg",
+              "title": "FRATELLI SGAMBETTERRA"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/fratelli-sgambetterra-22203337"
+        },
+        {
+          "company_id": "1114086",
+          "name": "DIGIBI S.R.L.",
+          "cpp_url": "https://www.europages.it/DIGIBI-SRL/ITA320000-6619001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2d0e5d70-c7be-49c9-9534-7708e04081cc.gif",
+          "city": "Rossano Veneto",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1972,
+          "employees_label": "1–4",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Leader nella lavorazione del legno dal 1972 per cucina e casa.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Checco è un’azienda italiana leader nella lavorazione del legno e nella produzione di articoli per la cucina e la casa, sinonimo di qualità e artigianalità dal 1972. Grazie all’unione tra tecniche tradizionali e tecnologie moderne, Checco offre prodotti che combinano estetica, funzionalità e sostenibilità, rendendoli ideali per un pubblico che apprezza il design autentico e raffinato. La gamma di prodotti comprende taglieri, ciotole, mestoli, vassoi e matterelli, progettati per adattarsi sia a cucine moderne che tradizionali. Ogni articolo è realizzato con legni pregiati e arricchito da dettagli rifiniti a mano, per un tocco unico e autentico. L’azienda utilizza anche tecnologie avanzate, come la marcatura laser, per personalizzare i prodotti e soddisfare le esigenze di ogni cliente. I prodotti di Checco sono apprezzati in Italia e all’estero, con una rete di distribuzione ben sviluppata, concentrata soprattutto nel Nord Italia. L’azienda partecipa regolarmente a fiere ed eventi del settore, condividendo la sua passione per l’artigianato e promuovendo il proprio impegno per la qualità. Checco offre soluzioni su misura per privati e professionisti, permettendo la personalizzazione di ogni prodotto. Questa flessibilità consente di realizzare regali aziendali e articoli per eventi speciali, con incisioni che aggiungono valore simbolico e distintivo. L’azienda si rivolge a un pubblico diversificato, dagli appassionati di cucina agli chef professionisti.",
+          "homepage": "http://www.checco.it/",
+          "fit_points": [
+            "Articoli cucina e casa in legno",
+            "Taglieri ciotole mestoli vassoi matterelli",
+            "Tecniche tradizionali unite a tecnologie moderne"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "pdp_url": "https://www.europages.it/DIGIBI-SRL/ITA320000-6619001.html"
+        },
+        {
+          "company_id": "1885271",
+          "name": "MADEFON SOCIEDAD COOPERATIVA",
+          "cpp_url": "https://www.europages.it/MADEFON-SOCIEDAD-COOPERATIVA/00000004453521-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b549ed17-819c-430d-9b45-d3a65ae03453.gif",
+          "city": "A Fonsagrada-Lugo",
+          "country_code": "ES",
+          "country_name": "Spagna",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Specialisti in castagno con oltre 15 anni di esperienza nel settore.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Siamo Madefon, un'azienda dedicata alla distribuzione e produzione di legno di castagno. Abbiamo oltre 15 anni di esperienza nell'exploitation forestale, segagione, essiccazione, stoccaggio e commercializzazione di questo tipo di legno. Le offriamo legni di castagno per costruzione, mobili, pezzi su misura per il restauro, nuove opere e altro ancora. Effettuiamo anche la segagione e la piallatura del legno. In Madefon siamo specialisti in: Tarimas. Frisos. Vigas. Pontones. Tabla. Tablón. Siamo impegnati nella qualità, ci distinguiamo per la nostra professionalità e il servizio personalizzato a ciascun cliente. Non ci pensi più e venga a prendere il suo legno per la costruzione, abbiamo vigas, tarima e legno di castagno. Controlli lei stesso la qualità del nostro castagno. Siamo a A Fonsagrada.",
+          "homepage": "http://www.madefon.es/",
+          "fit_points": [
+            "Distribuzione e produzione legno castagno",
+            "Segagione essiccazione stoccaggio commercializzazione"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/MADEFON-SOCIEDAD-COOPERATIVA/00000004453521-001.html"
+        },
+        {
+          "company_id": "22298769",
+          "name": "Lamel Legno S.R.L.",
+          "cpp_url": "https://www.europages.it/it/company/lamel-legno-srl-22298769",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/08900508-b8dd-4f07-b7e8-8f793ea741c1.jpeg",
+          "city": "Montefalcone Nel Sannio",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate": 0.84,
+          "response_rate_label": "84 %",
+          "response_time": "> 72 ore",
+          "response_time_label": "> 72 ore",
+          "product_count": 19,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1990,
+          "employees_label": "10–19",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015",
+            "FSC COC",
+            "PEFC"
+          ],
+          "pitch": "Produzione di profili e pannelli in legno lamellare dal 1990.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "LEGNO LAMELLARE DAL 1990 Lamel Legno, con una storia radicata nella tradizione e uno sguardo sempre rivolto all’innovazione, si posiziona tra le aziende leader nel settore della lavorazione del legno per la produzione di profili e pannelli in legno lamellare. Da sempre il legno è sinonimo di elevata qualità di vita, un elemento irrinunciabile e sostenibile nel tempo, per chi desidera un ambiente caldo, accogliente, confortevole, e ricco di benessere. Uno straordinario legame con la tradizione che non rinuncia a migliorarsi costantemente grazie all’evoluzione delle lavorazioni e della tecnologia. • Profili lamellari per finestre • Pannelli monostrato lista intera e FJ • Componenti per scale • Pannelli tre strati Produzione interamente realizzata presso lo stabilimento di Montefalcone nel Sannio (CB) in un complesso aziendale di oltre 50.000 mq e 800 metri cubi di capacità di essiccazione. Il successo di LAMEL LEGNO è basato su tecnologia ed efficienza: linee produttive all’avanguardia e altamente specializzate, dotate di sistemi di controllo della qualità informatizzati e automatici, che permettono la realizzazione di prodotti affidabili e di elevato standard qualitativo.",
+          "homepage": "https://www.lamellegno.it/",
+          "fit_points": [
+            "Produzione profili e pannelli lamellare",
+            "Lavorazione del legno per edilizia",
+            "Innovazione nelle lavorazioni tecnologiche"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/lamel-legno-srl-22298769"
+        },
+        {
+          "company_id": "22321914",
+          "name": "JRK ltd. - INNOVATIVE WOODWORKING",
+          "cpp_url": "https://www.europages.it/it/company/jrk-ltd-innovative-woodworking-22321914",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ecbcd0ce-de4e-4ee7-831c-34f54aa9399f.png",
+          "city": "Plovdiv",
+          "country_code": "BG",
+          "country_name": "BG",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 12,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2002,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore",
+            "Produzione su misura",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Lavorazione CNC ad alta precisione con oltre 20 anni di esperienza.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Con oltre 20 anni di esperienza nella lavorazione del legno e nella produzione di componenti ad alta precisione, JRK Ltd. è un leader affidabile nella lavorazione CNC e nella produzione basata su nesting. Offriamo soluzioni personalizzate che vanno dai prototipi di singoli pezzi alla produzione su larga scala, garantendo un'eccezionale qualità in ogni fase. Siamo specializzati nella lavorazione e produzione CNC esperta di: - Legno massello - Compensato e MDF - Truciolato - PVC e plastiche ingegnerizzate - Materiali compositi Combinando tecnologia CNC avanzata, materiali di alta qualità e pratiche di produzione intelligente ed efficiente, garantiamo un'accuratezza, una ripetibilità e una performance eccezionali in ogni componente che produciamo. Ogni progetto è unico—e così è il nostro approccio. Ci prendiamo il tempo per comprendere i tuoi obiettivi e trasformare le tue idee in soluzioni precise, affidabili e completamente personalizzate. Dalla concezione al completamento, manteniamo i più alti standard di artigianato, efficienza e innovazione. Che tu abbia bisogno di geometrie complesse, incisioni dettagliate o produzioni complete, il nostro team fornisce risultati che superano le aspettative. Ogni pezzo è realizzato con precisione per soddisfare i tuoi requisiti esatti.",
+          "homepage": "https://www.jrk.bg/en",
+          "fit_points": [
+            "Lavorazione CNC e nesting alta precisione",
+            "Prototipi singoli fino produzione larga scala",
+            "Legno massello compensato MDF truciolato PVC"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "FOB, EXW, DAP, CIF"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0644f92c-caa5-4936-8f9d-b7a2a6833424.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/58462d15-8edb-4ed8-af4e-50297f83c0cc.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0c5f06b5-c839-47e8-834c-d29bde8b8afe.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e31d39ba-dca2-4f73-abed-315c2c6e4ad3.png",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/jrk-ltd-innovative-woodworking-22321914"
+        },
+        {
+          "company_id": "22376279",
+          "name": "WOOD GO GmbH",
+          "cpp_url": "https://www.europages.it/it/company/wood-go-gmbh-22376279",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a89302c1-ca37-4bef-928f-29a4bfaaa93c.png",
+          "city": "München",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate": 0.99,
+          "response_rate_label": "99 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 122,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2020,
+          "employees_label": "5–9",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Partner B2B per legno da costruzione e componenti su misura.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La WOOD GO GmbH è il vostro partner affidabile per prodotti in legno di alta qualità e soluzioni personalizzate nel settore della lavorazione del legno. L'azienda supporta clienti commerciali provenienti da industria, artigianato e commercio con un portfolio versatile – dal legno da costruzione ai materiali in legno fino a componenti realizzati su misura. Grazie a tecnologie di produzione moderne e processi efficienti, WOOD GO garantisce una qualità costante e opzioni di consegna flessibili. I clienti beneficiano di una produzione su richiesta, che realizza con precisione sia prodotti standard che requisiti specifici. Un focus particolare è posto sulla fornitura sostenibile e sull'uso responsabile delle risorse. WOOD GO punta su materiali certificati e catene di fornitura trasparenti per soddisfare le crescenti esigenze nel B2B. Attraverso una consulenza competente, consegne puntuali e una profonda comprensione delle esigenze specifiche del settore, la WOOD GO GmbH è un partner forte per processi di approvvigionamento efficienti legati ai prodotti in legno.",
+          "homepage": "https://woodgogmbh.de/",
+          "fit_points": [
+            "Prodotti legno soluzioni personalizzate B2B",
+            "Legno da costruzione materiali componenti",
+            "Produzione su richiesta standard e custom"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CIF, DAP, DDP, EXW"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ba1a0706-d2ae-44b5-8bd1-b44c9b6d0b3a.png",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/38d752ca-eee1-439b-9c24-de9b089d7898.png",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/wood-go-gmbh-22376279"
+        },
+        {
+          "company_id": "152074665",
+          "name": "DISAR SRLS",
+          "cpp_url": "https://www.europages.it/it/company/disar-srls-22381944",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/186489f8-c1ad-438f-9094-ee845112ba3a.png",
+          "city": "SORA",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2021,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Produzione di reti e letti in legno massello Made in Italy.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Disar Reti (Disar s.r.l.s.) è un’azienda italiana specializzata nella produzione di letti, reti in legno e complementi per la zona notte ,on sede nel Lazio, nel cuore dell' Italia centrale . Eccellenza nel Legno Massello: Design Esclusivo e Ambizione Artigiana Siamo una realtà produttiva dinamica, nata con la determinazione di innovare il settore del riposo attraverso il vero Made in Italy. La nostra azienda si distingue per una forte spinta alla crescita e una capacità produttiva flessibile, pronta a rispondere con rapidità alle sfide del mercato B2B, Contract e Retail di lusso. UN PRODOTTO UNICO IN ESCLUSIVA Offriamo una soluzione esclusiva che non teme confronti: letti contenitore e reti realizzati interamente in vero legno massello artigianale . In un mercato dominato da materiali fragili, noi proponiamo strutture indistruttibili. Grazie al nostro divisorio centrale portante in legno, garantiamo una stabilità assoluta anche per pesi massimi, eliminando ogni rischio di flessione della rete nel tempo. I nostri punti di forza unici: Extra-Capienza: Vano contenitore con altezza interna maggiorata per riporre oggetti ingombranti. Sicurezza Avanzata: Meccanismi rinforzati con fermo meccanico anti-caduta brevettato. Igiene e Praticità: Il legno si pulisce come un mobile, senza accumulo di polvere o acari. Sartorialità: Produzione su misura e finiture illimitate abbinabili a ogni testiera a catalogo. il Nostro marchio distintivo e' : Mimax: arreda il tuo riposo",
+          "homepage": "http://www.disar-reti.it/",
+          "fit_points": [
+            "Produzione letti reti legno zona notte",
+            "Design esclusivo vero Made in Italy",
+            "Mercato B2B Contract Retail lusso"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "pdp_url": "https://www.europages.it/it/company/disar-srls-22381944"
+        },
+        {
+          "company_id": "1885073",
+          "name": "REPRESENTACIONES ÁNGEL LÓPEZ SL",
+          "cpp_url": "https://www.europages.it/REPRESENTACIONES-ANGEL-LOPEZ-SL/K30113365-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/813ec575-5797-48f0-a845-7fda8da4a92e.gif",
+          "city": "Outeiro De Rei-Lugo",
+          "country_code": "ES",
+          "country_name": "Spagna",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [
+            "Distributore"
+          ],
+          "certificates": [],
+          "pitch": "Fornitore di travi, rivestimenti e pavimenti con oltre 20 anni di storia.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Siamo un'azienda familiare dedicata al settore del legno. Con oltre venti anni di esperienza nel mestiere. Abbiamo legni di massima qualità, offriamo: travi lamellari e massicce, rivestimenti, pavimenti flottanti, pannelli, pavimenti per esterni, tra gli altri. Il vasto catalogo di prodotti in legno che mettiamo a vostra disposizione e la formazione dei nostri esperti tecnici sono le chiavi del nostro successo. La nostra azienda di legno è supportata dall'esperienza nel settore. Chiamateci, la nostra zona di lavoro è il nord-ovest della Spagna e il Portogallo.",
+          "homepage": "https://www.representacionesangellopez.com/",
+          "fit_points": [
+            "Travi lamellari e massicce rivestimenti",
+            "Pavimenti flottanti esterni pannelli legno",
+            "Zona lavoro nord-ovest Spagna Portogallo"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/REPRESENTACIONES-ANGEL-LOPEZ-SL/K30113365-001.html"
+        },
+        {
+          "company_id": "1622107",
+          "name": "Die Bremer Drechslerei Inh. Hans-Peter Schöner",
+          "cpp_url": "https://www.europages.it/it/company/die-bremer-drechslerei-inh-hans-peter-schoener-1622107",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e211a936-f98e-4ce1-a968-f75a0074c8aa.gif",
+          "city": "Bremen",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 10,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2010,
+          "employees_label": "1–4",
+          "roles": [
+            "Produttore",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Tornitura e fresatura CNC di legno e plastica per architettura e design.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Produzione e realizzazione di lavorazioni di tornitura e fresatura di alta qualità in produzione singola e in serie, in legno e plastica, per architettura, design, artigianato e privati. Incisioni laser. Lavorazioni CNC con centro di lavoro. Tornitura e lavorazione del legno massello, pezzi torniti CNC in serie e realizzazioni su misura con un parco macchine all'avanguardia. Incisioni laser e lavorazioni di taglio laser con tecnologia CNC. Pezzi fresati CNC in legno e plastica. Grazie a decenni di esperienza nella lavorazione del legno e al nostro moderno parco macchine, produciamo nei nostri nuovi spazi produttivi, oltre alla lavorazione e trasformazione generale del legno, anche: corrimano, gradini per scale, ringhiere, pali, colonne, barre tonde, coperture, maniglie, sfere, gambe per tavoli e sedie, costruzione di mobili, articoli decorativi, cornici in legno, pezzi decorativi, anelli profilati, componenti per l'allestimento di negozi, yacht e interni navali, articoli per arti marziali, realizzazioni speciali, artigianato artistico e molto altro. Grazie all'uso della tecnologia CNC più moderna, siamo in grado di produrre pezzi unici e componenti in serie in modo efficiente e con la massima qualità. Grazie a una vasta esperienza nella lavorazione del prodotto naturale legno, riusciamo anche a pianificare e realizzare ordini più complessi.",
+          "homepage": "https://diebremerdrechslerei.de/",
+          "fit_points": [
+            "Tornitura fresatura legno plastica serie",
+            "Incisioni laser taglio tecnologia CNC",
+            "Settori architettura design artigianato privato"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3a292bd9-0ea5-490c-a9a6-b869ab8a6505.jpeg",
+              "title": "Corrimano"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d50442fd-2723-4ce4-8f63-3c7a534f5126.jpeg",
+              "title": "CNC - pezzi torniti"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5aa1cd0a-4c88-4c9c-a69c-b17f0c1517c7.jpeg",
+              "title": "Colonne fino a 4m di lunghezza"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6af4e760-b242-41ba-b3df-b6b905565a0b.jpeg",
+              "title": "Palo n. hist. modello"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/die-bremer-drechslerei-inh-hans-peter-schoener-1622107"
+        },
+        {
+          "company_id": "193449",
+          "name": "Drechslerei Angerer GmbH",
+          "cpp_url": "https://www.europages.it/it/company/drechslerei-angerer-gmbh-193449",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3ab99ecd-3819-4f32-b77b-449fdfa9012f.gif",
+          "city": "Dorfgastein",
+          "country_code": "AT",
+          "country_name": "Austria",
+          "response_rate": 0.37,
+          "response_rate_label": "37 %",
+          "response_time": "24–48 ore",
+          "response_time_label": "24–48 ore",
+          "product_count": 157,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1972,
+          "employees_label": "20–49",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [
+            "FSC",
+            "PEFCTM"
+          ],
+          "pitch": "Produttore di pezzi torniti in legno per giocattoli e arredamento.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Drechselteile in legno, oggetti decorativi per produttori di giocattoli, industria pubblicitaria, produttori di giochi, industria del mobile, hobby e fai-da-te, forniture scolastiche. Prodotti in legno con passione - dai cubi di legno alle sfere di legno Il legno è la nostra vita, per questo produciamo i nostri prodotti in legno come ad esempio sfere di legno, figure in legno e cubi di legno con passione, perché solo così può realmente nascere la qualità. Il nostro legno proviene da una gestione forestale certificata, rigorosamente controllata e ecologica delle foreste europee, in conformità con il regolamento europeo sul commercio del legno (EUTR). La gestione sostenibile e il risparmio delle risorse ci stanno a cuore e così dal 1972 siamo il vostro specialista nella produzione su misura di pezzi torniti e giocattoli in legno. Dai trottole in legno ai birilli - soddisfiamo ogni desiderio Tradizione – Artigianato – Know-how Offriamo ai nostri clienti un'ampia gamma standard di pezzi torniti in legno di alta qualità. Inoltre, siamo lieti di essere il vostro partner per ordini personalizzati e produzioni speciali, realizzando le vostre idee e desideri in prodotti raffinati. Produciamo principalmente in faggio e acero, altri legni vengono lavorati su richiesta.",
+          "homepage": "http://www.drechslerei.at/",
+          "fit_points": [
+            "Drechselteile oggetti decorativi giocattoli",
+            "Sfere figure cubi legno passione",
+            "Industria mobile pubblicitaria hobby scuole"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a914ffc3-ec98-49de-b84d-9840e932728b.jpeg",
+              "title": "Pedine, cubi di legno, dadi"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0860550a-ff4b-484d-8ffc-1d3c02e85645.jpeg",
+              "title": "Trottola e yo-yo in legno"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0b66154d-9f98-44e3-af95-25424f7a8c80.jpeg",
+              "title": "Ruote in legno, ruote profilate"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d3571c95-41a0-497e-a464-ce59a36a6909.jpeg",
+              "title": "Palle di legno, biglie, varie versioni"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/drechslerei-angerer-gmbh-193449"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22203337",
+            "name": "FRATELLI SGAMBETTERRA",
+            "paid": true,
+            "owner_company_id": "22203337",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f0f88be8-8013-4341-9af1-feb12a09f582.png",
+            "cpp_url": "https://www.europages.it/it/company/fratelli-sgambetterra-22203337"
+          },
+          {
+            "company_id": "1114086",
+            "name": "DIGIBI S.R.L.",
+            "paid": true,
+            "owner_company_id": "3784924",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2d0e5d70-c7be-49c9-9534-7708e04081cc.gif",
+            "cpp_url": "https://www.europages.it/DIGIBI-SRL/ITA320000-6619001.html"
+          },
+          {
+            "company_id": "1885271",
+            "name": "MADEFON SOCIEDAD COOPERATIVA",
+            "paid": true,
+            "owner_company_id": "4963683",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b549ed17-819c-430d-9b45-d3a65ae03453.gif",
+            "cpp_url": "https://www.europages.it/MADEFON-SOCIEDAD-COOPERATIVA/00000004453521-001.html"
+          }
+        ],
+        "seats": [
+          "22203337",
+          "1114086",
+          "1885271"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Prodotti",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona di consegna",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22203337",
+            "Name": "FRATELLI SGAMBETTERRA",
+            "Standort (Ort, Land)": "Rizziconi, Italia",
+            "Produkte": 5,
+            "Liefergebiet": "",
+            "Rollen": [
+              "Produttore"
+            ]
+          },
+          {
+            "company_id": "1114086",
+            "Name": "DIGIBI S.R.L.",
+            "Standort (Ort, Land)": "Rossano Veneto, Italia",
+            "Liefergebiet": "Europeo",
+            "Gegründet": 1972,
+            "Rollen": [
+              "Produttore"
+            ]
+          },
+          {
+            "company_id": "1885271",
+            "Name": "MADEFON SOCIEDAD COOPERATIVA",
+            "Standort (Ort, Land)": "A Fonsagrada-Lugo, Spagna",
+            "Rollen": [
+              "Produttore"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22203337",
+            "points": [
+              "Produzione parquet tradizionali e prefiniti",
+              "Legnami selezionati da tutto il mondo",
+              "Fornitura e posa in opera Calabria"
+            ]
+          },
+          {
+            "company_id": "1114086",
+            "points": [
+              "Articoli cucina e casa in legno",
+              "Taglieri ciotole mestoli vassoi matterelli",
+              "Tecniche tradizionali unite a tecnologie moderne"
+            ]
+          },
+          {
+            "company_id": "1885271",
+            "points": [
+              "Distribuzione e produzione legno castagno",
+              "Segagione essiccazione stoccaggio commercializzazione"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Per pavimenti in legno certificati UNI di alta qualità",
+          "company_id": "22203337",
+          "name": "FRATELLI SGAMBETTERRA",
+          "url": "https://www.europages.it/it/company/fratelli-sgambetterra-22203337",
+          "points": [
+            "Conformità normative UNI EN specifiche",
+            "Parquet massiccio con incastro"
+          ]
+        },
+        {
+          "if": "Se servono utensili da cucina artigianali e sostenibili",
+          "company_id": "1114086",
+          "name": "DIGIBI S.R.L.",
+          "url": "https://www.europages.it/DIGIBI-SRL/ITA320000-6619001.html",
+          "points": [
+            "Estetica funzionalità e sostenibilità",
+            "Design autentico e raffinato"
+          ]
+        },
+        {
+          "if": "Per travi pontoni e frisos in castagno",
+          "company_id": "1885271",
+          "name": "MADEFON SOCIEDAD COOPERATIVA",
+          "url": "https://www.europages.it/MADEFON-SOCIEDAD-COOPERATIVA/00000004453521-001.html",
+          "points": [
+            "Specialisti in tarimas e frisos",
+            "Pezzi su misura per restauro"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali certificati hanno i fornitori?",
+          "a": "Lamel Legno S.R.L. dispone di 3 certificati, tra cui DIN EN ISO 9001:2015, FSC COC, PEFC."
+        },
+        {
+          "q": "Quali fornitori hanno la quota di risposta più alta?",
+          "a": "WOOD GO GmbH ha una quota di risposta del 99 %."
+        },
+        {
+          "q": "Da dove vengono i fornitori?",
+          "a": "I fornitori provengono da Italia (4), Spagna (2), Germania (2), BG (1), Austria (1)."
+        },
+        {
+          "q": "Come vengono selezionati i fornitori?",
+          "a": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22203337",
+          "name": "FRATELLI SGAMBETTERRA",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/820cbfd1-05a4-463e-966b-11495290b7de.jpeg",
+          "title": "deposito legno",
+          "cpp_url": "https://www.europages.it/it/company/fratelli-sgambetterra-22203337"
+        },
+        {
+          "company_id": "22321914",
+          "name": "JRK ltd. - INNOVATIVE WOODWORKING",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0644f92c-caa5-4936-8f9d-b7a2a6833424.jpeg",
+          "title": "",
+          "cpp_url": "https://www.europages.it/it/company/jrk-ltd-innovative-woodworking-22321914"
+        },
+        {
+          "company_id": "22376279",
+          "name": "WOOD GO GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ba1a0706-d2ae-44b5-8bd1-b44c9b6d0b3a.png",
+          "title": "",
+          "cpp_url": "https://www.europages.it/it/company/wood-go-gmbh-22376279"
+        },
+        {
+          "company_id": "1622107",
+          "name": "Die Bremer Drechslerei Inh. Hans-Peter Schöner",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3a292bd9-0ea5-490c-a9a6-b869ab8a6505.jpeg",
+          "title": "Corrimano",
+          "cpp_url": "https://www.europages.it/it/company/die-bremer-drechslerei-inh-hans-peter-schoener-1622107"
+        },
+        {
+          "company_id": "193449",
+          "name": "Drechslerei Angerer GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a914ffc3-ec98-49de-b84d-9840e932728b.jpeg",
+          "title": "Pedine, cubi di legno, dadi",
+          "cpp_url": "https://www.europages.it/it/company/drechslerei-angerer-gmbh-193449"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "Segherie e lavorazione legno in Italia",
+        "slug": "segherie-e-lavorazione-legno-in-italia",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestsupplier/segherie-e-lavorazione-legno-in-italia",
+        "og_title": "Segherie e lavorazione del legno: fornitori certificati 2026",
+        "og_description": "Confronta i migliori operatori. Trovi aziende con certificazioni FSC, PEFC e ISO 9001 in tutta Europa. Contatta subito i partner affidabili.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestsupplier/segherie-e-lavorazione-legno-in-italia",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali certificati hanno i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Lamel Legno S.R.L. dispone di 3 certificati, tra cui DIN EN ISO 9001:2015, FSC COC, PEFC."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quali fornitori hanno la quota di risposta più alta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "WOOD GO GmbH ha una quota di risposta del 99 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Da dove vengono i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori provengono da Italia (4), Spagna (2), Germania (2), BG (1), Austria (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come vengono selezionati i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "FRATELLI SGAMBETTERRA",
+                "url": "https://www.europages.it/it/company/fratelli-sgambetterra-22203337"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "DIGIBI S.R.L.",
+                "url": "https://www.europages.it/DIGIBI-SRL/ITA320000-6619001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "MADEFON SOCIEDAD COOPERATIVA",
+                "url": "https://www.europages.it/MADEFON-SOCIEDAD-COOPERATIVA/00000004453521-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Lamel Legno S.R.L.",
+                "url": "https://www.europages.it/it/company/lamel-legno-srl-22298769"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "JRK ltd. - INNOVATIVE WOODWORKING",
+                "url": "https://www.europages.it/it/company/jrk-ltd-innovative-woodworking-22321914"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "WOOD GO GmbH",
+                "url": "https://www.europages.it/it/company/wood-go-gmbh-22376279"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "DISAR SRLS",
+                "url": "https://www.europages.it/it/company/disar-srls-22381944"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "REPRESENTACIONES ÁNGEL LÓPEZ SL",
+                "url": "https://www.europages.it/REPRESENTACIONES-ANGEL-LOPEZ-SL/K30113365-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Die Bremer Drechslerei Inh. Hans-Peter Schöner",
+                "url": "https://www.europages.it/it/company/die-bremer-drechslerei-inh-hans-peter-schoener-1622107"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Drechslerei Angerer GmbH",
+                "url": "https://www.europages.it/it/company/drechslerei-angerer-gmbh-193449"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Segherie e lavorazione legno in Italia",
+                "item": "https://www.europages.it/it/bestsupplier/segherie-e-lavorazione-legno-in-italia"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "Segherie e lavorazione legno in Italia",
+            "url": ""
+          }
+        ],
+        "title": "Segherie e lavorazione legno in Italia: fornitori 2026",
+        "description": "Trova segherie e lavorazione legno in Italia. Confronta i fornitori attivi nel settore, specializzati in legni esotici, parquet e macchinari per la falegnameria.",
+        "h1": "Segherie e lavorazione legno in Italia"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/it/bestproduct/segherie-e-lavorazione-legno-in-italia",
+          "name": "Segherie e lavorazione legno in Italia",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/segherie.html",
+          "name": "segherie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/segherie-macchine-e-attrezzature.html",
+          "name": "segherie macchine e attrezzature",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/legno-per-segherie.html",
+          "name": "legno per segherie",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/segherie-legnami",
+          "name": "segherie legnami",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/legno-di-pioppo-per-segherie.html",
+          "name": "legno di pioppo per segherie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/falegnamerie-artigianali.html",
+          "name": "falegnamerie artigianali",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/forniture-per-falegnamerie.html",
+          "name": "forniture per falegnamerie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/falegnamerie.html",
+          "name": "falegnamerie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/legname-per-falegnameria.html",
+          "name": "legname per falegnameria",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/vetrerie-da-laboratorio-e-uso-tecnico.html",
+          "name": "vetrerie da laboratorio e uso tecnico",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/legnami-per-mobilifici-e-falegnamerie.html",
+          "name": "legnami per mobilifici e falegnamerie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/vetrerie-e-vetrate-artistiche.html",
+          "name": "vetrerie e vetrate artistiche",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/legname-da-lavoro-all-ingrosso.html",
+          "name": "legname da lavoro all ingrosso",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/esportazione-di-legname.html",
+          "name": "esportazione di legname",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/legname-da-costruzione.html",
+          "name": "legname da costruzione",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/trasporto-legname.html",
+          "name": "trasporto legname",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/macchine-per-cartiere.html",
+          "name": "macchine per cartiere",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/prodotti-per-vetrerie.html",
+          "name": "prodotti per vetrerie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/cave-di-marmo.html",
+          "name": "cave di marmo",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/prodotti-chimici-per-concerie.html",
+          "name": "prodotti chimici per concerie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/concerie.html",
+          "name": "concerie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/concerie-macchine.html",
+          "name": "concerie macchine",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

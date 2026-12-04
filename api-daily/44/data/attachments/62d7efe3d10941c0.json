@@ -1,0 +1,1279 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 147,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestproduct",
+      "slug": "3m-edelstahlpflege-produkte-angebote-de",
+      "topic": "3M Edelstahlpflege – Produkte & Angebote (DE)",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Edelstahlpflegeprodukte dienen der Reinigung, Pflege und dem Schutz von Metalloberflächen im Innen- und Außenbereich. Die angebotenen Mittel erzeugen streifenfreie Glanzeffekte oder seidenmatte Schutzhüllen, die vor Fingerabdrücken und Umwelteinflüssen bewahren.",
+        "summary": "Das Sortiment umfasst Aerosole, Pasten und flüssige Pflegemittel für Edelstahl sowie andere Metalle wie Chrom, Messing und Aluminium. Viele Produkte kombinieren Reinigen, Pflegen und Versiegeln in einem Arbeitsschritt, wobei sie teils silikonfrei sind und keine öligen Rückstände hinterlassen. Der Einsatz reicht von industriellen Anlagen und Küchen über Haushaltsgeräte bis hin zu architektonischen Elementen wie Pollern. Je nach Produktvariante werden trockene Schutzfilme, antistatische Eigenschaften oder eine erhöhte Beständigkeit gegen Korrosion und Oxidation geboten."
+      },
+      "entities": [
+        {
+          "company_id": "5366403",
+          "name": "3M Edelstahlpflege 600ml Aerosoldose",
+          "cpp_url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a6720ad6-2e69-463b-aafc-def702cf8d96.jpeg",
+          "city": "Senden-Bösensell",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "1929",
+          "employees_label": "50–99",
+          "roles": [
+            "Großhändler",
+            "Vertrieb/Händler",
+            "Dienstleister",
+            "kundenindividuelle Fertigung"
+          ],
+          "certificates": [
+            "AVPQ"
+          ],
+          "pitch": "Pflegt Metallflächen streifenfrei ohne öligen Film, silikonfrei.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5366403",
+          "description": "• Mit der Edelstahlpflege können alle Metalloberflächen im Innen- und Außenbereich gepflegt werden, einschließlich Chrom, Messing, Aluminium, Emaille, Keramik und Kunststoff. • Das Produkt erzeugt ein streifenfreies, glänzendes Aussehen ohne einen öligen Film zu hinterlassen und schützt zugleich vor Fingerabdrücken. • Er enthält kein Silikon. • Nicht auf Glas, Spiegeln und Fenstern einsetzen. • pH-Wert 9-11 alkalisch",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c05cd4ae-a62e-4224-9e2e-b0bcf2036821.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708/produkte/3m-edelstahlpflege-600ml-aerosoldose-39298028",
+          "owner_name": "Kirchhoff GmbH & Co. KG",
+          "owner_company_id": "4810590",
+          "owner_slug": "39298028",
+          "sparse_attrs": {
+            "Standort": "Senden-Bösensell",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1929",
+            "Rollen": "Großhändler, Vertrieb/Händler, Dienstleister, kundenindividuelle Fertigung"
+          },
+          "fit_points": [
+            "Pflegt Chrom, Messing, Aluminium und Emaille",
+            "Streifenfreier Glanz ohne öligen Film",
+            "Schützt vor Fingerabdrücken"
+          ]
+        },
+        {
+          "company_id": "2592080",
+          "name": "Nanoprotect Clean Gloss | Edelstahlpflege | Edelstahlschutz |",
+          "cpp_url": "https://www.wlw.de/de/firma/gastro-blechdesign-1888442",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e095d325-d540-4092-a67e-87107f18793e.jpeg",
+          "city": "Wegberg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 133,
+          "distribution_area": "National",
+          "distribution_area_label": "",
+          "founding_year": 2017,
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Bildet hauchdünnen Schutzfilm gegen Fett- und Fingerabdrücke.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2592080",
+          "description": "Nanoprotect Clean Gloss ist ein hochwertiges Edelstahlpflegeprodukt, das entwickelt wurde, um Edelstahlflächen zum Strahlen zu bringen. Egal, ob matt, gebürstet oder hochglanzpoliert, dieses Spezialprodukt reinigt nicht nur, sondern pflegt und schützt nachhaltig. Beim Auftragen bildet sich ein hauchdünner Schutzfilm, der Fett-, Fingerabdruck- und Schmierflecken effektiv reduziert und die Wiederanschmutzung erschwert. Gleichzeitig wird ein gleichmäßiger, brillanter Glanz erzeugt, der die hochwert",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b0192299-52a9-11f1-8b83-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/gastro-blechdesign-1888442/produkte/nanoprotect-clean-gloss-edelstahlpflege-edelstahlschutz-36416137",
+          "owner_name": "gastro-blechdesign",
+          "owner_company_id": "4508101",
+          "owner_slug": "36416137",
+          "sparse_attrs": {
+            "Standort": "Wegberg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2017",
+            "Rollen": "Hersteller"
+          },
+          "fit_points": [
+            "Reinigt matt gebürstete oder hochglanzpolierte Flächen",
+            "Hauchdünner Schutzfilm gegen Fettflecken",
+            "Reduziert Wiederanschmutzung effektiv"
+          ]
+        },
+        {
+          "company_id": "5012817",
+          "name": "Edelstahl Profi Kanister 10 Liter",
+          "cpp_url": "https://www.wlw.de/de/firma/hl-technology-gmbh-289972",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f9709a09-bcfc-4def-99c4-a502d5dc4e33.jpeg",
+          "city": "Porta Westfalica",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 396,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "",
+          "founding_year": 1996,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "REACH"
+          ],
+          "pitch": "Reinigt, pflegt und versiegelt Edelstahl in einem Schritt.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5012817",
+          "description": "Der Edelstahl Profi ist ein Kombinationsprodukt aus einer Edelstahlpflege und einem Edelstahlreiniger und gewährleistet ein effektives, streifenfreies und sauberes Ergebnis auf Edelstahl und polierten Metalloberflächen in nur einem Arbeitsschritt. Der Edelstahl Profi reinigt, pflegt, schützt, konserviert und versiegelt intensiv alle glatten Edelstahlflächen und polierten Metallflächen. Der Pflegefilm schützt vor Feuchtigkeit, Dämpfen, Korrosion, Oxidation und Umwelteinflüssen. Er wirkt antistati",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c6ef3203-595c-4d76-817b-b6edc575cce6.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/hl-technology-gmbh-289972/produkte/edelstahl-profi-kanister-10-liter-38717568",
+          "owner_name": "HL-Technology GmbH",
+          "owner_company_id": "18403",
+          "owner_slug": "38717568",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b6f63b96-8580-4623-ad70-288ba4eae062.jpeg",
+              "title": "Aerosole"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bcb55726-56df-4108-b01b-af42d34b7cad.jpeg",
+              "title": "Private Label - Eigenmarken"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/563a002e-31e2-4e0a-b032-ec9f3d4c3ab7.jpeg",
+              "title": "Surface Technology - Industrial Cleaners"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/68b6eb80-9f01-45f9-804d-c6250f7bbff7.jpeg",
+              "title": "Biotechnologie - Mikroorganismen"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Porta Westfalica",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1996",
+            "Rollen": "Hersteller, Dienstleister, Vertrieb/Händler, Großhändler"
+          },
+          "fit_points": [
+            "Kombiprodukt aus Pflege und Reiniger",
+            "Schützt vor Korrosion und Oxidation",
+            "Versiegelt glatte Edelstahlflächen intensiv"
+          ]
+        },
+        {
+          "company_id": "103199",
+          "name": "HORZEFIX Edelstahlpflegespray plus Edelstahlreiniger Ideales Pflegespray für Küche, Haushalt und Grill aus Edelstahl",
+          "cpp_url": "https://www.wlw.de/de/firma/horzefix-inh-daniel-horzenek-20010386",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0a8c581d-8b5c-41b3-8ac7-176e55a40fa6.jpeg",
+          "city": "Bottrop",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 77,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "",
+          "founding_year": 2021,
+          "employees_label": "1–4",
+          "roles": [
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Entfernt leichte Verschmutzungen und Fingerabdrücke schnell einfach.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "103199",
+          "description": "Zur schnellen und einfachen optischen Aufbereitung von Edelstahl und anderen Oberflächen. Entfernt leichte Verschmutzungen, Staub, Putzstreifen und fettige Fingerabdrücke. Das HorzeFix Edelstahlpflege ->Zur schnellen und einfachen optischen Aufbereitung von Edelstahl und anderen metallischen Oberflächen. Einsetzbar bei Edelstahl-Tanks, -Treppengeländer, -Briefkästen, -Industrieanlagen, -Spülen. ->entfernt leichte Verschmutzungen,Staub,Putzstreifen und fettige Fingerabdrücke ebenfalls als Alu",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0c07953a-deb2-11ed-bef8-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/horzefix-inh-daniel-horzenek-20010386/produkte/horzefix-edelstahlpflegespray-plus-edelstahlreiniger-ideales-pflegespray-fuer-kueche-haushalt-und-grill-aus-edelstahl-33354190",
+          "owner_name": "HorzeFix Inh. Daniel Horzenek",
+          "owner_company_id": "14002",
+          "owner_slug": "33354190",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ed8c7972-c608-428f-a5ba-46657f7c1a10.png",
+              "title": "Schruppscheibe, Schleifscheiben"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0830cd40-7c06-438c-99e1-e4a4b7df1ddb.png",
+              "title": "Daniel Horzenek, Geschäftsführer"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a79e7bde-98a8-4b0d-84ab-3f874c1ecabf.png",
+              "title": "Chemikalienschutzhandschuh"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/316848a1-ea12-40e0-bff6-f4e9f3066dbe.png",
+              "title": "Polyesterhanschuh"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Bottrop",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2021",
+            "Rollen": "Großhändler"
+          },
+          "fit_points": [
+            "Entfernt leichte Verschmutzungen und Staub",
+            "Einsatz bei Tanks Geländern und Spülen",
+            "Optische Aufbereitung metallischer Oberflächen"
+          ]
+        },
+        {
+          "company_id": "3196012",
+          "name": "REMBA Edelstahlpflegespray von Wieds Ecochem 500 ml Dose",
+          "cpp_url": "https://www.wlw.de/de/firma/avaless-gmbh-1708747",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c30d0690-df8b-4381-bdc5-7626e52e9c49.jpeg",
+          "city": "Hasbergen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 129,
+          "distribution_area": "International",
+          "distribution_area_label": "",
+          "founding_year": 2010,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Lebensmittelgeeignetes Spray für Küchen mit sparsamem Verbrauch.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3196012",
+          "description": "Lebensmittelgeeignetes Edelstahlpflege- und Reinigungsspray. Herrvorragend geeignet zur Pflege von Edelstahloberflächen in Küchen und fleischverarbeitenden Betrieben. REMBA entfernt selbst hartnäckige Verschmutzungen, reinigt, pflegt und schützt in einem Arbeitsgang. Sparsam im Verbrauch. Behandelte Oberflächen werden schmutzabweisend und erhalten ihren strahlenden Glanz zurück. Auch geeignet für Aluminium, Kunststoff und andere Oberflächen. REMBA bildet keine unangenehmen Dämpfe, ist ungiftig u",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b1e14089-49f1-11f1-ade9-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/avaless-gmbh-1708747/produkte/remba-edelstahlpflegespray-von-wieds-ecochem-500-ml-dose-36955365",
+          "owner_name": "AVALESS GmbH",
+          "owner_company_id": "1214198",
+          "owner_slug": "36955365",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b721c24e-7f95-475a-adbc-fef836a90593.jpeg",
+              "title": "plumbed-in water dispensers"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/417ebdbc-2b0a-40c2-a8cd-5cd1a95f59ec.jpeg",
+              "title": "leitungsgebundene Tafelwasseranlagen"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bbb29c38-c33e-49bd-84b9-30fafea3bc76.png",
+              "title": "Elkay Trinkbrunnen"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fcd71b72-ac33-4dc6-9142-2bc861ea3afb.png",
+              "title": "Gallonenwasserspender"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Hasbergen",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2010",
+            "Rollen": "Hersteller"
+          },
+          "fit_points": [
+            "Lebensmittelgeeignet für Küchenbetriebe",
+            "Entfernt hartnäckige Verschmutzungen",
+            "Ungiftig ohne unangenehme Dämpfe"
+          ]
+        },
+        {
+          "company_id": "2933086",
+          "name": "Edelstahlpflegemittel - seidenmatten Schutzfilm",
+          "cpp_url": "https://www.wlw.de/de/firma/muwotec-gmbh-22353028",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1746c7c7-7eea-458d-afa9-ba5c8b8312b1.png",
+          "city": "Weilen u.d.R.",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2018",
+          "employees_label": "20–49",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller",
+            "kundenindividuelle Fertigung"
+          ],
+          "certificates": [
+            "DIN EN ISO 14001:2015",
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "Hinterlässt trockenen seidenmatten Schutzfilm ohne Dämpfe.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2933086",
+          "description": "Edelstahlpflegemittel mit strahlender Optik, n ESW ist Griffschutz und Versiegelung für Edelstahl, Aluminium, Kunststoffe und andere Oberflächen n reinigt, pflegt und schützt in einem Arbeitsgang n bildet keine unangenehmen Dämpfe n schützt vor schneller Wiederverschmutzung n hinterlässt einen trockenen seidenmatten Schutzfilm n",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/929d858d-39a3-11f1-b4af-0a58a9feac02.png",
+          "pdp_url": "https://www.wlw.de/de/firma/muwotec-gmbh-22353028/produkte/edelstahlpflegemittel-seidenmatten-schutzfilm-36687824",
+          "owner_name": "Muwotec GmbH",
+          "owner_company_id": "138347288",
+          "owner_slug": "36687824",
+          "sparse_attrs": {
+            "Standort": "Weilen u.d.R.",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2018",
+            "Rollen": "Vertrieb/Händler, Hersteller, kundenindividuelle Fertigung"
+          },
+          "fit_points": [
+            "Trockener seidenmatter Schutzfilm",
+            "Reinigt pflegt schützt in einem Gang",
+            "Schützt vor schneller Wiederverschmutzung"
+          ]
+        },
+        {
+          "company_id": "2615836",
+          "name": "Polier- und Reinigungspaste für Edelstahl Poller",
+          "cpp_url": "https://www.wlw.de/de/firma/sensenwerk-sonnleithner-gesellschaft-mbh-125124",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d8668a63-06d5-4e37-ae8c-c3b51231b6f2.jpeg",
+          "city": "Laussa",
+          "country_code": "AT",
+          "country_name": "Österreich",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "1925",
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Paste für Edelstahlpoller, reicht für ca. 100 Stück.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2615836",
+          "description": "Polier- und Reinigungspaste für Edelstahl mit 500g Inhalt • Ausreichend für ca. 100 Sperrpfosten • Oberflächenschutz für Edelstahl mit 400 ml Füllmenge • Langzeitkonservierungsmittel für Edelstahloberflächen • Eignet sich für die Reinigung und Politur von Edelstahlpollern Beide Produkte sind für die Pflege von Edelstahloberflächen geeignet",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/529a157a-c147-11f0-8449-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/sensenwerk-sonnleithner-gesellschaft-m-b-h-125124/produkte/polier-und-reinigungspaste-f-r-edelstahl-poller-36442602",
+          "owner_name": "Sensenwerk Sonnleithner Gesellschaft m.b.H.",
+          "owner_company_id": "13237",
+          "owner_slug": "36442602",
+          "sparse_attrs": {
+            "Standort": "Laussa",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1925",
+            "Rollen": "Hersteller, Dienstleister, Vertrieb/Händler, Großhändler"
+          },
+          "fit_points": [
+            "Polierpaste speziell für Edelstahlpoller",
+            "Langzeitkonservierungsmittel für Oberflächen",
+            "Ausreichend für ca 100 Sperrpfosten"
+          ]
+        },
+        {
+          "company_id": "414821",
+          "name": "OKS 2541",
+          "cpp_url": "https://www.wlw.de/de/firma/oks-spezialschmierstoffe-374889",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5c4e58c8-cced-487c-ae30-b190906b22b4.png",
+          "city": "Maisach",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1978",
+          "employees_label": "50–99",
+          "roles": [
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [
+            "ISO 14001:2015",
+            "ISO 9001:2015",
+            "ISO 45001:2018",
+            "ISO 14001",
+            "ISO 45001",
+            "ISO 9001",
+            "UN Global Compact",
+            "Umweltpakt Bayern"
+          ],
+          "pitch": "Schnelltrocknendes Spray mit kratzfester Edelstahlpigment-Schicht.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "414821",
+          "description": "Edelstahl-Schutz, Spray Widerstandsfähige Schutz- und Dekorschicht mit Edelstahlpigmenten für alle Werkstoffe. Haftstark. Schlag-, abrieb- und kratzfest. Schnelltrocknend. Optimal in Kombination mit OKS 2511. Zusammensetzung: metallisch- glänzend, Edelstahlpulver, Acrylharz, Lösemittel Gebinde: 400 ml Spray",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/db1c2b36-de92-11ed-bef7-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/oks-spezialschmierstoffe-374889/produkte/oks-2541-5835335",
+          "owner_name": "OKS Spezialschmierstoffe",
+          "owner_company_id": "17057",
+          "owner_slug": "5835335",
+          "sparse_attrs": {
+            "Standort": "Maisach",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1978",
+            "Rollen": "Hersteller, Dienstleister"
+          },
+          "fit_points": [
+            "Spray mit Edelstahlpigmenten Acrylharz",
+            "Schnelltrocknende widerstandsfähige Schicht",
+            "Schlag abrieb und kratzfest"
+          ]
+        },
+        {
+          "company_id": "602584d3-e9e8-5937-8665-3d4aab4db0ad",
+          "name": "3M autorisierter Premiumpartner Industrie",
+          "cpp_url": "https://www.wlw.de/de/firma/koch-schroeder-gmbh-555652",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f524b614-0a85-472e-826a-eb5b7b7b3e4d.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Autorisierter 3M Partner für Industriebedarf wie Klebebänder.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "602584d3-e9e8-5937-8665-3d4aab4db0ad",
+          "description": "Als autorisierter 3M Premiumpartner Industrie bietet unser Sortiment hochwertige 3M Produkte, darunter Klebebänder, Schleifmittel und Arbeitsschutzpro...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4b167907-dea7-11ed-b9d4-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/koch-schroeder-gmbh-555652",
+          "owner_name": "koch schroeder gmbh",
+          "owner_company_id": "",
+          "owner_slug": "koch-schroeder-gmbh-555652",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Autorisierter Premiumpartner für Industrie",
+            "Sortiment umfasst Schleifmittel Klebebänder",
+            "Hochwertige 3M Produkte verfügbar"
+          ]
+        },
+        {
+          "company_id": "2787414",
+          "name": "Reinraum-Edelstahlwagen mit 3 glatten Fachböden - 600x900",
+          "cpp_url": "https://www.wlw.de/de/firma/stora-solutions-gmbh-1924459",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/41ae843f-8d96-45f0-b30f-859492dc4d59.jpeg",
+          "city": "Ettlingen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "2020",
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Tragfähiger Reinraumwagen aus AISI 304 Edelstahl.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2787414",
+          "description": "Reinraumwagen mit 3 glatten Fachböden aus doppelt geschliffenem Edelstahl 1.4301 (AISI 304) Hygienic Design Konstruktion 3 glatte Edelstahl-Fachböden 1 oder 2 Griffe mit abriebfesten Edelstahl-Rollen (2 mit /2 ohne Bremse) mehrere unterschiedliche Größenkonfigurationen Tragfähigkeit bis zu 170 kg,Die Reinraum-Edelstahlwagen mit 3 glatten Fachböden sind leicht zu manövrieren und absolut stabil. Der Reinraum-Edelstahlwagen mit 3 glatten Fachböden enthält zwei solide Edelstahlböden und 1 oder 2 Gri",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1196754e-10f7-11f1-8821-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/stora-solutions-gmbh-1924459/produkte/reinraum-edelstahlwagen-mit-3-glatten-fachb-den-600x900-36556354",
+          "owner_name": "Stora Solutions GmbH",
+          "owner_company_id": "14399",
+          "owner_slug": "36556354",
+          "sparse_attrs": {
+            "Standort": "Ettlingen",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2020",
+            "Rollen": "Hersteller, Dienstleister, Vertrieb/Händler, Großhändler"
+          },
+          "fit_points": [
+            "Hygienic Design Konstruktion",
+            "Edelstahl 1.4301 doppelt geschliffen",
+            "Tragfähigkeit bis zu 170 kg"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "5366403",
+            "name": "3M Edelstahlpflege 600ml Aerosoldose",
+            "paid": true,
+            "owner_company_id": "4810590",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a6720ad6-2e69-463b-aafc-def702cf8d96.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708",
+            "pdp_url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708/produkte/3m-edelstahlpflege-600ml-aerosoldose-39298028"
+          },
+          {
+            "company_id": "2592080",
+            "name": "Nanoprotect Clean Gloss | Edelstahlpflege | Edelstahlschutz |",
+            "paid": true,
+            "owner_company_id": "4508101",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e095d325-d540-4092-a67e-87107f18793e.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/gastro-blechdesign-1888442",
+            "pdp_url": "https://www.wlw.de/de/firma/gastro-blechdesign-1888442/produkte/nanoprotect-clean-gloss-edelstahlpflege-edelstahlschutz-36416137"
+          },
+          {
+            "company_id": "5012817",
+            "name": "Edelstahl Profi Kanister 10 Liter",
+            "paid": true,
+            "owner_company_id": "18403",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f9709a09-bcfc-4def-99c4-a502d5dc4e33.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/hl-technology-gmbh-289972",
+            "pdp_url": "https://www.wlw.de/de/firma/hl-technology-gmbh-289972/produkte/edelstahl-profi-kanister-10-liter-38717568"
+          }
+        ],
+        "seats": [
+          "5366403",
+          "2592080",
+          "5012817"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Anbieter",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "5366403",
+            "Name": "3M Edelstahlpflege 600ml Aerosoldose",
+            "Anbieter": "Kirchhoff GmbH & Co. KG",
+            "Gegründet": "1929",
+            "Mitarbeiter": "50–99",
+            "Rollen": "Großhändler, Vertrieb/Händler, Dienstleister, kundenindividuelle Fertigung",
+            "Standort": "Senden-Bösensell"
+          },
+          {
+            "company_id": "2592080",
+            "Name": "Nanoprotect Clean Gloss | Edelstahlpflege | Edelstahlschutz |",
+            "Anbieter": "gastro-blechdesign",
+            "Gegründet": "2017",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Hersteller",
+            "Standort": "Wegberg"
+          },
+          {
+            "company_id": "5012817",
+            "Name": "Edelstahl Profi Kanister 10 Liter",
+            "Anbieter": "HL-Technology GmbH",
+            "Gegründet": "1996",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Hersteller, Dienstleister, Vertrieb/Händler, Großhändler",
+            "Standort": "Porta Westfalica"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "5366403",
+            "points": [
+              "Pflegt Chrom, Messing, Aluminium und Emaille",
+              "Streifenfreier Glanz ohne öligen Film",
+              "Schützt vor Fingerabdrücken"
+            ]
+          },
+          {
+            "company_id": "2592080",
+            "points": [
+              "Reinigt matt gebürstete oder hochglanzpolierte Flächen",
+              "Hauchdünner Schutzfilm gegen Fettflecken",
+              "Reduziert Wiederanschmutzung effektiv"
+            ]
+          },
+          {
+            "company_id": "5012817",
+            "points": [
+              "Kombiprodukt aus Pflege und Reiniger",
+              "Schützt vor Korrosion und Oxidation",
+              "Versiegelt glatte Edelstahlflächen intensiv"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Pflege von Chrom, Messing oder Emaille im Außenbereich",
+          "company_id": "5366403",
+          "name": "3M Edelstahlpflege 600ml Aerosoldose",
+          "url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708",
+          "points": [
+            "Geeignet für Aluminium und Keramik",
+            "Kein öliger Film"
+          ]
+        },
+        {
+          "if": "Reinigung von Edelstahl-Tanks und Briefkästen",
+          "company_id": "103199",
+          "name": "HORZEFIX Edelstahlpflegespray plus Edelstahlreiniger Ideales Pflegespray für Küche, Haushalt und Grill aus Edelstahl",
+          "url": "https://www.wlw.de/de/firma/horzefix-inh-daniel-horzenek-20010386",
+          "points": [
+            "Entfernt Putzstreifen effektiv",
+            "Auch für Alu geeignet"
+          ]
+        },
+        {
+          "if": "Politur von Edelstahlpollern und Sperrpfosten",
+          "company_id": "2615836",
+          "name": "Polier- und Reinigungspaste für Edelstahl Poller",
+          "url": "https://www.wlw.de/de/firma/sensenwerk-sonnleithner-gesellschaft-mbh-125124",
+          "points": [
+            "Speziell für Poller entwickelt",
+            "Langzeitkonservierung möglich"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Oberflächen können mit den Pflegemitteln behandelt werden?",
+          "a": "Die Produkte eignen sich für Edelstahl, Chrom, Messing, Aluminium, Emaille, Keramik und bestimmte Kunststoffe. Einige Mittel sind auch für Glas, Spiegel und Fenster nicht geeignet, während andere speziell für alle glatten Metallflächen konzipiert sind."
+        },
+        {
+          "q": "Hinterlassen die Sprays einen öligen Film?",
+          "a": "Nein, das 3M-Produkt erzeugt ein streifenfreies Aussehen ohne öligem Film. Das seidenmatte Pflegemittel bildet ebenfalls keinen öligen Rückstand, sondern einen trockenen Schutzfilm."
+        },
+        {
+          "q": "Enthalten die Mittel Silikon?",
+          "a": "Das 3M Edelstahlpflegeprodukt ist explizit silikonfrei. Für die anderen gelisteten Produkte sind in den Daten keine Angaben zum Silikongehalt enthalten."
+        },
+        {
+          "q": "Wie wirkt sich die Pflege auf die Wiederverschmutzung aus?",
+          "a": "Behandelte Oberflächen werden schmutzabweisend. Nanoprotect reduziert Fett-, Fingerabdruck- und Schmierflecken effektiv, während das seidenmatte Pflegemittel vor schneller Wiederverschmutzung schützt."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Aerosol-Pflegespray",
+          "material": "Edelstahl, Chrom, Messing, Aluminium, Emaille, Keramik, Kunststoff",
+          "ideal": "Innen- und Außenbereich, Streifenfreier Glanz ohne öligen Film",
+          "anbieter": "3M Edelstahlpflege 600ml Aerosoldose",
+          "company_id": "5366403",
+          "pdp_url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708/produkte/3m-edelstahlpflege-600ml-aerosoldose-39298028"
+        },
+        {
+          "typ": "Nanoprotektions-Spray",
+          "material": "Edelstahl (matt, gebürstet, hochglanzpoliert)",
+          "ideal": "Reduktion von Fett- und Fingerabdruckflecken, brillanter Glanz",
+          "anbieter": "Nanoprotect Clean Gloss | Edelstahlpflege | Edelstahlschutz |",
+          "company_id": "2592080",
+          "pdp_url": "https://www.wlw.de/de/firma/gastro-blechdesign-1888442/produkte/nanoprotect-clean-gloss-edelstahlpflege-edelstahlschutz-36416137"
+        },
+        {
+          "typ": "Kombinations-Reiniger",
+          "material": "Edelstahl, polierte Metallflächen",
+          "ideal": "Reinigung, Pflege, Schutz und Versiegelung in einem Schritt",
+          "anbieter": "Edelstahl Profi Kanister 10 Liter",
+          "company_id": "5012817",
+          "pdp_url": "https://www.wlw.de/de/firma/hl-technology-gmbh-289972/produkte/edelstahl-profi-kanister-10-liter-38717568"
+        },
+        {
+          "typ": "Lebensmittelgeeignetes Spray",
+          "material": "Edelstahl, Aluminium, Kunststoff",
+          "ideal": "Küchen, fleischverarbeitende Betriebe, Entfernung hartnäckiger Verschmutzungen",
+          "anbieter": "REMBA Edelstahlpflegespray von Wieds Ecochem 500 ml Dose",
+          "company_id": "3196012",
+          "pdp_url": "https://www.wlw.de/de/firma/avaless-gmbh-1708747/produkte/remba-edelstahlpflegespray-von-wieds-ecochem-500-ml-dose-36955365"
+        },
+        {
+          "typ": "Polierpaste",
+          "material": "Edelstahl",
+          "ideal": "Pflege von Edelstahlpollern, Langzeitkonservierung",
+          "anbieter": "Polier- und Reinigungspaste für Edelstahl Poller",
+          "company_id": "2615836",
+          "pdp_url": "https://www.wlw.de/de/firma/sensenwerk-sonnleithner-gesellschaft-m-b-h-125124/produkte/polier-und-reinigungspaste-f-r-edelstahl-poller-36442602"
+        },
+        {
+          "typ": "Schutzlack mit Pigmenten",
+          "material": "Alle Werkstoffe",
+          "ideal": "Widerstandsfähige Dekorschicht, schlag- und kratzfest",
+          "anbieter": "OKS 2541",
+          "company_id": "414821",
+          "pdp_url": "https://www.wlw.de/de/firma/oks-spezialschmierstoffe-374889/produkte/oks-2541-5835335"
+        }
+      ],
+      "norms": {
+        "intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "items": [
+          "AVPQ",
+          "DIN EN ISO 14001:2015",
+          "DIN EN ISO 9001:2015",
+          "ISO 14001",
+          "ISO 14001:2015",
+          "ISO 45001",
+          "ISO 45001:2018",
+          "ISO 9001",
+          "ISO 9001:2015",
+          "REACH",
+          "UN Global Compact",
+          "Umweltpakt Bayern"
+        ]
+      },
+      "portfolio": [
+        {
+          "company_id": "5012817",
+          "name": "Edelstahl Profi Kanister 10 Liter",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b6f63b96-8580-4623-ad70-288ba4eae062.jpeg",
+          "title": "Aerosole",
+          "cpp_url": "https://www.wlw.de/de/firma/hl-technology-gmbh-289972"
+        },
+        {
+          "company_id": "103199",
+          "name": "HORZEFIX Edelstahlpflegespray plus Edelstahlreiniger Ideales Pflegespray für Küche, Haushalt und Grill aus Edelstahl",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ed8c7972-c608-428f-a5ba-46657f7c1a10.png",
+          "title": "Schruppscheibe, Schleifscheiben",
+          "cpp_url": "https://www.wlw.de/de/firma/horzefix-inh-daniel-horzenek-20010386"
+        },
+        {
+          "company_id": "3196012",
+          "name": "REMBA Edelstahlpflegespray von Wieds Ecochem 500 ml Dose",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b721c24e-7f95-475a-adbc-fef836a90593.jpeg",
+          "title": "plumbed-in water dispensers",
+          "cpp_url": "https://www.wlw.de/de/firma/avaless-gmbh-1708747"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "3M Edelstahlpflege – Produkte & Angebote (DE)",
+        "slug": "3m-edelstahlpflege-produkte-angebote-de",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestproduct/3m-edelstahlpflege-produkte-angebote-de",
+        "og_title": "3M Edelstahlpflege kaufen: Anbieter & Preise im Vergleich",
+        "og_description": "Vergleichen Sie B2B-Anbieter für 3M Edelstahlpflege. Finden Sie geprüfte Lieferanten mit breitem Sortiment und kurzen Lieferzeiten. Jetzt anfragen.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestproduct/3m-edelstahlpflege-produkte-angebote-de",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Oberflächen können mit den Pflegemitteln behandelt werden?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Produkte eignen sich für Edelstahl, Chrom, Messing, Aluminium, Emaille, Keramik und bestimmte Kunststoffe. Einige Mittel sind auch für Glas, Spiegel und Fenster nicht geeignet, während andere speziell für alle glatten Metallflächen konzipiert sind."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Hinterlassen die Sprays einen öligen Film?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Nein, das 3M-Produkt erzeugt ein streifenfreies Aussehen ohne öligem Film. Das seidenmatte Pflegemittel bildet ebenfalls keinen öligen Rückstand, sondern einen trockenen Schutzfilm."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Enthalten die Mittel Silikon?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Das 3M Edelstahlpflegeprodukt ist explizit silikonfrei. Für die anderen gelisteten Produkte sind in den Daten keine Angaben zum Silikongehalt enthalten."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie wirkt sich die Pflege auf die Wiederverschmutzung aus?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Behandelte Oberflächen werden schmutzabweisend. Nanoprotect reduziert Fett-, Fingerabdruck- und Schmierflecken effektiv, während das seidenmatte Pflegemittel vor schneller Wiederverschmutzung schützt."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "3M Edelstahlpflege 600ml Aerosoldose",
+                "url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Nanoprotect Clean Gloss | Edelstahlpflege | Edelstahlschutz |",
+                "url": "https://www.wlw.de/de/firma/gastro-blechdesign-1888442"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Edelstahl Profi Kanister 10 Liter",
+                "url": "https://www.wlw.de/de/firma/hl-technology-gmbh-289972"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "HORZEFIX Edelstahlpflegespray plus Edelstahlreiniger Ideales Pflegespray für Küche, Haushalt und Grill aus Edelstahl",
+                "url": "https://www.wlw.de/de/firma/horzefix-inh-daniel-horzenek-20010386"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "REMBA Edelstahlpflegespray von Wieds Ecochem 500 ml Dose",
+                "url": "https://www.wlw.de/de/firma/avaless-gmbh-1708747"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Edelstahlpflegemittel - seidenmatten Schutzfilm",
+                "url": "https://www.wlw.de/de/firma/muwotec-gmbh-22353028"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Polier- und Reinigungspaste für Edelstahl Poller",
+                "url": "https://www.wlw.de/de/firma/sensenwerk-sonnleithner-gesellschaft-mbh-125124"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "OKS 2541",
+                "url": "https://www.wlw.de/de/firma/oks-spezialschmierstoffe-374889"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "3M autorisierter Premiumpartner Industrie",
+                "url": "https://www.wlw.de/de/firma/koch-schroeder-gmbh-555652"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Reinraum-Edelstahlwagen mit 3 glatten Fachböden - 600x900",
+                "url": "https://www.wlw.de/de/firma/stora-solutions-gmbh-1924459"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "3M Edelstahlpflege – Produkte & Angebote (DE)",
+                "item": "https://www.wlw.de/de/bestproduct/3m-edelstahlpflege-produkte-angebote-de"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "3M Edelstahlpflege – Produkte & Angebote (DE)",
+            "url": ""
+          }
+        ],
+        "title": "3M Edelstahlpflege: Produkte & Angebote im B2B-Vergleich",
+        "description": "Vergleichen Sie 3M Edelstahlpflege-Produkte für Ihren Bedarf. Die Bandbreite reicht von Reinigungsmitteln bis zu Schutzlacken. Jetzt Anbieter anfragen.",
+        "h1": "3M Edelstahlpflege"
+      },
+      "products": [
+        {
+          "auction_id": "5366403",
+          "name": "3M Edelstahlpflege 600ml Aerosoldose",
+          "pdp_url": "https://www.wlw.de/de/firma/kirchhoff-gmbh-co-kg-1919708/produkte/3m-edelstahlpflege-600ml-aerosoldose-39298028",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c05cd4ae-a62e-4224-9e2e-b0bcf2036821.jpeg",
+          "owner_company_id": "4810590",
+          "owner_name": "Kirchhoff GmbH & Co. KG",
+          "owner_slug": "39298028",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Pflegt Chrom, Messing, Aluminium und Emaille",
+            "Streifenfreier Glanz ohne öligen Film",
+            "Schützt vor Fingerabdrücken"
+          ],
+          "pitch": "Pflegt Metallflächen streifenfrei ohne öligen Film, silikonfrei.",
+          "sparse_attrs": {
+            "Standort": "Senden-Bösensell",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1929",
+            "Rollen": "Großhändler, Vertrieb/Händler, Dienstleister, kundenindividuelle Fertigung"
+          }
+        },
+        {
+          "auction_id": "2592080",
+          "name": "Nanoprotect Clean Gloss | Edelstahlpflege | Edelstahlschutz |",
+          "pdp_url": "https://www.wlw.de/de/firma/gastro-blechdesign-1888442/produkte/nanoprotect-clean-gloss-edelstahlpflege-edelstahlschutz-36416137",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b0192299-52a9-11f1-8b83-0a58a9feac02.jpeg",
+          "owner_company_id": "4508101",
+          "owner_name": "gastro-blechdesign",
+          "owner_slug": "36416137",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Reinigt matt gebürstete oder hochglanzpolierte Flächen",
+            "Hauchdünner Schutzfilm gegen Fettflecken",
+            "Reduziert Wiederanschmutzung effektiv"
+          ],
+          "pitch": "Bildet hauchdünnen Schutzfilm gegen Fett- und Fingerabdrücke.",
+          "sparse_attrs": {
+            "Standort": "Wegberg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2017",
+            "Rollen": "Hersteller"
+          }
+        },
+        {
+          "auction_id": "5012817",
+          "name": "Edelstahl Profi Kanister 10 Liter",
+          "pdp_url": "https://www.wlw.de/de/firma/hl-technology-gmbh-289972/produkte/edelstahl-profi-kanister-10-liter-38717568",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c6ef3203-595c-4d76-817b-b6edc575cce6.jpeg",
+          "owner_company_id": "18403",
+          "owner_name": "HL-Technology GmbH",
+          "owner_slug": "38717568",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Kombiprodukt aus Pflege und Reiniger",
+            "Schützt vor Korrosion und Oxidation",
+            "Versiegelt glatte Edelstahlflächen intensiv"
+          ],
+          "pitch": "Reinigt, pflegt und versiegelt Edelstahl in einem Schritt.",
+          "sparse_attrs": {
+            "Standort": "Porta Westfalica",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1996",
+            "Rollen": "Hersteller, Dienstleister, Vertrieb/Händler, Großhändler"
+          }
+        },
+        {
+          "auction_id": "103199",
+          "name": "HORZEFIX Edelstahlpflegespray plus Edelstahlreiniger Ideales Pflegespray für Küche, Haushalt und Grill aus Edelstahl",
+          "pdp_url": "https://www.wlw.de/de/firma/horzefix-inh-daniel-horzenek-20010386/produkte/horzefix-edelstahlpflegespray-plus-edelstahlreiniger-ideales-pflegespray-fuer-kueche-haushalt-und-grill-aus-edelstahl-33354190",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0c07953a-deb2-11ed-bef8-0a58a9feac02.jpeg",
+          "owner_company_id": "14002",
+          "owner_name": "HorzeFix Inh. Daniel Horzenek",
+          "owner_slug": "33354190",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Entfernt leichte Verschmutzungen und Staub",
+            "Einsatz bei Tanks Geländern und Spülen",
+            "Optische Aufbereitung metallischer Oberflächen"
+          ],
+          "pitch": "Entfernt leichte Verschmutzungen und Fingerabdrücke schnell einfach.",
+          "sparse_attrs": {
+            "Standort": "Bottrop",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2021",
+            "Rollen": "Großhändler"
+          }
+        },
+        {
+          "auction_id": "3196012",
+          "name": "REMBA Edelstahlpflegespray von Wieds Ecochem 500 ml Dose",
+          "pdp_url": "https://www.wlw.de/de/firma/avaless-gmbh-1708747/produkte/remba-edelstahlpflegespray-von-wieds-ecochem-500-ml-dose-36955365",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b1e14089-49f1-11f1-ade9-0a58a9feac02.jpeg",
+          "owner_company_id": "1214198",
+          "owner_name": "AVALESS GmbH",
+          "owner_slug": "36955365",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Lebensmittelgeeignet für Küchenbetriebe",
+            "Entfernt hartnäckige Verschmutzungen",
+            "Ungiftig ohne unangenehme Dämpfe"
+          ],
+          "pitch": "Lebensmittelgeeignetes Spray für Küchen mit sparsamem Verbrauch.",
+          "sparse_attrs": {
+            "Standort": "Hasbergen",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2010",
+            "Rollen": "Hersteller"
+          }
+        },
+        {
+          "auction_id": "2933086",
+          "name": "Edelstahlpflegemittel - seidenmatten Schutzfilm",
+          "pdp_url": "https://www.wlw.de/de/firma/muwotec-gmbh-22353028/produkte/edelstahlpflegemittel-seidenmatten-schutzfilm-36687824",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/929d858d-39a3-11f1-b4af-0a58a9feac02.png",
+          "owner_company_id": "138347288",
+          "owner_name": "Muwotec GmbH",
+          "owner_slug": "36687824",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Trockener seidenmatter Schutzfilm",
+            "Reinigt pflegt schützt in einem Gang",
+            "Schützt vor schneller Wiederverschmutzung"
+          ],
+          "pitch": "Hinterlässt trockenen seidenmatten Schutzfilm ohne Dämpfe.",
+          "sparse_attrs": {
+            "Standort": "Weilen u.d.R.",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2018",
+            "Rollen": "Vertrieb/Händler, Hersteller, kundenindividuelle Fertigung"
+          }
+        },
+        {
+          "auction_id": "2615836",
+          "name": "Polier- und Reinigungspaste für Edelstahl Poller",
+          "pdp_url": "https://www.wlw.de/de/firma/sensenwerk-sonnleithner-gesellschaft-m-b-h-125124/produkte/polier-und-reinigungspaste-f-r-edelstahl-poller-36442602",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/529a157a-c147-11f0-8449-0a58a9feac02.jpeg",
+          "owner_company_id": "13237",
+          "owner_name": "Sensenwerk Sonnleithner Gesellschaft m.b.H.",
+          "owner_slug": "36442602",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Polierpaste speziell für Edelstahlpoller",
+            "Langzeitkonservierungsmittel für Oberflächen",
+            "Ausreichend für ca 100 Sperrpfosten"
+          ],
+          "pitch": "Paste für Edelstahlpoller, reicht für ca. 100 Stück.",
+          "sparse_attrs": {
+            "Standort": "Laussa",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1925",
+            "Rollen": "Hersteller, Dienstleister, Vertrieb/Händler, Großhändler"
+          }
+        },
+        {
+          "auction_id": "414821",
+          "name": "OKS 2541",
+          "pdp_url": "https://www.wlw.de/de/firma/oks-spezialschmierstoffe-374889/produkte/oks-2541-5835335",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/db1c2b36-de92-11ed-bef7-0a58a9feac02.jpeg",
+          "owner_company_id": "17057",
+          "owner_name": "OKS Spezialschmierstoffe",
+          "owner_slug": "5835335",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Spray mit Edelstahlpigmenten Acrylharz",
+            "Schnelltrocknende widerstandsfähige Schicht",
+            "Schlag abrieb und kratzfest"
+          ],
+          "pitch": "Schnelltrocknendes Spray mit kratzfester Edelstahlpigment-Schicht.",
+          "sparse_attrs": {
+            "Standort": "Maisach",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1978",
+            "Rollen": "Hersteller, Dienstleister"
+          }
+        },
+        {
+          "auction_id": "602584d3-e9e8-5937-8665-3d4aab4db0ad",
+          "name": "3M autorisierter Premiumpartner Industrie",
+          "pdp_url": "https://www.wlw.de/de/firma/koch-schroeder-gmbh-555652",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4b167907-dea7-11ed-b9d4-0a58a9feac02.jpeg",
+          "owner_company_id": "",
+          "owner_name": "koch schroeder gmbh",
+          "owner_slug": "koch-schroeder-gmbh-555652",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Autorisierter Premiumpartner für Industrie",
+            "Sortiment umfasst Schleifmittel Klebebänder",
+            "Hochwertige 3M Produkte verfügbar"
+          ],
+          "pitch": "Autorisierter 3M Partner für Industriebedarf wie Klebebänder.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "2787414",
+          "name": "Reinraum-Edelstahlwagen mit 3 glatten Fachböden - 600x900",
+          "pdp_url": "https://www.wlw.de/de/firma/stora-solutions-gmbh-1924459/produkte/reinraum-edelstahlwagen-mit-3-glatten-fachb-den-600x900-36556354",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1196754e-10f7-11f1-8821-0a58a9feac02.jpeg",
+          "owner_company_id": "14399",
+          "owner_name": "Stora Solutions GmbH",
+          "owner_slug": "36556354",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Hygienic Design Konstruktion",
+            "Edelstahl 1.4301 doppelt geschliffen",
+            "Tragfähigkeit bis zu 170 kg"
+          ],
+          "pitch": "Tragfähiger Reinraumwagen aus AISI 304 Edelstahl.",
+          "sparse_attrs": {
+            "Standort": "Ettlingen",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2020",
+            "Rollen": "Hersteller, Dienstleister, Vertrieb/Händler, Großhändler"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/de/showroom/aldi-sued-3m-edelstahlpflege",
+          "name": "aldi süd 3m edelstahlpflege",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlpflege-spray",
+          "name": "Edelstahlpflege Spray",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlpflege",
+          "name": "Edelstahlpflege",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlpflegemittel",
+          "name": "Edelstahlpflegemittel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-600-mm-durchmesser",
+          "name": "edelstahlrohr 600 mm durchmesser",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-durchmesser-200-mm",
+          "name": "edelstahlrohr durchmesser 200 mm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlpool-selber-bauen",
+          "name": "edelstahlpool selber bauen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/1-zoll-edelstahlrohr-mit-gewinde",
+          "name": "1 zoll edelstahlrohr mit gewinde",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlflansche",
+          "name": "edelstahlflansche",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-250-mm",
+          "name": "edelstahlrohr 250 mm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-120-mm-durchmesser",
+          "name": "edelstahlrohr 120 mm durchmesser",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-25-mm-obi",
+          "name": "edelstahlrohr 25 mm obi",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-1-2-zoll-mit-gewinde-1000-mm",
+          "name": "edelstahlrohr 1 2 zoll mit gewinde 1000 mm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/verstellbare-edelstahlfuesse",
+          "name": "verstellbare edelstahlfuesse",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/edelstahlfuesse",
+          "name": "edelstahlfuesse",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlplatte-1-4301",
+          "name": "Edelstahlplatte 1.4301",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahl-rahmen",
+          "name": "edelstahl-rahmen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahl-wellrohr-dn-25",
+          "name": "edelstahl-wellrohr dn 25",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlschale-rechteckig-klein",
+          "name": "edelstahlschale rechteckig klein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/edelstahlrohr-100-mm",
+          "name": "Edelstahlrohr 100 mm",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

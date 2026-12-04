@@ -1,0 +1,908 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 189,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:01 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestsupplier",
+      "slug": "3m-dp490-products",
+      "topic": "3M DP490 products",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Diese Übersicht stellt Anbieter von Klebe- und Verbindungstechniklösungen vor, die für Anwendungen im Bereich technischer Klebstoffe relevant sind. Die gelisteten Unternehmen bieten spezialisierte Produkte, Beratung und Logistik für industrielle Anforderungen.",
+        "summary": "Die verglichenen Lieferanten stammen überwiegend aus Deutschland sowie Frankreich und Österreich und decken ein breites Spektrum an Rollen ab, darunter Hersteller, Großhändler und Dienstleister. Viele der Anbieter verfügen über mehr als zwei Jahrzehnte Erfahrung in der Branche und halten internationale Qualitätszertifikate wie DIN EN ISO 9001:2015 oder IATF 16949:2016. Das Liefergebiet erstreckt sich bei mehreren Unternehmen auf den gesamten europäischen Raum oder sogar weltweit, unterstützt durch umfassende Lagerbestände und technische Beratung."
+      },
+      "entities": [
+        {
+          "company_id": "18443",
+          "name": "Markmann Oberflächentechnik GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/markmann-oberflaechentechnik-gmbh-1346869",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/302d31bb-6914-484e-92ef-b85f6c5ab775.jpeg",
+          "city": "Salzgitter",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 1990,
+          "employees_label": "50–99",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "3M Premiumpartner für Schleifmittel, Klebebänder und Filtrationslösungen.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die Firma Markmann Oberflächentechnik GmbH ist „3M Premiumpartner Industrie“ für Schleifmittel, Klebebänder, Arbeitsschutz und Elektroprodukte sowie für anwendungsbezogene Filtrationslösungen. Als autorisierter „3M Konfektionär“ für Schleifmittel, Scotch-Brite, Microfinishing und Diamantprodukte präsentiert sich das Unternehmen mit modernen Fertigungsmöglichkeiten und steht für Innovation und einer hohen Leistungsfähigkeit. Über 35 Jahre Erfahrung und ein qualifizierter Mitarbeiterstab machen das Unternehmen zu einem zuverlässigen und kompetenten Partner für Handwerk und Industrie",
+          "homepage": "http://www.markmann.de/",
+          "fit_points": [
+            "3M Konfektionär für Schleifmittel und Diamantprodukte",
+            "Filtrationslösungen und Elektroprodukte",
+            "Moderne Fertigungsmöglichkeiten"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/markmann-oberflaechentechnik-gmbh-1346869"
+        },
+        {
+          "company_id": "344083",
+          "name": "tewipack Uhl GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/tewipack-uhl-gmbh-344083",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b505bfa7-8611-4111-9719-f7a00dcf8b3b.png",
+          "city": "Althengstett",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.53,
+          "response_rate_label": "53 %",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 1033,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1972,
+          "employees_label": "20–49",
+          "roles": [
+            "Großhändler"
+          ],
+          "certificates": [
+            "ISO 9001:2015",
+            "EN 9120:2018",
+            "DEUTIM CO₂ Zertifikat",
+            "ecocockpit CO₂ Zertifikat"
+          ],
+          "pitch": "Familienunternehmen seit 1972 mit Fokus auf Klebetechnik.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die tewipack Uhl GmbH ist ein inhabergeführtes Familienunternehmen aus Althengstett, Baden-Württemberg, das seit 1972 auf Klebetechnik spezialisiert ist. Vom ursprünglichen Lieferanten für Klebstoffe und Klebebänder hat sich tewipack zu einem umfassenden technischen Partner für Industrie und Gewerbe entwickelt. Das Unternehmen bietet fachkundige Beratung, ein breites Sortiment an Klebstoffen, Industrieklebebändern, Formstanzteilen und Sonderlösungen, sowie einen 24/7-Onlineshop mit modernem Logistikzentrum. In unserem umfangreichen Sortiment finden Sie Markenprodukte rund um die Klebetechnik. Auf Wunsch liefern wir sogar Sonderanfertigungen. Dazu erhalten Sie eine technische Beratung vom Klebe-Experten. Die Strategie von tewipack fokussiert auf Qualität, Kundenzentrierung und technische Exzellenz. ISO 9001-Zertifizierung, Schulungen und Webinare sichern fachliches Know-how, während persönliche Beratung und individuelle Lösungen Kundenprobleme praxisnah lösen. Die Unternehmenskultur betont Nachhaltigkeit: Ökostrom, Photovoltaik, E-Mobilität, papierloses Arbeiten und recyclebare Verpackungen gehören zum Alltag. Langfristige Ziele sind die Weiterentwicklung des Produkt- und Serviceangebots, die Stärkung nachhaltiger Prozesse und die Vertiefung von Kundenbeziehungen durch Beratung, Schulungen und digitale Services. Mit über 50 Jahren Erfahrung verbindet tewipack Tradition, Innovation und ökologische Verantwortung, um als verlässlicher Partner für Klebetechniklösungen zu agieren.",
+          "homepage": "https://tewipack.de/",
+          "fit_points": [
+            "Formstanzteile und Sonderlösungen",
+            "Industrieklebebänder und Klebstoffe",
+            "Fachkundige Beratung und Onlineshop"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d353daf8-5f1d-4757-b903-7e9864218ba7.jpeg",
+              "title": "Bild"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/079f0a01-e821-4e4c-bfcb-f5f41e7ee0fc.jpeg",
+              "title": "Bild"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/71559351-655c-4c42-a200-93ab75c36a38.jpeg",
+              "title": "Bild"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1bdc6c14-e466-474e-89fb-e54ab3d04f89.jpeg",
+              "title": "Bild"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/tewipack-uhl-gmbh-344083"
+        },
+        {
+          "company_id": "21795",
+          "name": "Winterhalder Selbstklebetechnik GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/winterhalder-selbstklebetechnik-gmbh-309251",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1028ce51-1e87-4670-b80e-fe5065a3d082.png",
+          "city": "Heitersheim",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1933,
+          "employees_label": "200–499",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "IATF 16949:2016",
+            "China Compulsory Certificate (CCC )",
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "Seit 1933 innovativ in Schaumstoffen, Vliesen und Klebebändern.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die Winterhalder Selbstklebetechnik GmbH mit Sitz in Heitersheim bei Freiburg steht seit 1933 für innovative und zuverlässige Lösungen aus technischen Schaumstoffen, Vlies-Materialien, Klebebändern und Verpackung. Mit über 200 engagierten Mitarbeitenden entwickelt und fertigt das Unternehmen maßgeschneiderte Produkte für industrielle Anwendungen – stets mit dem Anspruch, Qualität, Funktion und Effizienz optimal zu verbinden. Das breite Produktportfolio deckt Anwendungen wie Fixieren, Verbinden, Schützen, Dämmen, Dichten, Isolieren, Absorbieren und Filtern ab. Technische Schaumstoffe und Vliese schützen zuverlässig vor Schall, Vibrationen, Wärme, Kälte und Feuchtigkeit und werden unter anderem in der Automobilindustrie, bei Haushaltsgeräten, im Bauwesen sowie in der allgemeinen Industrie eingesetzt. Ergänzt wird das Angebot durch ein umfangreiches Lagersortiment an einseitigen und doppelseitigen Klebebändern bekannter Marken – von Versandlösungen bis hin zu selbstklebenden Formstanzteilen für Endprodukte. Zertifizierungen nach IATF 16949 und ISO 9001 sowie enge Partnerschaften mit namhaften OEM- und OES-Kunden unterstreichen den hohen Qualitätsanspruch. Die Verpackungsmittel-Abteilung rundet das Leistungsspektrum sinnvoll ab. Ihre Anwendung ist unser Antrieb – kontaktieren Sie Winterhalder und finden Sie die passende Lösung für Ihr Projekt.",
+          "homepage": "http://winterhalder.de/",
+          "fit_points": [
+            "Technische Schaumstoffe und Vlies-Materialien",
+            "Maßgeschneiderte Produkte für industrielle Anwendungen",
+            "Fixieren, Dämmen, Dichten und Filtern"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "FCA"
+          },
+          "pdp_url": "https://www.wlw.de/de/firma/winterhalder-selbstklebetechnik-gmbh-309251"
+        },
+        {
+          "company_id": "16599",
+          "name": "TER Chemicals GmbH & Co. KG",
+          "cpp_url": "https://www.wlw.de/de/firma/ter-chemicals-gmbh-co-kg-862817",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/64545c7f-86b0-4712-933d-914bfe7472c9.jpeg",
+          "city": "Hamburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1908,
+          "employees_label": "200–499",
+          "roles": [
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "DIN EN ISO 22716:2007",
+            "EcoVadis CSR",
+            "Bio-Zertifizierung",
+            "AEO-F",
+            "HACCP",
+            "SQAS",
+            "FAMI-QS",
+            "Responsible Care",
+            "DIN EN ISO 9001:2015",
+            "DIN EN ISO 22716",
+            "BRC",
+            "Bio-Zertifikat",
+            "EcoVadis",
+            "ISO 22716:2007",
+            "ISO 9001"
+          ],
+          "pitch": "Globaler Distributor für Spezialchemikalien mit über 20 Standorten.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "TER Chemicals is a global distributor of specialty chemicals, food ingredients and raw materials, serving customers across a wide range of industries, including adhesives, coatings, construction, plastics, lubricants, personal care, pharmaceuticals, nutrition, food and animal nutrition. With more than 20 locations worldwide and over a century of experience in international distribution, TER Chemicals combines a comprehensive product portfolio with in-depth technical expertise and market knowledge. We work closely with leading global manufacturers to provide high-quality raw materials and innovative ingredient solutions that enable our customers to develop high-performance products and stay ahead in competitive markets. Beyond supplying products, we offer a broad range of value-added services designed to simplify complex supply chains and support our customers throughout the entire product lifecycle. By combining local expertise with a global network, we ensure reliable product availability, flexible delivery concepts and efficient market access. For product inquiries, technical support or further information about our portfolio and services, please use the contact forms available on our website: https://www.terchemicals.com/en",
+          "homepage": "http://www.terchemicals.com/",
+          "fit_points": [
+            "Globaler Distributor von Spezialchemikalien",
+            "Rohstoffe für Klebstoffe und Beschichtungen",
+            "Zutaten für Pharmazie und Ernährung"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/ter-chemicals-gmbh-co-kg-862817"
+        },
+        {
+          "company_id": "125256070",
+          "name": "GD INDUSTRIE",
+          "cpp_url": "https://www.wlw.de/de/firma/gd-industrie-125256070",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b4a825da-8e66-4f4c-96c7-df093db8922c.jpeg",
+          "city": "Creil",
+          "country_code": "FR",
+          "country_name": "Frankreich",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 2003,
+          "employees_label": "20–49",
+          "roles": [
+            "Vertrieb/Händler",
+            "kundenindividuelle Fertigung",
+            "Großhändler",
+            "Hersteller"
+          ],
+          "certificates": [
+            "ISO 9001:2015",
+            "EN 9120",
+            "EcoVadis"
+          ],
+          "pitch": "Distributor für Klebebänder und Verpackungslösungen in Benelux.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "GD Industrie, eine Tochtergesellschaft der Gruppe 2GMC, ist ein Distributor und Großhändler, der sich auf Klebebänder, technische Klebstoffe und industrielle Verpackungslösungen für Fachleute spezialisiert hat. Wir unterstützen Unternehmen in Frankreich, Belgien und Luxemburg mit einem umfassenden Angebot und einer persönlichen technischen Begleitung. Hervorgegangen aus dem Erwerb der Industrieabteilung von Guilbert, bringt GD Industrie seine Expertise in anspruchsvolle Sektoren wie die Luftfahrt, Verteidigung, Raumfahrt, Industrie und Automobil ein. Zertifiziert nach ISO 9001:2015 und EN 9120 garantiert unser Unternehmen Produkte, die den hohen Anforderungen industrieller Umgebungen entsprechen. Unser Sortiment umfasst insbesondere technische Klebebänder, doppelseitige Klebstoffe, industrielle Kleber, Schutzfolien, Stretchfolien und Verpackungslösungen, die auf die Bedürfnisse von Fachleuten zugeschnitten sind. Wir bieten auch technische Lösungen an, die dazu beitragen, die Montage-, Schutz-, Halte- und Verpackungsprozesse zu optimieren. Dank unserer Expertise, unserer Reaktionsfähigkeit und unserer Fähigkeit, maßgeschneiderte Lösungen anzubieten, unterstützen wir unsere Kunden bei der Optimierung ihrer Prozesse und beantworten ihre technischen und industriellen Herausforderungen. Als vertrauenswürdiger Partner der Fachleute ist GD Industrie in Frankreich, Belgien und Luxemburg tätig und verpflichtet sich, qualitativ hochwertige Produkte, einen reaktionsschnellen Service und eine persönliche Unterstützung anzubieten.",
+          "homepage": "https://www.gd-industrie.com/?utm_source=europages&utm_medium=referral&utm_campaign=profil_entreprise",
+          "fit_points": [
+            "Distributor für technische Klebstoffe",
+            "Industrielle Verpackungslösungen",
+            "Experte für Luftfahrt und Automobil"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "FCA"
+          },
+          "pdp_url": "https://www.wlw.de/de/firma/gd-industrie-125256070"
+        },
+        {
+          "company_id": "15390",
+          "name": "gws GmbH, GWS Arbeitswelt",
+          "cpp_url": "https://www.wlw.de/de/firma/gws-gmbh-gws-arbeitswelt-1826011",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ec2fd787-10db-4de2-a59c-3ca60321bc68.jpeg",
+          "city": "Heitersheim",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2017,
+          "employees_label": "10–19",
+          "roles": [
+            "Vertrieb/Händler",
+            "Großhändler",
+            "Hersteller",
+            "kundenindividuelle Fertigung"
+          ],
+          "certificates": [],
+          "pitch": "Großhändler für Klebebänder, Verpackungen und Transportsicherung.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die GWS Arbeitswelt ist Ihr kompetenter Partner für hochwertige Klebebänder, Verpackungsmaterialien und Verarbeitungsgeräte. Als erfahrener Händler und Großhändler bieten wir ein umfangreiches Sortiment an Lösungen für Verpackung, Transportsicherung und Oberflächenschutz von unserer eigenen Marke und anderen Top-Marken in der Branche. Unsere Produkte erfüllen höchste Qualitätsstandards und sind ideal für den Einsatz in Industrie, Handwerk und Logistik. Unser Sortiment umfasst Verpackungsbänder, doppelseitige Klebebänder, Gewebebänder (Duct-Tapes), Abdeckklebebänder, Spezialklebebänder sowie Schutzfolien. Ergänzend dazu bieten wir praktische Verarbeitungsgeräte wie Klebebandroller, Packbandabroller und Beutelverschließer an, die den Arbeitsalltag effizienter gestalten. Die GWS Arbeitswelt legt besonderen Wert auf individuelle Kundenbetreuung und maßgeschneiderte Lösungen. Unser Ziel ist es, Ihre Verpackungs- und Befestigungsprozesse durch zuverlässige Produkte und erstklassigen Service zu optimieren. Wofür wir stehen: Top-Marken und hochwertige Produkte Schnelle Lieferung und zuverlässiger Service Individuelle Beratung für optimale Lösungen Sichere und bequeme Einkaufsmöglichkeiten Profitieren Sie von unserer Expertise und unserem breiten Produktspektrum und lassen Sie sich von unserer Vielfalt inspirieren. Steigern Sie Ihre Effizienz mit GWS Arbeitswelt – Ihrem starken Partner für Klebetechnologie und Verpackung.",
+          "homepage": "http://www.gws-arbeitswelt.de/",
+          "fit_points": [
+            "Händler für Verpackungsmaterialien",
+            "Transportsicherung und Oberflächenschutz",
+            "Gewebe- und Spezialklebebänder"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/gws-gmbh-gws-arbeitswelt-1826011"
+        },
+        {
+          "company_id": "905529",
+          "name": "Hirschler Oberflächentechnik GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/hirschler-oberflaechentechnik-gmbh-926255",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5e8b9a90-e435-42f4-979e-92a46b06c5f2.gif",
+          "city": "Buchholz",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "employees_label": "10–19",
+          "roles": [
+            "Großhändler"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015",
+            "ISO 9001:2015"
+          ],
+          "pitch": "Autorisierter Depothändler für 3M Schleif- und Poliersysteme.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Technischer Fachhandel für Schleifbedarf und Polierbedarf, Autorisierter Depothändler 3M Schleifsysteme und Poliersysteme. Wir liefern Schleif- und Polierbedarf - schnell und zuverlässig Hirschler Oberflächentechnik ist Ihr technischer Großhändler, wenn es um Oberflächenbearbeitung geht. Der Fokus unserer Produkte liegt auf den Bereichen Entgraten, Schleifen, Bürsten und Polieren. Dafür liefern wir Schleifmittel, Polierbedarf, Maschinen und Arbeitsschutz. Produkte zum Entgraten, Schleifen, Bürsten, Polieren - dafür sind wir Spezialisten Als ISO-zertifizierter Vollsortimenter liefern wir Schleif- und Poliermaterial für die Oberflächenbearbeitung sowie alles, was darüber hinaus benötigt wird - von Atemschutzmasken über Klebebänder bis hin zu Absauganlagen. Durch unser umfangreiches Lager garantieren wir höchste Liefersicherheit und kurze Lieferzeit. Auf Wunsch vereinbaren wir mit Ihnen auch auf Ihren Bedarf abgestimmte Abrufaufträge oder Bevorratungssysteme. Einige Produkte wie z.B. Polierscheiben oder bestimmte Schleifbänder werden individuell für Sie angefertigt. Wir entwickeln Lösungen - kompetent und individuell Hirschler Oberflächentechnik ist Ihr Lieferant erstklassiger Produkte und individueller Lösungen bei der Herstellung qualitativ hochwertiger Oberflächen und der Bearbeitung schwieriger Materialien. Unser Schwerpunkt liegt in den Bereichen Entgraten, Schleifen, Bürsten und Polieren. Aber: Kein Schleifprozess gleicht dem anderen. Das Zusammenwirken von Werkstückgeometrie, Material, Eingangs- und Ausgangsrauigkeit sowie Schleifwerkzeug, Anpressdruck und Bearbeitungsdauer bestimmt das Ergebnis. Unsere spezialisierten Mitarbeiter beraten Sie daher gern zum Thema Produktauswahl, um Ihren Schleifprozess so effektiv und wirtschaftlich wie möglich zu gestalten.",
+          "homepage": "https://hirschler-schleiftechnik.de/",
+          "fit_points": [
+            "Großhändler für Oberflächenbearbeitung",
+            "Schleifen, Bürsten und Polieren",
+            "Arbeitsschutz und Maschinen"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/hirschler-oberflaechentechnik-gmbh-926255"
+        },
+        {
+          "company_id": "88233",
+          "name": "Metzler GmbH & Co KG",
+          "cpp_url": "https://www.wlw.de/de/firma/metzler-gmbh-co-kg-139322",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/63586508-254e-4318-bf1e-8787e0b71e90.jpeg",
+          "city": "Röthis",
+          "country_code": "AT",
+          "country_name": "Österreich",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 1990,
+          "employees_label": "50–99",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "Teil von HAHN+KOLB und WÜRTH seit 1998.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Zerspanen, Spannen, Mess-/Prüfmittel, Handwerkzeuge, Arbeitsschutz, Schleiftechnik, Chemie, Elektrowerkzeuge, Betriebs-/Werkstätteneinrichtungen, Umwelttechnik, Maschinen, Hartschaumverpackung, Geschäftsführer Reinhard Metzler, Gründungsjahr 1990, seit 1998 Teil der HAHN+KOLB & der WÜRTH Gruppe, 65 Mitarbeiter im Innen- u. Außendienst, Handel: beste Produktlösung, Beratung: beste Techniklösung, Logistik: beste Systemlösung, Produktentwicklung, Produktion, Service: beste Beschaffungslösung Eigenmarken: ATORN, ORION, OPT-I-STORE, CLIP-O-FLEX, METZLER-MAT, AUTOSTAT, stehen für ein breites Sortiment, zuverlässige Qualität u. hervorragendes Preis-Leistungs-Verhältnis, ausgesuchte Materialien, hochwertige Verarbeitung u. spürbare Erleichterung im technischen Alltag. OPT-I-STORE - Beste Hartschaumlösungen Gefertigt aus leichtem & robustem Hartschaum ist OPT-I-STORE ein nützliches Aufbewahrungs- & Ordnungssystem und erhöht dadurch die Produktivität und Sicherheit. Ob für Werkstätte & Betriebseinrichtung, Transport & Verpackung, oder für die Office-Organisation – die Lösungen sind flexibel und vielseitig. CLIP-O-FLEX – Workplace ­Ein Arbeits­platz­system, das jederzeit unkompliziert an neue Gegebenheiten angepasst werden kann. OPTIMIERUNG VON FERTIGUNGSPROZESSEN: Durch konsequente Optimierung der Fertigungsprozesse und den effizienten Einsatz von Ressourcen können produzierende Unternehmen ihre Wettbewerbsposition langfristig behaupten. 4 KERNKOMPETENZEN: Zerspanung, Werkstätten, Maschinen u. Beschaffung bilden die Basis für ein umfangreiches Sortiment an Qualitätswerkzeugen. ZERSPANUNGSPROFIS – die Spezialisten Unser großes, vielfältiges Sortiment an hochwertigen Zerspan- und Spannwerkzeugen kombinieren wir mit indiv. Beratung, optimaler Planung und starkem Service. - Optimierung im Zerspanungsprozess - nachhaltige Werkzeugaufbereitung - Spezialisten vor Ort - Neueste Technologie durch internationales Netzwerk WERKSTÄTTENPROFIS – die Vielfältigen Ob einzelnes Werkzeug oder Komplettausstattung Ihrer Werkstätte od. Fertigung, unser Sortiment umfasst Qualitäts-Werkzeuge verschiedener Herstellermarken und Eigenmarken. - Optimierung in Fertigung u. Montage durch Arbeitsplatzgestaltung, richtige Werkzeugauswahl, Mess- u. Prüfprozesse, Re-/Kalibrierung - Schulung und Weiterbildung - Spezialisten vor Ort. BESCHAFFUNGSPROFIS – die Zuverlässigen Beschaffungs- und Logistiklösungen leisten einen wichtigen Beitrag zur Prozessoptimierung. Auf diese Weise ist es möglich, Qualitätswerkzeuge zu geringstmöglichen Kosten zu liefern. Sie halten Ihre Beschaffung schlank u. effizient, minimieren Aufwand und sparen in jeder Phase der Bestellung deutlich Zeit u. Kosten. - Bedarfsorientierter Onlineshop-Zugang - Automatisierte Ausgabesysteme für permanente Warenverfügbarkeit und Reduktion von Prozesskosten und Schwund - ERP-System Integration durch OCI, EDI oder elektr. Kataloge. MASCHINENPROFIS – die Routinierten Zuverlässigkeit und hohe Präzision in Kombination mit langjährigen Erfahrung und pers. Engagement. - Prozessoptimierung - Qualität durch ein breites Produktportfolio - Spezialisten vor Ort",
+          "homepage": "http://www.metzler.at/",
+          "fit_points": [
+            "Handel mit Zerspan- und Messtechnik",
+            "Betriebs- und Werkstätteneinrichtungen",
+            "Produktentwicklung und eigene Marken"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "DDP, CIP, EXW"
+          },
+          "pdp_url": "https://www.wlw.de/de/firma/metzler-gmbh-co-kg-139322"
+        },
+        {
+          "company_id": "1036220",
+          "name": "Langenbach GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/langenbach-gmbh-1036220",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/846b3c48-f04a-4399-9f74-6bfaa45b65aa.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Partner für Verbindungstechnik und Industriebedarf seit über 29 Jahren.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Willkommen bei der Langenbach GmbH Wir sind Ihr Partner für Verbindungstechnik, Industriebedarf und Arbeitsschutz! Seit über 29 Jahren überzeugen wir unsere Kunden im Bereich Verbindungstechnik und Industriebedarf. Wir zeichnen uns durch ein breites Service-Angebot sowie einer großen Auswahl an hochwertigen Produkten namhafter Hersteller aus. Dadurch profitieren unsere Kunden von einem unschlagbaren Angebot, das speziell auf professionelle Anwender ausgerichtet ist und Ihnen Vorteile entlang des gesamten Beschaffungsprozesses bietet. Nicht umsonst lautet unser Leitmotiv: Wir machen´s! Durc",
+          "homepage": "",
+          "fit_points": [
+            "Verbindungstechnik und Industriebedarf",
+            "Breites Service-Angebot",
+            "Auswahl namhafter Hersteller"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/langenbach-gmbh-1036220"
+        },
+        {
+          "company_id": "1734726",
+          "name": "Pro Care GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/pro-care-gmbh-1734726",
+          "logo_url": "",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Keine Daten verfügbar.",
+          "paid": false,
+          "src": "deapi",
+          "description": "",
+          "homepage": "",
+          "fit_points": [
+            "Keine Daten verfügbar."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/pro-care-gmbh-1734726"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "18443",
+            "name": "Markmann Oberflächentechnik GmbH",
+            "paid": true,
+            "owner_company_id": "13570",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/302d31bb-6914-484e-92ef-b85f6c5ab775.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/markmann-oberflaechentechnik-gmbh-1346869"
+          },
+          {
+            "company_id": "344083",
+            "name": "tewipack Uhl GmbH",
+            "paid": true,
+            "owner_company_id": "344083",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b505bfa7-8611-4111-9719-f7a00dcf8b3b.png",
+            "cpp_url": "https://www.wlw.de/de/firma/tewipack-uhl-gmbh-344083"
+          },
+          {
+            "company_id": "21795",
+            "name": "Winterhalder Selbstklebetechnik GmbH",
+            "paid": true,
+            "owner_company_id": "21795",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1028ce51-1e87-4670-b80e-fe5065a3d082.png",
+            "cpp_url": "https://www.wlw.de/de/firma/winterhalder-selbstklebetechnik-gmbh-309251"
+          }
+        ],
+        "seats": [
+          "18443",
+          "344083",
+          "21795"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Zertifikate",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Antwortquote (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Antwortzeit (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produkte",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Liefergebiet",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "18443",
+            "Name": "Markmann Oberflächentechnik GmbH",
+            "Standort (Ort, Land)": "Salzgitter, Deutschland",
+            "Zertifikate": [
+              "DIN EN ISO 9001:2015"
+            ],
+            "Liefergebiet": "Europaweit",
+            "Gegründet": 1990,
+            "Rollen": [
+              "Hersteller",
+              "Dienstleister",
+              "Vertrieb/Händler",
+              "Großhändler"
+            ]
+          },
+          {
+            "company_id": "344083",
+            "Name": "tewipack Uhl GmbH",
+            "Standort (Ort, Land)": "Althengstett, Deutschland",
+            "Zertifikate": [
+              "ISO 9001:2015",
+              "EN 9120:2018",
+              "DEUTIM CO₂ Zertifikat",
+              "ecocockpit CO₂ Zertifikat"
+            ],
+            "Antwortquote": "53 %",
+            "Antwortzeit": "< 24 Stunden",
+            "Produkte": 1033,
+            "Liefergebiet": "International",
+            "Gegründet": 1972,
+            "Rollen": [
+              "Großhändler"
+            ]
+          },
+          {
+            "company_id": "21795",
+            "Name": "Winterhalder Selbstklebetechnik GmbH",
+            "Standort (Ort, Land)": "Heitersheim, Deutschland",
+            "Zertifikate": [
+              "IATF 16949:2016",
+              "China Compulsory Certificate (CCC )",
+              "DIN EN ISO 9001:2015"
+            ],
+            "Liefergebiet": "International",
+            "Gegründet": 1933,
+            "Rollen": [
+              "Hersteller",
+              "Dienstleister",
+              "Vertrieb/Händler",
+              "Großhändler"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "18443",
+            "points": [
+              "3M Konfektionär für Schleifmittel und Diamantprodukte",
+              "Filtrationslösungen und Elektroprodukte",
+              "Moderne Fertigungsmöglichkeiten"
+            ]
+          },
+          {
+            "company_id": "344083",
+            "points": [
+              "Formstanzteile und Sonderlösungen",
+              "Industrieklebebänder und Klebstoffe",
+              "Fachkundige Beratung und Onlineshop"
+            ]
+          },
+          {
+            "company_id": "21795",
+            "points": [
+              "Technische Schaumstoffe und Vlies-Materialien",
+              "Maßgeschneiderte Produkte für industrielle Anwendungen",
+              "Fixieren, Dämmen, Dichten und Filtern"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Suchen Sie nach autorisiertem Konfektionär für 3M Schleifmittel?",
+          "company_id": "18443",
+          "name": "Markmann Oberflächentechnik GmbH",
+          "url": "https://www.wlw.de/de/firma/markmann-oberflaechentechnik-gmbh-1346869",
+          "points": [
+            "3M Premiumpartner Industrie",
+            "Erfahrung mit Scotch-Brite und Microfinishing"
+          ]
+        },
+        {
+          "if": "Bedarf an Klebetechnik-Spezialist seit 1972",
+          "company_id": "344083",
+          "name": "tewipack Uhl GmbH",
+          "url": "https://www.wlw.de/de/firma/tewipack-uhl-gmbh-344083",
+          "points": [
+            "Inhabergeführtes Familienunternehmen",
+            "Technischer Partner für Gewerbe"
+          ]
+        },
+        {
+          "if": "Anforderung an innovative Schaumstoff-Lösungen seit 1933",
+          "company_id": "21795",
+          "name": "Winterhalder Selbstklebetechnik GmbH",
+          "url": "https://www.wlw.de/de/firma/winterhalder-selbstklebetechnik-gmbh-309251",
+          "points": [
+            "Qualität, Funktion und Effizienz",
+            "Breites Portfolio für Verpackung"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Zertifikate haben die Anbieter?",
+          "a": "TER Chemicals GmbH & Co. KG weist 15 Zertifikate auf, darunter DIN EN ISO 22716:2007, EcoVadis CSR, Bio-Zertifizierung."
+        },
+        {
+          "q": "Welche Anbieter haben die höchste Antwortquote?",
+          "a": "Firma Steinnagel Inh. Ronald Gwozdz hat eine Antwortquote von 71 %."
+        },
+        {
+          "q": "Woher kommen die Anbieter?",
+          "a": "Die Anbieter kommen aus Deutschland (11), Österreich (2), Frankreich (1)."
+        },
+        {
+          "q": "Wie werden die Anbieter ausgewählt?",
+          "a": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "344083",
+          "name": "tewipack Uhl GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d353daf8-5f1d-4757-b903-7e9864218ba7.jpeg",
+          "title": "Bild",
+          "cpp_url": "https://www.wlw.de/de/firma/tewipack-uhl-gmbh-344083"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "3M DP490 products",
+        "slug": "3m-dp490-products",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestsupplier/3m-dp490-products",
+        "og_title": "3M DP490 Produkte: B2B-Anbietervergleich 2026",
+        "og_description": "Vergleichen Sie Lieferanten für 3M DP490. Überwiegend aus DE, AT und FR mit Zertifikaten wie AEO-F. Jetzt passende Anbieter anfragen. Anbieter im Überblick.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestsupplier/3m-dp490-products",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Zertifikate haben die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "TER Chemicals GmbH & Co. KG weist 15 Zertifikate auf, darunter DIN EN ISO 22716:2007, EcoVadis CSR, Bio-Zertifizierung."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Anbieter haben die höchste Antwortquote?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Firma Steinnagel Inh. Ronald Gwozdz hat eine Antwortquote von 71 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Woher kommen die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Anbieter kommen aus Deutschland (11), Österreich (2), Frankreich (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie werden die Anbieter ausgewählt?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Markmann Oberflächentechnik GmbH",
+                "url": "https://www.wlw.de/de/firma/markmann-oberflaechentechnik-gmbh-1346869"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "tewipack Uhl GmbH",
+                "url": "https://www.wlw.de/de/firma/tewipack-uhl-gmbh-344083"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Winterhalder Selbstklebetechnik GmbH",
+                "url": "https://www.wlw.de/de/firma/winterhalder-selbstklebetechnik-gmbh-309251"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "TER Chemicals GmbH & Co. KG",
+                "url": "https://www.wlw.de/de/firma/ter-chemicals-gmbh-co-kg-862817"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "GD INDUSTRIE",
+                "url": "https://www.wlw.de/de/firma/gd-industrie-125256070"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "gws GmbH, GWS Arbeitswelt",
+                "url": "https://www.wlw.de/de/firma/gws-gmbh-gws-arbeitswelt-1826011"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Hirschler Oberflächentechnik GmbH",
+                "url": "https://www.wlw.de/de/firma/hirschler-oberflaechentechnik-gmbh-926255"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Metzler GmbH & Co KG",
+                "url": "https://www.wlw.de/de/firma/metzler-gmbh-co-kg-139322"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Langenbach GmbH",
+                "url": "https://www.wlw.de/de/firma/langenbach-gmbh-1036220"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Pro Care GmbH",
+                "url": "https://www.wlw.de/de/firma/pro-care-gmbh-1734726"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "3M DP490 products",
+                "item": "https://www.wlw.de/de/bestsupplier/3m-dp490-products"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "3M DP490 products",
+            "url": ""
+          }
+        ],
+        "title": "3M DP490 Produkte: Zulieferer & Anbieter 2026",
+        "description": "Vergleichen Sie 3M DP490 Produkte bei geprüften B2B-Lieferanten. Die Anbieter zeichnen sich durch ISO-Zertifizierungen und eine Fokussierung auf den DACH-Raum aus.",
+        "h1": "3M DP490 Produkte"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/de/showroom/cerave-augencreme-dm",
+          "name": "cerave augencreme dm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/styletics-vibrationsplatte-hse24",
+          "name": "styletics vibrationsplatte hse24",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/innenschilder-e-m-3330-2220",
+          "name": "Innenschilder E/M 3330+2220",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/unitest-luxmeter-93560",
+          "name": "unitest luxmeter 93560",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/roundup-flex-480-powerflex-unkrautvernichter-glyphosat-konzentrat",
+          "name": "roundup flex 480 powerflex unkrautvernichter glyphosat konzentrat",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/viessmann-vitocell-100-heizstab",
+          "name": "viessmann vitocell 100 heizstab",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/haacon-handseilwinde",
+          "name": "haacon handseilwinde",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/owatrol-oel-hornbach",
+          "name": "owatrol öl hornbach",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/cerave-feuchtigkeitscreme-dm",
+          "name": "cerave feuchtigkeitscreme dm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/hornetsecurity",
+          "name": "hornetsecurity",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/magicpos",
+          "name": "MagicPOS",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/mikasa-v390w",
+          "name": "mikasa v390w",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/biobizz-calmag",
+          "name": "BioBizz CalMag",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/tandembox-antaro-intivo-zarge",
+          "name": "Tandembox antaro/intivo Zarge",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kompressions-kniebandage",
+          "name": "kompressions Kniebandage",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/gausium-scrubber-50",
+          "name": "Gausium Scrubber 50",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/powerbar-proteinriegel",
+          "name": "PowerBar Proteinriegel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/solevernebler",
+          "name": "Solevernebler",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/cordura-kniepolster-hose",
+          "name": "CORDURA Kniepolster Hose",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/heidenhain-tnc-620",
+          "name": "heidenhain tnc 620",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

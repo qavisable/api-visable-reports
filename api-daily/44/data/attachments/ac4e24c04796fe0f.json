@@ -1,0 +1,1197 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 160,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestproduct",
+      "slug": "en-knitted-fabrics",
+      "topic": "en knitted fabrics",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "Explore una selección de tejidos de punto que abarca desde jersey de lana y algodón hasta opciones técnicas para descanso. Esta categoría presenta materiales versátiles con diversas composiciones, pesos y acabados disponibles bajo pedido.",
+        "summary": "La oferta incluye tejidos de punto en fibras naturales como lana, algodón y viscosa, así como mezclas sintéticas para aplicaciones específicas. Los productos varían en gramaje, desde los 165 g/m² hasta los 250 g/m², y ofrecen características como elasticidad mediante elastano o Lycra. Algunos proveedores garantizan trazabilidad completa del hilo al tejido terminado y certificaciones como Oeko-Tex. La disponibilidad abarca tanto jerseys crudos como teñidos, estampados y técnicos para colchones o accesorios de vestir."
+      },
+      "entities": [
+        {
+          "company_id": "3339496",
+          "name": "Jersey di Lana",
+          "cpp_url": "https://www.europages.es/VERIAN-DI-NUTI-TOMAS/SEAC003096617-002.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f0dfc4e6-9143-462e-87b6-b2e2313bf424.png",
+          "city": "Prato",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1998",
+          "employees_label": "20–49",
+          "roles": [
+            "Distribuidor"
+          ],
+          "certificates": [],
+          "pitch": "Jersey de lana con 97% composición y peso de 250 gr/ml.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3339496",
+          "description": "Composición: 97% Lana, 3% Elastano Peso: 250 gr/ml Altura: 140 cm",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/3afac761-ef91-4feb-ac1b-e5f7a0d4fc3d.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/verian-di-nuti-tomas-20048073/products/jersey-di-lana-37100966",
+          "owner_name": "VERIAN DI NUTI TOMAS",
+          "owner_company_id": "1590010",
+          "owner_slug": "37100966",
+          "sparse_attrs": {
+            "Standort": "Prato",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1998",
+            "Rollen": "Distribuidor"
+          },
+          "fit_points": [
+            "Composición lana y elastano",
+            "Peso de 250 gramos por metro lineal",
+            "Altura estándar de 140 centímetros"
+          ]
+        },
+        {
+          "company_id": "4984239",
+          "name": "Cotton Jersey Fabric - Greige & Dyed",
+          "cpp_url": "https://www.europages.es/STD-TREND-INTERNATIONAL-TEXTILE-MANUFACTURER-AND-EXPORTER/00000005393473-715485001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/65f11e44-8f88-40e5-a770-0a5f4b1d1618.gif",
+          "city": "Denizli",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "2014",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida",
+            "Mayorista"
+          ],
+          "certificates": [
+            "GOTS",
+            "ECO PASSPORT by OEKO-TEX"
+          ],
+          "pitch": "Jersey de algodón desde Turquía, crudo o teñido, hasta 100% algodón.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4984239",
+          "description": "Tejidos de jersey de algodón suministrados desde Denizli, Turquía, para fabricantes de prendas y textiles. Ofrecemos tanto tejidos de jersey en crudo (sin procesar) como tejidos de jersey teñidos y acabados. Composiciones disponibles: •⁠ ⁠100% Algodón •⁠ ⁠95% Algodón / 5% Lycra La producción se gestiona desde el hilo hasta el tejido terminado, incluyendo el tejido, teñido, acabado, control de calidad, enrollado, empaquetado y preparación para el envío. Los colores y las especificaciones de",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/004d4a34-2d71-49cb-8a96-a2f217e62449.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/std-trend-international-textile-manufacturer-and-exporter-22129470/products/cotton-jersey-fabric-greige-dyed-38691784",
+          "owner_name": "STD TREND INTERNATIONAL TEXTILE MANUFACTURER AND EXPORTER",
+          "owner_company_id": "780584",
+          "owner_slug": "38691784",
+          "sparse_attrs": {
+            "Standort": "Denizli",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2014",
+            "Rollen": "Fabricante, Fabricación a medida, Mayorista"
+          },
+          "fit_points": [
+            "Producción integrada desde hilo hasta envío",
+            "Servicio de teñido y acabado incluido",
+            "Suministro en crudo o teñido terminado"
+          ]
+        },
+        {
+          "company_id": "3053995",
+          "name": "Jersey Stampato",
+          "cpp_url": "https://www.europages.es/GIEFFE-TESSUTI-A-STOCK/SEAC000460596-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3e2d296f-4709-437b-b9d7-909cf945f13b.png",
+          "city": "Prato",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Tejidos de jersey impreso de alta calidad para aplicaciones textiles.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3053995",
+          "description": "Tejidos de alta calidad: jersey impreso.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0d674517-47c0-11f1-8561-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/gieffe-tessuti-a-stock-22262948/products/jersey-stampato-36819016",
+          "owner_name": "GIEFFE TESSUTI A STOCK",
+          "owner_company_id": "933292",
+          "owner_slug": "36819016",
+          "sparse_attrs": {
+            "Standort": "Prato",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Especialización en jersey impreso",
+            "Enfoque en tejidos de alta calidad"
+          ]
+        },
+        {
+          "company_id": "2800377",
+          "name": "Tissu jersey en planchette ou en rouleau",
+          "cpp_url": "https://www.europages.es/es/company/le-tissu-by-domotex-22355656",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c44336cd-9414-4314-a43c-ef6ecf819cd4.jpeg",
+          "city": "St André-lez-Lille",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1977",
+          "employees_label": "20–49",
+          "roles": [
+            "Mayorista",
+            "Fabricación a medida"
+          ],
+          "certificates": [
+            "OEKO-TEX® STANDARD 100"
+          ],
+          "pitch": "Jersey certificado OEKO-TEX Clase 1, disponible en rollo o plancha.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2800377",
+          "description": "Detalles del producto Referencia TEINTCXCX17APL150010 En stock Ficha técnica PERMANENTE / TEMPORAL PERMANENTE Composición 94% Co / 6% Ea Colores 9 colores disponibles Ancho útil 145 Ancho 150 Peso 220 Material Jersey Etiquetado Oeko-Tex Reach OEKO-TEX CLASE 1 Embalaje ROLL / PLANCHETTE ID PRODUCTO 111140 Referencias específicas MPN TEINTCXCX17APL150010 Domotex es el líder europeo en textiles impresos con más de 10,000 diseños exclusivos creados en Francia cada año. Presente en má",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4ccf6cda-1262-11f1-8da4-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.es/es/company/le-tissu-by-domotex-22355656/products/tissu-jersey-en-planchette-ou-en-rouleau-36568279",
+          "owner_name": "Le Tissu By Domotex",
+          "owner_company_id": "142542141",
+          "owner_slug": "36568279",
+          "sparse_attrs": {
+            "Standort": "St André-lez-Lille",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1977",
+            "Rollen": "Mayorista, Fabricación a medida"
+          },
+          "fit_points": [
+            "Diseños exclusivos creados anualmente en Francia",
+            "Disponible en rollos o planchas para venta"
+          ]
+        },
+        {
+          "company_id": "2802864",
+          "name": "Dzianina wiskozowa Single Jersey z elastanem 165 g - T-shirty, sukienki, bielizna, piżamy - do druku i barwienia | ART. 2000",
+          "cpp_url": "https://www.europages.es/es/company/janis-sp-z-oo-22335567",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bf3acd83-a7c3-42a9-82fb-1f6992023a71.png",
+          "city": "Łódź",
+          "country_code": "PL",
+          "country_name": "Polonia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "1989",
+          "employees_label": "50–99",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [
+            "ECO PASSPORT by OEKO-TEX",
+            "GOTS"
+          ],
+          "pitch": "Single Jersey viscosa-elastano de 165 g, ideal para prendas ajustadas.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2802864",
+          "description": "ART. 2000 es una tela de viscosa tipo Single Jersey con adición de elastano, destinada a la producción profesional de prendas de vestir. El material combina la suavidad natural y la transpirabilidad de la viscosa con la elasticidad del elastano, proporcionando un alto confort al usarlo, una apariencia estética y un buen ajuste al cuerpo. La tela se caracteriza por su tacto suave, superficie lisa y estructura elástica y flexible. Gracias a sus propiedades hidrofílicas y absorbentes, elimina efic",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c712fcb7-1614-11f1-909f-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/janis-sp-z-o-o-22335567/products/dzianina-wiskozowa-single-jersey-z-elastanem-165-g-t-shirty-sukienki-bielizna-pi-36571659",
+          "owner_name": "JANIS SP. Z O.O.",
+          "owner_company_id": "137750526",
+          "owner_slug": "36571659",
+          "sparse_attrs": {
+            "Standort": "Łódź",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1989",
+            "Rollen": "Fabricante, Fabricación a medida, Distribuidor, Mayorista"
+          },
+          "fit_points": [
+            "Viscosa con elastano para prendas profesionales",
+            "Alta transpirabilidad y tacto suave",
+            "Adecuado para impresión y tintado posterior"
+          ]
+        },
+        {
+          "company_id": "2632696",
+          "name": "Jersey Fabric with Spring Summer 2026 Selection",
+          "cpp_url": "https://www.europages.es/LANIFICIO-BOTTO-GIUSEPPE-FIGLI-SPA/SEAC000089637-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/44618569-f48d-4a14-8e79-ea5964637966.png",
+          "city": "Valdilana",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "employees_label": "",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Selección de tejidos jersey para colecciones Primavera-Verano 2026.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2632696",
+          "description": "colección de tejidos de jersey colecciones F/W 2026/27 y S/S 2026 incluidas número de referencia: art 3086 este producto pertenece a la categoría de tejidos de jersey dentro de la colección S/S 2026",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/17f153a3-cb6e-11f0-92e7-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/lanificio-botto-giuseppe-figli-spa-20046937/products/jersey-fabric-with-spring-summer-2026-selection-36455829",
+          "owner_name": "LANIFICIO BOTTO GIUSEPPE & FIGLI SPA",
+          "owner_company_id": "1545361",
+          "owner_slug": "36455829",
+          "sparse_attrs": {
+            "Standort": "Valdilana",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Colecciones estacionales primavera verano 2026",
+            "Incluye propuestas otoño invierno 2026/27"
+          ]
+        },
+        {
+          "company_id": "2471226",
+          "name": "AYAZ™ KNITTED BEANIE with Thermal Acrylic Fabric and Adjustable Length for Cold Weather Use",
+          "cpp_url": "https://www.europages.es/es/company/akinci-takti̇k-teksti̇l-ve-savunma-sanayi̇-ti̇caret-anoni̇m-şi̇rketi̇-22307614",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2abeada2-bf87-4a18-b2dc-b639b25f9e92.jpeg",
+          "city": "izmir",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "2010",
+          "employees_label": "50–99",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida"
+          ],
+          "certificates": [
+            "ISO 9001 / ISO 14001 / ISO 45001",
+            "ISO 27001"
+          ],
+          "pitch": "Gorro tejido acrílico con aislamiento térmico y longitud ajustable.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2471226",
+          "description": "AYAZ™ KNITTED BEANIE está diseñado para proporcionar calidez, flexibilidad y comodidad en entornos fríos. Fabricado con un tejido acrílico de alta elasticidad, ofrece una excelente aislamiento térmico y una efectiva transferencia de vapor para mantener la cabeza seca y caliente. Su estructura flexible asegura un ajuste ceñido pero cómodo para varios tamaños de cabeza, y la longitud ajustable permite un estilo y cobertura personalizados. El gorro se seca rápidamente cuando está mojado, lo que l",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ca8008e4-67f6-11f0-8294-0a58a9feac02.webp",
+          "pdp_url": "https://www.europages.es/es/company/akinci-takti-k-teksti-l-ve-savunma-sanayi-ti-caret-anoni-m-i-rketi-22307614/products/ayaz-knitted-beanie-with-thermal-acrylic-fabric-and-adjustable-length-for-cold-w-36321926",
+          "owner_name": "AKINCI TAKTİK TEKSTİL VE SAVUNMA SANAYİ TİCARET ANONİM ŞİRKETİ",
+          "owner_company_id": "110330635",
+          "owner_slug": "36321926",
+          "sparse_attrs": {
+            "Standort": "izmir",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "2010",
+            "Rollen": "Fabricante, Fabricación a medida"
+          },
+          "fit_points": [
+            "Tejido acrílico con aislamiento térmico superior",
+            "Longitud ajustable para cobertura personalizada",
+            "Secado rápido y transferencia efectiva de vapor"
+          ]
+        },
+        {
+          "company_id": "2677373",
+          "name": "Vintage Rose Cotton Knitted Throw with Soft Texture und Classic Floral Aesthetic",
+          "cpp_url": "https://www.europages.es/es/company/limpid-textile-22340109",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8c50ab0c-49e7-4ba2-8409-778dad26c5c1.jpeg",
+          "city": "Denizli",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "2016",
+          "employees_label": "5–9",
+          "roles": [
+            "Mayorista",
+            "Fabricante",
+            "Fabricación a medida"
+          ],
+          "certificates": [],
+          "pitch": "Manta decorativa de punto de algodón con patrón floral vintage.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2677373",
+          "description": "Presentamos el Vintage Rose Cotton Knitted Decorative Sofa & Bed Throw, una pieza atemporal diseñada para aportar un elegante y suave romance a cualquier espacio vital con su estética floral clásica. Presenta un patrón de rosa inspirado en lo vintage para un aspecto romántico y refinado Fabricado con hilo de algodón, ofreciendo suavidad, transpirabilidad y comodidad amigable con la piel Su construcción ligera proporciona calidez adecuada para todas las estaciones El diseño de punto aseg",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/91b3852f-dc4f-11f0-b011-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/limpid-textile-22340109/products/vintage-rose-cotton-knitted-throw-with-soft-texture-und-classic-floral-aesthetic-36479584",
+          "owner_name": "Limpid Textile",
+          "owner_company_id": "138023655",
+          "owner_slug": "36479584",
+          "sparse_attrs": {
+            "Standort": "Denizli",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2016",
+            "Rollen": "Mayorista, Fabricante, Fabricación a medida"
+          },
+          "fit_points": [
+            "Hilo de algodón con estética floral vintage",
+            "Construcción ligera apta para todas estaciones",
+            "Suavidad y transpirabilidad para uso decorativo"
+          ]
+        },
+        {
+          "company_id": "5578383",
+          "name": "Platanband Fabrics Technical Textiles Mattresses Upholstery",
+          "cpp_url": "https://www.europages.es/es/company/representaciones-de-descanso-22336043",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/67fd2948-50f3-41ab-a020-7ea510c0f944.jpeg",
+          "city": "Cocentaina",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "2004",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Textiles técnicos Platanband para colchones con fibras de alta resistencia.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5578383",
+          "description": "Platanband Fabrics Textiles Técnicos Colchones Tapicería Los PLATABANDA FABRICS de REPRESENTACIONES DE DESCANSO S.L., bajo la marca TURMALINK, están diseñados para proporcionar durabilidad, estética y funcionalidad en la fabricación de colchones, bases de cama y productos técnicos de descanso. Su estructura combina fibras de alta resistencia con acabados que mejoran la transpirabilidad, estabilidad dimensional e higiene del producto final. Disponibles en diferentes pesos, texturas y composicion",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f9e80ff5-bf02-11f0-84dd-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.es/es/company/representaciones-de-descanso-22336043/products/platanband-fabrics-technical-textiles-mattresses-upholstery-39738311",
+          "owner_name": "REPRESENTACIONES DE DESCANSO",
+          "owner_company_id": "137759843",
+          "owner_slug": "39738311",
+          "sparse_attrs": {
+            "Standort": "Cocentaina",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2004",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Fibras de alta resistencia para descanso",
+            "Acabados que mejoran higiene y estabilidad",
+            "Aplicación en colchones y tapicería técnica"
+          ]
+        },
+        {
+          "company_id": "1380953",
+          "name": "Technical fabrics - ET_18",
+          "cpp_url": "https://www.europages.es/TKALNIA-OLEJNIK-ADAMA-OLEJNIK/00000004571730-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1af202d0-eeca-4997-bf42-00ef9cf547b9.gif",
+          "city": "Pabianice",
+          "country_code": "PL",
+          "country_name": "Polonia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "employees_label": "",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Tejidos técnicos específicos identificados bajo la referencia ET_18.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1380953",
+          "description": "Tejidos técnicos - ET_18",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/6988c406-6cd9-11ef-8bfb-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/tkalnia-olejnik-adama-olejnik-22223136/products/technical-fabrics-et-18-35623586",
+          "owner_name": "TKALNIA OLEJNIK ADAMA OLEJNIK",
+          "owner_company_id": "3372074",
+          "owner_slug": "35623586",
+          "sparse_attrs": {
+            "Standort": "Pabianice",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Referencia específica ET_18",
+            "Categoría de tejidos técnicos"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "3339496",
+            "name": "Jersey di Lana",
+            "paid": true,
+            "owner_company_id": "1590010",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f0dfc4e6-9143-462e-87b6-b2e2313bf424.png",
+            "cpp_url": "https://www.europages.es/VERIAN-DI-NUTI-TOMAS/SEAC003096617-002.html",
+            "pdp_url": "https://www.europages.es/es/company/verian-di-nuti-tomas-20048073/products/jersey-di-lana-37100966"
+          },
+          {
+            "company_id": "4984239",
+            "name": "Cotton Jersey Fabric - Greige & Dyed",
+            "paid": true,
+            "owner_company_id": "780584",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/65f11e44-8f88-40e5-a770-0a5f4b1d1618.gif",
+            "cpp_url": "https://www.europages.es/STD-TREND-INTERNATIONAL-TEXTILE-MANUFACTURER-AND-EXPORTER/00000005393473-715485001.html",
+            "pdp_url": "https://www.europages.es/es/company/std-trend-international-textile-manufacturer-and-exporter-22129470/products/cotton-jersey-fabric-greige-dyed-38691784"
+          },
+          {
+            "company_id": "3053995",
+            "name": "Jersey Stampato",
+            "paid": true,
+            "owner_company_id": "933292",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3e2d296f-4709-437b-b9d7-909cf945f13b.png",
+            "cpp_url": "https://www.europages.es/GIEFFE-TESSUTI-A-STOCK/SEAC000460596-001.html",
+            "pdp_url": "https://www.europages.es/es/company/gieffe-tessuti-a-stock-22262948/products/jersey-stampato-36819016"
+          }
+        ],
+        "seats": [
+          "3339496",
+          "4984239",
+          "3053995"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Proveedor",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "3339496",
+            "Name": "Jersey di Lana",
+            "Anbieter": "VERIAN DI NUTI TOMAS",
+            "Rollen": "Distribuidor",
+            "Standort": "Prato",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1998"
+          },
+          {
+            "company_id": "4984239",
+            "Name": "Cotton Jersey Fabric - Greige & Dyed",
+            "Anbieter": "STD TREND INTERNATIONAL TEXTILE MANUFACTURER AND EXPORTER",
+            "Rollen": "Fabricante, Fabricación a medida, Mayorista",
+            "Standort": "Denizli",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2014"
+          },
+          {
+            "company_id": "3053995",
+            "Name": "Jersey Stampato",
+            "Anbieter": "GIEFFE TESSUTI A STOCK",
+            "Rollen": "Fabricante",
+            "Standort": "Prato",
+            "Mitarbeiter": "5–9"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "3339496",
+            "points": [
+              "Composición lana y elastano",
+              "Peso de 250 gramos por metro lineal",
+              "Altura estándar de 140 centímetros"
+            ]
+          },
+          {
+            "company_id": "4984239",
+            "points": [
+              "Producción integrada desde hilo hasta envío",
+              "Servicio de teñido y acabado incluido",
+              "Suministro en crudo o teñido terminado"
+            ]
+          },
+          {
+            "company_id": "3053995",
+            "points": [
+              "Especialización en jersey impreso",
+              "Enfoque en tejidos de alta calidad"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Si necesita jersey de lana con elastano para prendas ajustadas",
+          "company_id": "3339496",
+          "name": "Jersey di Lana",
+          "url": "https://www.europages.es/VERIAN-DI-NUTI-TOMAS/SEAC003096617-002.html",
+          "points": [
+            "Composición: 97% Lana, 3% Elastano",
+            "Peso: 250 gr/ml",
+            "Altura: 140 cm"
+          ]
+        },
+        {
+          "if": "Si requiere jersey de algodón crudo o teñido desde Turquía",
+          "company_id": "4984239",
+          "name": "Cotton Jersey Fabric - Greige & Dyed",
+          "url": "https://www.europages.es/STD-TREND-INTERNATIONAL-TEXTILE-MANUFACTURER-AND-EXPORTER/00000005393473-715485001.html",
+          "points": [
+            "Suministrados desde Denizli, Turquía",
+            "Composiciones: 100% Algodón o 95/5",
+            "Control de calidad y enrollado"
+          ]
+        },
+        {
+          "if": "Si busca jerseys técnicos para colchones y tapicería de descanso",
+          "company_id": "5578383",
+          "name": "Platanband Fabrics Technical Textiles Mattresses Upholstery",
+          "url": "https://www.europages.es/es/company/representaciones-de-descanso-22336043",
+          "points": [
+            "Marca TURMALINK para descanso",
+            "Estabilidad dimensional mejorada",
+            "Fibras de alta resistencia"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué certificaciones de calidad tienen los tejidos de punto?",
+          "a": "Algunos proveedores ofrecen etiquetado con certificación Oeko-Tex Clase 1 y cumplimiento de la normativa Reach."
+        },
+        {
+          "q": "¿Cuál es el rango de peso disponible para estos tejidos?",
+          "a": "Los datos indican pesos que van desde 165 g/m² hasta 250 g/m², dependiendo de la composición y el tipo de producto."
+        },
+        {
+          "q": "¿Se pueden solicitar muestras o colores personalizados?",
+          "a": "Sí, algunos proveedores gestionan la producción desde el hilo hasta el acabado, permitiendo especificaciones de color y composición a medida."
+        },
+        {
+          "q": "¿Para qué aplicaciones están destinados los tejidos técnicos de punto?",
+          "a": "Están diseñados para la fabricación de colchones, bases de cama, productos de descanso y accesorios como gorros térmicos ajustables."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Jersey de Lana",
+          "material": "97% Lana, 3% Elastano",
+          "ideal": "Prendas de vestir",
+          "anbieter": "Jersey di Lana",
+          "company_id": "3339496",
+          "pdp_url": "https://www.europages.es/es/company/verian-di-nuti-tomas-20048073/products/jersey-di-lana-37100966"
+        },
+        {
+          "typ": "Cotton Jersey Fabric",
+          "material": "100% Algodón / 95% Algodón - 5% Lycra",
+          "ideal": "Fabricantes de prendas y textiles",
+          "anbieter": "Cotton Jersey Fabric - Greige & Dyed",
+          "company_id": "4984239",
+          "pdp_url": "https://www.europages.es/es/company/std-trend-international-textile-manufacturer-and-exporter-22129470/products/cotton-jersey-fabric-greige-dyed-38691784"
+        },
+        {
+          "typ": "Tissu jersey",
+          "material": "94% Co / 6% Ea",
+          "ideal": "Textiles impresos",
+          "anbieter": "Tissu jersey en planchette ou en rouleau",
+          "company_id": "2800377",
+          "pdp_url": "https://www.europages.es/es/company/le-tissu-by-domotex-22355656/products/tissu-jersey-en-planchette-ou-en-rouleau-36568279"
+        },
+        {
+          "typ": "Dzianina wiskozowa Single Jersey",
+          "material": "Viscosa con elastano",
+          "ideal": "T-shirts, vestidos, ropa interior, pijamas",
+          "anbieter": "Dzianina wiskozowa Single Jersey z elastanem 165 g - T-shirty, sukienki, bielizna, piżamy - do druku i barwienia | ART. 2000",
+          "company_id": "2802864",
+          "pdp_url": "https://www.europages.es/es/company/janis-sp-z-o-o-22335567/products/dzianina-wiskozowa-single-jersey-z-elastanem-165-g-t-shirty-sukienki-bielizna-pi-36571659"
+        },
+        {
+          "typ": "AYAZ™ KNITTED BEANIE",
+          "material": "Tejido acrílico de alta elasticidad",
+          "ideal": "Uso en climas fríos",
+          "anbieter": "AYAZ™ KNITTED BEANIE with Thermal Acrylic Fabric and Adjustable Length for Cold Weather Use",
+          "company_id": "2471226",
+          "pdp_url": "https://www.europages.es/es/company/akinci-takti-k-teksti-l-ve-savunma-sanayi-ti-caret-anoni-m-i-rketi-22307614/products/ayaz-knitted-beanie-with-thermal-acrylic-fabric-and-adjustable-length-for-cold-w-36321926"
+        },
+        {
+          "typ": "Platanband Fabrics Technical Textiles",
+          "material": "Fibras de alta resistencia",
+          "ideal": "Colchones, bases de cama, tapicería",
+          "anbieter": "Platanband Fabrics Technical Textiles Mattresses Upholstery",
+          "company_id": "5578383",
+          "pdp_url": "https://www.europages.es/es/company/representaciones-de-descanso-22336043/products/platanband-fabrics-technical-textiles-mattresses-upholstery-39738311"
+        }
+      ],
+      "norms": {
+        "intro": "Normas y pruebas registradas en esta selección:",
+        "items": [
+          "ECO PASSPORT by OEKO-TEX",
+          "GOTS",
+          "ISO 27001",
+          "ISO 9001 / ISO 14001 / ISO 45001",
+          "OEKO-TEX® STANDARD 100"
+        ]
+      },
+      "portfolio": null,
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "en knitted fabrics",
+        "slug": "en-knitted-fabrics",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestproduct/en-knitted-fabrics",
+        "og_title": "Tejidos de punto: proveedores B2B y catálogo 2026",
+        "og_description": "Compare tejidos de punto con proveedores verificados. El rango incluye mezclas de lana, algodón y elastano en anchos estándar. Solicite muestras ahora.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestproduct/en-knitted-fabrics",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué certificaciones de calidad tienen los tejidos de punto?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Algunos proveedores ofrecen etiquetado con certificación Oeko-Tex Clase 1 y cumplimiento de la normativa Reach."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuál es el rango de peso disponible para estos tejidos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los datos indican pesos que van desde 165 g/m² hasta 250 g/m², dependiendo de la composición y el tipo de producto."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Se pueden solicitar muestras o colores personalizados?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí, algunos proveedores gestionan la producción desde el hilo hasta el acabado, permitiendo especificaciones de color y composición a medida."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Para qué aplicaciones están destinados los tejidos técnicos de punto?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Están diseñados para la fabricación de colchones, bases de cama, productos de descanso y accesorios como gorros térmicos ajustables."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Jersey di Lana",
+                "url": "https://www.europages.es/VERIAN-DI-NUTI-TOMAS/SEAC003096617-002.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Cotton Jersey Fabric - Greige & Dyed",
+                "url": "https://www.europages.es/STD-TREND-INTERNATIONAL-TEXTILE-MANUFACTURER-AND-EXPORTER/00000005393473-715485001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Jersey Stampato",
+                "url": "https://www.europages.es/GIEFFE-TESSUTI-A-STOCK/SEAC000460596-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Tissu jersey en planchette ou en rouleau",
+                "url": "https://www.europages.es/es/company/le-tissu-by-domotex-22355656"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Dzianina wiskozowa Single Jersey z elastanem 165 g - T-shirty, sukienki, bielizna, piżamy - do druku i barwienia | ART. 2000",
+                "url": "https://www.europages.es/es/company/janis-sp-z-oo-22335567"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Jersey Fabric with Spring Summer 2026 Selection",
+                "url": "https://www.europages.es/LANIFICIO-BOTTO-GIUSEPPE-FIGLI-SPA/SEAC000089637-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "AYAZ™ KNITTED BEANIE with Thermal Acrylic Fabric and Adjustable Length for Cold Weather Use",
+                "url": "https://www.europages.es/es/company/akinci-takti̇k-teksti̇l-ve-savunma-sanayi̇-ti̇caret-anoni̇m-şi̇rketi̇-22307614"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Vintage Rose Cotton Knitted Throw with Soft Texture und Classic Floral Aesthetic",
+                "url": "https://www.europages.es/es/company/limpid-textile-22340109"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Platanband Fabrics Technical Textiles Mattresses Upholstery",
+                "url": "https://www.europages.es/es/company/representaciones-de-descanso-22336043"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Technical fabrics - ET_18",
+                "url": "https://www.europages.es/TKALNIA-OLEJNIK-ADAMA-OLEJNIK/00000004571730-001.html"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "en knitted fabrics",
+                "item": "https://www.europages.es/es/bestproduct/en-knitted-fabrics"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "en knitted fabrics",
+            "url": ""
+          }
+        ],
+        "title": "Tejidos de punto: Guía B2B para compradores 2026",
+        "description": "Compare proveedores de tejidos de punto. Encuentre fabricantes verificados con amplio catálogo y respuesta rápida. Solicite presupuestos ahora.",
+        "h1": "Tejidos de punto"
+      },
+      "products": [
+        {
+          "auction_id": "3339496",
+          "name": "Jersey di Lana",
+          "pdp_url": "https://www.europages.es/es/company/verian-di-nuti-tomas-20048073/products/jersey-di-lana-37100966",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/3afac761-ef91-4feb-ac1b-e5f7a0d4fc3d.jpeg",
+          "owner_company_id": "1590010",
+          "owner_name": "VERIAN DI NUTI TOMAS",
+          "owner_slug": "37100966",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Composición lana y elastano",
+            "Peso de 250 gramos por metro lineal",
+            "Altura estándar de 140 centímetros"
+          ],
+          "pitch": "Jersey de lana con 97% composición y peso de 250 gr/ml.",
+          "sparse_attrs": {
+            "Standort": "Prato",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1998",
+            "Rollen": "Distribuidor"
+          }
+        },
+        {
+          "auction_id": "4984239",
+          "name": "Cotton Jersey Fabric - Greige & Dyed",
+          "pdp_url": "https://www.europages.es/es/company/std-trend-international-textile-manufacturer-and-exporter-22129470/products/cotton-jersey-fabric-greige-dyed-38691784",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/004d4a34-2d71-49cb-8a96-a2f217e62449.jpeg",
+          "owner_company_id": "780584",
+          "owner_name": "STD TREND INTERNATIONAL TEXTILE MANUFACTURER AND EXPORTER",
+          "owner_slug": "38691784",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Producción integrada desde hilo hasta envío",
+            "Servicio de teñido y acabado incluido",
+            "Suministro en crudo o teñido terminado"
+          ],
+          "pitch": "Jersey de algodón desde Turquía, crudo o teñido, hasta 100% algodón.",
+          "sparse_attrs": {
+            "Standort": "Denizli",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2014",
+            "Rollen": "Fabricante, Fabricación a medida, Mayorista"
+          }
+        },
+        {
+          "auction_id": "3053995",
+          "name": "Jersey Stampato",
+          "pdp_url": "https://www.europages.es/es/company/gieffe-tessuti-a-stock-22262948/products/jersey-stampato-36819016",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0d674517-47c0-11f1-8561-0a58a9feac02.jpeg",
+          "owner_company_id": "933292",
+          "owner_name": "GIEFFE TESSUTI A STOCK",
+          "owner_slug": "36819016",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Especialización en jersey impreso",
+            "Enfoque en tejidos de alta calidad"
+          ],
+          "pitch": "Tejidos de jersey impreso de alta calidad para aplicaciones textiles.",
+          "sparse_attrs": {
+            "Standort": "Prato",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "2800377",
+          "name": "Tissu jersey en planchette ou en rouleau",
+          "pdp_url": "https://www.europages.es/es/company/le-tissu-by-domotex-22355656/products/tissu-jersey-en-planchette-ou-en-rouleau-36568279",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4ccf6cda-1262-11f1-8da4-0a58a9feac02.png",
+          "owner_company_id": "142542141",
+          "owner_name": "Le Tissu By Domotex",
+          "owner_slug": "36568279",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Diseños exclusivos creados anualmente en Francia",
+            "Disponible en rollos o planchas para venta"
+          ],
+          "pitch": "Jersey certificado OEKO-TEX Clase 1, disponible en rollo o plancha.",
+          "sparse_attrs": {
+            "Standort": "St André-lez-Lille",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1977",
+            "Rollen": "Mayorista, Fabricación a medida"
+          }
+        },
+        {
+          "auction_id": "2802864",
+          "name": "Dzianina wiskozowa Single Jersey z elastanem 165 g - T-shirty, sukienki, bielizna, piżamy - do druku i barwienia | ART. 2000",
+          "pdp_url": "https://www.europages.es/es/company/janis-sp-z-o-o-22335567/products/dzianina-wiskozowa-single-jersey-z-elastanem-165-g-t-shirty-sukienki-bielizna-pi-36571659",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c712fcb7-1614-11f1-909f-0a58a9feac02.jpeg",
+          "owner_company_id": "137750526",
+          "owner_name": "JANIS SP. Z O.O.",
+          "owner_slug": "36571659",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Viscosa con elastano para prendas profesionales",
+            "Alta transpirabilidad y tacto suave",
+            "Adecuado para impresión y tintado posterior"
+          ],
+          "pitch": "Single Jersey viscosa-elastano de 165 g, ideal para prendas ajustadas.",
+          "sparse_attrs": {
+            "Standort": "Łódź",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1989",
+            "Rollen": "Fabricante, Fabricación a medida, Distribuidor, Mayorista"
+          }
+        },
+        {
+          "auction_id": "2632696",
+          "name": "Jersey Fabric with Spring Summer 2026 Selection",
+          "pdp_url": "https://www.europages.es/es/company/lanificio-botto-giuseppe-figli-spa-20046937/products/jersey-fabric-with-spring-summer-2026-selection-36455829",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/17f153a3-cb6e-11f0-92e7-0a58a9feac02.jpeg",
+          "owner_company_id": "1545361",
+          "owner_name": "LANIFICIO BOTTO GIUSEPPE & FIGLI SPA",
+          "owner_slug": "36455829",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Colecciones estacionales primavera verano 2026",
+            "Incluye propuestas otoño invierno 2026/27"
+          ],
+          "pitch": "Selección de tejidos jersey para colecciones Primavera-Verano 2026.",
+          "sparse_attrs": {
+            "Standort": "Valdilana",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "2471226",
+          "name": "AYAZ™ KNITTED BEANIE with Thermal Acrylic Fabric and Adjustable Length for Cold Weather Use",
+          "pdp_url": "https://www.europages.es/es/company/akinci-takti-k-teksti-l-ve-savunma-sanayi-ti-caret-anoni-m-i-rketi-22307614/products/ayaz-knitted-beanie-with-thermal-acrylic-fabric-and-adjustable-length-for-cold-w-36321926",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ca8008e4-67f6-11f0-8294-0a58a9feac02.webp",
+          "owner_company_id": "110330635",
+          "owner_name": "AKINCI TAKTİK TEKSTİL VE SAVUNMA SANAYİ TİCARET ANONİM ŞİRKETİ",
+          "owner_slug": "36321926",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Tejido acrílico con aislamiento térmico superior",
+            "Longitud ajustable para cobertura personalizada",
+            "Secado rápido y transferencia efectiva de vapor"
+          ],
+          "pitch": "Gorro tejido acrílico con aislamiento térmico y longitud ajustable.",
+          "sparse_attrs": {
+            "Standort": "izmir",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "2010",
+            "Rollen": "Fabricante, Fabricación a medida"
+          }
+        },
+        {
+          "auction_id": "2677373",
+          "name": "Vintage Rose Cotton Knitted Throw with Soft Texture und Classic Floral Aesthetic",
+          "pdp_url": "https://www.europages.es/es/company/limpid-textile-22340109/products/vintage-rose-cotton-knitted-throw-with-soft-texture-und-classic-floral-aesthetic-36479584",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/91b3852f-dc4f-11f0-b011-0a58a9feac02.jpeg",
+          "owner_company_id": "138023655",
+          "owner_name": "Limpid Textile",
+          "owner_slug": "36479584",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Hilo de algodón con estética floral vintage",
+            "Construcción ligera apta para todas estaciones",
+            "Suavidad y transpirabilidad para uso decorativo"
+          ],
+          "pitch": "Manta decorativa de punto de algodón con patrón floral vintage.",
+          "sparse_attrs": {
+            "Standort": "Denizli",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2016",
+            "Rollen": "Mayorista, Fabricante, Fabricación a medida"
+          }
+        },
+        {
+          "auction_id": "5578383",
+          "name": "Platanband Fabrics Technical Textiles Mattresses Upholstery",
+          "pdp_url": "https://www.europages.es/es/company/representaciones-de-descanso-22336043/products/platanband-fabrics-technical-textiles-mattresses-upholstery-39738311",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f9e80ff5-bf02-11f0-84dd-0a58a9feac02.png",
+          "owner_company_id": "137759843",
+          "owner_name": "REPRESENTACIONES DE DESCANSO",
+          "owner_slug": "39738311",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Fibras de alta resistencia para descanso",
+            "Acabados que mejoran higiene y estabilidad",
+            "Aplicación en colchones y tapicería técnica"
+          ],
+          "pitch": "Textiles técnicos Platanband para colchones con fibras de alta resistencia.",
+          "sparse_attrs": {
+            "Standort": "Cocentaina",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2004",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "1380953",
+          "name": "Technical fabrics - ET_18",
+          "pdp_url": "https://www.europages.es/es/company/tkalnia-olejnik-adama-olejnik-22223136/products/technical-fabrics-et-18-35623586",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/6988c406-6cd9-11ef-8bfb-0a58a9feac02.jpeg",
+          "owner_company_id": "3372074",
+          "owner_name": "TKALNIA OLEJNIK ADAMA OLEJNIK",
+          "owner_slug": "35623586",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Referencia específica ET_18",
+            "Categoría de tejidos técnicos"
+          ],
+          "pitch": "Tejidos técnicos específicos identificados bajo la referencia ET_18.",
+          "sparse_attrs": {
+            "Standort": "Pabianice",
+            "Rollen": "Fabricante"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/es/bestsupplier/en-knitted-fabrics",
+          "name": "en knitted fabrics",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/silk-fabrics-materials",
+          "name": "Silk Fabrics & Materials",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/embroidery-machines.html",
+          "name": "embroidery machines",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/twill-fabric-textile-twill",
+          "name": "Twill Fabric & Textile Twill",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/custom-embroidery.html",
+          "name": "custom embroidery",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/fabric-wholesale",
+          "name": "Fabric Wholesale",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/bridal-fabrics-london",
+          "name": "bridal fabrics london",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/merino-wool.html",
+          "name": "merino wool",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/silk-scarf.html",
+          "name": "silk scarf",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/singer-sewing-machine",
+          "name": "singer sewing machine",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/textile-dyeing.html",
+          "name": "textile dyeing",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/textile-braid.html",
+          "name": "textile braid",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/urban-decoration.html",
+          "name": "urban decoration",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/keen-shoes-sandals-collection",
+          "name": "Keen Shoes & Sandals Collection",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/plastic-bags.html",
+          "name": "plastic bags",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/hello-kitty-plush",
+          "name": "hello kitty plush",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/short-sleeve-shirt",
+          "name": "short sleeve shirt",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/plaid-sofa-grande",
+          "name": "plaid sofa grande",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/leather-goods-and-accessories.html",
+          "name": "leather goods and accessories",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/linen-fibers.html",
+          "name": "linen fibers",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/juguetes-de-stitch",
+          "name": "juguetes de stitch",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/custom-decoration.html",
+          "name": "custom decoration",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/cartier-love-bracelet",
+          "name": "cartier love bracelet",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/camisetas-fruit-of-the-loom",
+          "name": "camisetas Fruit of the Loom",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/hoodies-for-women",
+          "name": "hoodies for women",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

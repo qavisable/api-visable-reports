@@ -1,0 +1,870 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 158,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:03 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.fr",
+      "pageType": "bestsupplier",
+      "slug": "96-well-plate-templates",
+      "topic": "96-Well Plate Templates",
+      "lang": "fr",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+      "intro": {
+        "lede": "Découvrez les modèles de plaques à 96 puits disponibles auprès de fournisseurs spécialisés dans l'équipement et la fourniture pour laboratoires. Cette catégorie regroupe des solutions adaptées aux besoins de recherche, d'analyse et de production biologique.",
+        "summary": "Les acteurs présents dans ce domaine proposent des équipements de laboratoire variés, allant des systèmes compacts aux consommables spécifiques pour la culture cellulaire et le pipetage. Certains fournisseurs sont des fabricants indépendants avec une longue tradition familiale, tandis que d'autres agissent en tant que distributeurs ou grossistes pour garantir un approvisionnement fiable. La disponibilité des produits s'étend parfois à l'échelle européenne ou nationale, soutenue par des services orientés vers les exigences professionnelles."
+      },
+      "entities": [
+        {
+          "company_id": "20143801",
+          "name": "LWS ROOFING LTD",
+          "cpp_url": "https://www.europages.fr/fr/company/lws-roofing-ltd-20143801",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0212c9a5-b682-4789-8732-a3dd32647f23.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Fournisseur de plaques sans données spécifiques disponibles.",
+          "paid": false,
+          "src": "register",
+          "description": "Des prix honnêtes, une expertise locale, des avis exceptionnels. Nous sommes LWS Roofing, un entrepreneur local en toiture spécialisé dans tous les aspects de la toiture, ardoise et tuiles, en pente et plate, spécialistes du plomb et réparations de toits à Ware, Hertfordshire et dans les environs depuis 2000. Nos avantages pour les clients : • Étude et consultation gratuites. Laissez-nous évaluer vos besoins et vous fournir un devis détaillé et entièrement chiffré pour résoudre votre problème de toiture. • Expertise locale et confiance. Nous sommes basés à proximité et sommes bien connus dans la région avec des témoignages et des avis disponibles de clients précédents qui ont contribué à bâtir notre réputation. • Projets petits et grands. Qu'il s'agisse d'une fuite ou d'un remplacement de tuile unique jusqu'à une nouvelle toiture entièrement posée, nous sommes là pour fournir un service fiable et professionnel afin de garantir que votre maison soit protégée contre les intempéries pendant des années. • Tous les travaux garantis. De plus, nous sommes certifiés en santé et sécurité avec une couverture d'assurance responsabilité civile complète.",
+          "homepage": "",
+          "fit_points": [
+            "Fournisseur de plaques sans données spécifiques disponibles."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/lws-roofing-ltd-20143801"
+        },
+        {
+          "company_id": "22344610",
+          "name": "BRAND GMBH + CO KG",
+          "cpp_url": "https://www.europages.fr/fr/company/brand-gmbh-co-kg-22344610",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/900c4e2b-3555-4b0a-8333-a4ddabca2ab0.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Référence laboratoire allemande depuis plus de 75 ans.",
+          "paid": false,
+          "src": "deapi",
+          "description": "BRAND est une entreprise familiale allemande indépendante qui, depuis plus de 75 ans, est un partenaire de confiance et une référence dans le domaine des laboratoires. Des chercheurs et des techniciens de laboratoire dans les sciences de la vie, la pharmacie, la chimie et l'analyse de processus utilisent dans le monde entier les produits de BRAND. Avec une qualité parfaite, BRAND rend le travail en laboratoire simple, sans complications et efficace. Pour cette promesse, des produits tels que la micropipette Transferpette® S et les pointes de pipette BRAND, le robot de pipetage Liquid Handling",
+          "homepage": "",
+          "fit_points": [
+            "Pipettes et pointes pour sciences de la vie",
+            "Robots de pipetage Liquid Handling",
+            "Produits pour chimie et analyse de processus"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/brand-gmbh-co-kg-22344610"
+        },
+        {
+          "company_id": "22336380",
+          "name": "OCTOCELLS",
+          "cpp_url": "https://www.europages.fr/fr/company/octocells-22336380",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e3adc80c-3b74-4eb3-86d2-352a4fcdcca0.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Matrice hyaluronique animale-free pour culture cellulaire 3D rigoureuse.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Chez OCTOCELLS, nous repoussons les frontières de la culture cellulaire 3D avec CellSpace HA™, une solution de pointe née d’une matrice biosynthétique à base d’acide hyaluronique 100 % animale-free, conçue pour les chercheurs qui exigent autant de rigueur que d’éthique. Imaginez une plateforme qui : supprime les variabilités biologiques liées aux matrices d’origine animale comme Matrigel™, offre une reproductibilité standardisée, permet une durée de culture prolongée (jusqu’à 60 jours) tout en gardant une récupération cellulaire facile, s’adapte à une large gamme de lignées cellulaires, cellul",
+          "homepage": "",
+          "fit_points": [
+            "Matrice biosynthétique acide hyaluronique animal-free",
+            "Culture cellulaire 3D sans variabilité biologique",
+            "Plateforme adaptée à plusieurs lignées cellulaires"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/octocells-22336380"
+        },
+        {
+          "company_id": "22358594",
+          "name": "Labtron Equipment Ltd",
+          "cpp_url": "https://www.europages.fr/fr/company/labtron-equipment-ltd-22358594",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/859ff44a-142e-4a55-85bc-173fe4a16e0a.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Fabricant d'équipements compacts, écoénergétiques et durables intégrés.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Labtron Equipment est un fabricant d'équipements de laboratoire et d'analytique conçus pour une large gamme d'applications de laboratoire. La gamme d'équipements comprend des systèmes compacts, écoénergétiques et durables avec des caractéristiques de sécurité intégrées adaptées à divers environnements de laboratoire. L'offre de produits couvre les équipements de laboratoire et les instruments analytiques tels que les centrifugeuses, les refroidisseurs, les incubateurs, les mélangeurs, les lyophilisateurs, les agitateurs, les instruments de test de pétrole, les systèmes de test de l'eau, les co",
+          "homepage": "",
+          "fit_points": [
+            "Centrifugeuses, incubateurs et lyophilisateurs compacts",
+            "Instruments analytiques avec sécurité intégrée",
+            "Équipements écoénergétiques pour divers laboratoires"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/be1cccac-388b-45c3-9102-c8da98dc568b.png",
+              "title": "Labtron Banner"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/94e005eb-e2c6-4834-bd86-eef4e5844317.png",
+              "title": "Labtron Logo"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/labtron-equipment-ltd-22358594"
+        },
+        {
+          "company_id": "22187382",
+          "name": "MORIVITA - CAPITONNAGE DE L'OUEST",
+          "cpp_url": "https://www.europages.fr/fr/company/morivita-capitonnage-de-l-ouest-22187382",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/da8cdc0e-a3f0-442d-a69d-269bfb5d00f6.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Capitonnage de l'Ouest, aucune donnée produit disponible.",
+          "paid": false,
+          "src": "register",
+          "description": "We produce Funeral linings for the european market! We have a French production site! We also have a wide range of funeral goods, including urns, funeral linings, presentation beds, transportation trolleys, furniture, candles, … We can provide everything for wholesalers and individual funeral directors! We also have our own brand of transportation equipment, we can offer a price/quality uninvent in the current market. We also offer products of other well-known brands in our industry. Are international team can develop any made-to-order item as well! Please visit our site and do not hesitate to contact us for more information.",
+          "homepage": "",
+          "fit_points": [
+            "Capitonnage de l'Ouest, aucune donnée produit disponible."
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/38078524-5ec8-4038-96b1-2c41cb965427.jpeg",
+              "title": "Bâtiment Morivita France"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/morivita-capitonnage-de-l-ouest-22187382"
+        },
+        {
+          "company_id": "4295915",
+          "name": "IFN Ingenieurbüro für Nachrichtentechnik",
+          "cpp_url": "https://www.europages.fr/fr/company/ifn-ingenieurb-ro-f-r-nachrichtentechnik-4295915",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0e943f9d-9fcd-4e37-90e4-115a5357e639.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Bureau ingénierie télécommunications, aucune donnée produit disponible.",
+          "paid": false,
+          "src": "register",
+          "description": "",
+          "homepage": "",
+          "fit_points": [
+            "Bureau ingénierie télécommunications, aucune donnée produit disponible."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/ifn-ingenieurb-ro-f-r-nachrichtentechnik-4295915"
+        },
+        {
+          "company_id": "27411081",
+          "name": "Conversio techSolutions GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/conversio-techsolutions-gmbh-27411081",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d847c23c-3b2d-4b92-83b2-c161c22a70bd.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Solutions technologiques Conversio, aucune donnée produit disponible.",
+          "paid": false,
+          "src": "register",
+          "description": "Conversio techSolutions (C-TS) propose des solutions complètes pour l'utilisation de groupes électrogènes à essence et diesel dans une plage de puissance de 2kVA à 1650kVA. Notre gamme est complétée par des colonnes lumineuses LED portables et des mâts lumineux LED mobiles de dernière génération. Que ce soit en cas d'urgence, lors de travaux de maintenance et de construction ou lors d'événements, un éclairage efficace à la tombée de la nuit et la nuit est essentiel pour garantir des conditions de travail optimales et la sécurité. C-TS est partenaire exclusif de distribution pour &gt;&gt;&gt; Dagartech Custom Energy Solutions - groupes électrogènes &gt;&gt;&gt; Italtower Heavy Duty Lightning Towers - mâts lumineux LED mobiles &gt;&gt;&gt; Baselight - colonnes lumineuses LED portables Nous pouvons également proposer des solutions complètes avec des installations photovoltaïques, des systèmes de stockage d'énergie, des infrastructures de recharge et des groupes électrogènes de secours. Nous offrons des produits qui peuvent être utilisés dans les entreprises commerciales et industrielles, dans les municipalités, les écoles, les maisons de retraite et dans l'agriculture.",
+          "homepage": "",
+          "fit_points": [
+            "Solutions technologiques Conversio, aucune donnée produit disponible."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/conversio-techsolutions-gmbh-27411081"
+        },
+        {
+          "company_id": "138264601",
+          "name": "Retaha GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/retaha-gmbh-138264601",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/eaad48e7-a212-4aec-a195-643be69b3132.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Retaha GmbH, aucune donnée produit disponible.",
+          "paid": false,
+          "src": "register",
+          "description": "La retaha GmbH représente des solutions énergétiques innovantes alliant style et durabilité. En tant que fabricant et partenaire de marque blanche pour des powerbanks et des chargeurs sans fil de haute qualité avec une finition en bois élégant, nous allions précision technologique et esthétique naturelle. Nos produits combinent un design moderne avec des matériaux respectueux de l'environnement – fabriqués à partir de bois durable et d'aluminium recyclé, pour des marques qui souhaitent allier responsabilité et qualité. Que ce soit en tant que solution OEM, cadeau d'entreprise ou produit de marque personnalisé – nous offrons des options de production et de branding flexibles, adaptées aux besoins des clients B2B exigeants. Nos powerbanks sont compatibles avec MagSafe, disposent de fonctions de charge rapide jusqu'à 20 W et sont équipés des normes de sécurité les plus modernes. Chaque pièce est fabriquée avec un souci du détail et peut être personnalisée par gravure laser, embossage de logo ou impression. Basés en Allemagne, nous produisons selon des normes de qualité européennes et incarnons fiabilité, durabilité et design premium. Notre objectif est d'harmoniser fonctionnalité et élégance – pour les entreprises qui souhaitent renforcer leur marque avec des produits technologiques intelligents, durables et stylés. retaha GmbH – l'énergie durable rencontre le design intemporel.",
+          "homepage": "",
+          "fit_points": [
+            "Retaha GmbH, aucune donnée produit disponible."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/retaha-gmbh-138264601"
+        },
+        {
+          "company_id": "22335504",
+          "name": "AGV Medical Care GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/agv-medical-care-gmbh-22335504",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/13fadb73-4c3b-450e-8bc7-8be4182a96c6.jpeg",
+          "city": "Eisenberg",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate": 0.03,
+          "response_rate_label": "3 %",
+          "response_time": "24–48 h",
+          "response_time_label": "24–48 h",
+          "product_count": 1070,
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "employees_label": "20–49",
+          "roles": [
+            "Distributeur",
+            "Service",
+            "Fabricant",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Fournisseur fiable produits médicaux et nettoyage professionnels variés.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La société AGV Medical Care GmbH est un fournisseur puissant et fiable de produits de qualité pour les besoins professionnels. La gamme comprend des produits médicaux, des produits de nettoyage, des fournitures de bureau ainsi que des fournitures pour la restauration et s'adresse aux entreprises, aux cabinets médicaux, aux établissements de soins et de santé, aux institutions publiques ainsi qu'aux entreprises du commerce et de la restauration. L'objectif est de fournir aux clients des solutions adaptées à leurs besoins, économiques et de haute qualité, provenant d'une seule source. Dans le domaine des produits de nettoyage, l'efficacité, la sécurité hygiénique et la compatibilité environnementale sont au centre des préoccupations. La gamme de fournitures de bureau garantit des processus de travail efficaces et fluides. Les fournitures pour la restauration se distinguent par leur fonctionnalité, leur robustesse et leur fiabilité dans l'utilisation quotidienne. Grâce à une sélection minutieuse des produits, des chaînes d'approvisionnement stables et un service orienté vers le client, la société AGV Medical Care GmbH assure un approvisionnement continu et fiable de ses partenaires commerciaux. La qualité, la fiabilité et la satisfaction client constituent la base de l'action entrepreneuriale. La société AGV Medical Care GmbH se positionne comme un partenaire compétent pour l'équipement professionnel et les articles de consommation – efficace, orienté vers les solutions et tourné vers l'avenir.",
+          "homepage": "https://www.agv-medicalcare.de/",
+          "fit_points": [
+            "Fournitures médicales et produits de nettoyage",
+            "Solutions économiques pour cabinets médicaux",
+            "Approvisionnement unique pour institutions publiques"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, DDP, EXW"
+          },
+          "pdp_url": "https://www.europages.fr/fr/company/agv-medical-care-gmbh-22335504"
+        },
+        {
+          "company_id": "1224076",
+          "name": "Fleischhauer & Rudroff Bürobedarf Vertriebs-GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/fleischhauer-rudroff-buerobedarf-vertriebs-gmbh-1224076",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b066d28b-685e-46d2-9d93-216a328ae08f.jpeg",
+          "city": "Regensburg",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate": 0.91,
+          "response_rate_label": "91 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 2889,
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 1981,
+          "employees_label": "20–49",
+          "roles": [
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Interlocuteur fournitures bureau Bavière, large gamme consommables.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fleischhauer & Rudroff Bürobedarf Vertriebs-GmbH est votre interlocuteur pour les fournitures de bureau et les consommables à Regensburg, Straubing et dans la région de Bavière. Les entreprises, les administrations et les établissements d'enseignement bénéficient d'une large gamme de fournitures de bureau quotidiennes – des cartouches de toner, des cartouches d'imprimante, du papier et des étiquettes jusqu'aux accessoires informatiques, aux supports de stockage et aux fabrications spéciales. De plus, des marques de distributeur de haute qualité ainsi que des consommables durables sont disponibles. En tant qu'entreprise familiale attachée à la tradition, Fleischhauer & Rudroff offre depuis 1981 des conseils compétents, une sélection de produits personnalisée et un approvisionnement fiable en articles de bureau. Pour les commandes régulières, les clients professionnels profitent d'une boutique en ligne personnelle avec des fonctionnalités telles que l'attribution de centres de coûts, des listes de produits personnalisées et une connexion WWS, qui simplifient les processus d'approvisionnement et font gagner du temps. En tant que membre du code d'honneur PBS, l'entreprise s'engage également à agir de manière équitable et responsable. Si vous recherchez un fournisseur fiable pour les fournitures de bureau, les consommables et les accessoires informatiques, n'hésitez pas à nous contacter et à bénéficier de conseils personnalisés concernant vos besoins en approvisionnement.",
+          "homepage": "https://www.dasganzebuero.de/fleischhauer-rudroff",
+          "fit_points": [
+            "Consommables bureautiques et cartouches d'imprimante",
+            "Accessoires informatiques et supports de stockage",
+            "Fabrications spéciales et marques distributeur"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, CPT, CIF, DPU, DAP, EXW"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/97c0bd0b-964a-46ef-91c6-65b64adce099.webp",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e2b019b1-8f94-41b6-ab81-30e8d5b0304b.webp",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/456d5b11-a329-4f8c-bc6b-430181ea34be.webp",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/58ff9f23-94be-4746-b673-fb219888cd19.webp",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/fleischhauer-rudroff-buerobedarf-vertriebs-gmbh-1224076"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22335504",
+            "name": "AGV Medical Care GmbH",
+            "paid": true,
+            "owner_company_id": "22335504",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/13fadb73-4c3b-450e-8bc7-8be4182a96c6.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/agv-medical-care-gmbh-22335504"
+          },
+          {
+            "company_id": "1224076",
+            "name": "Fleischhauer & Rudroff Bürobedarf Vertriebs-GmbH",
+            "paid": true,
+            "owner_company_id": "4041829",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b066d28b-685e-46d2-9d93-216a328ae08f.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/fleischhauer-rudroff-buerobedarf-vertriebs-gmbh-1224076"
+          },
+          {
+            "company_id": "14422",
+            "name": "Carl Kurt Walther GmbH & Co. KG, WALTHER-PRÄZISION",
+            "paid": true,
+            "owner_company_id": "14422",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/dabaae44-497e-4581-a16b-5bff8bef04d7.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/carl-kurt-walther-gmbh-co-kg-walther-praezision-1610243"
+          }
+        ],
+        "seats": [
+          "22335504",
+          "1224076",
+          "14422"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nom",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Localisation (ville, pays)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certifications",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Taux de réponse (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Délai de réponse (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produits",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zone de livraison",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Création",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Type de fournisseur",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22335504",
+            "Name": "AGV Medical Care GmbH",
+            "Standort (Ort, Land)": "Eisenberg, Allemagne",
+            "Zertifikate": [],
+            "Antwortquote": "3 %",
+            "Antwortzeit": "24–48 h",
+            "Produkte": 1070,
+            "Liefergebiet": "Européen",
+            "Rollen": [
+              "Distributeur",
+              "Service",
+              "Fabricant",
+              "Grossiste"
+            ]
+          },
+          {
+            "company_id": "1224076",
+            "Name": "Fleischhauer & Rudroff Bürobedarf Vertriebs-GmbH",
+            "Standort (Ort, Land)": "Regensburg, Allemagne",
+            "Zertifikate": [],
+            "Antwortquote": "91 %",
+            "Antwortzeit": "< 24 h",
+            "Produkte": 2889,
+            "Liefergebiet": "National",
+            "Gegründet": 1981,
+            "Rollen": [
+              "Distributeur",
+              "Grossiste"
+            ]
+          },
+          {
+            "company_id": "14422",
+            "Name": "Carl Kurt Walther GmbH & Co. KG, WALTHER-PRÄZISION",
+            "Standort (Ort, Land)": "Haan, Allemagne",
+            "Zertifikate": [
+              "DIN EN ISO 13485:2016",
+              "DIN EN ISO 14001:2015",
+              "DIN EN ISO 9001:2015",
+              "ATEX 2014/34/EU",
+              "EG 1935/2004"
+            ],
+            "Liefergebiet": "International",
+            "Gegründet": 1931,
+            "Rollen": [
+              "Fabrication sur mesure",
+              "Distributeur",
+              "Fabricant",
+              "Service"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22335504",
+            "points": [
+              "Fournitures médicales et produits de nettoyage",
+              "Solutions économiques pour cabinets médicaux",
+              "Approvisionnement unique pour institutions publiques"
+            ]
+          },
+          {
+            "company_id": "1224076",
+            "points": [
+              "Consommables bureautiques et cartouches d'imprimante",
+              "Accessoires informatiques et supports de stockage",
+              "Fabrications spéciales et marques distributeur"
+            ]
+          },
+          {
+            "company_id": "14422",
+            "points": [
+              "Sous la marque \"WALTHER-PRÄZISION\", Carl Kurt Walther GmbH & Co. KG (fondée en 1931) développe et fabrique des mono- et multicouplings ainsi que des systèmes de docking, qui sont utilisés partout où des liquides, des vapeurs, des gaz, des signaux électriques et optiques ainsi que des courants de puissance doivent être transmis et séparés en toute sécurité. Pour les secteurs de l'automobile, de l'aérospatiale, de la chimie et de la pharmacie, de l'industrie sidérurgique, offshore, de la technologie médicale, de la technologie des transports, de la construction de machines et d'installations ainsi que de la technologie de défense, nos ingénieurs développent des solutions qui répondent aux exigences les plus élevées, qui se distinguent dans des conditions environnementales extrêmes et qui protègent notre environnement. Plus de 500 000 variantes pour tous les secteurs industriels : Le programme standard comprend des raccords rapides dans les tailles nominales NW 2 à NW 100 (1/16-4 pouces), avec des pressions de service allant du vide à 3 500 bar (50 000 psi). Un large choix de matériaux et de techniques de vanne est disponible. Pour chaque application, le bon raccord : • Raccords de séparation d'urgence • Raccords compatibles SIP & CIP • Raccords de chargement / Raccords de remplissage • Systèmes de ravitaillement en hydrogène • Raccords pour connexion directe à des pièces standardisées (Triclamp / Flansches / ...) • Raccords pour huile thermique (310° C / 590° F) • Raccords pour vapeur chaude (250° C / 480° F) • Raccords pour applications offshore • Systèmes de docking et multicouplings actionnés automatiquement • Systèmes de changement d'outils pour robots industriels • Multicouplings manuels"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Recherche exigeant reproductibilité standardisée en culture cellulaire 3D",
+          "company_id": "22336380",
+          "name": "OCTOCELLS",
+          "url": "https://www.europages.fr/fr/company/octocells-22336380",
+          "points": [
+            "Suppression des variabilités biologiques liées aux matrices animales",
+            "Durée de culture prolongée jusqu'à 60 jours"
+          ]
+        },
+        {
+          "if": "Laboratoire pharmaceutique ou chimie nécessitant qualité allemande fiable",
+          "company_id": "22344610",
+          "name": "BRAND GMBH + CO KG",
+          "url": "https://www.europages.fr/fr/company/brand-gmbh-co-kg-22344610",
+          "points": [
+            "Partenaire de confiance depuis plus de 75 ans",
+            "Simplification du travail en laboratoire sans complications"
+          ]
+        },
+        {
+          "if": "Équipement compact et écoénergétique pour analyses diversifiées",
+          "company_id": "22358594",
+          "name": "Labtron Equipment Ltd",
+          "url": "https://www.europages.fr/fr/company/labtron-equipment-ltd-22358594",
+          "points": [
+            "Systèmes durables avec caractéristiques de sécurité intégrées",
+            "Large gamme d'applications de laboratoire analytique"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+          "a": "MELIS-TEC, Inh. Chr. Melis affiche un taux de réponse de 100 %."
+        },
+        {
+          "q": "D'où viennent les fournisseurs ?",
+          "a": "Les fournisseurs viennent de Allemagne (8), Italie (2), Suisse (1), Autriche (1)."
+        },
+        {
+          "q": "Comment les fournisseurs sont-ils sélectionnés ?",
+          "a": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+        },
+        {
+          "q": "Quels secteurs les fournisseurs couvrent-ils ?",
+          "a": "Les fournisseurs couvrent principalement Distributeur, Service, Fabricant, Grossiste."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22358594",
+          "name": "Labtron Equipment Ltd",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/be1cccac-388b-45c3-9102-c8da98dc568b.png",
+          "title": "Labtron Banner",
+          "cpp_url": "https://www.europages.fr/fr/company/labtron-equipment-ltd-22358594"
+        },
+        {
+          "company_id": "22187382",
+          "name": "MORIVITA - CAPITONNAGE DE L'OUEST",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/38078524-5ec8-4038-96b1-2c41cb965427.jpeg",
+          "title": "Bâtiment Morivita France",
+          "cpp_url": "https://www.europages.fr/fr/company/morivita-capitonnage-de-l-ouest-22187382"
+        },
+        {
+          "company_id": "1224076",
+          "name": "Fleischhauer & Rudroff Bürobedarf Vertriebs-GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/97c0bd0b-964a-46ef-91c6-65b64adce099.webp",
+          "title": "",
+          "cpp_url": "https://www.europages.fr/fr/company/fleischhauer-rudroff-buerobedarf-vertriebs-gmbh-1224076"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparaison détaillée",
+        "nav_overview": "Aperçu Top 10",
+        "nav_scenario": "Fournisseurs adaptés",
+        "nav_faq": "FAQ & demande",
+        "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+        "norms_intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "no_data": "n. d.",
+        "col_fit": "Points forts"
+      },
+      "nav": [
+        "Comparaison détaillée",
+        "Aperçu Top 10",
+        "Fournisseurs adaptés",
+        "FAQ & demande"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.fr",
+        "lang": "fr",
+        "topic": "96-Well Plate Templates",
+        "slug": "96-well-plate-templates",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.fr/fr/bestsupplier/96-well-plate-templates",
+        "og_title": "Modèles de plaques 96 puits : fournisseurs et comparatif",
+        "og_description": "Trouvez des modèles de plaques 96 puits. Comparez les offres de fabricants spécialisés en laboratoire. Demandez des devis gratuits à plusieurs fournisseurs.",
+        "og_type": "website",
+        "og_url": "https://www.europages.fr/fr/bestsupplier/96-well-plate-templates",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "MELIS-TEC, Inh. Chr. Melis affiche un taux de réponse de 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "D'où viennent les fournisseurs ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les fournisseurs viennent de Allemagne (8), Italie (2), Suisse (1), Autriche (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment les fournisseurs sont-ils sélectionnés ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quels secteurs les fournisseurs couvrent-ils ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les fournisseurs couvrent principalement Distributeur, Service, Fabricant, Grossiste."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "LWS ROOFING LTD",
+                "url": "https://www.europages.fr/fr/company/lws-roofing-ltd-20143801"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "BRAND GMBH + CO KG",
+                "url": "https://www.europages.fr/fr/company/brand-gmbh-co-kg-22344610"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "OCTOCELLS",
+                "url": "https://www.europages.fr/fr/company/octocells-22336380"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Labtron Equipment Ltd",
+                "url": "https://www.europages.fr/fr/company/labtron-equipment-ltd-22358594"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "MORIVITA - CAPITONNAGE DE L'OUEST",
+                "url": "https://www.europages.fr/fr/company/morivita-capitonnage-de-l-ouest-22187382"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "IFN Ingenieurbüro für Nachrichtentechnik",
+                "url": "https://www.europages.fr/fr/company/ifn-ingenieurb-ro-f-r-nachrichtentechnik-4295915"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Conversio techSolutions GmbH",
+                "url": "https://www.europages.fr/fr/company/conversio-techsolutions-gmbh-27411081"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Retaha GmbH",
+                "url": "https://www.europages.fr/fr/company/retaha-gmbh-138264601"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "AGV Medical Care GmbH",
+                "url": "https://www.europages.fr/fr/company/agv-medical-care-gmbh-22335504"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Fleischhauer & Rudroff Bürobedarf Vertriebs-GmbH",
+                "url": "https://www.europages.fr/fr/company/fleischhauer-rudroff-buerobedarf-vertriebs-gmbh-1224076"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.europages.fr"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "96-Well Plate Templates",
+                "item": "https://www.europages.fr/fr/bestsupplier/96-well-plate-templates"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Accueil",
+            "url": "https://www.europages.fr"
+          },
+          {
+            "name": "96-Well Plate Templates",
+            "url": ""
+          }
+        ],
+        "title": "Modèles de plaques à 96 puits : fournisseurs B2B en Allemagne",
+        "description": "Comparez les modèles de plaques à 96 puits. L'Allemagne concentre l'offre pour ce matériel spécifique. Identifiez vos partenaires industriels fiables.",
+        "h1": "Modèles de plaques à 96 puits"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/fr/bestproduct/96-well-plate-templates",
+          "name": "96-Well Plate Templates",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/grainger-industrial-supply-grainger-group",
+          "name": "Grainger Industrial Supply (Grainger Group)",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/centrifugal-clutches",
+          "name": "centrifugal clutches",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/emers-sl.html",
+          "name": "emers sl",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/solinger-goldbesteck-23-24k",
+          "name": "Solinger Goldbesteck 23/24K",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/producteurs-d-huile-d-olive-extra-vierge",
+          "name": "producteurs d'huile d'olive extra vierge",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/isdin-protection-solaire",
+          "name": "Isdin Protection Solaire",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/pressage-cd-digifile.html",
+          "name": "pressage cd digifile",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/verres-a-eau-ikea",
+          "name": "verres-a-eau-ikea",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/trapezoidal-threading",
+          "name": "trapezoidal threading",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/vaglio-demenagement-luxembourg",
+          "name": "vaglio demenagement luxembourg",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/disques-demaquillants-reutilisables.html",
+          "name": "disques demaquillants reutilisables",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/maplestar-animations",
+          "name": "maplestar animations",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/olay-vitamin-c-body-lotion",
+          "name": "olay vitamin c body lotion",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/reparation-telephone-barjouville",
+          "name": "réparation téléphone barjouville",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/clairol-root-touch-up",
+          "name": "clairol root touch up",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/compresseur-scroll-copeland",
+          "name": "Compresseur Scroll Copeland",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/parfum-prady-grossiste.html",
+          "name": "parfum prady grossiste",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/gelatines-pour-usage-pharmaceutique.html",
+          "name": "gelatines pour usage pharmaceutique",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/production-de-granules-polyolefiniques.html",
+          "name": "production de granules polyolefiniques",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/destockage-dacia-dokker",
+          "name": "déstockage dacia dokker",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/olay-vitamin-c",
+          "name": "olay vitamin c",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/dualsun-preasy",
+          "name": "Dualsun Preasy",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

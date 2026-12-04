@@ -1,0 +1,847 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 152,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:04 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestsupplier",
+      "slug": "piastrelle-in-gres-rosso-7x15-prezzi",
+      "topic": "Piastrelle in gres rosso 7x15: prezzi",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "Questa pagina presenta fornitori di piastrelle in gres rosso formato 7x15 cm, ideali per rivestimenti e pavimenti con estetica tradizionale. Le aziende elencate offrono soluzioni che spaziano dalla produzione artigianale alla distribuzione all'ingrosso, coprendo diversi mercati europei.",
+        "summary": "Il settore include produttori specializzati in terracotta artigianale e distributori di materiali edili ad alta qualità. Alcune imprese propongono servizi chiavi in mano e consulenze personalizzate per progetti di ristrutturazione o nuova costruzione. La presenza geografica è concentrata principalmente in Italia, Germania, Francia e Belgio, con offerte che variano da stock immediati a produzioni su misura."
+      },
+      "entities": [
+        {
+          "company_id": "16447",
+          "name": "Fliesenmarkt Wehldorf GmbH & Co. KG",
+          "cpp_url": "https://www.europages.it/it/company/fliesenmarkt-wehldorf-gmbh-co-kg-1131150",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c363df53-6ff8-4bed-b236-efc42b2f041c.jpeg",
+          "city": "Wehldorf",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Regionale",
+          "distribution_area_label": "Regionale",
+          "founding_year": 1992,
+          "employees_label": "1–4",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Ampio magazzino di piastrelle, mosaici e bordure.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Commercio all'ingrosso e al dettaglio di piastrelle: piastrelle da parete, piastrelle da pavimento, rosoni, bordure, mosaico, mosaico in vetro, klinker pressato, lastre spaccate, collante per piastrelle, binari e molto altro. Approfittate del nostro ampio assortimento in magazzino. Offriamo piastrelle da pavimento e da parete, così come mosaici e bordure di marchi di alta qualità in diverse finiture e materiali per bagno, cucina, terrazza o l'intera abitazione. Che si tratti di effetto legno, cemento, granito o pietra naturale, il 70% delle nostre piastrelle è disponibile immediatamente. Una vasta selezione di piastrelle a prezzi convenienti è disponibile tra le nostre rimanenze e offerte speciali, pronte per essere portate via. Siamo lieti di offrirvi consulenza, ad esempio, nella pianificazione del vostro nuovo bagno. Anche per la posa e la manutenzione delle piastrelle troverete da noi l'accessorio necessario. Dalla colla per piastrelle al tagliapiastrelle per il noleggio, abbiamo un ampio assortimento di accessori a disposizione. Su richiesta, saremo felici di mettervi in contatto con piastrellisti per la posa professionale delle piastrelle del vostro progetto. Situati in una posizione comoda, a soli 30 minuti da Brema e a 5 km dall'uscita Bockel dell'autostrada A1. Proprio sulla strada statale 71, accanto al",
+          "homepage": "http://www.fliesenmaerkte.com/",
+          "fit_points": [
+            "Vendita all'ingrosso e dettaglio piastrelle",
+            "Ampio magazzino con consegna immediata",
+            "Effetti legno, cemento, granito pietra"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/fliesenmarkt-wehldorf-gmbh-co-kg-1131150"
+        },
+        {
+          "company_id": "22238317",
+          "name": "CERAMICA DI CAVA SRL",
+          "cpp_url": "https://www.europages.it/it/company/ceramica-di-cava-srl-22238317",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c073921c-491a-4181-aebf-aede3c2357d9.jpeg",
+          "city": "Cava De' Tirreni",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 38,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2010,
+          "employees_label": "5–9",
+          "roles": [
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Piastrelle in terracotta artigianali lavorate a mano.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "CERAMICA DI CAVA produce piastrelle in terracotta artigianali lavorate a mano per pavimenti e rivestimenti. L'azienda è specializzata nella produzione e vendita di piastrelle per pavimenti, mattonelle decorative, fasce in maiolica per rivestimenti, nonché creazione di cucine in muratura, fontane ed ambienti bagno. Inoltre produce alzate per scalino decorate secondo specifiche del cliente ed è specializzata nella riproduzione di tegole e piastrelle in cotto per la ristrutturazione di chiese o ville antiche.",
+          "homepage": "http://ceramicadicava.it/",
+          "fit_points": [
+            "Piastrelle terracotta artigianali lavorate a mano",
+            "Riproduzione tegole per ristrutturazioni storiche",
+            "Creazione cucine muratura fontane bagni"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/66375be5-a43d-42ad-92c2-051542d5ed60.png",
+              "title": "0WO5p000004GiTvGAK_0WO0N0000004BIuWAM_14954282.png"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1312abe0-7c1c-4b83-a438-0686d5c227d9.png",
+              "title": "0WO0N0000004BIuWAM_14954288.PNG"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b6bc6511-3e38-405a-9635-7658d40e167a.jpeg",
+              "title": "0WO0N0000004BIuWAM_14954287.JPG"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/48033a61-10f4-49bd-ad49-96dfb103412a.png",
+              "title": "0WO0N0000004BIuWAM_14954286.PNG"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/ceramica-di-cava-srl-22238317"
+        },
+        {
+          "company_id": "22414982",
+          "name": "NS DISTRIBUTION SAS",
+          "cpp_url": "https://www.europages.it/it/company/ns-distribution-sas-22414982",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0e2ab887-94de-4f90-8b54-2dd1f5eb642d.png",
+          "city": "Tarascon",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 10,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2025,
+          "employees_label": "1–4",
+          "roles": [
+            "Distributore",
+            "Grossista",
+            "Produzione su misura",
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Zellige artigianale realizzato a Fès, Marocco.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Scoprite il sapere ancestrale dello zellige con Atelier Georgia, specialista delle piastrelle artigianali realizzate a Fès, in Marocco. Trasmesso di generazione in generazione, quest'arte tradizionale unisce precisione, padronanza dei colori e lavoro manuale per creare piastrelle uniche, ricche di sfumature e di carattere. La produzione dello zellige si basa su cinque fasi essenziali: la preparazione dell'argilla rossa locale, l'email con pigmenti minerali, la cottura nel forno a legna a oltre 900 °C, il taglio manuale con martello e incudine, e infine la selezione e il controllo qualità prima della consegna. Ogni piastrella è modellata a mano e presenta variazioni naturali di tonalità e superficie che conferiscono autenticità allo zellige marocchino. Queste peculiarità donano alle realizzazioni il loro fascino artigianale e la loro singolarità. Atelier Georgia offre zelliges su misura, adattati ai progetti di architetti, decoratori, professionisti e privati. Colori, formati e motivi possono essere personalizzati secondo le esigenze: piastrelle quadrate, esagonali, a ventaglio o a rombo. Scegliere Atelier Georgia significa valorizzare un artigianato autentico e un sapere fare tradizionale per creare spazi unici, senza tempo ed eleganti.",
+          "homepage": "https://atelier-georgia.fr/",
+          "fit_points": [
+            "Zellige artigianale realizzato a Fès",
+            "Argilla rossa locale cotta in forno a legna"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/ns-distribution-sas-22414982"
+        },
+        {
+          "company_id": "22301557",
+          "name": "Murativo Srl",
+          "cpp_url": "https://www.europages.it/it/company/murativo-srl-22301557",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6cc0f12f-d1ef-41fa-b937-3a366f8e63e8.jpeg",
+          "city": "Zibido San Giacomo",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 54,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2023,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [
+            "FSC",
+            "PEFC",
+            "DIN EN 13501-1",
+            "Environmental Product Declaration (EPD)",
+            "EU Ecolabel",
+            "BS EN ISO 9001:2015"
+          ],
+          "pitch": "Ristrutturazioni chiavi in mano con decorazioni murali.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Murativo: Innovazione, Qualità e Design per la Tua Casa Murativo nasce con la missione di trasformare ogni spazio in un ambiente unico, elegante e funzionale. La nostra azienda ha iniziato il suo percorso nel settore delle decorazioni murali e pavimenti, evolvendosi rapidamente in un punto di riferimento per la progettazione e realizzazione di ristrutturazioni chiavi in mano. I Nostri Servizi Murativo offre un'ampia gamma di servizi per privati e aziende, tra cui: ✅ Progettazione e Interior Design – Soluzioni su misura per valorizzare ogni ambiente. ✅ Ristrutturazioni Chiavi in Mano – Dalla progettazione all'esecuzione, seguiamo ogni fase con precisione. ✅ Fornitura di Materiali di Alta Qualità – SPC, gres, marmo, parquet e molto altro. ✅ Consulenza Personalizzata – Supporto esperto per aiutarti a scegliere le migliori soluzioni. La Nostra Storia Murativo è stata fondata nel 2023 con l'obiettivo di combinare estetica, funzionalità e innovazione nel settore edile. Grazie alla nostra esperienza, abbiamo costruito una rete solida di collaborazioni con fornitori e artigiani altamente qualificati.",
+          "homepage": "https://murativo.com/",
+          "fit_points": [
+            "Progettazione interior design su misura",
+            "Ristrutturazioni chiavi in mano complete",
+            "Decorazioni murali pavimenti eleganti funzionali"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5bdd9103-ba85-4ea8-aa70-b85daac6c5b0.jpeg",
+              "title": "Piastrelle in gres per pavimenti"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/343af812-6ab1-42c5-8cdb-ea2331a6dc03.jpeg",
+              "title": "Gres Porcellanato - Murativo Italia"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5546f3db-f7b3-4723-9ed8-dfd5798cd107.jpeg",
+              "title": "Murativo produttore di pavimenti in SPC"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/298f0400-570d-44b6-802a-5a8725b16d25.jpeg",
+              "title": "Produttore di pavimenti in SPC - Italia"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/murativo-srl-22301557"
+        },
+        {
+          "company_id": "3009700",
+          "name": "ATELIER MARQUED",
+          "cpp_url": "https://www.europages.it/ATELIER-MARQUED/00000004597804-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c258f0eb-d03d-4b29-a4f9-11ad93e3b5ff.gif",
+          "city": "Bruxelles",
+          "country_code": "BE",
+          "country_name": "Belgio",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": 1997,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Pavimenti in granito, terrazzo e mosaico artigianali.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "MARCA di artigiano del patrimonio specializzata nella realizzazione di pavimenti in Granito, Terrazzo e Mosaico, nonché nella restaurazione di pavimenti di case antiche e classificate. \"Dimentica il marmo, pensa al cemento\". Era vent'anni fa. Ero a Verona, alla grande Fiera del marmo, Marmomacc. Volevo sapere tutto sul marmo. E Mario Plante allo stand di HTC mi dice: \"No Marc, pensa al cemento.\" Ok Mario, perché non pensare al cemento. Così prendo un aereo e vado in Svezia per capire cosa mi propone HTC. Compro una HTC 650 e mi lancio nel \"exposed concrete\". È così che gli svedesi chiamavano il loro metodo di finitura. Un metodo che valorizza le pietre che costituiscono il cemento. Per puro caso, Inter-Beton si interessa anche all'\"exposed concrete\". Hanno appena lanciato una filiale per sviluppare il cemento estetico. Mi contattano e divento il loro levigatore ufficiale. E levigo cementi da Nord a Sud, da Est a Ovest. Un giorno, in un cantiere, un vecchio muratore italiano mi guarda con interesse. Quello che realizzo assomiglia molto a ciò che lavorava da giovane nel suo Friuli natale: il terrazzo! Facciamo amicizia. E gli dico: \"Insegnami!\" Ecco come sono tornato a una tecnica di produzione di pavimenti molto antica, che ci viene, tramite Venezia, dall'Opus Signinum dei Romani. Grazie Mario! Non esitate a contattarmi per un'offerta gratuita per il vostro progetto di mosaico,",
+          "homepage": "https://marque-d.be/",
+          "fit_points": [
+            "Pavimenti granito terrazzo mosaico",
+            "Restaurazione case antiche classificate",
+            "Specializzazione cemento esposto stile svedese"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/ATELIER-MARQUED/00000004597804-001.html"
+        },
+        {
+          "company_id": "2150854",
+          "name": "ARTE PIETRA S.R.L.",
+          "cpp_url": "https://www.europages.it/ARTE-PIETRA-SRL/00000004695858-494053001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ac3b4fa9-1e89-41df-85fd-0174d4f006e0.gif",
+          "city": "Cenaia",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": 1998,
+          "employees_label": "1–4",
+          "roles": [
+            "Distributore"
+          ],
+          "certificates": [],
+          "pitch": "Rivestimenti in pietra naturale per interni ed esterni.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Arte Pietra è specializzata nella produzione e fornitura di pavimenti e rivestimenti in pietra naturale, offrendo soluzioni di alta qualità per ambienti interni ed esterni. L’azienda propone un’ampia gamma di prodotti pensati per valorizzare ogni spazio con materiali resistenti, eleganti e durevoli nel tempo. L’offerta comprende rivestimenti in pietra per pareti, facciate, bagni, cucine e camini, oltre a pavimentazioni ideali per giardini, terrazze, vialetti e aree ad alto passaggio. Tra i materiali disponibili si trovano diverse tipologie di pietra naturale come porfido, travertino, ardesia, quarzite e marmo, selezionate per garantire prestazioni elevate e un forte impatto estetico. Completano la gamma prodotti decorativi e funzionali come mosaici, ciottoli, granulati e soluzioni su misura per progetti personalizzati. L’azienda offre anche prodotti specifici per la pulizia e la manutenzione della pietra, assicurando la conservazione delle superfici nel tempo. Grazie alla varietà e alla qualità delle soluzioni proposte, Arte Pietra rappresenta un punto di riferimento per chi cerca rivestimenti in pietra naturale affidabili, versatili e adatti a ogni esigenza progettuale.",
+          "homepage": "http://www.rivestimentiinpietra.biz/",
+          "fit_points": [
+            "Pietra naturale interni esterni",
+            "Porfido travertino ardesia disponibili"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CIF, FOB"
+          },
+          "pdp_url": "https://www.europages.it/ARTE-PIETRA-SRL/00000004695858-494053001.html"
+        },
+        {
+          "company_id": "22366687",
+          "name": "ITAL GRES SRL",
+          "cpp_url": "https://www.europages.it/it/company/ital-gres-srl-22366687",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c850c7fb-21ef-4872-a514-a53fdeda4bd3.webp",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Produttore specializzato in gres porcellanato.",
+          "paid": false,
+          "src": "deapi",
+          "description": "",
+          "homepage": "",
+          "fit_points": [
+            "Produttore specializzato in gres porcellanato."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/ital-gres-srl-22366687"
+        },
+        {
+          "company_id": "20865159",
+          "name": "SUPERFICI CREATIVE DI BENUZZI DAVIDE",
+          "cpp_url": "https://www.europages.it/it/company/superfici-creative-di-benuzzi-davide-20865159",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e3dfbee5-866d-497b-9077-dcc8bf4f603c.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Superfici creative per pavimenti e rivestimenti.",
+          "paid": false,
+          "src": "register",
+          "description": "Superfici Creative: rivestimenti e pavimenti a Bologna in gres, gres porcellanato, parquet, linoleum, ceramiche e laminati. Risparmia, scegli e posa la qualità. Solidi contatti commerciali, selezione continua dei materiali, affidabilità dei fornitori ti garantiscono un servizio completo dal preventivo all'assistenza post vendita. Ti aiutamo a gestire i tuoi progetti, coordinandoci con progettisti ed imprese, pianificando e monitorando trasportatori e posatori. Siamo un'impresa commerciale di materiali per il rivestimento architettonico, nata dall'amore per l'architettura ed il design del titolare Davide Benuzzi che ha intrapreso una carriera come agente e collaboratore commerciale dal 1997. La passione per i materiali, la tecnologia, il colore e le superfici l'ha portato a laurearsi in architettura nel 2005 ed ad aprire la SC nel 2010. Nuove costruzioni, ristrutturazioni e restauri più facili e veloci, grazie ai servizi mirati studiati su misura per te. Per appuntamenti 3403112215.",
+          "homepage": "",
+          "fit_points": [
+            "Superfici creative per pavimenti e rivestimenti."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/superfici-creative-di-benuzzi-davide-20865159"
+        },
+        {
+          "company_id": "22303210",
+          "name": "Terra Nostra Oro Rosso",
+          "cpp_url": "https://www.europages.it/it/company/terra-nostra-oro-rosso-22303210",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/be14da9d-bd5a-4b52-8bbe-79c5dc946da2.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Fornitore di gres rosso effetto terracotta.",
+          "paid": false,
+          "src": "register",
+          "description": "Terra Nostra Oro Rosso nasce dal sogno di tre amici imprenditori, Orlando, Nicola ed Enrico, uniti dalla passione per la cucina autentica. In un piccolo paese della provincia di Caserta, hanno deciso di creare una passata di pomodoro artigianale davvero genuina: senza conservanti, senza acido citrico, solo con pomodori freschi e maturi. Il progetto prende vita da un'idea semplice ma rivoluzionaria: riportare in tavola il sapore puro del pomodoro come facevano le nonne, con rispetto per la natura e amore per il cibo. I pomodori vengono coltivati senza pesticidi, raccolti al giusto grado di maturazione, lavati e pelati a mano, per poi essere trasformati con un processo lento e artigianale che conserva tutto il sapore e la freschezza. Ogni barattolo contiene una storia di amicizia, territorio e qualità. Terra Nostra Oro Rosso non è solo una passata: è un ritorno all’essenza, un prodotto pensato per chi cerca i veri sapori, come una volta. Conquistando le cucine di ristoranti e famiglie in tutta Italia, il sogno dei tre amici è ora realtà: portare il pomodoro nella sua forma più autentica nelle case di tutti.",
+          "homepage": "",
+          "fit_points": [
+            "Fornitore di gres rosso effetto terracotta."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/terra-nostra-oro-rosso-22303210"
+        },
+        {
+          "company_id": "22202324",
+          "name": "apuani Stone Wood Ceramics GmbH",
+          "cpp_url": "https://www.europages.it/it/company/apuani-stone-wood-ceramics-gmbh-22202324",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0ace9790-c727-44b1-a517-ba2e0356e004.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Soluzioni integrate in pietra, legno e ceramica.",
+          "paid": false,
+          "src": "register",
+          "description": "Premium Piastrelle & Rivestimenti Design – Made in EU! Siamo sinonimo di piastrelle moderne ed esclusive in stile Boho, piastrelle di design e piastrelle di grande formato provenienti da Italia e Spagna. Le nostre collezioni uniscono estetica mediterranea, design senza tempo e la massima qualità dei materiali per progetti residenziali e commerciali esigenti. Tutti i prodotti sono realizzati esclusivamente nell'Unione Europea. \"Made in EU\" per noi significa qualità certificata, produzione sostenibile, brevi percorsi di consegna e i più alti standard europei. La nostra gamma premium: - Piastrelle Boho & Piastrelle di design - Piastrelle di grande formato & Gres porcellanato - Piastrelle da parete e pavimento di alta qualità - Parquet in legni selezionati - Vinile ibrido di ultima generazione - Piani di lavoro su misura - Soluzioni moderne per scale & Scale a pioli Forniamo appaltatori, architetti, interior designer, costruzioni commerciali e rivenditori specializzati, oltre a clienti privati. Consegna in tutta la Germania e esportazione in Svizzera, Francia e Austria. Il vostro partner premium per piastrelle, piastrelle di grande formato, parquet e rivestimenti di design – qualità dall'UE.",
+          "homepage": "",
+          "fit_points": [
+            "Soluzioni integrate in pietra, legno e ceramica."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/apuani-stone-wood-ceramics-gmbh-22202324"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "16447",
+            "name": "Fliesenmarkt Wehldorf GmbH & Co. KG",
+            "paid": true,
+            "owner_company_id": "13198",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c363df53-6ff8-4bed-b236-efc42b2f041c.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/fliesenmarkt-wehldorf-gmbh-co-kg-1131150"
+          },
+          {
+            "company_id": "22238317",
+            "name": "CERAMICA DI CAVA SRL",
+            "paid": true,
+            "owner_company_id": "22238317",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c073921c-491a-4181-aebf-aede3c2357d9.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/ceramica-di-cava-srl-22238317"
+          },
+          {
+            "company_id": "22414982",
+            "name": "NS DISTRIBUTION SAS",
+            "paid": true,
+            "owner_company_id": "22414982",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0e2ab887-94de-4f90-8b54-2dd1f5eb642d.png",
+            "cpp_url": "https://www.europages.it/it/company/ns-distribution-sas-22414982"
+          }
+        ],
+        "seats": [
+          "16447",
+          "22238317",
+          "22414982"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Prodotti",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona di consegna",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "16447",
+            "Name": "Fliesenmarkt Wehldorf GmbH & Co. KG",
+            "Standort (Ort, Land)": "Wehldorf, Germania",
+            "Liefergebiet": "Regionale",
+            "Gegründet": 1992,
+            "Rollen": [
+              "Distributore",
+              "Grossista"
+            ]
+          },
+          {
+            "company_id": "22238317",
+            "Name": "CERAMICA DI CAVA SRL",
+            "Standort (Ort, Land)": "Cava De' Tirreni, Italia",
+            "Produkte": 38,
+            "Liefergebiet": "Internazionale",
+            "Gegründet": 2010,
+            "Rollen": [
+              "Produzione su misura"
+            ]
+          },
+          {
+            "company_id": "22414982",
+            "Name": "NS DISTRIBUTION SAS",
+            "Standort (Ort, Land)": "Tarascon, Francia",
+            "Produkte": 10,
+            "Liefergebiet": "Internazionale",
+            "Gegründet": 2025,
+            "Rollen": [
+              "Distributore",
+              "Grossista",
+              "Produzione su misura",
+              "Produttore"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "16447",
+            "points": [
+              "Vendita all'ingrosso e dettaglio piastrelle",
+              "Ampio magazzino con consegna immediata",
+              "Effetti legno, cemento, granito pietra"
+            ]
+          },
+          {
+            "company_id": "22238317",
+            "points": [
+              "Piastrelle terracotta artigianali lavorate a mano",
+              "Riproduzione tegole per ristrutturazioni storiche",
+              "Creazione cucine muratura fontane bagni"
+            ]
+          },
+          {
+            "company_id": "22414982",
+            "points": [
+              "Zellige artigianale realizzato a Fès",
+              "Argilla rossa locale cotta in forno a legna"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Ristrutturazione storica con piastrelle in cotto su misura",
+          "company_id": "22238317",
+          "name": "CERAMICA DI CAVA SRL",
+          "url": "https://www.europages.it/it/company/ceramica-di-cava-srl-22238317",
+          "points": [
+            "Alzate per scalino decorate secondo specifiche",
+            "Mattonelle decorative e fasce in maiolica"
+          ]
+        },
+        {
+          "if": "Acquisto rapido di gres rosso effetto pietra o cemento",
+          "company_id": "16447",
+          "name": "Fliesenmarkt Wehldorf GmbH & Co. KG",
+          "url": "https://www.europages.it/it/company/fliesenmarkt-wehldorf-gmbh-co-kg-1131150",
+          "points": [
+            "Bordure mosaico klinker pressato disponibili",
+            "Finiture diverse bagno cucina terrazza"
+          ]
+        },
+        {
+          "if": "Piastrelle artigianali marocchine con smalto minerale",
+          "company_id": "22414982",
+          "name": "NS DISTRIBUTION SAS",
+          "url": "https://www.europages.it/it/company/ns-distribution-sas-22414982",
+          "points": [
+            "Email con pigmenti minerali tradizionali",
+            "Cinque fasi essenziali produzione zellige"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali certificati hanno i fornitori?",
+          "a": "Murativo Srl dispone di 6 certificati, tra cui FSC, PEFC, DIN EN 13501-1."
+        },
+        {
+          "q": "Da dove vengono i fornitori?",
+          "a": "I fornitori provengono da Italia (6), Germania (3), Francia (1), Belgio (1), Svizzera (1)."
+        },
+        {
+          "q": "Come vengono selezionati i fornitori?",
+          "a": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+        },
+        {
+          "q": "Quali settori coprono i fornitori?",
+          "a": "I fornitori coprono principalmente Distributore, Grossista, Produzione su misura, Produttore."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22238317",
+          "name": "CERAMICA DI CAVA SRL",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/66375be5-a43d-42ad-92c2-051542d5ed60.png",
+          "title": "0WO5p000004GiTvGAK_0WO0N0000004BIuWAM_14954282.png",
+          "cpp_url": "https://www.europages.it/it/company/ceramica-di-cava-srl-22238317"
+        },
+        {
+          "company_id": "22301557",
+          "name": "Murativo Srl",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5bdd9103-ba85-4ea8-aa70-b85daac6c5b0.jpeg",
+          "title": "Piastrelle in gres per pavimenti",
+          "cpp_url": "https://www.europages.it/it/company/murativo-srl-22301557"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "Piastrelle in gres rosso 7x15: prezzi",
+        "slug": "piastrelle-in-gres-rosso-7x15-prezzi",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestsupplier/piastrelle-in-gres-rosso-7x15-prezzi",
+        "og_title": "Piastrelle in gres rosso 7x15: confronto fornitori",
+        "og_description": "Confronta piastrelle in gres rosso 7x15. I fornitori sono certificati ISO e EPD, distribuiti tra Italia, Francia e Germania. Richiedi preventivi ora.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestsupplier/piastrelle-in-gres-rosso-7x15-prezzi",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali certificati hanno i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Murativo Srl dispone di 6 certificati, tra cui FSC, PEFC, DIN EN 13501-1."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Da dove vengono i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori provengono da Italia (6), Germania (3), Francia (1), Belgio (1), Svizzera (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come vengono selezionati i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quali settori coprono i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori coprono principalmente Distributore, Grossista, Produzione su misura, Produttore."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Fliesenmarkt Wehldorf GmbH & Co. KG",
+                "url": "https://www.europages.it/it/company/fliesenmarkt-wehldorf-gmbh-co-kg-1131150"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "CERAMICA DI CAVA SRL",
+                "url": "https://www.europages.it/it/company/ceramica-di-cava-srl-22238317"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "NS DISTRIBUTION SAS",
+                "url": "https://www.europages.it/it/company/ns-distribution-sas-22414982"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Murativo Srl",
+                "url": "https://www.europages.it/it/company/murativo-srl-22301557"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "ATELIER MARQUED",
+                "url": "https://www.europages.it/ATELIER-MARQUED/00000004597804-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "ARTE PIETRA S.R.L.",
+                "url": "https://www.europages.it/ARTE-PIETRA-SRL/00000004695858-494053001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "ITAL GRES SRL",
+                "url": "https://www.europages.it/it/company/ital-gres-srl-22366687"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "SUPERFICI CREATIVE DI BENUZZI DAVIDE",
+                "url": "https://www.europages.it/it/company/superfici-creative-di-benuzzi-davide-20865159"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Terra Nostra Oro Rosso",
+                "url": "https://www.europages.it/it/company/terra-nostra-oro-rosso-22303210"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "apuani Stone Wood Ceramics GmbH",
+                "url": "https://www.europages.it/it/company/apuani-stone-wood-ceramics-gmbh-22202324"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Piastrelle in gres rosso 7x15: prezzi",
+                "item": "https://www.europages.it/it/bestsupplier/piastrelle-in-gres-rosso-7x15-prezzi"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "Piastrelle in gres rosso 7x15: prezzi",
+            "url": ""
+          }
+        ],
+        "title": "Piastrelle in gres rosso 7x15: prezzi e fornitori",
+        "description": "Confronta i prezzi delle piastrelle in gres rosso 7x15. Trova fornitori specializzati da Austria e Italia per il tuo progetto B2B. Richiedi un preventivo ora.",
+        "h1": "Piastrelle in gres rosso 7x15"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/it/bestproduct/piastrelle-in-gres-rosso-7x15-prezzi",
+          "name": "Piastrelle in gres rosso 7x15: prezzi",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/certificato-nsf.html",
+          "name": "certificato nsf",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/urea-crema-20",
+          "name": "urea crema 20%",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/scarpe-nike-vintage-anni-90",
+          "name": "scarpe nike vintage anni '90",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/lg-qned-55",
+          "name": "lg qned 55",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/lg-qned-50",
+          "name": "lg qned 50",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/165-70-r14-81t",
+          "name": "165/70 r14 81t",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/samsung-galaxy-a71",
+          "name": "samsung galaxy a71",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/galaxy-a71-prezzo",
+          "name": "galaxy a71 prezzo",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/amd-ryzen-7-7730u",
+          "name": "amd ryzen 7 7730u",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/epson-ecotank-et-3850",
+          "name": "epson ecotank et-3850",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/gelato-haagen-dazs",
+          "name": "gelato haagen dazs",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/samsung-a70-prezzo",
+          "name": "samsung a70 prezzo",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/samsung-galaxy-a70",
+          "name": "Samsung Galaxy A70",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/honor-x8b-5g",
+          "name": "honor x8b 5g",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/oppo-a16s-prezzo",
+          "name": "oppo a16s prezzo",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/vivo-y72-5g",
+          "name": "vivo y72 5g",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/aziende-con-impianti-di-cogenerazione-chp",
+          "name": "Aziende con impianti di cogenerazione (CHP)",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/gams-srl.html",
+          "name": "gams srl",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/assistenza-voge-italia",
+          "name": "assistenza voge italia",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/oasy-cibo-gatti",
+          "name": "oasy cibo gatti",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

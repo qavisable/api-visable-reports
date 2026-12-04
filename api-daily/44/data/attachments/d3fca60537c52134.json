@@ -1,0 +1,1231 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 143,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:04 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestproduct",
+      "slug": "spazio-casa-italia",
+      "topic": "Spazio Casa Italia",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "La categoria Spazio Casa Italia riunisce soluzioni per l'organizzazione, l'arredo e la vivibilità degli ambienti domestici. Questa selezione presenta prodotti che spaziano dai sistemi di stoccaggio su misura ai complementi d'arredo con design contemporaneo.",
+        "summary": "L'offerta include armadi a incasso personalizzabili, vasi decorativi in ceramica e case prefabbricate o tiny house pronte all'uso. Sono disponibili anche servizi di interior design europeo, ganci da soffitto per il risparmio di spazio e articoli per la casa selezionati per qualità dei materiali. La gamma copre sia esigenze funzionali come i sistemi spaziali industriali adattabili, sia estetiche, con mobili in metallo, vetro e legno per spazi living e retail."
+      },
+      "entities": [
+        {
+          "company_id": "1184683",
+          "name": "Garderobeneinbauschränke mit maßgeschneidertem Stauraum",
+          "cpp_url": "https://www.europages.it/it/company/ruperti-schreinerei-1932424",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/699ca183-2e2b-42e1-bb99-5f2b61dcd69e.jpg",
+          "city": "Waldkirchen",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": "1992",
+          "employees_label": "1–4",
+          "roles": [
+            "Distributore",
+            "Produttore",
+            "Servizio"
+          ],
+          "certificates": [
+            "Umwelt und Klimapakt Bayern"
+          ],
+          "pitch": "Armadi su misura con consulenza personale per ottimizzare lo spazio.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1184683",
+          "description": "Spazio di archiviazione su misura Finalmente più ordine nella tua casa. Ogni appartamento, ogni casa è diversa. Gli spazi disponibili sono limitati. È sempre più importante pianificare lo spazio di archiviazione in modo ottimale e adattarlo alle tue esigenze individuali. Perché il miglior armadio viene da noi: - consulenza personale e competente ti offriamo volentieri consulenza direttamente a casa tua e portiamo con noi i campioni e le informazioni necessarie - servizio perfetto anche dopo l'",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/8a80fa5f-182b-4486-a386-8f66e168d818.webp",
+          "pdp_url": "https://www.europages.it/it/company/ruperti-schreinerei-1932424/products/garderobeneinbauschr-nke-mit-ma-geschneidertem-stauraum-35072729",
+          "owner_name": "Ruperti Schreinerei",
+          "owner_company_id": "529152",
+          "owner_slug": "35072729",
+          "sparse_attrs": {
+            "Standort": "Waldkirchen",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "1992",
+            "Rollen": "Distributore, Produttore, Servizio"
+          },
+          "fit_points": [
+            "Consulenza personalizzata direttamente a domicilio",
+            "Servizio completo anche dopo l'acquisto",
+            "Soluzioni di archiviazione su misura"
+          ]
+        },
+        {
+          "company_id": "3592492",
+          "name": "Blue Striped La Dolce Vita Plant Pot",
+          "cpp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ad229811-2864-4bc4-b8a5-0d17cd39930e.jpeg",
+          "city": "Rotterdam",
+          "country_code": "GB",
+          "country_name": "GB",
+          "response_rate_label": "",
+          "response_time": "24–48 ore",
+          "response_time_label": "24–48 ore",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "1999",
+          "employees_label": "50–99",
+          "roles": [
+            "Grossista",
+            "Distributore",
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Vaso in ceramica a strisce blu, collezione Italian Summer.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3592492",
+          "description": "Aggiungi un tocco di fascino costiero al tuo spazio con questo vaso per piante in ceramica caratterizzato da classiche strisce blu e il testo \"La Dolce Vita\". Ottimo per erbe, succulente o per aggiungere un'atmosfera mediterranea rilassata al davanzale. Progettato da Something Different Wholesale e parte della collezione Italian Summer di regali e decorazioni per la casa ispirati al Mediterraneo.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c2857e28-eea5-40aa-94cd-8901022ae40b.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445/products/blue-striped-la-dolce-vita-plant-pot-37347407",
+          "owner_name": "Something Different Wholesale",
+          "owner_company_id": "110472593",
+          "owner_slug": "37347407",
+          "sparse_attrs": {
+            "Standort": "Rotterdam",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1999",
+            "Rollen": "Grossista, Distributore, Produttore"
+          },
+          "fit_points": [
+            "Vaso in ceramica con strisce blu",
+            "Collezione Italian Summer Something Different",
+            "Design mediterraneo per erbe e succulente"
+          ]
+        },
+        {
+          "company_id": "533064",
+          "name": "Privathäuser.",
+          "cpp_url": "https://www.europages.it/it/company/holzbau-vorholz-hawran-gmbh-1187842",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/61696992-72a2-4ae8-b711-66cd13f9fd4e.gif",
+          "city": "Geretsried",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Regionale",
+          "distribution_area_label": "Regionale",
+          "founding_year": "2017",
+          "employees_label": "20–49",
+          "roles": [
+            "Produttore",
+            "Servizio"
+          ],
+          "certificates": [
+            "RAL-RG 422"
+          ],
+          "pitch": "Case uniche progettate e realizzate secondo desideri individuali.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "533064",
+          "description": "Sentirsi a casa. Fin dall'inizio. Non costruite una casa qualsiasi. Non siete persone qualsiasi. Costruite la vostra casa. Che abbia personalità. Come voi. E che dia spazio al vostro stile di vita. Che vi riempia di gioia ogni giorno. Oggi e in futuro. Una casa che progettiamo e realizziamo per voi è unica. È il risultato dei vostri desideri e delle vostre esigenze. E della nostra qualità di progettazione e realizzazione. Progettiamo per voi come se fosse per noi. Quando vi consegniamo la vostra",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/e723880c-8d28-11ee-990c-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/holzbau-vorholz-hawran-gmbh-1187842/products/privath-user-33450214",
+          "owner_name": "Holzbau Vorholz Hawran GmbH",
+          "owner_company_id": "1165722",
+          "owner_slug": "33450214",
+          "sparse_attrs": {
+            "Standort": "Geretsried",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2017",
+            "Rollen": "Produttore, Servizio"
+          },
+          "fit_points": [
+            "Progettazione e realizzazione case uniche",
+            "Focus su desideri e stile di vita",
+            "Qualità nella fase di costruzione"
+          ]
+        },
+        {
+          "company_id": "2235958",
+          "name": "Innenarchitektur & Raumkonzepte – Europaweite Gestaltung individueller Wohn- Arbeits- und Erlebnisräume",
+          "cpp_url": "https://www.europages.it/it/company/figo-gmbh-22298055",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4c4a7a8a-440b-4f37-bc2c-b8a8998b2c77.png",
+          "city": "Bochum",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2008",
+          "employees_label": "20–49",
+          "roles": [
+            "Produzione su misura",
+            "Distributore",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Interior design personalizzato europeo per spazi commerciali e residenziali.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2235958",
+          "description": "La Figo GmbH offre soluzioni creative e personalizzate nel campo dell'interior design e dei concetti spaziali in tutta Europa. I nostri esperti interior designer sviluppano concetti di design unici per spazi ufficio, immobili commerciali, hotel, ristorazione, vendita al dettaglio e immobili residenziali esclusivi. Puntiamo su una progettazione degli spazi olistica, in cui funzionalità, estetica e sostenibilità sono al centro. Dallo schizzo iniziale fino all'implementazione finale, vi accompagnia",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1c31f718-541b-11f1-996b-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/figo-gmbh-22298055/products/innenarchitektur-raumkonzepte-europaweite-gestaltung-individueller-wohn-arbeits--36093681",
+          "owner_name": "Figo GmbH",
+          "owner_company_id": "84601059",
+          "owner_slug": "36093681",
+          "sparse_attrs": {
+            "Standort": "Bochum",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2008",
+            "Rollen": "Produzione su misura, Distributore, Servizio"
+          },
+          "fit_points": [
+            "Interior design europeo per hotel e retail",
+            "Concetti spaziali olistici e sostenibili",
+            "Gestione completa dallo schizzo all'implementazione"
+          ]
+        },
+        {
+          "company_id": "2130294",
+          "name": "Deckenhaken Deckenösen",
+          "cpp_url": "https://www.europages.it/it/company/abstandshaltercom-inh-andre-gollnick-ek-1642033",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8fdd7b7b-a9c2-40e2-aab0-d32ca30e8257.png",
+          "city": "Varel",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "1997",
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore",
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Ganci da soffitto versatili per risparmiare spazio domestico.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2130294",
+          "description": "Ganci da soffitto: I versatili aiutanti per la tua casa I ganci da soffitto sono una soluzione eccellente per risparmiare spazio nella tua casa e mantenere l'ordine. Questi pratici ganci possono essere montati al soffitto e offrono un modo versatile per appendere oggetti come biciclette, attrezzi da giardino o persino piante. Creano spazio di stoccaggio aggiuntivo che altrimenti rimarrebbe inutilizzato e contribuiscono a far sembrare i tuoi ambienti ordinati e organizzati. Grazie ai materiali ro",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7d2cabf0-5378-11f1-996b-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/abstandshalter-com-inh-andre-gollnick-e-k-1642033/products/deckenhaken-decken-sen-35991343",
+          "owner_name": "Abstandshalter.com Inh. Andre Gollnick e.K.",
+          "owner_company_id": "17335",
+          "owner_slug": "35991343",
+          "sparse_attrs": {
+            "Standort": "Varel",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1997",
+            "Rollen": "Produttore, Distributore, Grossista"
+          },
+          "fit_points": [
+            "Ganci da soffitto per risparmiare spazio",
+            "Versatili per bici attrezzi o piante"
+          ]
+        },
+        {
+          "company_id": "2627173",
+          "name": "Disinfectant Wipes with Effective Cleaning and Safety Assurance",
+          "cpp_url": "https://www.europages.it/it/company/anlex-sp-zoo-22324557",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d0e9c016-6aea-4bcf-b971-64d47a570c88.webp",
+          "city": "BIAŁOBRZEG",
+          "country_code": "PL",
+          "country_name": "Polonia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "2011",
+          "employees_label": "20–49",
+          "roles": [
+            "Grossista",
+            "Distributore"
+          ],
+          "certificates": [],
+          "pitch": "Salviette disinfettanti per pulizia efficace e sicurezza dell'ambiente.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2627173",
+          "description": "I prodotti per la cura della casa offrono soluzioni convenienti per mantenere un ambiente di vita pulito e fresco. Le salviette disinfettanti offrono prestazioni di pulizia efficaci Formulate per garantire la sicurezza durante l'uso Progettate per facilitare l'applicazione Aiutano a mantenere una casa impeccabile con il minimo sforzo Supportano uno spazio abitativo più pulito e igienico I nostri prodotti per la cura della casa sono progettati per mantenere il tuo spazio abitativo puli",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/eb46f7bd-c43c-11f0-84b1-0a58a9feac02.webp",
+          "pdp_url": "https://www.europages.it/it/company/anlex-sp-zo-o-22324557/products/disinfectant-wipes-with-effective-cleaning-and-safety-assurance-36444975",
+          "owner_name": "ANLEX SP. ZO.O.",
+          "owner_company_id": "132273004",
+          "owner_slug": "36444975",
+          "sparse_attrs": {
+            "Standort": "BIAŁOBRZEG",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2011",
+            "Rollen": "Grossista, Distributore"
+          },
+          "fit_points": [
+            "Salviette disinfettanti per pulizia efficace",
+            "Formulate per sicurezza durante l'uso",
+            "Mantengono ambiente pulito con poco sforzo"
+          ]
+        },
+        {
+          "company_id": "2406627",
+          "name": "European Producer : Loft furniture tailored to individual needs",
+          "cpp_url": "https://www.europages.it/it/company/q-group-sp-z-oo-22320269",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/90db113b-b46e-458f-bb8f-ae2f8328825e.jpeg",
+          "city": "Wroclaw",
+          "country_code": "PL",
+          "country_name": "Polonia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 26,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "",
+          "founding_year": 2011,
+          "employees_label": "50–99",
+          "roles": [
+            "Produttore",
+            "Distributore",
+            "Produzione su misura",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Mobili loft su misura in metallo, vetro e legno.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2406627",
+          "description": "Mobili in metallo, vetro e legno Espositori POS su misura di Q-Group Q-Group è specializzata nella progettazione e produzione di mobili moderni su misura, adattati alle esigenze individuali. Le nostre soluzioni mirano a migliorare l'esperienza del cliente, ottimizzare lo spazio e promuovere la visibilità dei prodotti nelle aree di convenienza e vendita al dettaglio. I nostri prodotti includono banconi di vendita, sistemi di scaffalature, gondole espositive, zone di cassa, isole promozionali e m",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b728a43d-3fae-11f0-8c5a-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.it/it/company/q-group-sp-z-o-o-22320269/products/european-producer-loft-furniture-tailored-to-individual-needs-36253796",
+          "owner_name": "Q-GROUP SP. Z O.O.",
+          "owner_company_id": "125330414",
+          "owner_slug": "36253796",
+          "sparse_attrs": {
+            "Standort": "Wroclaw",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "2011",
+            "Rollen": "Produttore, Distributore, Produzione su misura, Servizio"
+          },
+          "fit_points": [
+            "Mobili metallo vetro legno su misura",
+            "Espositori POS per vendita al dettaglio",
+            "Ottimizzazione spazi aree convenienza"
+          ]
+        },
+        {
+          "company_id": "778574",
+          "name": "SANI Eco-Lodge 54 (Tiny-House)",
+          "cpp_url": "https://www.europages.it/it/company/sani-gmbh-1275677",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/18c519de-ff74-4cbb-a37a-747d281bf028.png",
+          "city": "Borgstedt",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "1990",
+          "employees_label": "20–49",
+          "roles": [
+            "Distributore",
+            "Produttore",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Tiny-house Eco-Lodge 54 con spazio abitativo completo e verde.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "778574",
+          "description": "Vivere verde per single, studenti, minimalisti - la nostra Eco-Lodge 54 offre uno spazio abitativo completo con bagno, cucina, zona pranzo, soggiorno e camera da letto separata. Nella sala tecnica si trovano la tecnologia e le connessioni per l'impianto fotovoltaico disponibile su richiesta. Il piano superiore offre spazio sufficiente per avere anche due camere da letto separate. Pronto per essere abitato: 36 ore dopo la consegna! Ideale anche come ampliamento privato, parco per case vacanze,",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1d23759f-deb0-11ed-af04-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/sani-gmbh-1275677/products/sani-eco-lodge-54-tiny-house-31743593",
+          "owner_name": "SANI GmbH",
+          "owner_company_id": "23386",
+          "owner_slug": "31743593",
+          "sparse_attrs": {
+            "Standort": "Borgstedt",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1990",
+            "Rollen": "Distributore, Produttore, Servizio"
+          },
+          "fit_points": [
+            "Tiny house pronta in 36 ore",
+            "Impianto fotovoltaico disponibile su richiesta",
+            "Ideale per single studenti minimalisti"
+          ]
+        },
+        {
+          "company_id": "810687",
+          "name": "Raumsysteme",
+          "cpp_url": "https://www.europages.it/it/company/spezial-ag-109080",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9e12b7dd-4a82-432a-b3ae-90f55578d1b9.png",
+          "city": "Samstagern",
+          "country_code": "CH",
+          "country_name": "Svizzera",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": "1956",
+          "employees_label": "10–19",
+          "roles": [
+            "Servizio",
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Sistemi spaziali flessibili per uffici in produzione e magazzino.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "810687",
+          "description": "I sistemi spaziali sono ideali per un utilizzo flessibile in tutti i settori di produzione, magazzino e ufficio. Un ufficio in capannone o un ufficio del responsabile direttamente in produzione consente un contatto diretto tra pianificazione e montaggio, percorsi brevi e decisioni rapide. Le condizioni spaziali possono essere integrate e gli uffici in capannone possono essere posizionati in modo indipendente in un capannone, come angolo di installazione o su tre lati con collegamento a parete.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7cbf6df6-537d-11f1-b4ac-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/spezial-ag-109080/products/raumsysteme-17462365",
+          "owner_name": "Spezial AG",
+          "owner_company_id": "89874",
+          "owner_slug": "17462365",
+          "sparse_attrs": {
+            "Standort": "Samstagern",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1956",
+            "Rollen": "Servizio, Distributore, Grossista"
+          },
+          "fit_points": [
+            "Sistemi spaziali flessibili produzione magazzino",
+            "Uffici integrabili nei capannoni industriali",
+            "Posizionamento indipendente o a parete"
+          ]
+        },
+        {
+          "company_id": "2610858",
+          "name": "Articoli per la casa con design contemporaneo e qualità dei materiali",
+          "cpp_url": "https://www.europages.it/it/company/antani-srl-22337296",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0f22ea39-19e9-448e-9958-4956a607ac0e.png",
+          "city": "ACQUAVIVA",
+          "country_code": "SM",
+          "country_name": "SM",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 36,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "",
+          "employees_label": "5–9",
+          "roles": [
+            "Grossista",
+            "Distributore",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Articoli casa all'ingrosso di design contemporaneo e qualità italiana.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2610858",
+          "description": "ANTANI srl fornisce all’ingrosso articoli per la casa e accessori domestici provenienti da collezioni recenti, rimanenze e overproduction di marchi italiani e internazionali. Prodotto: articoli per la casa con design contemporaneo e qualità dei materiali. Include: biancheria per la casa, set da tavola, utensili da cucina, contenitori, decorazioni, articoli da bagno, profumatori d’ambiente e piccoli complementi d’arredo. Caratteristica: prodotti nuovi, originali, selezionati per combinare",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/6d9ab3a0-42a8-456e-9e6b-f4a6396f9fee.png",
+          "pdp_url": "https://www.europages.it/it/company/antani-srl-22337296/products/articoli-per-la-casa-con-design-contemporaneo-e-qualit-dei-materiali-36436212",
+          "owner_name": "ANTANI SRL",
+          "owner_company_id": "137859402",
+          "owner_slug": "36436212",
+          "sparse_attrs": {
+            "Standort": "ACQUAVIVA",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Grossista, Distributore, Servizio"
+          },
+          "fit_points": [
+            "Ingrosso articoli casa marchi italiani",
+            "Biancheria set tavola utensili decorazioni",
+            "Selezione rimanenze overproduction originali"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "1184683",
+            "name": "Garderobeneinbauschränke mit maßgeschneidertem Stauraum",
+            "paid": true,
+            "owner_company_id": "529152",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/699ca183-2e2b-42e1-bb99-5f2b61dcd69e.jpg",
+            "cpp_url": "https://www.europages.it/it/company/ruperti-schreinerei-1932424",
+            "pdp_url": "https://www.europages.it/it/company/ruperti-schreinerei-1932424/products/garderobeneinbauschr-nke-mit-ma-geschneidertem-stauraum-35072729"
+          },
+          {
+            "company_id": "3592492",
+            "name": "Blue Striped La Dolce Vita Plant Pot",
+            "paid": true,
+            "owner_company_id": "110472593",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ad229811-2864-4bc4-b8a5-0d17cd39930e.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445",
+            "pdp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445/products/blue-striped-la-dolce-vita-plant-pot-37347407"
+          },
+          {
+            "company_id": "533064",
+            "name": "Privathäuser.",
+            "paid": true,
+            "owner_company_id": "1165722",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/61696992-72a2-4ae8-b711-66cd13f9fd4e.gif",
+            "cpp_url": "https://www.europages.it/it/company/holzbau-vorholz-hawran-gmbh-1187842",
+            "pdp_url": "https://www.europages.it/it/company/holzbau-vorholz-hawran-gmbh-1187842/products/privath-user-33450214"
+          }
+        ],
+        "seats": [
+          "1184683",
+          "3592492",
+          "533064"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Fornitore",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "1184683",
+            "Name": "Garderobeneinbauschränke mit maßgeschneidertem Stauraum",
+            "Anbieter": "Ruperti Schreinerei",
+            "Mitarbeiter": "1–4",
+            "Rollen": "Distributore, Produttore, Servizio",
+            "Standort": "Waldkirchen",
+            "Gegründet": "1992"
+          },
+          {
+            "company_id": "3592492",
+            "Name": "Blue Striped La Dolce Vita Plant Pot",
+            "Anbieter": "Something Different Wholesale",
+            "Mitarbeiter": "50–99",
+            "Rollen": "Grossista, Distributore, Produttore",
+            "Standort": "Rotterdam",
+            "Gegründet": "1999"
+          },
+          {
+            "company_id": "533064",
+            "Name": "Privathäuser.",
+            "Anbieter": "Holzbau Vorholz Hawran GmbH",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Produttore, Servizio",
+            "Standort": "Geretsried",
+            "Gegründet": "2017"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "1184683",
+            "points": [
+              "Consulenza personalizzata direttamente a domicilio",
+              "Servizio completo anche dopo l'acquisto",
+              "Soluzioni di archiviazione su misura"
+            ]
+          },
+          {
+            "company_id": "3592492",
+            "points": [
+              "Vaso in ceramica con strisce blu",
+              "Collezione Italian Summer Something Different",
+              "Design mediterraneo per erbe e succulente"
+            ]
+          },
+          {
+            "company_id": "533064",
+            "points": [
+              "Progettazione e realizzazione case uniche",
+              "Focus su desideri e stile di vita",
+              "Qualità nella fase di costruzione"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Cerchi un'abitazione compatta e sostenibile per single o studenti.",
+          "company_id": "778574",
+          "name": "SANI Eco-Lodge 54 (Tiny-House)",
+          "url": "https://www.europages.it/it/company/sani-gmbh-1275677",
+          "points": [
+            "Spazio abitativo completo con cucina e bagno",
+            "Camera da letto separata sul piano superiore"
+          ]
+        },
+        {
+          "if": "Vuoi arredare il tuo loft con materiali misti su misura.",
+          "company_id": "2406627",
+          "name": "European Producer : Loft furniture tailored to individual needs",
+          "url": "https://www.europages.it/it/company/q-group-sp-z-oo-22320269",
+          "points": [
+            "Banconi di vendita e zone cassa personalizzate",
+            "Sistemi di scaffalature e isole promozionali"
+          ]
+        },
+        {
+          "if": "Hai bisogno di ganci robusti per organizzare garage e cantina.",
+          "company_id": "2130294",
+          "name": "Deckenhaken Deckenösen",
+          "url": "https://www.europages.it/it/company/abstandshaltercom-inh-andre-gollnick-ek-1642033",
+          "points": [
+            "Montaggio diretto al soffitto per ordine",
+            "Creano stoccaggio aggiuntivo in spazi inutilizzati"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qual è il tempo di consegna per le Tiny House?",
+          "a": "Le Eco-Lodge sono pronte per essere abitate 36 ore dopo la consegna."
+        },
+        {
+          "q": "Che tipo di consulenza viene offerta per gli armadi a incasso?",
+          "a": "Viene fornita una consulenza personale e competente direttamente a casa del cliente, portando campioni e informazioni necessarie."
+        },
+        {
+          "q": "Per quali settori sono adatti i sistemi spaziali descritti?",
+          "a": "Sono ideali per un utilizzo flessibile nei settori di produzione, magazzino e ufficio, consentendo uffici in capannone o postazioni dirette in produzione."
+        },
+        {
+          "q": "Da dove provengono gli articoli per la casa venduti all'ingrosso?",
+          "a": "Provenienti da collezioni recenti, rimanenze e overproduction di marchi italiani e internazionali."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Garderobeneinbauschränke",
+          "material": "Non specificato",
+          "ideal": "Stoccaggio su misura per appartamenti e case",
+          "anbieter": "Garderobeneinbauschränke mit maßgeschneidertem Stauraum",
+          "company_id": "1184683",
+          "pdp_url": "https://www.europages.it/it/company/ruperti-schreinerei-1932424/products/garderobeneinbauschr-nke-mit-ma-geschneidertem-stauraum-35072729"
+        },
+        {
+          "typ": "Vaso per piante",
+          "material": "Ceramica",
+          "ideal": "Decorazione costiera e mediterranea",
+          "anbieter": "Blue Striped La Dolce Vita Plant Pot",
+          "company_id": "3592492",
+          "pdp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445/products/blue-striped-la-dolce-vita-plant-pot-37347407"
+        },
+        {
+          "typ": "Privathäuser",
+          "material": "Non specificato",
+          "ideal": "Costruzione di abitazioni uniche su misura",
+          "anbieter": "Privathäuser.",
+          "company_id": "533064",
+          "pdp_url": "https://www.europages.it/it/company/holzbau-vorholz-hawran-gmbh-1187842/products/privath-user-33450214"
+        },
+        {
+          "typ": "Interior Design & Raumkonzepte",
+          "material": "Non specificato",
+          "ideal": "Uffici, hotel, retail e residenziale esclusivo",
+          "anbieter": "Innenarchitektur & Raumkonzepte – Europaweite Gestaltung individueller Wohn- Arbeits- und Erlebnisräume",
+          "company_id": "2235958",
+          "pdp_url": "https://www.europages.it/it/company/figo-gmbh-22298055/products/innenarchitektur-raumkonzepte-europaweite-gestaltung-individueller-wohn-arbeits--36093681"
+        },
+        {
+          "typ": "Ganci da soffitto",
+          "material": "Materiali robusti",
+          "ideal": "Risparmio spazio per bici, attrezzi e piante",
+          "anbieter": "Deckenhaken Deckenösen",
+          "company_id": "2130294",
+          "pdp_url": "https://www.europages.it/it/company/abstandshalter-com-inh-andre-gollnick-e-k-1642033/products/deckenhaken-decken-sen-35991343"
+        },
+        {
+          "typ": "Mobili in metallo, vetro e legno",
+          "material": "Metallo, Vetro, Legno",
+          "ideal": "Espositori POS e aree vendita al dettaglio",
+          "anbieter": "European Producer : Loft furniture tailored to individual needs",
+          "company_id": "2406627",
+          "pdp_url": "https://www.europages.it/it/company/q-group-sp-z-o-o-22320269/products/european-producer-loft-furniture-tailored-to-individual-needs-36253796"
+        }
+      ],
+      "norms": {
+        "intro": "Norme e verifiche registrate in questa selezione:",
+        "items": [
+          "RAL-RG 422",
+          "Umwelt und Klimapakt Bayern"
+        ]
+      },
+      "portfolio": null,
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "Spazio Casa Italia",
+        "slug": "spazio-casa-italia",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestproduct/spazio-casa-italia",
+        "og_title": "Spazio Casa Italia: Arredo e Design per il Tuo Stile",
+        "og_description": "Confronta fornitori di arredo e design in Italia. Ampia gamma da armadi su misura a vasi decorativi. Trova ora i partner ideali per la tua casa.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestproduct/spazio-casa-italia",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Qual è il tempo di consegna per le Tiny House?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Le Eco-Lodge sono pronte per essere abitate 36 ore dopo la consegna."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Che tipo di consulenza viene offerta per gli armadi a incasso?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Viene fornita una consulenza personale e competente direttamente a casa del cliente, portando campioni e informazioni necessarie."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Per quali settori sono adatti i sistemi spaziali descritti?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sono ideali per un utilizzo flessibile nei settori di produzione, magazzino e ufficio, consentendo uffici in capannone o postazioni dirette in produzione."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Da dove provengono gli articoli per la casa venduti all'ingrosso?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Provenienti da collezioni recenti, rimanenze e overproduction di marchi italiani e internazionali."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Garderobeneinbauschränke mit maßgeschneidertem Stauraum",
+                "url": "https://www.europages.it/it/company/ruperti-schreinerei-1932424"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Blue Striped La Dolce Vita Plant Pot",
+                "url": "https://www.europages.it/it/company/something-different-wholesale-22308445"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Privathäuser.",
+                "url": "https://www.europages.it/it/company/holzbau-vorholz-hawran-gmbh-1187842"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Innenarchitektur & Raumkonzepte – Europaweite Gestaltung individueller Wohn- Arbeits- und Erlebnisräume",
+                "url": "https://www.europages.it/it/company/figo-gmbh-22298055"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Deckenhaken Deckenösen",
+                "url": "https://www.europages.it/it/company/abstandshaltercom-inh-andre-gollnick-ek-1642033"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Disinfectant Wipes with Effective Cleaning and Safety Assurance",
+                "url": "https://www.europages.it/it/company/anlex-sp-zoo-22324557"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "European Producer : Loft furniture tailored to individual needs",
+                "url": "https://www.europages.it/it/company/q-group-sp-z-oo-22320269"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "SANI Eco-Lodge 54 (Tiny-House)",
+                "url": "https://www.europages.it/it/company/sani-gmbh-1275677"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Raumsysteme",
+                "url": "https://www.europages.it/it/company/spezial-ag-109080"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Articoli per la casa con design contemporaneo e qualità dei materiali",
+                "url": "https://www.europages.it/it/company/antani-srl-22337296"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Spazio Casa Italia",
+                "item": "https://www.europages.it/it/bestproduct/spazio-casa-italia"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "Spazio Casa Italia",
+            "url": ""
+          }
+        ],
+        "title": "Spazio Casa Italia: Fornitori e Soluzioni Interior Design",
+        "description": "Confronta fornitori di Spazio Casa in Italia. Trova partner per interior design e soluzioni creative su misura. Contatta subito i professionisti.",
+        "h1": "Fornitori Spazio Casa Italia"
+      },
+      "products": [
+        {
+          "auction_id": "1184683",
+          "name": "Garderobeneinbauschränke mit maßgeschneidertem Stauraum",
+          "pdp_url": "https://www.europages.it/it/company/ruperti-schreinerei-1932424/products/garderobeneinbauschr-nke-mit-ma-geschneidertem-stauraum-35072729",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/8a80fa5f-182b-4486-a386-8f66e168d818.webp",
+          "owner_company_id": "529152",
+          "owner_name": "Ruperti Schreinerei",
+          "owner_slug": "35072729",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Consulenza personalizzata direttamente a domicilio",
+            "Servizio completo anche dopo l'acquisto",
+            "Soluzioni di archiviazione su misura"
+          ],
+          "pitch": "Armadi su misura con consulenza personale per ottimizzare lo spazio.",
+          "sparse_attrs": {
+            "Standort": "Waldkirchen",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "1992",
+            "Rollen": "Distributore, Produttore, Servizio"
+          }
+        },
+        {
+          "auction_id": "3592492",
+          "name": "Blue Striped La Dolce Vita Plant Pot",
+          "pdp_url": "https://www.europages.it/it/company/something-different-wholesale-22308445/products/blue-striped-la-dolce-vita-plant-pot-37347407",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c2857e28-eea5-40aa-94cd-8901022ae40b.jpeg",
+          "owner_company_id": "110472593",
+          "owner_name": "Something Different Wholesale",
+          "owner_slug": "37347407",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Vaso in ceramica con strisce blu",
+            "Collezione Italian Summer Something Different",
+            "Design mediterraneo per erbe e succulente"
+          ],
+          "pitch": "Vaso in ceramica a strisce blu, collezione Italian Summer.",
+          "sparse_attrs": {
+            "Standort": "Rotterdam",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1999",
+            "Rollen": "Grossista, Distributore, Produttore"
+          }
+        },
+        {
+          "auction_id": "533064",
+          "name": "Privathäuser.",
+          "pdp_url": "https://www.europages.it/it/company/holzbau-vorholz-hawran-gmbh-1187842/products/privath-user-33450214",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/e723880c-8d28-11ee-990c-0a58a9feac02.jpeg",
+          "owner_company_id": "1165722",
+          "owner_name": "Holzbau Vorholz Hawran GmbH",
+          "owner_slug": "33450214",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Progettazione e realizzazione case uniche",
+            "Focus su desideri e stile di vita",
+            "Qualità nella fase di costruzione"
+          ],
+          "pitch": "Case uniche progettate e realizzate secondo desideri individuali.",
+          "sparse_attrs": {
+            "Standort": "Geretsried",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2017",
+            "Rollen": "Produttore, Servizio"
+          }
+        },
+        {
+          "auction_id": "2235958",
+          "name": "Innenarchitektur & Raumkonzepte – Europaweite Gestaltung individueller Wohn- Arbeits- und Erlebnisräume",
+          "pdp_url": "https://www.europages.it/it/company/figo-gmbh-22298055/products/innenarchitektur-raumkonzepte-europaweite-gestaltung-individueller-wohn-arbeits--36093681",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1c31f718-541b-11f1-996b-0a58a9feac02.jpeg",
+          "owner_company_id": "84601059",
+          "owner_name": "Figo GmbH",
+          "owner_slug": "36093681",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Interior design europeo per hotel e retail",
+            "Concetti spaziali olistici e sostenibili",
+            "Gestione completa dallo schizzo all'implementazione"
+          ],
+          "pitch": "Interior design personalizzato europeo per spazi commerciali e residenziali.",
+          "sparse_attrs": {
+            "Standort": "Bochum",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2008",
+            "Rollen": "Produzione su misura, Distributore, Servizio"
+          }
+        },
+        {
+          "auction_id": "2130294",
+          "name": "Deckenhaken Deckenösen",
+          "pdp_url": "https://www.europages.it/it/company/abstandshalter-com-inh-andre-gollnick-e-k-1642033/products/deckenhaken-decken-sen-35991343",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7d2cabf0-5378-11f1-996b-0a58a9feac02.jpeg",
+          "owner_company_id": "17335",
+          "owner_name": "Abstandshalter.com Inh. Andre Gollnick e.K.",
+          "owner_slug": "35991343",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Ganci da soffitto per risparmiare spazio",
+            "Versatili per bici attrezzi o piante"
+          ],
+          "pitch": "Ganci da soffitto versatili per risparmiare spazio domestico.",
+          "sparse_attrs": {
+            "Standort": "Varel",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1997",
+            "Rollen": "Produttore, Distributore, Grossista"
+          }
+        },
+        {
+          "auction_id": "2627173",
+          "name": "Disinfectant Wipes with Effective Cleaning and Safety Assurance",
+          "pdp_url": "https://www.europages.it/it/company/anlex-sp-zo-o-22324557/products/disinfectant-wipes-with-effective-cleaning-and-safety-assurance-36444975",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/eb46f7bd-c43c-11f0-84b1-0a58a9feac02.webp",
+          "owner_company_id": "132273004",
+          "owner_name": "ANLEX SP. ZO.O.",
+          "owner_slug": "36444975",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Salviette disinfettanti per pulizia efficace",
+            "Formulate per sicurezza durante l'uso",
+            "Mantengono ambiente pulito con poco sforzo"
+          ],
+          "pitch": "Salviette disinfettanti per pulizia efficace e sicurezza dell'ambiente.",
+          "sparse_attrs": {
+            "Standort": "BIAŁOBRZEG",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2011",
+            "Rollen": "Grossista, Distributore"
+          }
+        },
+        {
+          "auction_id": "2406627",
+          "name": "European Producer : Loft furniture tailored to individual needs",
+          "pdp_url": "https://www.europages.it/it/company/q-group-sp-z-o-o-22320269/products/european-producer-loft-furniture-tailored-to-individual-needs-36253796",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b728a43d-3fae-11f0-8c5a-0a58a9feac02.png",
+          "owner_company_id": "125330414",
+          "owner_name": "Q-GROUP SP. Z O.O.",
+          "owner_slug": "36253796",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Mobili metallo vetro legno su misura",
+            "Espositori POS per vendita al dettaglio",
+            "Ottimizzazione spazi aree convenienza"
+          ],
+          "pitch": "Mobili loft su misura in metallo, vetro e legno.",
+          "sparse_attrs": {
+            "Standort": "Wroclaw",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "2011",
+            "Rollen": "Produttore, Distributore, Produzione su misura, Servizio"
+          }
+        },
+        {
+          "auction_id": "778574",
+          "name": "SANI Eco-Lodge 54 (Tiny-House)",
+          "pdp_url": "https://www.europages.it/it/company/sani-gmbh-1275677/products/sani-eco-lodge-54-tiny-house-31743593",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1d23759f-deb0-11ed-af04-0a58a9feac02.jpeg",
+          "owner_company_id": "23386",
+          "owner_name": "SANI GmbH",
+          "owner_slug": "31743593",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Tiny house pronta in 36 ore",
+            "Impianto fotovoltaico disponibile su richiesta",
+            "Ideale per single studenti minimalisti"
+          ],
+          "pitch": "Tiny-house Eco-Lodge 54 con spazio abitativo completo e verde.",
+          "sparse_attrs": {
+            "Standort": "Borgstedt",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1990",
+            "Rollen": "Distributore, Produttore, Servizio"
+          }
+        },
+        {
+          "auction_id": "810687",
+          "name": "Raumsysteme",
+          "pdp_url": "https://www.europages.it/it/company/spezial-ag-109080/products/raumsysteme-17462365",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7cbf6df6-537d-11f1-b4ac-0a58a9feac02.jpeg",
+          "owner_company_id": "89874",
+          "owner_name": "Spezial AG",
+          "owner_slug": "17462365",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Sistemi spaziali flessibili produzione magazzino",
+            "Uffici integrabili nei capannoni industriali",
+            "Posizionamento indipendente o a parete"
+          ],
+          "pitch": "Sistemi spaziali flessibili per uffici in produzione e magazzino.",
+          "sparse_attrs": {
+            "Standort": "Samstagern",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1956",
+            "Rollen": "Servizio, Distributore, Grossista"
+          }
+        },
+        {
+          "auction_id": "2610858",
+          "name": "Articoli per la casa con design contemporaneo e qualità dei materiali",
+          "pdp_url": "https://www.europages.it/it/company/antani-srl-22337296/products/articoli-per-la-casa-con-design-contemporaneo-e-qualit-dei-materiali-36436212",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/6d9ab3a0-42a8-456e-9e6b-f4a6396f9fee.png",
+          "owner_company_id": "137859402",
+          "owner_name": "ANTANI SRL",
+          "owner_slug": "36436212",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Ingrosso articoli casa marchi italiani",
+            "Biancheria set tavola utensili decorazioni",
+            "Selezione rimanenze overproduction originali"
+          ],
+          "pitch": "Articoli casa all'ingrosso di design contemporaneo e qualità italiana.",
+          "sparse_attrs": {
+            "Standort": "ACQUAVIVA",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Grossista, Distributore, Servizio"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/it/bestsupplier/spazio-casa-italia",
+          "name": "Spazio Casa Italia",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/spazio-verde",
+          "name": "spazio verde",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/nello-spazio",
+          "name": "nello spazio",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/spazio-di-gioco-esterno.html",
+          "name": "spazio di gioco esterno",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/camerette-due-letti-poco-spazio-ikea",
+          "name": "camerette due letti poco spazio ikea",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/sport-e-tempo-libero.html",
+          "name": "sport e tempo libero",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/strumenti-di-misura-per-il-vuoto.html",
+          "name": "strumenti di misura per il vuoto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/tute-tempo-libero-eleganti",
+          "name": "tute tempo libero eleganti",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/divano-contenitore-2-posti",
+          "name": "divano contenitore 2 posti",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/serbatoio-per-vuoto",
+          "name": "Serbatoio per Vuoto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/mobile-bagno-con-specchio-contenitore",
+          "name": "mobile bagno con specchio contenitore",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/calzature-sportive-e-per-il-tempo-libero.html",
+          "name": "calzature sportive e per il tempo libero",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/servizi-per-il-tempo-libero.html",
+          "name": "servizi per il tempo libero",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/mercato-libero-energia.html",
+          "name": "mercato libero energia",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/stampaggio-sotto-vuoto.html",
+          "name": "stampaggio sotto vuoto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/contenitore-grande-in-plastica",
+          "name": "Contenitore Grande in Plastica",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/contenitore-plastica-grande",
+          "name": "contenitore plastica grande",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/pompa-vuoto-ad-anello-liquido.html",
+          "name": "pompa vuoto ad anello liquido",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/gruppi-per-vuoto.html",
+          "name": "gruppi per vuoto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/tende-da-interno-vicino-a-me",
+          "name": "tende da interno vicino a me",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/progettazione-spazi-esterni.html",
+          "name": "progettazione spazi esterni",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/spazi-industriali.html",
+          "name": "spazi industriali",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/spazi-esterni.html",
+          "name": "spazi esterni",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/divano-per-spazi-piccoli",
+          "name": "divano per spazi piccoli",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/spazi-commerciali",
+          "name": "Spazi Commerciali",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/tavoli-per-spazi-piccoli",
+          "name": "Tavoli per spazi piccoli",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/cucine-ikea-piccoli-spazi",
+          "name": "cucine ikea piccoli spazi",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/noleggio-spazi-per-eventi.html",
+          "name": "noleggio spazi per eventi",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

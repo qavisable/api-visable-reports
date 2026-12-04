@@ -1,0 +1,1180 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 162,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestproduct",
+      "slug": "wet-n-wild-makeup",
+      "topic": "Wet n Wild Makeup",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Entdecken Sie eine kuratierte Auswahl an Make-up-Produkten für verschiedene Hauttypen und Anwendungsbereiche. Die angebotenen Artikel umfassen Foundations, Mascara und Pflegesets mit Fokus auf natürliche Inhaltsstoffe und langanhaltende Deckkraft.",
+        "summary": "Die Produktgruppe bietet eine breite Palette an Kosmetikartikeln, von veganer Wimperntusche bis hin zu mineralischen Grundierungen mit UV-Schutz. Viele der angebotenen Produkte setzen auf pflegende Inhaltsstoffe wie Traubenkernöl, Hyaluronsäure oder Bio-Zutaten, die das Hautbild während des Tragens unterstützen. Neben Einzelprodukten sind auch komplette Sets verfügbar, die Pinsel, Schwämme und Make-up-Kombinationen für den täglichen Gebrauch enthalten. Die Sortimente richten sich an Anwender, die Wert auf dermatologisch getestete Qualität und spezifische Effekte wie Volumen, Strahlkraft oder langanhaltenden Halt legen."
+      },
+      "entities": [
+        {
+          "company_id": "3793568",
+          "name": "Kylie Cosmetics by Kylie Jenner - Mascara-Kylie MU - Kylash Pure Volume Mascara 12ml - (MOQ €15, 000+) - EAN: 4064941112686",
+          "cpp_url": "https://www.wlw.de/de/firma/go-pro-now-ltd-22321838",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5a3593c9-c365-4678-a6c5-230c482aa326.jpeg",
+          "city": "Camberley",
+          "country_code": "GB",
+          "country_name": "GB",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 1099,
+          "distribution_area": "International",
+          "distribution_area_label": "",
+          "founding_year": 2011,
+          "employees_label": "5–9",
+          "roles": [
+            "Großhändler"
+          ],
+          "certificates": [
+            "BS EN ISO 9001:2015",
+            "FDA Registration"
+          ],
+          "pitch": "Vegane Mascara mit Traubenkernöl für sofortiges Volumen.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3793568",
+          "description": "Ein hoch bewertetes, sauberes und veganes Make-up-Essential, das sofort Volumen, Länge und langanhaltenden Schwung bietet. Wichtige Vorteile & Leistung - Volumengebende & Hebende Wirkung: Entwickelt, um eine mehrdimensionale Definition aufzubauen, die den Anschein erweckt, deutlich mehr Wimpern mit einem einzigen Wisch zu haben. - Wimpernfreundliche Inhaltsstoffe: Angereichert mit Traubenkernöl und Pro-Vitamin B5, um Ihre Wimpern bei jedem Tragen aktiv zu nähren, zu stärken und zu schützen. -",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/9fa13204-c0cb-4766-9d47-b10d7b9c3a81.png",
+          "pdp_url": "https://www.wlw.de/de/firma/go-pro-now-ltd-22321838/produkte/kylie-cosmetics-by-kylie-jenner-mascara-kylie-mu-kylash-pure-volume-mascara-12ml-37546784",
+          "owner_name": "Go Pro Now Ltd",
+          "owner_company_id": "132204574",
+          "owner_slug": "37546784",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4e77c27c-f5b7-4575-a5cb-c82d9da0dbcb.jpeg",
+              "title": "Das Go Pro Team!"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Camberley",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2011",
+            "Rollen": "Großhändler"
+          },
+          "fit_points": [
+            "Veganes Make-up-Essential mit Traubenkernöl",
+            "Pro-Vitamin B5 für Wimpernpflege",
+            "Sofort Volumen Länge und Schwung"
+          ]
+        },
+        {
+          "company_id": "5083687",
+          "name": "Real Techniques Everyday Essentials Makeup Brush Complete Face Set",
+          "cpp_url": "https://www.wlw.de/de/firma/qogita-22249902",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6b6feed7-ffa6-458f-b610-0cc1d9550fde.gif",
+          "city": "Amsterdam",
+          "country_code": "NL",
+          "country_name": "Niederlande",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2020",
+          "employees_label": "100–199",
+          "roles": [
+            "Großhändler",
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Komplettes Pinselset für tägliche Make-up-Anwendung.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5083687",
+          "description": "Real Techniques Everyday Essentials Makeup Brush Complete Face Set - Makeup, Makeup Pinsel, Pinselsets",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/96789596-1e35-4d6a-8b0b-3f4af50172ef.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/qogita-22249902/produkte/real-techniques-everyday-essentials-makeup-brush-complete-face-set-38777778",
+          "owner_name": "QOGITA",
+          "owner_company_id": "2339661",
+          "owner_slug": "38777778",
+          "sparse_attrs": {
+            "Standort": "Amsterdam",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "2020",
+            "Rollen": "Großhändler, Vertrieb/Händler"
+          },
+          "fit_points": [
+            "Komplettes Gesichtspinsel-Set",
+            "Makeup-Pinsel-Sammlung"
+          ]
+        },
+        {
+          "company_id": "5108761",
+          "name": "Florame Coffret Rituel de Beauté Teint Parfait Bio",
+          "cpp_url": "https://www.wlw.de/de/firma/pharmavance-22350890",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/081c8ba3-b6d5-43d9-827b-7b4d8ba3ecea.jpeg",
+          "city": "PARIS",
+          "country_code": "FR",
+          "country_name": "Frankreich",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2011",
+          "employees_label": "100–199",
+          "roles": [
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Bio BB-Creme mit LSF 20 und Beauty Blender.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5108761",
+          "description": "Florame Coffret Rituel de Beauté Teint Parfait Bio enthält eine BB Creme 5-in-1 und einen Beauty Blender Schwamm. Die BB Creme spendet Feuchtigkeit, gleicht aus, schützt (LSF 20), korrigiert Unreinheiten und bringt den Teint zum Strahlen, formuliert mit Bio-Zutaten und 98 % natürlichen Ursprungs. Der Beauty Blender Schwamm ermöglicht eine perfekte Anwendung, ohne Verschwendung und Rückstände. Geeignet für alle Hauttypen, einschließlich der empfindlichsten. Dermatologisch getestet. Ein komplettes",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/369ca82a-3dec-48d1-8b7a-990b4507575c.png",
+          "pdp_url": "https://www.wlw.de/de/firma/pharmavance-22350890/produkte/florame-coffret-rituel-de-beaut-teint-parfait-bio-38807142",
+          "owner_name": "PHARMAVANCE",
+          "owner_company_id": "138318469",
+          "owner_slug": "38807142",
+          "sparse_attrs": {
+            "Standort": "PARIS",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "2011",
+            "Rollen": "Großhändler"
+          },
+          "fit_points": [
+            "BB Creme mit LSF 20",
+            "Bio-Zutaten zu 98 Prozent natürlich",
+            "Beauty Blender ohne Rückstände"
+          ]
+        },
+        {
+          "company_id": "5731569",
+          "name": "Estee Lauder Double Wear Stay In Place Makeup SPF10 1N1 Ivory Nude 30ml",
+          "cpp_url": "https://www.wlw.de/de/firma/e-a-trade-and-services-b-v-153811656",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d714c4c9-6521-4867-9760-b72126aca79b.png",
+          "city": "Rotterdam",
+          "country_code": "NL",
+          "country_name": "Niederlande",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2025",
+          "employees_label": "20–49",
+          "roles": [
+            "Vertrieb/Händler",
+            "Großhändler",
+            "Dienstleister",
+            "Hersteller",
+            "kundenindividuelle Fertigung"
+          ],
+          "certificates": [],
+          "pitch": "Estee Lauder Foundation mit SPF 10 in Ivory Nude.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5731569",
+          "description": "Estee Lauder Double Wear Stay In Place Makeup SPF10 1N1 Ivory Nude 30ml - Makeup, Teint, Foundation",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f13bd837-c5c1-4980-94c1-4d97e087698b.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/e-a-trade-and-services-b-v-22423044/produkte/estee-lauder-double-wear-stay-in-place-makeup-spf10-1n1-ivory-nude-30ml-39895039",
+          "owner_name": "E&A trade and services B.V.",
+          "owner_company_id": "153811656",
+          "owner_slug": "39895039",
+          "sparse_attrs": {
+            "Standort": "Rotterdam",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2025",
+            "Rollen": "Vertrieb/Händler, Großhändler, Dienstleister, Hersteller, kundenindividuelle Fertigung"
+          },
+          "fit_points": [
+            "Foundation mit SPF 10",
+            "Langanhaltender Stay In Place Effekt"
+          ]
+        },
+        {
+          "company_id": "5094435",
+          "name": "Clinique Even Better Makeup SPF 15 30ml WN 48 Oat",
+          "cpp_url": "https://www.wlw.de/de/firma/fragranta-22241494",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b60f2836-0231-4bbf-b87d-03fe7fc22d4a.jpeg",
+          "city": "Sofia",
+          "country_code": "BG",
+          "country_name": "BG",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "2009",
+          "employees_label": "10–19",
+          "roles": [
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Clinique Foundation mit SPF 15 im Farbton Oat.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5094435",
+          "description": "Clinique Even Better Makeup SPF 15 30ml WN 48 Hafer",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/545c22e2-3d8b-4de0-b8c6-43dd8fbaf094.png",
+          "pdp_url": "https://www.wlw.de/de/firma/fragranta-22241494/produkte/clinique-even-better-makeup-spf-15-30ml-wn-48-oat-38788299",
+          "owner_name": "FRAGRANTA",
+          "owner_company_id": "3553483",
+          "owner_slug": "38788299",
+          "sparse_attrs": {
+            "Standort": "Sofia",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2009",
+            "Rollen": "Großhändler"
+          },
+          "fit_points": [
+            "Makeup mit SPF 15",
+            "Hafer-Tonvariante WN 48"
+          ]
+        },
+        {
+          "company_id": "1704355",
+          "name": "Makeup remove Pads - Reusable makeup remover pads",
+          "cpp_url": "https://www.wlw.de/de/firma/mpm-textiles-hairdressers-clothing-promotional-textiles-2795172",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4184c747-59ad-440b-96cf-f8e4f2e70460.gif",
+          "city": "Guimarães",
+          "country_code": "PT",
+          "country_name": "PT",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1989",
+          "employees_label": "",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Wiederverwendbare Make-up-Entferner-Pads aus Baumwolle.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1704355",
+          "description": "Make-up Entferner-Pads aus Baumwolle",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/97568006-6c9f-11ef-9501-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/mpm-textiles-hairdressers-clothing-promotional-textiles-22128009/produkte/makeup-remove-pads-reusable-makeup-remover-pads-35311589",
+          "owner_name": "MPM TEXTILES - HAIRDRESSERS CLOTHING & PROMOTIONAL TEXTILES",
+          "owner_company_id": "2795172",
+          "owner_slug": "35311589",
+          "sparse_attrs": {
+            "Standort": "Guimarães",
+            "Gegründet": "1989",
+            "Rollen": "Hersteller"
+          },
+          "fit_points": [
+            "Wiederverwendbare Pads aus Baumwolle",
+            "Zum Entfernen von Make-up"
+          ]
+        },
+        {
+          "company_id": "2576491",
+          "name": "Interlook Make-up – luxuriöse Kosmetik für jeden Hauttyp | Grundierungen, Lidschatten & Lippenstifte in Top-Qualität",
+          "cpp_url": "https://www.wlw.de/de/firma/herzig-interlook-ag-1871909",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/54269567-1bcd-4eb6-b4c4-cbeb9b931fde.jpeg",
+          "city": "Aarau",
+          "country_code": "CH",
+          "country_name": "Schweiz",
+          "response_rate_label": "",
+          "response_time": "48–72 Stunden",
+          "response_time_label": "48–72 Stunden",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "1972",
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Interlook Kosmetik mit langanhaltender Deckkraft und Pflege.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2576491",
+          "description": "Mit dem exklusiven Make-up-Sortiment von Interlook bringen Sie Ihre natürliche Ausstrahlung perfekt zur Geltung. Unsere Kollektion umfasst hochwertige Foundations, Lidschatten, Mascara, Blush und Lippenprodukte, die sich durch langanhaltende Deckkraft, intensive Farben und pflegende Formulierungen auszeichnen. Jedes Produkt ist darauf abgestimmt, ein makelloses Ergebnis zu erzielen und Ihrer Haut gleichzeitig Pflege und Schutz zu bieten. Interlook Make-up kombiniert moderne Kosmetiktechnologie",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2556f5a4-a8d1-11f0-8088-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/herzig-interlook-ag-1871909/produkte/interlook-make-up-luxurioese-kosmetik-fuer-jeden-hauttyp-grundierungen-lidschatten-lippenstifte-in-top-qualitaet-36402749",
+          "owner_name": "Herzig Interlook AG",
+          "owner_company_id": "4480713",
+          "owner_slug": "36402749",
+          "sparse_attrs": {
+            "Standort": "Aarau",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1972",
+            "Rollen": "Hersteller, Großhändler"
+          },
+          "fit_points": [
+            "Langanhaltende Deckkraft intensive Farben",
+            "Pflegende Formulierungen für jeden Hauttyp",
+            "Kombination moderner Kosmetiktechnologie"
+          ]
+        },
+        {
+          "company_id": "5101904",
+          "name": "Coffret - Mon kit maquillage green",
+          "cpp_url": "https://www.wlw.de/de/firma/interlac-france-22304774",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/75e8825e-8c15-4075-8201-805fe88568f5.webp",
+          "city": "HINDISHEIM",
+          "country_code": "FR",
+          "country_name": "Frankreich",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1882",
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller",
+            "kundenindividuelle Fertigung",
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "Green Make-up Kit mit Bio-Inhaltsstoffen und Schwamm.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5101904",
+          "description": "Make-up-Set aus einem schwarzen Mascara, einem Make-up-Schwamm und einem getönten Lippenbalsam. Verleiht der Haut ein frisches, strahlendes und natürliches Finish. Der Mascara bietet Volumen, Länge und Intensität dank seiner präzisen Bürste und seiner cremigen Textur; er enthält Bio-Bienenwachs, Jojobaöl, Marulaöl und natürliche Pigmente (9 ml). Der Schwamm ist extrem weich und ideal für die Anwendung von BB-Cremes, Foundations oder Creme-Rouges. Der getönte Lippenbalsam ist mit Sheabutter, Maca",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/39f84fb8-8674-488c-a7b0-63fc90730b39.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/interlac-france-22304774/produkte/coffret-mon-kit-maquillage-green-38801060",
+          "owner_name": "INTERLAC-FRANCE",
+          "owner_company_id": "99418890",
+          "owner_slug": "38801060",
+          "sparse_attrs": {
+            "Standort": "HINDISHEIM",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1882",
+            "Rollen": "Hersteller, kundenindividuelle Fertigung, Dienstleister"
+          },
+          "fit_points": [
+            "Mascara mit Bio-Bienenwachs Jojobaöl",
+            "Weicher Schwamm für BB-Cremes",
+            "Lippenbalsam mit Sheabutter Maca"
+          ]
+        },
+        {
+          "company_id": "2745202",
+          "name": "LADY ESTHER Make-up mit mineralischen Pigmenten und pflegenden Inhaltsstoffen",
+          "cpp_url": "https://www.wlw.de/de/firma/lady-esther-kosmetik-gmbh-346019",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f962e8c6-cd8e-4cac-90fb-2414e83e6a0e.gif",
+          "city": "Bensheim",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1913",
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "Mineralisches Make-up mit Hyaluronsäure und Aloe Vera.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2745202",
+          "description": "Die LADY ESTHER Make-up Serie vereint ästhetische Schönheit mit hautpflegenden Eigenschaften: mineralische Pigmente, lichtreflektierende Partikel und pflegende Inhaltsstoffe wie Hyaluronsäure, Vitamin E und Aloe Vera. Die Produkte sind hautverträglich, nicht komedogen und oft mit UV-Schutz ausgestattet. Umfasst z. B. BB-Creams, Concealer, Puder, Rouge, Mascara und Lippenpflegestifte – für einen natürlichen, frischen Teint und gleichzeitig schützende Pflege während des Tragens.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/bedd391c-5341-11f1-8b83-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/lady-esther-kosmetik-gmbh-346019/produkte/lady-esther-make-up-mit-mineralischen-pigmenten-und-pflegenden-inhaltsstoffen-36523257",
+          "owner_name": "Lady Esther Kosmetik GmbH",
+          "owner_company_id": "172191",
+          "owner_slug": "36523257",
+          "sparse_attrs": {
+            "Standort": "Bensheim",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1913",
+            "Rollen": "Hersteller, Dienstleister"
+          },
+          "fit_points": [
+            "Mineralische Pigmente lichtreflektierende Partikel",
+            "Hyaluronsäure Vitamin E Aloe Vera",
+            "Nicht komedogen oft UV-Schutz"
+          ]
+        },
+        {
+          "company_id": "13b44037-5ccd-51f4-b0ff-187fa0da6b82",
+          "name": "MAKE-UP GLAM LOOK",
+          "cpp_url": "https://www.wlw.de/de/firma/friseurmeisterin-elisabeth-cammerinke-1242315",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bdb6ce6b-0a04-496a-84db-fefefae6fd44.jpeg",
+          "city": "Oelde",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Regional",
+          "distribution_area_label": "",
+          "employees_label": "1-4",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Glam Look Set mit Lidschatten, Kajal und Nagellack.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "13b44037-5ccd-51f4-b0ff-187fa0da6b82",
+          "description": "Magic Shadow 54 Satin Mango Eye Performer Smoky Quartz Automatic Pencil for Eyes K28 Indigo Brilliant Nail Sparkly Melo...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f00ebfd6-529d-11f1-b4ac-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/friseurmeisterin-elisabeth-cammerinke-1242315/produkte/make-up-glam-look-35158637",
+          "owner_name": "Friseurmeisterin Elisabeth Cammerinke",
+          "owner_company_id": "533838",
+          "owner_slug": "friseurmeisterin-elisabeth-cammerinke-1242315",
+          "sparse_attrs": {
+            "Standort": "Oelde, DE",
+            "Mitarbeiter": "1-4",
+            "Liefergebiet": "Regional"
+          },
+          "fit_points": [
+            "Glamour-Look mit Lidschatten Stiften",
+            "Nagellack Brilliance Sparkly Melody"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "3793568",
+            "name": "Kylie Cosmetics by Kylie Jenner - Mascara-Kylie MU - Kylash Pure Volume Mascara 12ml - (MOQ €15, 000+) - EAN: 4064941112686",
+            "paid": true,
+            "owner_company_id": "132204574",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5a3593c9-c365-4678-a6c5-230c482aa326.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/go-pro-now-ltd-22321838",
+            "pdp_url": "https://www.wlw.de/de/firma/go-pro-now-ltd-22321838/produkte/kylie-cosmetics-by-kylie-jenner-mascara-kylie-mu-kylash-pure-volume-mascara-12ml-37546784"
+          },
+          {
+            "company_id": "5083687",
+            "name": "Real Techniques Everyday Essentials Makeup Brush Complete Face Set",
+            "paid": true,
+            "owner_company_id": "2339661",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6b6feed7-ffa6-458f-b610-0cc1d9550fde.gif",
+            "cpp_url": "https://www.wlw.de/de/firma/qogita-22249902",
+            "pdp_url": "https://www.wlw.de/de/firma/qogita-22249902/produkte/real-techniques-everyday-essentials-makeup-brush-complete-face-set-38777778"
+          },
+          {
+            "company_id": "5108761",
+            "name": "Florame Coffret Rituel de Beauté Teint Parfait Bio",
+            "paid": true,
+            "owner_company_id": "138318469",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/081c8ba3-b6d5-43d9-827b-7b4d8ba3ecea.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/pharmavance-22350890",
+            "pdp_url": "https://www.wlw.de/de/firma/pharmavance-22350890/produkte/florame-coffret-rituel-de-beaut-teint-parfait-bio-38807142"
+          }
+        ],
+        "seats": [
+          "3793568",
+          "5083687",
+          "5108761"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Anbieter",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "3793568",
+            "Name": "Kylie Cosmetics by Kylie Jenner - Mascara-Kylie MU - Kylash Pure Volume Mascara 12ml - (MOQ €15, 000+) - EAN: 4064941112686",
+            "Anbieter": "Go Pro Now Ltd",
+            "Standort": "Camberley",
+            "Gegründet": "2011",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Großhändler"
+          },
+          {
+            "company_id": "5083687",
+            "Name": "Real Techniques Everyday Essentials Makeup Brush Complete Face Set",
+            "Anbieter": "QOGITA",
+            "Standort": "Amsterdam",
+            "Gegründet": "2020",
+            "Mitarbeiter": "100–199",
+            "Rollen": "Großhändler, Vertrieb/Händler"
+          },
+          {
+            "company_id": "5108761",
+            "Name": "Florame Coffret Rituel de Beauté Teint Parfait Bio",
+            "Anbieter": "PHARMAVANCE",
+            "Standort": "PARIS",
+            "Gegründet": "2011",
+            "Mitarbeiter": "100–199",
+            "Rollen": "Großhändler"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "3793568",
+            "points": [
+              "Veganes Make-up-Essential mit Traubenkernöl",
+              "Pro-Vitamin B5 für Wimpernpflege",
+              "Sofort Volumen Länge und Schwung"
+            ]
+          },
+          {
+            "company_id": "5083687",
+            "points": [
+              "Komplettes Gesichtspinsel-Set",
+              "Makeup-Pinsel-Sammlung"
+            ]
+          },
+          {
+            "company_id": "5108761",
+            "points": [
+              "BB Creme mit LSF 20",
+              "Bio-Zutaten zu 98 Prozent natürlich",
+              "Beauty Blender ohne Rückstände"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Wenn Sie veganen Wimperntusche mit Nährstoffkomplex suchen",
+          "company_id": "3793568",
+          "name": "Kylie Cosmetics by Kylie Jenner - Mascara-Kylie MU - Kylash Pure Volume Mascara 12ml - (MOQ €15, 000+) - EAN: 4064941112686",
+          "url": "https://www.wlw.de/de/firma/go-pro-now-ltd-22321838",
+          "points": [
+            "Mehrdimensionale Definition für mehr Wimpern",
+            "Traubenkernöl stärkt und schützt aktiv"
+          ]
+        },
+        {
+          "if": "Wenn Sie ein komplettes Bio-Gesichtspflege-Set benötigen",
+          "company_id": "5108761",
+          "name": "Florame Coffret Rituel de Beauté Teint Parfait Bio",
+          "url": "https://www.wlw.de/de/firma/pharmavance-22350890",
+          "points": [
+            "Gleicht aus und korrigiert Unreinheiten",
+            "Spendet Feuchtigkeit für strahlenden Teint"
+          ]
+        },
+        {
+          "if": "Wenn Sie mineralische Foundation mit UV-Schutz bevorzugen",
+          "company_id": "2745202",
+          "name": "LADY ESTHER Make-up mit mineralischen Pigmenten und pflegenden Inhaltsstoffen",
+          "url": "https://www.wlw.de/de/firma/lady-esther-kosmetik-gmbh-346019",
+          "points": [
+            "Hautverträglich und nicht komedogen formuliert",
+            "Schützende Pflege während des Tragens"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Pflegeinhaltsstoffe finden sich in den Make-up-Produkten?",
+          "a": "Je nach Produkt enthalten die Formulierungen Inhaltsstoffe wie Traubenkernöl und Pro-Vitamin B5 zur Stärkung der Wimpern, Hyaluronsäure, Vitamin E und Aloe Vera für die Hautpflege sowie Sheabutter und Maca in Lippenbalsamen."
+        },
+        {
+          "q": "Sind die angebotenen Produkte vegan oder bio-zertifiziert?",
+          "a": "Einige Produkte werden als vegan beworben, wie etwa die Mascara von Kylie Cosmetics. Andere Sets, wie das von Florame, bestehen zu 98 % aus Zutaten natürlichen Ursprungs und enthalten Bio-Inhaltsstoffe."
+        },
+        {
+          "q": "Welcher Sonnenschutz ist in den Make-up-Artikeln integriert?",
+          "a": "Bestimmte Produkte bieten einen integrierten Lichtschutzfaktor: Die BB Creme von Florame enthält LSF 20, während die Foundation von Estee Lauder mit SPF10 ausgestattet ist. Auch einige LADY ESTHER Produkte verfügen über UV-Schutz."
+        },
+        {
+          "q": "Für welche Hauttypen eignen sich die Make-up-Linien?",
+          "a": "Die Produkte decken ein breites Spektrum ab. Das Florame-Set ist für alle Hauttypen einschließlich empfindlicher Haut geeignet und dermatologisch getestet. Die LADY ESTHER Serie ist nicht komedogen und hautverträglich formuliert."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Mascara",
+          "material": "Traubenkernöl, Pro-Vitamin B5",
+          "ideal": "Volumen, Länge und Schwung",
+          "anbieter": "Kylie Cosmetics by Kylie Jenner - Mascara-Kylie MU - Kylash Pure Volume Mascara 12ml - (MOQ €15, 000+) - EAN: 4064941112686",
+          "company_id": "3793568",
+          "pdp_url": "https://www.wlw.de/de/firma/go-pro-now-ltd-22321838/produkte/kylie-cosmetics-by-kylie-jenner-mascara-kylie-mu-kylash-pure-volume-mascara-12ml-37546784"
+        },
+        {
+          "typ": "Makeup-Pinselset",
+          "material": "Nicht spezifiziert",
+          "ideal": "Komplettes Gesicht-Make-up",
+          "anbieter": "Real Techniques Everyday Essentials Makeup Brush Complete Face Set",
+          "company_id": "5083687",
+          "pdp_url": "https://www.wlw.de/de/firma/qogita-22249902/produkte/real-techniques-everyday-essentials-makeup-brush-complete-face-set-38777778"
+        },
+        {
+          "typ": "BB Creme & Beauty Blender Set",
+          "material": "Bio-Zutaten, 98 % natürlichen Ursprungs",
+          "ideal": "Feuchtigkeit, Ausgleich und Schutz (LSF 20)",
+          "anbieter": "Florame Coffret Rituel de Beauté Teint Parfait Bio",
+          "company_id": "5108761",
+          "pdp_url": "https://www.wlw.de/de/firma/pharmavance-22350890/produkte/florame-coffret-rituel-de-beaut-teint-parfait-bio-38807142"
+        },
+        {
+          "typ": "Foundation",
+          "material": "Nicht spezifiziert",
+          "ideal": "Langanhaltendes Teint-Make-up mit SPF10",
+          "anbieter": "Estee Lauder Double Wear Stay In Place Makeup SPF10 1N1 Ivory Nude 30ml",
+          "company_id": "5731569",
+          "pdp_url": "https://www.wlw.de/de/firma/e-a-trade-and-services-b-v-22423044/produkte/estee-lauder-double-wear-stay-in-place-makeup-spf10-1n1-ivory-nude-30ml-39895039"
+        },
+        {
+          "typ": "Make-up Entferner Pads",
+          "material": "Baumwolle",
+          "ideal": "Wiederverwendbare Reinigung",
+          "anbieter": "Makeup remove Pads - Reusable makeup remover pads",
+          "company_id": "1704355",
+          "pdp_url": "https://www.wlw.de/de/firma/mpm-textiles-hairdressers-clothing-promotional-textiles-22128009/produkte/makeup-remove-pads-reusable-makeup-remover-pads-35311589"
+        },
+        {
+          "typ": "Mineralisches Make-up",
+          "material": "Mineralische Pigmente, Hyaluronsäure, Vitamin E, Aloe Vera",
+          "ideal": "Natürlicher Teint, nicht komedogen, UV-Schutz",
+          "anbieter": "LADY ESTHER Make-up mit mineralischen Pigmenten und pflegenden Inhaltsstoffen",
+          "company_id": "2745202",
+          "pdp_url": "https://www.wlw.de/de/firma/lady-esther-kosmetik-gmbh-346019/produkte/lady-esther-make-up-mit-mineralischen-pigmenten-und-pflegenden-inhaltsstoffen-36523257"
+        }
+      ],
+      "norms": {
+        "intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "items": [
+          "BS EN ISO 9001:2015",
+          "FDA Registration"
+        ]
+      },
+      "portfolio": [
+        {
+          "company_id": "3793568",
+          "name": "Kylie Cosmetics by Kylie Jenner - Mascara-Kylie MU - Kylash Pure Volume Mascara 12ml - (MOQ €15, 000+) - EAN: 4064941112686",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4e77c27c-f5b7-4575-a5cb-c82d9da0dbcb.jpeg",
+          "title": "Das Go Pro Team!",
+          "cpp_url": "https://www.wlw.de/de/firma/go-pro-now-ltd-22321838"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "Wet n Wild Makeup",
+        "slug": "wet-n-wild-makeup",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestproduct/wet-n-wild-makeup",
+        "og_title": "Wet n Wild Make-up: B2B-Anbietervergleich 2026",
+        "og_description": "Vergleichen Sie Wet n Wild Make-up Anbieter. Finden Sie geprüfte Lieferanten für Kosmetikprodukte mit schneller Antwortzeit und kontaktieren Sie diese jetzt.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestproduct/wet-n-wild-makeup",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Pflegeinhaltsstoffe finden sich in den Make-up-Produkten?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Je nach Produkt enthalten die Formulierungen Inhaltsstoffe wie Traubenkernöl und Pro-Vitamin B5 zur Stärkung der Wimpern, Hyaluronsäure, Vitamin E und Aloe Vera für die Hautpflege sowie Sheabutter und Maca in Lippenbalsamen."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Sind die angebotenen Produkte vegan oder bio-zertifiziert?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Einige Produkte werden als vegan beworben, wie etwa die Mascara von Kylie Cosmetics. Andere Sets, wie das von Florame, bestehen zu 98 % aus Zutaten natürlichen Ursprungs und enthalten Bio-Inhaltsstoffe."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welcher Sonnenschutz ist in den Make-up-Artikeln integriert?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Bestimmte Produkte bieten einen integrierten Lichtschutzfaktor: Die BB Creme von Florame enthält LSF 20, während die Foundation von Estee Lauder mit SPF10 ausgestattet ist. Auch einige LADY ESTHER Produkte verfügen über UV-Schutz."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Für welche Hauttypen eignen sich die Make-up-Linien?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Produkte decken ein breites Spektrum ab. Das Florame-Set ist für alle Hauttypen einschließlich empfindlicher Haut geeignet und dermatologisch getestet. Die LADY ESTHER Serie ist nicht komedogen und hautverträglich formuliert."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Kylie Cosmetics by Kylie Jenner - Mascara-Kylie MU - Kylash Pure Volume Mascara 12ml - (MOQ €15, 000+) - EAN: 4064941112686",
+                "url": "https://www.wlw.de/de/firma/go-pro-now-ltd-22321838"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Real Techniques Everyday Essentials Makeup Brush Complete Face Set",
+                "url": "https://www.wlw.de/de/firma/qogita-22249902"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Florame Coffret Rituel de Beauté Teint Parfait Bio",
+                "url": "https://www.wlw.de/de/firma/pharmavance-22350890"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Estee Lauder Double Wear Stay In Place Makeup SPF10 1N1 Ivory Nude 30ml",
+                "url": "https://www.wlw.de/de/firma/e-a-trade-and-services-b-v-153811656"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Clinique Even Better Makeup SPF 15 30ml WN 48 Oat",
+                "url": "https://www.wlw.de/de/firma/fragranta-22241494"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Makeup remove Pads - Reusable makeup remover pads",
+                "url": "https://www.wlw.de/de/firma/mpm-textiles-hairdressers-clothing-promotional-textiles-2795172"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Interlook Make-up – luxuriöse Kosmetik für jeden Hauttyp | Grundierungen, Lidschatten & Lippenstifte in Top-Qualität",
+                "url": "https://www.wlw.de/de/firma/herzig-interlook-ag-1871909"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Coffret - Mon kit maquillage green",
+                "url": "https://www.wlw.de/de/firma/interlac-france-22304774"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "LADY ESTHER Make-up mit mineralischen Pigmenten und pflegenden Inhaltsstoffen",
+                "url": "https://www.wlw.de/de/firma/lady-esther-kosmetik-gmbh-346019"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "MAKE-UP GLAM LOOK",
+                "url": "https://www.wlw.de/de/firma/friseurmeisterin-elisabeth-cammerinke-1242315"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Wet n Wild Makeup",
+                "item": "https://www.wlw.de/de/bestproduct/wet-n-wild-makeup"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "Wet n Wild Makeup",
+            "url": ""
+          }
+        ],
+        "title": "Wet n Wild Makeup: B2B-Großhandel & Lieferanten",
+        "description": "Vergleichen Sie Wet n Wild Makeup Großhändler. Finden Sie verifizierte B2B-Partner mit breitem Sortiment und schnellen Lieferzeiten für Ihren Einkauf.",
+        "h1": "Wet n Wild Makeup im B2B-Großhandel"
+      },
+      "products": [
+        {
+          "auction_id": "3793568",
+          "name": "Kylie Cosmetics by Kylie Jenner - Mascara-Kylie MU - Kylash Pure Volume Mascara 12ml - (MOQ €15, 000+) - EAN: 4064941112686",
+          "pdp_url": "https://www.wlw.de/de/firma/go-pro-now-ltd-22321838/produkte/kylie-cosmetics-by-kylie-jenner-mascara-kylie-mu-kylash-pure-volume-mascara-12ml-37546784",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/9fa13204-c0cb-4766-9d47-b10d7b9c3a81.png",
+          "owner_company_id": "132204574",
+          "owner_name": "Go Pro Now Ltd",
+          "owner_slug": "37546784",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Veganes Make-up-Essential mit Traubenkernöl",
+            "Pro-Vitamin B5 für Wimpernpflege",
+            "Sofort Volumen Länge und Schwung"
+          ],
+          "pitch": "Vegane Mascara mit Traubenkernöl für sofortiges Volumen.",
+          "sparse_attrs": {
+            "Standort": "Camberley",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2011",
+            "Rollen": "Großhändler"
+          }
+        },
+        {
+          "auction_id": "5083687",
+          "name": "Real Techniques Everyday Essentials Makeup Brush Complete Face Set",
+          "pdp_url": "https://www.wlw.de/de/firma/qogita-22249902/produkte/real-techniques-everyday-essentials-makeup-brush-complete-face-set-38777778",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/96789596-1e35-4d6a-8b0b-3f4af50172ef.jpeg",
+          "owner_company_id": "2339661",
+          "owner_name": "QOGITA",
+          "owner_slug": "38777778",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Komplettes Gesichtspinsel-Set",
+            "Makeup-Pinsel-Sammlung"
+          ],
+          "pitch": "Komplettes Pinselset für tägliche Make-up-Anwendung.",
+          "sparse_attrs": {
+            "Standort": "Amsterdam",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "2020",
+            "Rollen": "Großhändler, Vertrieb/Händler"
+          }
+        },
+        {
+          "auction_id": "5108761",
+          "name": "Florame Coffret Rituel de Beauté Teint Parfait Bio",
+          "pdp_url": "https://www.wlw.de/de/firma/pharmavance-22350890/produkte/florame-coffret-rituel-de-beaut-teint-parfait-bio-38807142",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/369ca82a-3dec-48d1-8b7a-990b4507575c.png",
+          "owner_company_id": "138318469",
+          "owner_name": "PHARMAVANCE",
+          "owner_slug": "38807142",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "BB Creme mit LSF 20",
+            "Bio-Zutaten zu 98 Prozent natürlich",
+            "Beauty Blender ohne Rückstände"
+          ],
+          "pitch": "Bio BB-Creme mit LSF 20 und Beauty Blender.",
+          "sparse_attrs": {
+            "Standort": "PARIS",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "2011",
+            "Rollen": "Großhändler"
+          }
+        },
+        {
+          "auction_id": "5731569",
+          "name": "Estee Lauder Double Wear Stay In Place Makeup SPF10 1N1 Ivory Nude 30ml",
+          "pdp_url": "https://www.wlw.de/de/firma/e-a-trade-and-services-b-v-22423044/produkte/estee-lauder-double-wear-stay-in-place-makeup-spf10-1n1-ivory-nude-30ml-39895039",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f13bd837-c5c1-4980-94c1-4d97e087698b.jpeg",
+          "owner_company_id": "153811656",
+          "owner_name": "E&A trade and services B.V.",
+          "owner_slug": "39895039",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Foundation mit SPF 10",
+            "Langanhaltender Stay In Place Effekt"
+          ],
+          "pitch": "Estee Lauder Foundation mit SPF 10 in Ivory Nude.",
+          "sparse_attrs": {
+            "Standort": "Rotterdam",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2025",
+            "Rollen": "Vertrieb/Händler, Großhändler, Dienstleister, Hersteller, kundenindividuelle Fertigung"
+          }
+        },
+        {
+          "auction_id": "5094435",
+          "name": "Clinique Even Better Makeup SPF 15 30ml WN 48 Oat",
+          "pdp_url": "https://www.wlw.de/de/firma/fragranta-22241494/produkte/clinique-even-better-makeup-spf-15-30ml-wn-48-oat-38788299",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/545c22e2-3d8b-4de0-b8c6-43dd8fbaf094.png",
+          "owner_company_id": "3553483",
+          "owner_name": "FRAGRANTA",
+          "owner_slug": "38788299",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Makeup mit SPF 15",
+            "Hafer-Tonvariante WN 48"
+          ],
+          "pitch": "Clinique Foundation mit SPF 15 im Farbton Oat.",
+          "sparse_attrs": {
+            "Standort": "Sofia",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2009",
+            "Rollen": "Großhändler"
+          }
+        },
+        {
+          "auction_id": "1704355",
+          "name": "Makeup remove Pads - Reusable makeup remover pads",
+          "pdp_url": "https://www.wlw.de/de/firma/mpm-textiles-hairdressers-clothing-promotional-textiles-22128009/produkte/makeup-remove-pads-reusable-makeup-remover-pads-35311589",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/97568006-6c9f-11ef-9501-0a58a9feac02.jpeg",
+          "owner_company_id": "2795172",
+          "owner_name": "MPM TEXTILES - HAIRDRESSERS CLOTHING & PROMOTIONAL TEXTILES",
+          "owner_slug": "35311589",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Wiederverwendbare Pads aus Baumwolle",
+            "Zum Entfernen von Make-up"
+          ],
+          "pitch": "Wiederverwendbare Make-up-Entferner-Pads aus Baumwolle.",
+          "sparse_attrs": {
+            "Standort": "Guimarães",
+            "Gegründet": "1989",
+            "Rollen": "Hersteller"
+          }
+        },
+        {
+          "auction_id": "2576491",
+          "name": "Interlook Make-up – luxuriöse Kosmetik für jeden Hauttyp | Grundierungen, Lidschatten & Lippenstifte in Top-Qualität",
+          "pdp_url": "https://www.wlw.de/de/firma/herzig-interlook-ag-1871909/produkte/interlook-make-up-luxurioese-kosmetik-fuer-jeden-hauttyp-grundierungen-lidschatten-lippenstifte-in-top-qualitaet-36402749",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2556f5a4-a8d1-11f0-8088-0a58a9feac02.jpeg",
+          "owner_company_id": "4480713",
+          "owner_name": "Herzig Interlook AG",
+          "owner_slug": "36402749",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Langanhaltende Deckkraft intensive Farben",
+            "Pflegende Formulierungen für jeden Hauttyp",
+            "Kombination moderner Kosmetiktechnologie"
+          ],
+          "pitch": "Interlook Kosmetik mit langanhaltender Deckkraft und Pflege.",
+          "sparse_attrs": {
+            "Standort": "Aarau",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1972",
+            "Rollen": "Hersteller, Großhändler"
+          }
+        },
+        {
+          "auction_id": "5101904",
+          "name": "Coffret - Mon kit maquillage green",
+          "pdp_url": "https://www.wlw.de/de/firma/interlac-france-22304774/produkte/coffret-mon-kit-maquillage-green-38801060",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/39f84fb8-8674-488c-a7b0-63fc90730b39.jpeg",
+          "owner_company_id": "99418890",
+          "owner_name": "INTERLAC-FRANCE",
+          "owner_slug": "38801060",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Mascara mit Bio-Bienenwachs Jojobaöl",
+            "Weicher Schwamm für BB-Cremes",
+            "Lippenbalsam mit Sheabutter Maca"
+          ],
+          "pitch": "Green Make-up Kit mit Bio-Inhaltsstoffen und Schwamm.",
+          "sparse_attrs": {
+            "Standort": "HINDISHEIM",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1882",
+            "Rollen": "Hersteller, kundenindividuelle Fertigung, Dienstleister"
+          }
+        },
+        {
+          "auction_id": "2745202",
+          "name": "LADY ESTHER Make-up mit mineralischen Pigmenten und pflegenden Inhaltsstoffen",
+          "pdp_url": "https://www.wlw.de/de/firma/lady-esther-kosmetik-gmbh-346019/produkte/lady-esther-make-up-mit-mineralischen-pigmenten-und-pflegenden-inhaltsstoffen-36523257",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/bedd391c-5341-11f1-8b83-0a58a9feac02.jpeg",
+          "owner_company_id": "172191",
+          "owner_name": "Lady Esther Kosmetik GmbH",
+          "owner_slug": "36523257",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Mineralische Pigmente lichtreflektierende Partikel",
+            "Hyaluronsäure Vitamin E Aloe Vera",
+            "Nicht komedogen oft UV-Schutz"
+          ],
+          "pitch": "Mineralisches Make-up mit Hyaluronsäure und Aloe Vera.",
+          "sparse_attrs": {
+            "Standort": "Bensheim",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1913",
+            "Rollen": "Hersteller, Dienstleister"
+          }
+        },
+        {
+          "auction_id": "13b44037-5ccd-51f4-b0ff-187fa0da6b82",
+          "name": "MAKE-UP GLAM LOOK",
+          "pdp_url": "https://www.wlw.de/de/firma/friseurmeisterin-elisabeth-cammerinke-1242315/produkte/make-up-glam-look-35158637",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f00ebfd6-529d-11f1-b4ac-0a58a9feac02.jpeg",
+          "owner_company_id": "533838",
+          "owner_name": "Friseurmeisterin Elisabeth Cammerinke",
+          "owner_slug": "friseurmeisterin-elisabeth-cammerinke-1242315",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Glamour-Look mit Lidschatten Stiften",
+            "Nagellack Brilliance Sparkly Melody"
+          ],
+          "pitch": "Glam Look Set mit Lidschatten, Kajal und Nagellack.",
+          "sparse_attrs": {
+            "Standort": "Oelde, DE",
+            "Mitarbeiter": "1-4",
+            "Liefergebiet": "Regional"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/de/showroom/wet-blasting",
+          "name": "Wet Blasting",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/haargel-wet-look-rossmann",
+          "name": "haargel wet look rossmann",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/ac-shimmer-luxury-body-cream",
+          "name": "ac shimmer luxury body cream",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/permanent-make-up",
+          "name": "Permanent Make-Up",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/hair-styling-gel-wax",
+          "name": "Hair Styling Gel Wax",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/korean-lash-lifting-set",
+          "name": "korean lash lifting set",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/korean-lash-lifting",
+          "name": "korean lash lifting",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/natural-cosmetics",
+          "name": "Natural Cosmetics",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/korean-skincare-for-oily-skin",
+          "name": "Korean skincare for oily skin",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/douglas-make-up-bag",
+          "name": "douglas make up bag",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/melting-cleansing-balm",
+          "name": "Melting Cleansing Balm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/nail-polish-remover",
+          "name": "Nail Polish Remover",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/nivea-natural-balance-body-lotion",
+          "name": "nivea natural balance body lotion",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/eyeliner",
+          "name": "eyeliner",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/make-up-und-hair-styling-fuer-film-buehne-und-laufsteg",
+          "name": "make up und hair styling fuer film buehne und laufsteg",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/best-korean-moisturizer-for-combination-skin",
+          "name": "best korean moisturizer for combination skin",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/gewuerzmischung-fuer-wild",
+          "name": "gewuerzmischung fuer wild",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/mascara-fuer-sensible-augen",
+          "name": "mascara fuer sensible augen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/beauty-maske",
+          "name": "beauty maske",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/wimperntusche",
+          "name": "wimperntusche",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

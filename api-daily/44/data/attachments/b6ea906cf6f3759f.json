@@ -1,0 +1,927 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 160,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestsupplier",
+      "slug": "tinware-and-tin-direct",
+      "topic": "Tinware and Tin Direct",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "HEVER D.O.O. ZAGREB destaca por su respuesta del 100% y soluciones de mobiliario para hostelería en Europa. Feinhütte Halsbrücke GmbH ofrece metales puros de alta calidad con más de 400 años de historia industrial. Inter-Pack suministra embalajes de cartón personalizados certificados con ISO 9001:2015 y FSC.",
+        "summary": "La categoría reúne proveedores especializados en productos de hojalata, metalistería y embalajes asociados, operando desde Alemania, Croacia, Países Bajos, Polonia y Turquía. Las empresas ofrecen roles que van desde la fabricación directa hasta la distribución mayorista internacional, con tiempos de respuesta que oscilan entre el 58% y el 100%. Se observan certificaciones clave como ISO 9001:2015, CE-Kennzeichnung y FSC, garantizando estándares de calidad y sostenibilidad en sus procesos productivos."
+      },
+      "entities": [
+        {
+          "company_id": "22251607",
+          "name": "TINWARE DIRECT ES",
+          "cpp_url": "https://www.europages.es/es/company/tinware-direct-es-22251607",
+          "logo_url": "",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "",
+          "paid": false,
+          "src": "deapi",
+          "description": "",
+          "homepage": "",
+          "fit_points": [],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/tinware-direct-es-22251607"
+        },
+        {
+          "company_id": "22112211",
+          "name": "TINWARE DIRECT DEUTSCHLAND",
+          "cpp_url": "https://www.europages.es/es/company/tinware-direct-deutschland-22112211",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/100e495c-5a98-4a85-b1b0-2070d6c7d806.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Soluciones embalaje latón diseñadas para conectar producto con consumidores punto venta.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Para crear soluciones de embalaje hermosas, desarrolladas en torno a su producto y valores de marca únicos, y diseñadas para asegurar que su producto conecte con los consumidores en el punto de venta. En todo momento, nuestro objetivo es superar sus expectativas, ofreciendo un servicio al cliente inigualable y un compromiso con el éxito de su producto. Nos enorgullecemos de ofrecer un servicio sin igual a nuestros clientes desde la consulta hasta la entrega y más allá. Nos importa nuestros clientes y creemos en hacer un esfuerzo adicional para garantizar que las soluciones de embalaje siempr",
+          "homepage": "",
+          "fit_points": [
+            "Soluciones de embalaje centradas en marca",
+            "Diseño para conexión punto venta",
+            "Servicio integral desde consulta entrega"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/eee11355-0f06-4dbc-9b2c-afdd81438e6e.jpeg",
+              "title": "Botellas de aluminio"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6cbb3179-4666-4b7e-9313-061928d20bd0.jpeg",
+              "title": "Botellas de tapa de rosca de aluminio en plata y negro"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9126379c-f84a-4448-a861-3e64f3715161.jpeg",
+              "title": "Lata rectangular plateada"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/007f7466-94ac-4013-bb1a-1caef413b392.jpeg",
+              "title": "Latas de viaje redondas sin costura en plata y oro con tapa deslizante sólida"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/tinware-direct-deutschland-22112211"
+        },
+        {
+          "company_id": "22087538",
+          "name": "TINWARE DIRECT FRANCE",
+          "cpp_url": "https://www.europages.es/es/company/tinware-direct-france-22087538",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3b8fbaf9-6006-4569-9294-bb16bc543717.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "",
+          "paid": false,
+          "src": "deapi",
+          "description": "Para crear soluciones de embalaje, desarrolladas en torno a su producto y valores de marca únicos, diseñadas para garantizar que su producto conecte con los consumidores en el punto de venta. En todo momento, nuestro objetivo es superar sus expectativas ofreciendo un servicio al cliente inigualable y un compromiso con el éxito de su producto. Aspiramos a destacar con nuestro excelente servicio al cliente y embalajes dirigidos al usuario final. En última instancia, nuestra satisfacción laboral proviene del lanzamiento y la recepción exitosos de un producto para el cual hemos proporcionado el",
+          "homepage": "",
+          "fit_points": [
+            "Embalajes orientados usuario final",
+            "Desarrollo basado valores marca",
+            "Enfoque éxito lanzamiento producto"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/tinware-direct-france-22087538"
+        },
+        {
+          "company_id": "1497398",
+          "name": "c:met GmbH",
+          "cpp_url": "https://www.europages.es/es/company/cmet-gmbh-1497398",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a88801bd-c0a8-4275-b164-d0282c9bcf4b.jpeg",
+          "city": "Wendelstein",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 0.63,
+          "response_rate_label": "63 %",
+          "response_time": "> 72 horas",
+          "response_time_label": "> 72 horas",
+          "product_count": 19,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2007,
+          "employees_label": "5–9",
+          "roles": [
+            "Mayorista",
+            "Distribuidor",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "c:met GmbH es una empresa comercial centrada en el comercio de aleaciones de estaño y chapas de aluminio recubiertas de cobre. Como cliente, puede beneficiarse de la amplia experiencia y los sólidos conocimientos metalúrgicos de nuestros empleados. Contamos con procesos de fabricación y métodos de análisis de última generación en instalaciones de producción certificadas según los más recientes estándares de calidad. Le ofrecemos el metal tanto como materia prima, como también procesado en forma de semielaborado en diversas formas de entrega. Disponemos de una amplia selección de productos que cumplen con los más altos requisitos de calidad. Los métodos de fabricación más modernos garantizan una calidad constante y la máxima pureza. Nuestras materias primas y aleaciones se fabrican de acuerdo con las normas EN actuales o según sus propias especificaciones y áreas de aplicación. Para poder ofrecerle siempre precios justos, estos se basan diariamente en las cotizaciones de metales y divisas vigentes. Con gusto también le apoyamos en la cobertura de sus necesidades de material en los mercados internacionales de materias primas.",
+          "homepage": "http://www.cmet.de/",
+          "fit_points": [
+            "Comercio aleaciones estaño cobre",
+            "Chapas aluminio recubiertas",
+            "Materia prima y semielaborados"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9de28ada-11a8-40da-ad05-aa7db5a60db4.jpeg",
+              "title": "Plomo, Plomo Duro, Plomo Blando"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8beb0fe4-0ad8-4224-a754-a8d261f3322b.jpeg",
+              "title": "Alambre de soldadura, alambre de estaño"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/542660dd-3555-44ce-9fda-ecd30f968abd.jpeg",
+              "title": "Barras redondas, estaño barras de estaño"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cf3d14f3-d05a-4926-82a0-01210685e183.jpeg",
+              "title": "Wismut Antimonio"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/cmet-gmbh-1497398"
+        },
+        {
+          "company_id": "22349537",
+          "name": "Sevotrans GmbH",
+          "cpp_url": "https://www.europages.es/es/company/sevotrans-gmbh-22349537",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/41c042df-7d32-48c0-8a7f-22fdaf50bdd1.png",
+          "city": "Brand-Erbisdorf",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "24–48 horas",
+          "response_time_label": "24–48 horas",
+          "product_count": 16,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2007,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricante",
+            "Mayorista",
+            "Distribuidor"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Sevotrans GmbH – Su experto en estaño, aleaciones de plomo y soluciones de reciclaje La Sevotrans GmbH representa décadas de experiencia en la fabricación y procesamiento de aleaciones de estaño y plomo. Cerca de la histórica ciudad minera de Freiberg, combinamos know-how metalúrgico con tecnología de vanguardia para ofrecer a nuestros clientes de la industria, la artesanía y la tecnología médica productos de primera calidad. Ya sea alambre de soldadura, soldadura en tubo, ánodos o aleaciones especiales personalizadas, producimos exactamente según sus requisitos y de acuerdo con los estándares de la DIN EN ISO 9453. Como fabricante y no como comerciante, nuestros clientes se benefician de la máxima flexibilidad, tiempos de respuesta cortos y precios atractivos. Desde pedidos grandes en toneladas hasta series pequeñas individuales, realizamos prácticamente cualquier forma y cantidad deseada. Además, nos comprometemos activamente con la sostenibilidad a través del reciclaje de chatarra de estaño y plomo. Al recuperar materias primas valiosas, contribuimos juntos a un futuro que conserve los recursos. Apueste por la calidad, la precisión y la fiabilidad: apueste por Sevotrans GmbH. ¡Contáctenos hoy mismo y convénzase de nuestra competencia y capacidad!",
+          "homepage": "https://www.sevotrans.de/",
+          "fit_points": [
+            "Aleaciones estaño plomo reciclaje",
+            "Alambre soldadura ánodos especiales",
+            "Industria artesanía tecnología médica"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7907398e-9c8d-4e26-8fbb-282bbc9d49bd.png",
+              "title": "Estaño y ánodos directamente del fabricante"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1f2e4bf2-86b9-4d3d-b8c3-1d0df25df686.png",
+              "title": "Aleaciones certificadas ISO 9453"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/742f483f-26cf-4f0e-a431-2eaf22db3ea0.png",
+              "title": "Reciclaje de chatarra de estaño y plomo"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e21930be-68da-4bfd-9aa7-610c16931c63.png",
+              "title": "Aleaciones de estaño según DIN EN ISO 9453"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/sevotrans-gmbh-22349537"
+        },
+        {
+          "company_id": "12556",
+          "name": "high-pack e.K.",
+          "cpp_url": "https://www.europages.es/es/company/high-pack-ek-946818",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b09ffc08-4038-4921-8f25-f17bd80b1154.png",
+          "city": "Ahrweiler",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2002,
+          "employees_label": "5–9",
+          "roles": [
+            "Servicio",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Distribución de envases de metal y plástico. Barriles de acero y plástico, barriles de recuperación, contenedores IBC, bidones, accesorios, productos de film, cintas adhesivas, cartones, sacos de papel, envases pequeños. high-pack se especializa en la distribución de envases de metal y plástico. Nuestro programa principal: barriles, IBC, bidones y accesorios relacionados, así como productos de film complementarios. Con gusto discutiremos con usted los detalles sobre la solución de embalaje que busca y le presentaremos posteriormente una oferta personalizada.",
+          "homepage": "http://www.high-pack.de/",
+          "fit_points": [
+            "Distribución envases metal plástico",
+            "Barriles IBC bidones accesorios",
+            "Productos film cintas adhesivas"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/high-pack-ek-946818"
+        },
+        {
+          "company_id": "1097712",
+          "name": "Know How International GmbH",
+          "cpp_url": "https://www.europages.es/es/company/know-how-international-gmbh-1807497",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9ebfe57a-6cb5-4469-a89d-bae918ec6253.jpeg",
+          "city": "Hirschau",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1998,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [
+            "BSCI",
+            "GOTS",
+            "LFGB",
+            "SEDEX/SMETA Ethical Conformity",
+            "EcoVadis",
+            "DIN EN ISO 9001",
+            "FSC"
+          ],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fabricante de latas de metal / envases de metal, latas, latas de té, latas de bombones, latas de café, latas de galletas, latas de joyería, letreros de metal, latas publicitarias, personalizaciones y Fabricante de cajas de cartón plegables, cajas de embalaje. Muestre su producto desde su mejor ángulo. ¿Cómo hacerlo? Con el envase de metal o la caja plegable adecuada. Porque esto determina en gran medida si su mercancía encontrará su camino hacia el carrito de compras o no. Con nuestras elegantes latas de joyería de alta calidad, presentará sus productos de manera efectiva, mejorará su imagen y, de este modo, impulsará las ventas. Por cierto: nuestras latas de metal no solo lucen geniales, sino que un envase de metal también ofrece una protección óptima para el transporte, es apto para alimentos y especialmente duradero. ¡Un verdadero multitalento! Envases de metal y cajas plegables personalizadas Gracias a la posibilidad de personalización de latas, las latas de metal y las cajas de cartón de alta calidad se pueden transformar rápidamente en pequeñas obras de arte, personalizadas en forma y color. Así obtendrá envases de latas o cajas plegables originales, que también brindarán a sus clientes una larga satisfacción. Por supuesto, estamos a su disposición desde la consulta hasta la entrega de su envase personalizado. Con gusto lo visitamos directamente en su ubicación y le presentamos una selección de opciones personalizadas. Así es como encontrará más fácilmente la solución de embalaje que mejor se adapte a su proyecto.",
+          "homepage": "https://www.die-dose.de/",
+          "fit_points": [
+            "Fabricante latas metal té café",
+            "Cajas cartón plegables personalizadas",
+            "Letreros publicitarios alta calidad"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/know-how-international-gmbh-1807497"
+        },
+        {
+          "company_id": "892456",
+          "name": "art service form metall GmbH",
+          "cpp_url": "https://www.europages.es/es/company/art-service-form-metall-gmbh-950418",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4e3c824f-ee18-4f2e-8416-f39881df2dae.jpeg",
+          "city": "Dresden",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1920,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Enfocamos en la ejecución artesanal perfecta de diseños de formas acabadas, preferiblemente con metal. Implementación de diseños, venta de nuestros propios productos de diseño. Con una gran experiencia en el procesamiento de metales, destreza artesanal y equipamiento moderno, fabricamos piezas únicas y productos en serie mecanizados, desde simples discos hasta piezas personalizadas. ¡Siempre con la máxima precisión y mayor resistencia en comparación con el material original! Para ello, utilizamos el procedimiento de \"Metalldrückverfahren\", que permite una conformación de metal no cortante en diversas formas simétricas rotacionales. La elaboración de metales es un proveedor importante para la industria y, al mismo tiempo, de gran relevancia en el ámbito de los bienes de consumo y objetos de arte. A través de nuestro procedimiento especial, el \"Metalldrücken\", podemos fabricar de manera precisa y económica tanto piezas de estampado como prototipos y series pequeñas, así como también en series medias. El compromiso conjunto, la combinación de fortalezas individuales y el desarrollo de soluciones específicas determinan el trabajo en nuestra metalúrgica y la colaboración con nuestros clientes. Benefíciese de nuestra flexibilidad, calidad profesional y alta eficiencia.",
+          "homepage": "http://www.as-formmetall.de/",
+          "fit_points": [
+            "Conformación metal no cortante",
+            "Procedimiento Metalldrückverfahren precisión",
+            "Piezas únicas serie mecanizados"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/art-service-form-metall-gmbh-950418"
+        },
+        {
+          "company_id": "389927",
+          "name": "LITALSA",
+          "cpp_url": "https://www.europages.es/LITALSA/ESP196528-000020484001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fd510ad4-3d66-4c23-b94c-aa68eb3767dc.gif",
+          "city": "Oyón-Alava",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "founding_year": 1972,
+          "employees_label": "",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Impresión y barnizado de calidad para envases y otros productos de metal. Desde la clásica lata de conservas para alimentación, a envases de aerosol, envases decorativos, etc. Proveedor de: impresión: litografía, arte y galerías de arte, impresión en metal, impresión en envases metálicos, litografía en metal, barnizado de metal, planchas metálicas, litografía…",
+          "homepage": "http://www.litalsa.es/",
+          "fit_points": [
+            "Impresión litografía barnizado metal",
+            "Envases aerosol decorativos alimentación",
+            "Planchas metálicas impresión calidad"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/LITALSA/ESP196528-000020484001.html"
+        },
+        {
+          "company_id": "12472",
+          "name": "Zinn-Gießerei-Göhler Inh. Janek Göhler",
+          "cpp_url": "https://www.europages.es/es/company/zinn-giesserei-goehler-inh-janek-goehler-20002439",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/28a6e6be-dcd9-42cf-9617-c42c177f55bf.png",
+          "city": "Freital",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2019,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida",
+            "Distribuidor"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "ZGG es el comerciante de metales y artículos de fundición. Nos hemos especializado en la venta al por menor y al por mayor de metales no ferrosos, aleaciones y artículos de fundición. Nuestra gama de metales incluye estaño, bismuto, antimonio, plomo, zinc, aluminio, cobre, indio, galio, germanio y otros metales según las necesidades del cliente. Los artículos de fundición que ofrecemos van desde arenas de moldeo, silicona para moldes, cucharas de fundición y cajas de moldeo hasta aditivos para fundiciones. Exigimos altos estándares de calidad en nuestros productos. Como comerciantes especializados, somos su fuente confiable para metales y artículos de fundición de todo tipo. Nuestro objetivo es ampliar continuamente la gama de productos, ofreciéndole mercancías de alta calidad a precios justos. Siempre estamos dispuestos a responder sus preguntas. Así, intentamos ser un socio confiable a largo plazo para la amplia gama de clientes comerciales, privados e institucionales de nuestra empresa. Cada artículo de nuestro surtido también puede ser entregado en otras formas y en pequeñas cantidades. Para ello, estamos a su disposición en cualquier momento a través de nuestro formulario de contacto. Por ejemplo, puede encontrar bismuto en forma de pellets, trozos y lingotes para compra inmediata. Los lingotes de 25 kg de estaño puro se entregan bajo pedido. No dude en comunicarnos su necesidad exacta y recibirá una oferta de nuestra parte en breve. Para cualquier pregunta al respecto, estamos a su disposición en cualquier momento.",
+          "homepage": "https://zinn-giesserei-goehler.com/",
+          "fit_points": [
+            "Venta metales no ferrosos",
+            "Estaño bismuto antimonio zinc",
+            "Artículos fundición moldes aditivos"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CIF"
+          },
+          "pdp_url": "https://www.europages.es/es/company/zinn-giesserei-goehler-inh-janek-goehler-20002439"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "1497398",
+            "name": "c:met GmbH",
+            "paid": true,
+            "owner_company_id": "2083428",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a88801bd-c0a8-4275-b164-d0282c9bcf4b.jpeg",
+            "cpp_url": "https://www.europages.es/es/company/cmet-gmbh-1497398"
+          },
+          {
+            "company_id": "22349537",
+            "name": "Sevotrans GmbH",
+            "paid": true,
+            "owner_company_id": "22349537",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/41c042df-7d32-48c0-8a7f-22fdaf50bdd1.png",
+            "cpp_url": "https://www.europages.es/es/company/sevotrans-gmbh-22349537"
+          },
+          {
+            "company_id": "12556",
+            "name": "high-pack e.K.",
+            "paid": true,
+            "owner_company_id": "12556",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b09ffc08-4038-4921-8f25-f17bd80b1154.png",
+            "cpp_url": "https://www.europages.es/es/company/high-pack-ek-946818"
+          }
+        ],
+        "seats": [
+          "1497398",
+          "22349537",
+          "12556"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certificados",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasa de respuesta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tiempo de respuesta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Productos",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona de suministro",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "1497398",
+            "Name": "c:met GmbH",
+            "Standort (Ort, Land)": "Wendelstein, Alemania",
+            "Zertifikate": [],
+            "Antwortquote": "63 %",
+            "Antwortzeit": "> 72 horas",
+            "Produkte": 19,
+            "Liefergebiet": "Internacional",
+            "Gegründet": 2007,
+            "Rollen": [
+              "Mayorista",
+              "Distribuidor",
+              "Servicio"
+            ]
+          },
+          {
+            "company_id": "22349537",
+            "Name": "Sevotrans GmbH",
+            "Standort (Ort, Land)": "Brand-Erbisdorf, Alemania",
+            "Zertifikate": [
+              "DIN EN ISO 9001:2015"
+            ],
+            "Antwortquote": "100 %",
+            "Antwortzeit": "24–48 horas",
+            "Produkte": 16,
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2007,
+            "Rollen": [
+              "Fabricante",
+              "Mayorista",
+              "Distribuidor"
+            ]
+          },
+          {
+            "company_id": "12556",
+            "Name": "high-pack e.K.",
+            "Standort (Ort, Land)": "Ahrweiler, Alemania",
+            "Zertifikate": [],
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2002,
+            "Rollen": [
+              "Servicio",
+              "Distribuidor",
+              "Mayorista"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "1497398",
+            "points": [
+              "Comercio aleaciones estaño cobre",
+              "Chapas aluminio recubiertas",
+              "Materia prima y semielaborados"
+            ]
+          },
+          {
+            "company_id": "22349537",
+            "points": [
+              "Aleaciones estaño plomo reciclaje",
+              "Alambre soldadura ánodos especiales",
+              "Industria artesanía tecnología médica"
+            ]
+          },
+          {
+            "company_id": "12556",
+            "points": [
+              "Distribución envases metal plástico",
+              "Barriles IBC bidones accesorios",
+              "Productos film cintas adhesivas"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Necesito latas decorativas personalizadas para té, café o bombones",
+          "company_id": "1097712",
+          "name": "Know How International GmbH",
+          "url": "https://www.europages.es/es/company/know-how-international-gmbh-1807497",
+          "points": [
+            "Latas de joyería y galletas",
+            "Personalizaciones elegantes punto venta"
+          ]
+        },
+        {
+          "if": "Busco metales no ferrosos como estaño, bismuto o antimonio",
+          "company_id": "12472",
+          "name": "Zinn-Gießerei-Göhler Inh. Janek Göhler",
+          "url": "https://www.europages.es/es/company/zinn-giesserei-goehler-inh-janek-goehler-20002439",
+          "points": [
+            "Comercio al por mayor menor",
+            "Indio galio germanio cobre"
+          ]
+        },
+        {
+          "if": "Requiero impresión litográfica y barnizado en envases metálicos",
+          "company_id": "389927",
+          "name": "LITALSA",
+          "url": "https://www.europages.es/LITALSA/ESP196528-000020484001.html",
+          "points": [
+            "Arte galerías impresión metal",
+            "Barnizado calidad planchas metálicas"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué certificados tienen los proveedores?",
+          "a": "Know How International GmbH cuenta con 7 certificados, entre ellos BSCI, GOTS, LFGB."
+        },
+        {
+          "q": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+          "a": "Sevotrans GmbH tiene una tasa de respuesta del 100 %."
+        },
+        {
+          "q": "¿De dónde vienen los proveedores?",
+          "a": "Los proveedores provienen de Alemania (8), Países Bajos (3), España (1), HR (1), TR (1), Polonia (1)."
+        },
+        {
+          "q": "¿Cómo se seleccionan los proveedores?",
+          "a": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22112211",
+          "name": "TINWARE DIRECT DEUTSCHLAND",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/eee11355-0f06-4dbc-9b2c-afdd81438e6e.jpeg",
+          "title": "Botellas de aluminio",
+          "cpp_url": "https://www.europages.es/es/company/tinware-direct-deutschland-22112211"
+        },
+        {
+          "company_id": "1497398",
+          "name": "c:met GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9de28ada-11a8-40da-ad05-aa7db5a60db4.jpeg",
+          "title": "Plomo, Plomo Duro, Plomo Blando",
+          "cpp_url": "https://www.europages.es/es/company/cmet-gmbh-1497398"
+        },
+        {
+          "company_id": "22349537",
+          "name": "Sevotrans GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7907398e-9c8d-4e26-8fbb-282bbc9d49bd.png",
+          "title": "Estaño y ánodos directamente del fabricante",
+          "cpp_url": "https://www.europages.es/es/company/sevotrans-gmbh-22349537"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "Tinware and Tin Direct",
+        "slug": "tinware-and-tin-direct",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestsupplier/tinware-and-tin-direct",
+        "og_title": "Proveedores de Hojalata y Envases: Comparativa 2026",
+        "og_description": "Compare proveedores de hojalata. Certificados como ISO 9001 y EcoVadis garantizan calidad en embalajes metálicos para su empresa B2B. Solicite ofertas.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestsupplier/tinware-and-tin-direct",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué certificados tienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Know How International GmbH cuenta con 7 certificados, entre ellos BSCI, GOTS, LFGB."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sevotrans GmbH tiene una tasa de respuesta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿De dónde vienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los proveedores provienen de Alemania (8), Países Bajos (3), España (1), HR (1), TR (1), Polonia (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se seleccionan los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "TINWARE DIRECT ES",
+                "url": "https://www.europages.es/es/company/tinware-direct-es-22251607"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "TINWARE DIRECT DEUTSCHLAND",
+                "url": "https://www.europages.es/es/company/tinware-direct-deutschland-22112211"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "TINWARE DIRECT FRANCE",
+                "url": "https://www.europages.es/es/company/tinware-direct-france-22087538"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "c:met GmbH",
+                "url": "https://www.europages.es/es/company/cmet-gmbh-1497398"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Sevotrans GmbH",
+                "url": "https://www.europages.es/es/company/sevotrans-gmbh-22349537"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "high-pack e.K.",
+                "url": "https://www.europages.es/es/company/high-pack-ek-946818"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Know How International GmbH",
+                "url": "https://www.europages.es/es/company/know-how-international-gmbh-1807497"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "art service form metall GmbH",
+                "url": "https://www.europages.es/es/company/art-service-form-metall-gmbh-950418"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "LITALSA",
+                "url": "https://www.europages.es/LITALSA/ESP196528-000020484001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Zinn-Gießerei-Göhler Inh. Janek Göhler",
+                "url": "https://www.europages.es/es/company/zinn-giesserei-goehler-inh-janek-goehler-20002439"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Tinware and Tin Direct",
+                "item": "https://www.europages.es/es/bestsupplier/tinware-and-tin-direct"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "Tinware and Tin Direct",
+            "url": ""
+          }
+        ],
+        "title": "Proveedores de Hojalata y Estaño Directo 2026",
+        "description": "Compare proveedores de hojalata y estaño. Con certificaciones ISO y CE en DE, NL y TR. Solicite cotizaciones para su compra industrial hoy mismo.",
+        "h1": "Proveedores de Hojalata y Estaño"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/es/bestproduct/tinware-and-tin-direct",
+          "name": "Tinware and Tin Direct",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/dermalogica-daily-microfoliant",
+          "name": "dermalogica daily microfoliant",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/yamaha-xsr-900",
+          "name": "yamaha xsr 900",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/ladl-parkside-waschsauger",
+          "name": "ladl parkside waschsauger",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/aquasource-hyalu-plump-gel",
+          "name": "aquasource hyalu plump gel",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/royal-canin-hypoallergenic-small-dog",
+          "name": "royal canin hypoallergenic small dog",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/log-stica-nordlogway",
+          "name": "Logística Nordlogway",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/l-oreal-elvive-glycolic-gloss",
+          "name": "l'oreal elvive glycolic gloss",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/arturia-keylab-essential-49",
+          "name": "Arturia KeyLab Essential 49",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/vaporizer-nikotina-libres",
+          "name": "Vaporizer nikotina libres",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/patinete-smartgyro-rockway",
+          "name": "patinete smartgyro rockway",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/cleverea-telefono",
+          "name": "Cleverea teléfono",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/rilly-opelka",
+          "name": "rilly opelka",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/magnesio-complex-3-bluecube",
+          "name": "magnesio complex 3 bluecube",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/henne.html",
+          "name": "henne",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/glycolic-acid-the-ordinary",
+          "name": "glycolic acid the ordinary",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/la-chouffe-cerveza",
+          "name": "la chouffe cerveza",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/skin1004-madagascar-centella-ampoule",
+          "name": "SKIN1004 Madagascar Centella Ampoule",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/kuos-professional",
+          "name": "Kuos Professional",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/colonia-moussel-de-legrain",
+          "name": "colonia moussel de legrain",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/epiduo-gel-comprar-online",
+          "name": "epiduo gel comprar online",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/laboratorios-zambon",
+          "name": "Laboratorios Zambon",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/nespresso-magimix",
+          "name": "Nespresso Magimix",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1124 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 172,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestsupplier",
+      "slug": "anti-seize-and-grease",
+      "topic": "Anti-Seize and Grease",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "Encuentre proveedores especializados en anti-seize y grasas industriales para el mantenimiento, montaje y conservación de equipos. Esta categoría reúne fabricantes y distribuidores con soluciones técnicas de alto rendimiento para reducir la fricción, el desgaste y la corrosión en entornos industriales.",
+        "summary": "El sector ofrece una amplia gama de productos que van desde pastas de montaje y grasas de silicona hasta lubricantes técnicos certificados bajo normas ISO 9001 e ISO 14001. Los proveedores destacados incluyen fabricantes con décadas de experiencia, como OKS Spezialschmierstoffe y Artur Glöckler, así como distribuidores internacionales con redes logísticas consolidadas. Las ofertas abarcan tanto soluciones estándar como desarrollos personalizados para sectores específicos como la automoción, la industria alimentaria y la construcción, garantizando calidad certificada y cumplimiento normativo REACH."
+      },
+      "entities": [
+        {
+          "company_id": "22280731",
+          "name": "AEXALT",
+          "cpp_url": "https://www.europages.es/es/company/aexalt-22280731",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/42fc5fe2-5083-400d-bdff-11a676f29ef1.gif",
+          "city": "Bailly-Romainvilliers",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate": 0.59,
+          "response_rate_label": "59 %",
+          "response_time": "24–48 horas",
+          "response_time_label": "24–48 horas",
+          "product_count": 463,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2002,
+          "employees_label": "10–19",
+          "roles": [
+            "Distribuidor"
+          ],
+          "certificates": [
+            "ISO 9001",
+            "EcoVadis"
+          ],
+          "pitch": "PYME francesa especializada en mantenimiento y lubricación desde 2002.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "PLUHO es una PYME francesa, familiar e independiente, especializada desde 2002 en el desarrollo y comercialización de soluciones profesionales de mantenimiento, limpieza industrial, desengrase, desinfección y lubricación. A través de su marca AEXALT, la empresa acompaña a industriales, fábricas, sitios de producción, servicios de mantenimiento, usuarios profesionales y distribuidores especializados en Francia y a nivel internacional. Nuestro catálogo incluye cerca de 500 referencias fabricadas en Francia: desengrasantes industriales, disolventes técnicos, aceites de corte, desbloqueadores multifuncionales, lubricantes técnicos, limpiadores para aire acondicionado, decapantes anti-graffiti, productos anti-algas, detergentes desinfectantes y soluciones de higiene profesional. También ofrecemos la gama VG, compuesta por alternativas a base de plantas que responden a los desafíos medioambientales de las empresas. Nuestros productos están dirigidos a los sectores de la industria, el mantenimiento industrial, la construcción, la automoción, talleres mecánicos, empresas de limpieza y administraciones públicas. Ricas en materias activas, nuestras formulaciones combinan rendimiento, eficacia, seguridad de uso y una excelente relación calidad-precio. Certificada ISO 9001 y evaluada EcoVadis Bronze, PLUHO también acompaña a distribuidores, mayoristas y revendedores en busca de soluciones técnicas fiables y fabricadas en Francia.",
+          "homepage": "https://www.aexalt.net/",
+          "fit_points": [
+            "Mantenimiento, limpieza y lubricación industrial",
+            "Fabricación de productos en Francia",
+            "Soluciones profesionales para distribución"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7af313ba-2a83-4078-9cde-9ea35574df87.png",
+              "title": "Desengrasante 99 % de origen vegetal"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/df67a657-0e32-4042-ace1-460911ce3a86.png",
+              "title": "Recharge 3L desengrasante a base de plantas"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0b88404b-5668-4f7d-8877-1ae0b61d818c.png",
+              "title": "Limpiador interior de vehículos"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/30b54b8a-f05d-4cd4-bc47-d9f5a33b58b6.png",
+              "title": "Gel con microperlas de limón"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/aexalt-22280731"
+        },
+        {
+          "company_id": "374889",
+          "name": "OKS Spezialschmierstoffe",
+          "cpp_url": "https://www.europages.es/es/company/oks-spezialschmierstoffe-374889",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5c4e58c8-cced-487c-ae30-b190906b22b4.png",
+          "city": "Maisach",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 0.14,
+          "response_rate_label": "14 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 112,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1978,
+          "employees_label": "50–99",
+          "roles": [
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [
+            "ISO 14001:2015",
+            "ISO 9001:2015",
+            "ISO 45001:2018",
+            "ISO 14001",
+            "ISO 45001",
+            "ISO 9001",
+            "UN Global Compact",
+            "Umweltpakt Bayern"
+          ],
+          "pitch": "Especialista mundial en lubricantes especiales con 45 años de experiencia.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fabricante especializado de lubricantes especiales y productos químico-técnicos para el mantenimiento, la conservación, el montaje y la producción industrial y comercial. OKS Spezialschmierstoffe GmbH es un especialista en lubricantes que opera a nivel mundial desde hace 45 años. A través del comercio técnico y el comercio de productos petroleros, OKS llega tanto a usuarios comerciales como a clientes industriales. La formación y capacitación de los socios comerciales aseguran una excelente calidad de asesoramiento y competencia en la resolución de problemas en el lugar. La durabilidad y la eficiencia de costos de los lubricantes utilizados están garantizadas gracias a una moderna gama de productos y a la constante ampliación del programa de productos. OKS produce y distribuye alrededor de 165 productos de alto rendimiento estandarizados para la reducción de la fricción, el desgaste y la corrosión. El principal campo de aplicación de los lubricantes especiales y productos químico-técnicos de OKS es el mantenimiento industrial, la conservación y la producción. Los productos desarrollados por ingenieros y técnicos de OKS se producen bajo estrictos requisitos ambientales y de calidad en la sede de la empresa en Maisach, cerca de Múnich. Desde aquí se realiza también el envío mundial just-in-time de los productos OKS. OKS Spezialschmierstoffe GmbH ha sido parte de Freudenberg Chemical Specialities GmbH desde 2003, una empresa del grupo Freudenberg.",
+          "homepage": "https://www.oks-germany.com/",
+          "fit_points": [
+            "Lubricantes especiales y químicos técnicos",
+            "Mantenimiento y montaje industrial global",
+            "Formación técnica a socios comerciales"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f2aaebab-f757-4fc0-b7bc-1f6b3a50c276.jpeg",
+              "title": "Aceite para roscar"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/48dd19c0-07ff-4806-b39a-b4e5dd003481.jpeg",
+              "title": "Grasa de alta temperatura"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a27c5671-005b-4f33-ab1c-1f3b5fdd26c0.jpeg",
+              "title": "Lubricante de cadena"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9013a71d-f6e8-4cde-8721-8beffbf249fc.jpeg",
+              "title": "Agente desmoldeante de silicona"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/oks-spezialschmierstoffe-374889"
+        },
+        {
+          "company_id": "1103779",
+          "name": "Hans Bussmann GmbH",
+          "cpp_url": "https://www.europages.es/es/company/hans-bussmann-gmbh-1103779",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9d1ce507-1f28-407b-bb85-164275f882ce.png",
+          "city": "Delbrück",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 0.33,
+          "response_rate_label": "33 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 418,
+          "distribution_area": "Nacional",
+          "distribution_area_label": "Nacional",
+          "founding_year": 1998,
+          "employees_label": "10–19",
+          "roles": [
+            "Servicio",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [],
+          "pitch": "Fundada en 1998, experta en lubricantes y adhesivos industriales.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La Hans Bussmann GmbH se ha especializado durante muchos años en lubricantes industriales y adhesivos industriales. Con nuestro equipo altamente motivado, intentamos optimizar sus procesos. La Hans Bussmann GmbH fue fundada en 1998 y está representada por el propietario único y director general Rainer Epping. Como socio estratégico, trabajamos en estrecha colaboración con los principales fabricantes (QUAKER HOUGHTON, TUNAP, FRAGOL, YOUiNG OIL) y podemos llevar sus necesidades y requisitos hasta los departamentos de investigación y desarrollo, creando así soluciones óptimas juntos. Nuestro objetivo es aumentar su competitividad y rentabilidad. Un acompañamiento continuo y personal, así como el intercambio con nuestros usuarios, son para nosotros algo natural. Nuestro espectro de servicios incluye: - Refrigerantes - Aceites de deslizamiento y de cama - Aceites para máquinas - Aceites hidráulicos - Aceites de transmisión - Aceites de conformado - Agentes de protección contra la corrosión - Limpiadores - Lubricantes para cadenas - Aceites para compresores - Fluidos térmicos - Grasas lubricantes - Grasas de alto rendimiento - Adhesivos industriales - Equipos y accesorios para el mantenimiento de KSS - Mediciones de KSS según TRGS 611 - Capacitación y asesoramiento - Limpieza de máquinas - Eliminación de lubricantes - Gestión de fluidos Siempre buscamos el contacto personal para poder aportar nuestra larga experiencia en estos productos que requieren asesoramiento. Para nosotros, \"colaboración en asociación\" no es un eslogan. ¡Esperamos su consulta!",
+          "homepage": "http://www.csc-nord.de/",
+          "fit_points": [
+            "Lubricantes y adhesivos industriales especializados",
+            "Optimización de procesos del cliente",
+            "Colaboración con fabricantes líderes"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c6747389-82b0-4bfe-9a98-fe8ccf1978a0.jpeg",
+              "title": "Rainer Epping, Director General"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f7da73c7-6ae6-43da-9a6b-d0af841693ec.png",
+              "title": "QUAKER HOUGHTON lubricantes"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cb4895bc-65cd-438f-8a04-0fa65a4fa26c.jpeg",
+              "title": "YOUiNG-OIL® lubricantes"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/103385ad-05e9-4daf-9030-1a70bb1add31.png",
+              "title": "Lubricantes TUNAP"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/hans-bussmann-gmbh-1103779"
+        },
+        {
+          "company_id": "292041",
+          "name": "Artur Glöckler GmbH",
+          "cpp_url": "https://www.europages.es/es/company/artur-gloeckler-gmbh-292041",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c792001c-b7d7-4b85-a70c-07d979b2a7d6.jpeg",
+          "city": "Kahl",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 0.33,
+          "response_rate_label": "33 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 21,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1910,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015",
+            "EMAS",
+            "ISO 9001",
+            "Sicher mit System (BG)"
+          ],
+          "pitch": "Grasas de silicona con sello DVGW para gas y agua potable.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La grasa de silicona es una de nuestras fortalezas. Usted recibirá grasa de silicona para aplicaciones como grasa para grifería en el área sanitaria o de agua potable. Para dispositivos de gas y los dispositivos de control asociados, ofrecemos grasa de silicona con el sello de prueba DVGW. La grasa de silicona es compatible con O-rings (EPDM, NBR, Viton). Un resumen de las grasas de silicona en nuestro programa se puede encontrar en http://www.gloeckler.com/ TETRABOR Pasta de pulido Pasta de pulido Grasa de silicona Lubricantes Lubricantes de corte Pasta de montaje Lubricantes sólidos Sprays Suministros para talleres Pasta de marcado",
+          "homepage": "http://www.gloeckler.com/",
+          "fit_points": [
+            "Grasa de silicona para aplicaciones específicas",
+            "Productos compatibles con sellos DVGW",
+            "Pasta de pulido y montaje"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3dc4870d-ad22-4a32-93dd-6ff6da05bf4a.jpeg",
+              "title": "Empresa"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/artur-gloeckler-gmbh-292041"
+        },
+        {
+          "company_id": "461331",
+          "name": "WEICON GmbH & Co. KG",
+          "cpp_url": "https://www.europages.es/es/company/weicon-gmbh-co-kg-461331",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/62d83790-9afc-4411-ad18-34e9ab9a7c78.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Fabricante familiar de productos industriales especiales desde 1947.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Desde 1947, WEICON fabrica productos especiales para la industria. El programa de productos incluye adhesivos y selladores especiales, aerosoles técnicos, pastas de montaje de alto rendimiento, grasas y herramientas de desaislamiento. Desde 1947 (no es necesario actualizar el número), la empresa familiar WEICON produce productos especiales para la industria y la artesanía. El extenso programa de productos de más de 400 artículos incluye adhesivos y selladores especiales, aerosoles técnicos, así como pastas de montaje de alto rendimiento y grasas de alto rendimiento. Los productos se utilizan",
+          "homepage": "",
+          "fit_points": [
+            "Adhesivos, selladores y aerosoles técnicos",
+            "Pastas de montaje de alto rendimiento",
+            "Herramientas de desaislamiento industrial"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d3194560-57c3-446a-8b2a-8807cb9e6003.jpeg",
+              "title": "Imagen"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/136202e0-85a9-4a61-8304-799f76a4154d.jpeg",
+              "title": "Imagen"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5a9f3ca1-6a2d-4382-9ffe-8b1a02f1e8f2.jpeg",
+              "title": "Imagen"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5477acf7-0fda-4b44-a4a1-2dc34a8551e3.jpeg",
+              "title": "Imagen"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/weicon-gmbh-co-kg-461331"
+        },
+        {
+          "company_id": "22184273",
+          "name": "OPET LUBRICANTS",
+          "cpp_url": "https://www.europages.es/es/company/opet-lubricants-22184273",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e721b540-05d2-4589-abe6-f5371e7123c2.png",
+          "city": "Uskudar / Istanbul",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 134,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1966,
+          "employees_label": "200–499",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Joint venture OPET-FUCHS con más de 200 expertos en Turquía.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "OPET FUCHS produce aceites lubricantes y productos de mantenimiento automotriz en su planta de producción ubicada en İzmir Aliağa. Opet Fuchs Madeni Yağ A.Ş. es una empresa conjunta de OPET Petrolcülük A.Ş. y Fuchs Petrolub SE. Ofrece producción, ventas y servicios postventa en toda Turquía con más de 200 empleados expertos y calificados en aceites automotrices e industriales, así como en productos de mantenimiento automotriz, junto con su amplia red. OPET FUCHS también cuenta con certificaciones como Ford Q1, ISO 14064 Verificación de Emisiones de Gases de Efecto Invernadero y Certificados de Competencia de Laboratorio TSE EN ISO/IEC 17025. OPET FUCHS tiene una amplia gama de productos que incluyen aceites lubricantes y productos de mantenimiento automotriz utilizados en los sectores automotriz e industrial. OPET FUCHS ha colaborado y mantenido comunicación constante con los fabricantes y consumidores del sector, ofreciendo productos aprobados por los OEM más prestigiosos del mundo, como Man, Volvo, VW, Mercedes Benz, Ford, entre otros. Fuchs Petrolub SE, el mayor productor independiente de aceites lubricantes del mundo, opera en más de 40 países y en más de 50 empresas con 5,000 empleados. Fuchs ofrece soluciones exclusivas a más de 100,000 clientes con 10,000 productos diferentes, destacándose especialmente en inversiones tecnológicas, actividades de investigación y desarrollo, y diversas iniciativas que lo posicionan como líder en su sector. ¡No dude en ponerse en contacto con nosotros para más información!",
+          "homepage": "https://www.opetfuchs.com.tr/en",
+          "fit_points": [
+            "Aceites lubricantes automotrices e industriales",
+            "Producción local en Turquía",
+            "Servicios postventa especializados"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "FOB, CFR, EXW"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/894e6147-ba3f-49dd-b32b-8bd60e055786.jpeg",
+              "title": "FULLTECH 0W-20"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e0c49d85-73e4-46b2-ad6c-adff38fa9da0.jpeg",
+              "title": "FULLTECH 0W-30"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/16bb82cc-a9b4-4b78-993a-9bf1deeadaf7.jpeg",
+              "title": "FULLMOTO 4T 10W-40"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/69daa102-e628-478c-b98d-2c717c9b498c.jpeg",
+              "title": "FULLPRO HT MSPS 10W-40"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/opet-lubricants-22184273"
+        },
+        {
+          "company_id": "289972",
+          "name": "HL-Technology GmbH",
+          "cpp_url": "https://www.europages.es/es/company/hl-technology-gmbh-289972",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f9709a09-bcfc-4def-99c4-a502d5dc4e33.jpeg",
+          "city": "Porta Westfalica",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 396,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1996,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante",
+            "Servicio",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [
+            "REACH"
+          ],
+          "pitch": "Desarrollo y distribución de químicos técnicos para industria y artesanía.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La HL-Technology GmbH es su socio confiable para la fabricación, desarrollo y distribución de productos químicos y técnicos de alta calidad. Suministramos a la industria, la artesanía y el comercio especializado soluciones de primera clase para casos de aplicación profesional. Nuestro portafolio de productos Aerosoles y tecnología de superficies: limpiar, cuidar, lubricar, proteger y separar. Limpiadores especiales y biotecnología: limpiadores neutros en pH, ácidos/alcalinos y micro-limpiadores ecológicos. Lubricantes industriales y NSF H1: lubricantes y aceites de alto rendimiento (también para la industria alimentaria). Tecnología de adhesivos e higiene de la piel: adhesivos anaerobios, selladores, desinfección y limpiadores de manos. Servicio completo de marca privada para su marca propia Apoyamos a mayoristas, minoristas y asociaciones en la creación de sus propias marcas comerciales. Nuestro servicio integral incluye: Desarrollo y producción: desarrollo de fórmulas, análisis de productos, llenado de pruebas y etiquetado. Aprobación y cumplimiento: elaboración de hojas de datos de seguridad, conformidad con REACH/GHS, registro CPNP, BfR, biocidas y NSF H1. Logística: almacenamiento conforme a las regulaciones y envío directo neutral a sus clientes. Calidad, confianza y sostenibilidad En el centro de nuestra labor está la colaboración de confianza con clientes y socios. A través de la mejora continua (KVP/Kaizen), garantizamos una óptima relación calidad-precio y procesos que ahorran recursos.",
+          "homepage": "https://hl-technology.de/",
+          "fit_points": [
+            "Aerosoles y tecnología de superficies",
+            "Lubricantes NSF H1 de alto rendimiento",
+            "Limpiadores biológicos y ecológicos"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b6f63b96-8580-4623-ad70-288ba4eae062.jpeg",
+              "title": "Aerosoles"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bcb55726-56df-4108-b01b-af42d34b7cad.jpeg",
+              "title": "Private Label - Marcas Privadas"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/563a002e-31e2-4e0a-b032-ec9f3d4c3ab7.jpeg",
+              "title": "Tecnología de superficies - Limpiadores industriales"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/68b6eb80-9f01-45f9-804d-c6250f7bbff7.jpeg",
+              "title": "Biotecnología - Microorganismos"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/hl-technology-gmbh-289972"
+        },
+        {
+          "company_id": "22331381",
+          "name": "Next Chemicals IPA, S.L",
+          "cpp_url": "https://www.europages.es/es/company/next-chemicals-ipa-sl-22331381",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/86b68db2-7e3b-4da6-8ba6-249a2ab351e6.jpeg",
+          "city": "Madrid",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "employees_label": "50–99",
+          "roles": [
+            "Distribuidor",
+            "Mayorista",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Empresa química madrileña centrada en inorgánicos básicos e hidrocarburos.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Next Chemicals IPA S.L. es una empresa química y petroquímica con sede en Madrid, España, dedicada al suministro y comercialización de productos químicos industriales para mercados nacionales e internacionales. La empresa opera dentro del sector de productos químicos inorgánicos básicos, con actividades que abarcan productos químicos inorgánicos, incluyendo ácidos, anhídridos, álcalis e hidróxidos, así como soluciones que sirven a una variedad de aplicaciones industriales y petroquímicas. Más allá del suministro químico, las actividades corporativas de Next Chemicals IPA se extienden al diseño, desarrollo, construcción, operación y gestión de plantas químicas, petroquímicas e industriales y sus instalaciones asociadas. Con una orientación hacia el negocio internacional, la empresa atiende a clientes industriales y socios comerciales que requieren productos químicos, soluciones petroquímicas y servicios industriales relacionados, con un énfasis en el suministro confiable, la capacidad técnica y las relaciones comerciales a largo plazo.",
+          "homepage": "https://www.nextchemicalsipa.com/",
+          "fit_points": [
+            "Suministro de químicos inorgánicos básicos",
+            "Ácidos, álcalis y soluciones petroquímicas",
+            "Comercialización nacional e internacional"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "DAP, DDP, CFR, CIF"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d82cb11e-66e0-436f-b5c9-83d75672cc5d.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1ae776d5-c257-497f-90b7-98a0fec7dd39.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/24c2bb14-fca6-4e92-a45f-61e1eeaffbd6.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d6a5570d-5128-4258-99a4-627ffaf852b0.jpeg",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/next-chemicals-ipa-sl-22331381"
+        },
+        {
+          "company_id": "1459029",
+          "name": "HM Industrieservice GmbH",
+          "cpp_url": "https://www.europages.es/es/company/hm-industrieservice-gmbh-1459029",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c9882b97-79c2-4f3c-bf40-ca194169d46f.png",
+          "city": "Ubstadt-Weiher",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 0.13,
+          "response_rate_label": "13 %",
+          "response_time": "24–48 horas",
+          "response_time_label": "24–48 horas",
+          "product_count": 947,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1993,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante",
+            "Servicio",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [],
+          "pitch": "Plataforma B2B chemclix.com para soluciones químicas técnicas especializadas.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "HM Industrieservice GmbH – Su socio profesional para productos químicos y técnicos especializados. Visite nuestra plataforma B2B www.chemclix.com. Junto con nuestros clientes y socios, realizamos conceptos de solución adaptados. La calidad de producto de primera clase, el asesoramiento competente en aplicaciones y una excelente relación calidad-precio nos distinguen. Cubrimos toda la gama de productos químicos y técnicos, ya sean lubricantes, limpiadores, recubrimientos, adhesivos y selladores, higiene y desinfección o productos químicos básicos técnicos. Aquí obtendrá todo de una sola fuente. Sus ventajas: Rendimiento sólido – Nuestros clientes son el centro de nuestra atención | Alta flexibilidad – Somos pequeños, pero extremadamente ágiles | Rentabilidad – Relación calidad-precio superior | Profundo conocimiento del producto – Juntos resolvemos sus desafíos técnicos | Amplia red – Encontramos los productos que necesita | Orientación a largo plazo – Nuestra empresa es dirigida por el propietario ¡Esperamos con interés la colaboración!",
+          "homepage": "https://chemclix.com/",
+          "fit_points": [
+            "Gama completa de químicos técnicos",
+            "Recubrimientos, adhesivos y lubricantes",
+            "Conceptos de solución personalizados"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/371306d2-3359-4ce0-871e-1d8b5c9642dd.jpeg",
+              "title": "Limpiador Industrial"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5378544e-c435-4c0a-af7b-3171f4dd01f0.jpeg",
+              "title": "Protección contra la corrosión"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1692351e-aeb2-4d95-8663-21c6b717121f.jpeg",
+              "title": "Lubricantes"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4a828969-2a10-4cf1-a4da-95c012ea09b0.jpeg",
+              "title": "Productos de Mantenimiento"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/hm-industrieservice-gmbh-1459029"
+        },
+        {
+          "company_id": "589251",
+          "name": "ARDIMA IndustrieService Böhm GmbH",
+          "cpp_url": "https://www.europages.es/es/company/ardima-industrieservice-boehm-gmbh-589251",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5c131afd-b3a6-4950-a6a3-a440da42df31.jpeg",
+          "city": "Hockenheim",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 0.77,
+          "response_rate_label": "77 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 47,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1984,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [
+            "DIN 4102"
+          ],
+          "pitch": "Fundada en 1984, enfocada en sellos y válvulas para gran química.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "ARDIMA se fundó en 1984 como una empresa independiente del estudio de ingeniería Böhm, inicialmente como una empresa familiar con Kff. R.Böhm y Dip.Ing. y Dip.Betriebswirt H.-J.Böhm. Al principio, basándose en la consultoría y venta de sellos, como representación de Parker-Hannifin y de válvulas, como punto de apoyo de F.Krombach, se concentró con estos renombrados socios en la gran química y la gran industria local. Gracias al conocimiento especializado, esfuerzo y la inclusión de la siguiente generación familiar, la joven empresa familiar creció hasta convertirse en una notable casa especializada en tecnología de mangueras y sellos, lo que hizo necesario en 1989 un traslado a nuevos locales comerciales y de almacenamiento en Hockenheim. Otros fabricantes de renombre se unieron al programa y también nació la tecnología de mangueras innovadora en ARDIMA. Pronto fue necesario alquilar más espacios de almacenamiento debido a la mayor demanda de espacio, pero ya se preveía que una nueva optimización de las instalaciones sería inevitable. En 1995, con la colocación de la primera piedra de un nuevo edificio de oficinas con un taller de producción y un almacén anexos en la zona industrial de Hockenheim, llegó el momento. De acuerdo con las necesidades de los clientes, los almacenes se ampliaron a casi 1000 m² y se crearon capacidades de producción propias en el área de sellos especiales, tecnología de mangueras y válvulas. También se añadieron instalaciones de montaje desarrolladas internamente, máquinas de procesamiento y bancos de prueba propios con personal de servicio. Se había creado un nuevo pilar de la filosofía de servicio actual y, gracias al compromiso de los empleados, las áreas de negocio pudieron seguir creciendo y satisfacer a un número creciente de clientes en el país y en el extranjero. Numerosas soluciones especiales, construcciones soldadas y desarrollos propios de válvulas, junto con un servicio rápido y orientado al cliente, se generan hasta hoy para la artesanía, la ingeniería mecánica, la farmacia y la construcción de aparatos, así como para la gran industria, la gran química y los proveedores de energía. Las soluciones a problemas, deseos especiales, rapidez, la incorporación de know-how y lo personal y conectado con el cliente son la verdadera fortaleza de la casa ARDIMA. Como confirmación de los clientes más leales, el volumen de negocios se cuadruplicó desde la colocación de la primera piedra hasta 2010 y el número de empleados aumentó de 2 miembros fundadores a más de 15 empleados. Una buena calidad en el servicio y en los productos ha sido siempre la máxima prioridad de todos los campos de negocio en ARDIMA. Esto, con el objetivo de unir un precio adecuado y orientado al cliente, debe lograrse para ser siempre un socio comercial confiable, justo y competente a largo plazo para el cliente.",
+          "homepage": "http://www.ardima.de/",
+          "fit_points": [
+            "Especialista en industria química grande",
+            "Consultoría técnica y venta especializada",
+            "Representación de marcas reconocidas"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1346f0f3-b3ae-4077-8013-215ad0842aba.jpeg",
+              "title": "Accesorios de soldadura especiales"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a04b704d-a697-4e8e-ad97-f0f25d8d8495.jpeg",
+              "title": "Lebensmittelschlauch-Tech"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cb21acd2-2f0a-4d6f-aa8c-2015982c07d7.jpeg",
+              "title": "TODO-Copas Secas"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ad96b8e5-6e7b-4738-ae29-2ef72378e139.jpeg",
+              "title": "Förderschlauch-Technik"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/ardima-industrieservice-boehm-gmbh-589251"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22280731",
+            "name": "AEXALT",
+            "paid": true,
+            "owner_company_id": "22280731",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/42fc5fe2-5083-400d-bdff-11a676f29ef1.gif",
+            "cpp_url": "https://www.europages.es/es/company/aexalt-22280731"
+          },
+          {
+            "company_id": "374889",
+            "name": "OKS Spezialschmierstoffe",
+            "paid": true,
+            "owner_company_id": "374889",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5c4e58c8-cced-487c-ae30-b190906b22b4.png",
+            "cpp_url": "https://www.europages.es/es/company/oks-spezialschmierstoffe-374889"
+          },
+          {
+            "company_id": "1103779",
+            "name": "Hans Bussmann GmbH",
+            "paid": true,
+            "owner_company_id": "1103779",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9d1ce507-1f28-407b-bb85-164275f882ce.png",
+            "cpp_url": "https://www.europages.es/es/company/hans-bussmann-gmbh-1103779"
+          }
+        ],
+        "seats": [
+          "22280731",
+          "374889",
+          "1103779"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certificados",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasa de respuesta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tiempo de respuesta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Productos",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona de suministro",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22280731",
+            "Name": "AEXALT",
+            "Standort (Ort, Land)": "Bailly-Romainvilliers, Francia",
+            "Zertifikate": [
+              "ISO 9001",
+              "EcoVadis"
+            ],
+            "Antwortquote": "59 %",
+            "Antwortzeit": "24–48 horas",
+            "Produkte": 463,
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2002,
+            "Rollen": [
+              "Distribuidor"
+            ]
+          },
+          {
+            "company_id": "374889",
+            "Name": "OKS Spezialschmierstoffe",
+            "Standort (Ort, Land)": "Maisach, Alemania",
+            "Zertifikate": [
+              "ISO 14001:2015",
+              "ISO 9001:2015",
+              "ISO 45001:2018",
+              "ISO 14001",
+              "ISO 45001",
+              "ISO 9001",
+              "UN Global Compact",
+              "Umweltpakt Bayern"
+            ],
+            "Antwortquote": "14 %",
+            "Antwortzeit": "< 24 horas",
+            "Produkte": 112,
+            "Liefergebiet": "Internacional",
+            "Gegründet": 1978,
+            "Rollen": [
+              "Fabricante",
+              "Servicio"
+            ]
+          },
+          {
+            "company_id": "1103779",
+            "Name": "Hans Bussmann GmbH",
+            "Standort (Ort, Land)": "Delbrück, Alemania",
+            "Zertifikate": [],
+            "Antwortquote": "33 %",
+            "Antwortzeit": "< 24 horas",
+            "Produkte": 418,
+            "Liefergebiet": "Nacional",
+            "Gegründet": 1998,
+            "Rollen": [
+              "Servicio",
+              "Distribuidor",
+              "Mayorista"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22280731",
+            "points": [
+              "Mantenimiento, limpieza y lubricación industrial",
+              "Fabricación de productos en Francia",
+              "Soluciones profesionales para distribución"
+            ]
+          },
+          {
+            "company_id": "374889",
+            "points": [
+              "Lubricantes especiales y químicos técnicos",
+              "Mantenimiento y montaje industrial global",
+              "Formación técnica a socios comerciales"
+            ]
+          },
+          {
+            "company_id": "1103779",
+            "points": [
+              "Lubricantes y adhesivos industriales especializados",
+              "Optimización de procesos del cliente",
+              "Colaboración con fabricantes líderes"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Grasa para grifería sanitaria con sello DVGW y compatibilidad EPDM",
+          "company_id": "292041",
+          "name": "Artur Glöckler GmbH",
+          "url": "https://www.europages.es/es/company/artur-gloeckler-gmbh-292041",
+          "points": [
+            "Grasa silicona compatible O-rings NBR Viton",
+            "Aplicaciones agua potable dispositivos gas"
+          ]
+        },
+        {
+          "if": "Solución integral anti-seize, limpieza y desinfección industrial francesa",
+          "company_id": "22280731",
+          "name": "AEXALT",
+          "url": "https://www.europages.es/es/company/aexalt-22280731",
+          "points": [
+            "Desengrase y desinfección sitios producción",
+            "Marca AEXALT acompañamiento usuarios profesionales"
+          ]
+        },
+        {
+          "if": "Lubricante especial técnico para montaje industrial global vía comercio",
+          "company_id": "374889",
+          "name": "OKS Spezialschmierstoffe",
+          "url": "https://www.europages.es/es/company/oks-spezialschmierstoffe-374889",
+          "points": [
+            "Conservación productos químico-técnicos comerciales",
+            "Distribución comercio petrolero usuarios industriales"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué certificados tienen los proveedores?",
+          "a": "OKS Spezialschmierstoffe cuenta con 8 certificados, entre ellos ISO 14001:2015, ISO 9001:2015, ISO 45001:2018."
+        },
+        {
+          "q": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+          "a": "HL-Technology GmbH tiene una tasa de respuesta del 100 %."
+        },
+        {
+          "q": "¿De dónde vienen los proveedores?",
+          "a": "Los proveedores provienen de Alemania (10), Italia (3), España (2), Francia (1), TR (1), Dinamarca (1), LU (1)."
+        },
+        {
+          "q": "¿Cómo se seleccionan los proveedores?",
+          "a": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22280731",
+          "name": "AEXALT",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7af313ba-2a83-4078-9cde-9ea35574df87.png",
+          "title": "Desengrasante 99 % de origen vegetal",
+          "cpp_url": "https://www.europages.es/es/company/aexalt-22280731"
+        },
+        {
+          "company_id": "374889",
+          "name": "OKS Spezialschmierstoffe",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f2aaebab-f757-4fc0-b7bc-1f6b3a50c276.jpeg",
+          "title": "Aceite para roscar",
+          "cpp_url": "https://www.europages.es/es/company/oks-spezialschmierstoffe-374889"
+        },
+        {
+          "company_id": "1103779",
+          "name": "Hans Bussmann GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c6747389-82b0-4bfe-9a98-fe8ccf1978a0.jpeg",
+          "title": "Rainer Epping, Director General",
+          "cpp_url": "https://www.europages.es/es/company/hans-bussmann-gmbh-1103779"
+        },
+        {
+          "company_id": "292041",
+          "name": "Artur Glöckler GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3dc4870d-ad22-4a32-93dd-6ff6da05bf4a.jpeg",
+          "title": "Empresa",
+          "cpp_url": "https://www.europages.es/es/company/artur-gloeckler-gmbh-292041"
+        },
+        {
+          "company_id": "461331",
+          "name": "WEICON GmbH & Co. KG",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d3194560-57c3-446a-8b2a-8807cb9e6003.jpeg",
+          "title": "Imagen",
+          "cpp_url": "https://www.europages.es/es/company/weicon-gmbh-co-kg-461331"
+        },
+        {
+          "company_id": "22184273",
+          "name": "OPET LUBRICANTS",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/894e6147-ba3f-49dd-b32b-8bd60e055786.jpeg",
+          "title": "FULLTECH 0W-20",
+          "cpp_url": "https://www.europages.es/es/company/opet-lubricants-22184273"
+        },
+        {
+          "company_id": "289972",
+          "name": "HL-Technology GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b6f63b96-8580-4623-ad70-288ba4eae062.jpeg",
+          "title": "Aerosoles",
+          "cpp_url": "https://www.europages.es/es/company/hl-technology-gmbh-289972"
+        },
+        {
+          "company_id": "22331381",
+          "name": "Next Chemicals IPA, S.L",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d82cb11e-66e0-436f-b5c9-83d75672cc5d.jpeg",
+          "title": "",
+          "cpp_url": "https://www.europages.es/es/company/next-chemicals-ipa-sl-22331381"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "Anti-Seize and Grease",
+        "slug": "anti-seize-and-grease",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestsupplier/anti-seize-and-grease",
+        "og_title": "Anti-Seize y grasa: proveedores B2B verificados en 2026",
+        "og_description": "Compare fabricantes de anti-seize y grasa. Proveedores con certificaciones ISO y EMAS de DE, ES, FR y TR. Encuentre su socio industrial. Proveedores comparados.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestsupplier/anti-seize-and-grease",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué certificados tienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "OKS Spezialschmierstoffe cuenta con 8 certificados, entre ellos ISO 14001:2015, ISO 9001:2015, ISO 45001:2018."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "HL-Technology GmbH tiene una tasa de respuesta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿De dónde vienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los proveedores provienen de Alemania (10), Italia (3), España (2), Francia (1), TR (1), Dinamarca (1), LU (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se seleccionan los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "AEXALT",
+                "url": "https://www.europages.es/es/company/aexalt-22280731"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "OKS Spezialschmierstoffe",
+                "url": "https://www.europages.es/es/company/oks-spezialschmierstoffe-374889"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Hans Bussmann GmbH",
+                "url": "https://www.europages.es/es/company/hans-bussmann-gmbh-1103779"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Artur Glöckler GmbH",
+                "url": "https://www.europages.es/es/company/artur-gloeckler-gmbh-292041"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "WEICON GmbH & Co. KG",
+                "url": "https://www.europages.es/es/company/weicon-gmbh-co-kg-461331"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "OPET LUBRICANTS",
+                "url": "https://www.europages.es/es/company/opet-lubricants-22184273"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "HL-Technology GmbH",
+                "url": "https://www.europages.es/es/company/hl-technology-gmbh-289972"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Next Chemicals IPA, S.L",
+                "url": "https://www.europages.es/es/company/next-chemicals-ipa-sl-22331381"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "HM Industrieservice GmbH",
+                "url": "https://www.europages.es/es/company/hm-industrieservice-gmbh-1459029"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "ARDIMA IndustrieService Böhm GmbH",
+                "url": "https://www.europages.es/es/company/ardima-industrieservice-boehm-gmbh-589251"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Anti-Seize and Grease",
+                "item": "https://www.europages.es/es/bestsupplier/anti-seize-and-grease"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "Anti-Seize and Grease",
+            "url": ""
+          }
+        ],
+        "title": "Anti-Seize and Grease: Proveedores B2B en España y Europa",
+        "description": "Compare proveedores de Anti-Seize and Grease. Certificaciones ISO 9001/45001 y presencia en DE, FR, ES. Solicite presupuestos a fabricantes verificados.",
+        "h1": "Proveedores de Anti-Seize and Grease"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/es/bestproduct/anti-seize-and-grease",
+          "name": "Anti-Seize and Grease",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/disfraces-de-grease",
+          "name": "disfraces de grease",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/john-travolta-grease-disfraz",
+          "name": "john travolta grease disfraz",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/grease-ver-online-castellano",
+          "name": "grease ver online castellano",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/charlotte-tilbury-hollywood-flawless-filter",
+          "name": "charlotte tilbury hollywood flawless filter",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/honor-magic6-pro",
+          "name": "honor magic6 pro",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/glycolic-acid-the-ordinary",
+          "name": "glycolic acid the ordinary",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/l-oreal-elvive-glycolic-gloss",
+          "name": "l'oreal elvive glycolic gloss",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/remington-keratin-therapy-pro-straightener",
+          "name": "remington keratin therapy pro straightener",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/klairs-rich-moist-soothing-cream",
+          "name": "klairs rich moist soothing cream",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/solgar-skin-nails-and-hair",
+          "name": "solgar skin nails and hair",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/dailies-aquacomfort-plus-toric",
+          "name": "Dailies AquaComfort Plus Toric",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/revitalash-advanced-eyelash-conditioner",
+          "name": "revitalash advanced eyelash conditioner",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/honor-magic6-lite",
+          "name": "honor magic6 lite",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/reflective-thermal-insulation.html",
+          "name": "reflective thermal insulation",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/fenty-beauty-lip-gloss",
+          "name": "fenty beauty lip gloss",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/gloss-bomb-fenty",
+          "name": "Gloss Bomb Fenty",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/slick-gorilla-hair-styling-powder",
+          "name": "slick gorilla hair styling powder",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/fenty-lip-gloss",
+          "name": "Fenty Lip Gloss",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/dior-hypnotic-poison",
+          "name": "Dior Hypnotic Poison",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/roquet-hydraulics",
+          "name": "Roquet Hydraulics",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/abrasive-pumps.html",
+          "name": "abrasive pumps",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

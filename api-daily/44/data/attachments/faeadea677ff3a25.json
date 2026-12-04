@@ -1,0 +1,1026 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 167,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestsupplier",
+      "slug": "en-knitted-fabrics",
+      "topic": "en knitted fabrics",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "Explore proveedores de tejidos de punto para la industria textil y la confección. Esta categoría abarca fabricantes especializados en prendas de vestir, accesorios técnicos y soluciones personalizadas bajo estándares internacionales.",
+        "summary": "Los proveedores en esta sección ofrecen una amplia gama de productos que van desde suéteres sin costuras hasta guantes protectores certificados y tejidos de lana premium. Las empresas cuentan con instalaciones en países como Italia, Turquía, Bulgaria y los Países Bajos, atendiendo tanto a marcas de moda como a sectores industriales. La capacidad de producción varía según el proveedor, incluyendo opciones de fabricación a medida, desarrollo de prototipos y distribución internacional o europea."
+      },
+      "entities": [
+        {
+          "company_id": "22366825",
+          "name": "Meedin bv",
+          "cpp_url": "https://www.europages.es/es/company/meedin-bv-22366825",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b6f8d0e5-4acb-4d23-9739-d0e269c8cf01.png",
+          "city": "Staphorst",
+          "country_code": "NL",
+          "country_name": "Países Bajos",
+          "response_rate": 0.64,
+          "response_rate_label": "64 %",
+          "response_time": "48–72 horas",
+          "response_time_label": "48–72 horas",
+          "product_count": 17,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2021,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida",
+            "Mayorista"
+          ],
+          "certificates": [],
+          "pitch": "Fabricación local neerlandesa en 3D reduce residuos un 25%.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Meedin BV es un fabricante de ropa neerlandés que redefine la moda de punto con innovación, transparencia y producción local. Diseñamos, producimos y vendemos suéteres, cárdigans, bufandas y gorros sin costuras al por mayor utilizando tecnología avanzada de tejido en 3D. Cada prenda se produce en una sola pieza en máquinas de tejer de alta tecnología, lo que crea un 25% menos de residuos en comparación con los métodos convencionales. El resultado es un tejido de punto sin desperdicios que ofrece un confort excepcional, durabilidad y un ajuste perfecto — sin costuras irritantes ni etiquetas innecesarias. Orgullosamente producido en los Países Bajos, nuestras colecciones apoyan la industria de producción local mientras reducen el impacto en el medio ambiente. Creemos que el suéter perfecto no solo es elegante y cómodo, sino que también está hecho de manera responsable y diseñado para durar. Por eso trabajamos con precios transparentes, estándares de producción justos y sin prácticas de descuentos — lo que garantiza un valor justo en toda la cadena de suministro. Como un socio de confianza para minoristas, mayoristas y marcas de moda, Meedin BV ofrece producción de tejidos de punto sostenibles con una pequeña huella ecológica y calidad sin compromisos. Nuestra misión es crear tejidos de punto premium sin costuras que se muevan libremente contigo — y contribuyan a una industria de la moda más limpia y justa.",
+          "homepage": "https://www.meedin.nl/",
+          "fit_points": [
+            "Tecnología avanzada de tejido en 3D sin costuras",
+            "Producción local con reducción del 25% de residuos",
+            "Prendas de punto sin desperdicios y alta durabilidad"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, DAP"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9fcbccf1-d238-4f01-acb3-5669a83db6a0.jpeg",
+              "title": "Suéteres sin costuras"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b43e5fcd-fad6-4061-a167-4dd3ff5443b8.jpeg",
+              "title": "tejeduría 3D"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/33a19a54-c297-400f-be84-6535f0d6b637.jpeg",
+              "title": "Prendas de punto holandesas"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f3b23754-8bf9-408b-84d3-05e735e0a6e9.jpeg",
+              "title": "Cero residuos"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/meedin-bv-22366825"
+        },
+        {
+          "company_id": "4517340",
+          "name": "LANIFICIO BOTTO GIUSEPPE & FIGLI SPA",
+          "cpp_url": "https://www.europages.es/es/company/lanificio-botto-giuseppe-figli-spa-4517340",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0dd57bb3-fbe2-44fb-bca4-0f870afce077.gif",
+          "city": "Valle Mosso",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Especialista italiano en tejidos de jersey y pura lana.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La empresa se especializa en el desarrollo, fabricación y venta de tejidos de jersey para la industria textil, tejidos de pura lana y lana mezclada. Botto Giuseppe & Figli desarrolla, fabrica y vende tejidos de jersey para hombres y mujeres, tejidos de pura lana y lana mezclada con fibras nobles para prendas de punto y de tejido, así como accesorios de cachemira y seda. Calidad y servicio, tecnologías modernas, inversiones en recursos humanos, amplia investigación de productos para crear una marca de calidad, que es reconocida y valorada en todo el mundo.",
+          "homepage": "http://www.bottogiuseppe.com/",
+          "fit_points": [
+            "Tejidos de jersey para moda masculina y femenina",
+            "Pura lana y mezclas con fibras nobles",
+            "Accesorios de cachemira y seda de alta calidad"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/lanificio-botto-giuseppe-figli-spa-4517340"
+        },
+        {
+          "company_id": "22287095",
+          "name": "Boriana JSC",
+          "cpp_url": "https://www.europages.es/es/company/boriana-jsc-22287095",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/12d1ddb3-1d10-4cf7-a9ab-8933cd1b9dc6.png",
+          "city": "Cherven bryag",
+          "country_code": "BG",
+          "country_name": "BG",
+          "response_rate": 0.85,
+          "response_rate_label": "85 %",
+          "response_time": "24–48 horas",
+          "response_time_label": "24–48 horas",
+          "product_count": 29,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1968,
+          "employees_label": "100–199",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida"
+          ],
+          "certificates": [
+            "ISO 14001:2015",
+            "ISO 9001:2015",
+            "BSCI Audit",
+            "BSCI"
+          ],
+          "pitch": "Ciclo de producción búlgaro cerrado desde 1968.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Boriana JSC es un fabricante y proveedor búlgaro certificado de prendas de punto con una larga historia en la industria textil, que se remonta a 1968. Nuestras capacidades cubren todo el ciclo de producción de una prenda. Contamos con un ciclo tecnológico y de producción cerrado, que comienza desde la conceptualización del producto, diseño y desarrollo de acuerdo con los requisitos de nuestros clientes, hasta la producción, embalaje y entrega. Nuestra red de negocios establecida nos ha permitido cooperar con otros fabricantes y proveedores en Europa y Turquía. Boriana JSC opera en dos segmentos principales: moda premium y de lujo y ropa corporativa. Nos hemos demostrado como un socio confiable, siendo uno de los principales proveedores de prendas de punto para Europa Occidental (por ejemplo, Top #3 en Alemania para moda corporativa), y tenemos un extenso portafolio de clientes del sector público y privado. Nuestra gama de productos incluye, pero no se limita a, chaquetas de punto, suéteres, cárdigans, chalecos, faldas, pantalones, gorros y bufandas. NOTA: Tenga en cuenta que todos los productos presentados en nuestro portafolio en Europages son artículos que han sido producidos para colecciones específicas de clientes y los diseños no se ofrecen de manera general. Estos productos sirven como inspiración para clientes potenciales y demuestran las capacidades de desarrollo y producción de la empresa.",
+          "homepage": "https://boriana.bg/en/",
+          "fit_points": [
+            "Ciclo de producción cerrado desde diseño a entrega",
+            "Desarrollo de producto según requisitos del cliente",
+            "Red de cooperación con fabricantes europeos y turcos"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, DAP, CIF, FOB, DDP"
+          },
+          "pdp_url": "https://www.europages.es/es/company/boriana-jsc-22287095"
+        },
+        {
+          "company_id": "22410515",
+          "name": "Bereket Textile",
+          "cpp_url": "https://www.europages.es/es/company/bereket-textile-22410515",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5a9f0125-5301-4545-953d-56b25288f38f.webp",
+          "city": "İstanbul",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 36,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2018,
+          "employees_label": "100–199",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida",
+            "Mayorista"
+          ],
+          "certificates": [],
+          "pitch": "Certificado OCS, RCS y RWS para prendas de punto.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Bereket Tekstil – Fabricante Innovador de Prendas de Punto Bereket Tekstil se especializa en la fabricación de prendas de punto, combinando la experiencia tradicional en tejido con las tendencias de moda contemporáneas para desarrollar prendas de punto distintivas para marcas de moda, mayoristas, minoristas y compradores B2B internacionales. Vamos más allá de las prendas de punto convencionales al combinar diferentes telas, texturas y materiales para crear colecciones de ropa modernas y versátiles. Nuestra experiencia incluye prendas de punto combinadas con denim, encaje, tejidos tejidos y otros materiales textiles, resultando en diseños originales con detalles distintivos y atractivo contemporáneo. Nuestras soluciones de prendas de punto se centran en el diseño, la estética, la funcionalidad y las combinaciones de materiales que satisfacen las necesidades en evolución de la industria de la moda. Desde prendas de punto clásicas hasta diseños innovadores de telas mixtas, desarrollamos productos adecuados para diferentes identidades de colección y mercados objetivo. Como socio en la fabricación de prendas de punto, Bereket Tekstil apoya a las empresas que buscan diseños de prendas innovadores y colecciones de ropa diferenciadas. Combinamos la experiencia textil con el desarrollo creativo para ayudar a las empresas de moda a dar vida a sus conceptos de producto. Contacte a Bereket Tekstil para discutir la fabricación de prendas de punto, el desarrollo de productos, combinaciones de telas, composición de hilos, opciones de color, tamaños, cantidades mínimas de pedido y requisitos de producción.",
+          "homepage": "https://berekettekstiltriko.com/",
+          "fit_points": [
+            "Combinación de tejidos con denim, encaje y otros",
+            "Colecciones modernas para marcas B2B internacionales",
+            "Integración de texturas y materiales diversos"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/bereket-textile-22410515"
+        },
+        {
+          "company_id": "559740",
+          "name": "NUOVA CONFEZIONE SRL",
+          "cpp_url": "https://www.europages.es/es/company/nuova-confezione-srl-559740",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a2a72f92-05f8-434e-9aa5-867de75c1cbc.jpeg",
+          "city": "Montecchio Maggiore",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1999,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Treinta años fabricando íntegramente prendas de punto.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "30 años de experiencia en la fabricación de prendas de punto para hombres y mujeres, con creación de prototipos. Todas las prendas se fabrican completamente en nuestra casa – desde el tejido hasta la confección, desde el acabado hasta el embalaje. Nuestro personal está altamente cualificado: modelado, tejido, confección y control de calidad del producto final. Nuestra fortaleza radica en la calidad excepcionalmente alta de nuestros productos (Strickwaren aus reinem Kaschmir, Lederstrickwaren).",
+          "homepage": "http://www.nuovaconfezione.it/",
+          "fit_points": [
+            "Fabricación completa interna desde tejido a embalaje",
+            "Especialización en prendas de puro cachemir",
+            "Creación de prototipos y control de calidad final"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/nuova-confezione-srl-559740"
+        },
+        {
+          "company_id": "22235825",
+          "name": "MIDA TESSILE",
+          "cpp_url": "https://www.europages.es/es/company/mida-tessile-22235825",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/debf5127-0119-4edb-a68f-e08b46e9eab2.jpeg",
+          "city": "Barletta",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate": 0.95,
+          "response_rate_label": "95 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 98,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1986,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Producción italiana de marca privada en punto infantil.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Mida Tessile es un fabricante de ropa italiano especializado en la producción de marca privada para marcas de moda en todo el mundo. Con sede en Italia, apoyamos a startups, diseñadores independientes y empresas consolidadas en cada etapa del proceso de desarrollo del producto, desde el concepto hasta la producción final. Nuestra experiencia incluye prendas de punto, ropa para bebés, ropa infantil y prendas cortadas y cosidas, ofreciendo una solución de fabricación completa para marcas que buscan producción de alta calidad Made in Italy. Asistimos a los clientes con el desarrollo de diseño, la búsqueda de hilos y telas, la creación de patrones, la elaboración de muestras, el escalado, el etiquetado, el embalaje y la producción a granel. Con cantidades mínimas de pedido bajas y un fuerte enfoque en la flexibilidad, ayudamos a las marcas emergentes a lanzar sus colecciones mientras también apoyamos producciones más grandes para negocios en crecimiento. Nuestro equipo trabaja en estrecha colaboración con cada cliente para garantizar que cada prenda cumpla con los estándares requeridos de calidad, ajuste y artesanía. Producimos una amplia gama de productos que incluyen suéteres, cárdigans, vestidos, blusas, ropa para bebés, colecciones para recién nacidos, camisetas, sudaderas y prendas personalizadas. Ofrecemos múltiples técnicas de producción, fibras naturales premium y opciones de materiales sostenibles, incluyendo algodón orgánico, lana merino, cachemira y otros hilos y telas especiales. En Mida Tessile, combinamos la tradición de fabricación italiana con capacidades de producción modernas, proporcionando comunicación confiable, soporte personalizado y oportunidades de asociación a largo plazo para las marcas.",
+          "homepage": "https://www.midatessilesrl.com/en",
+          "fit_points": [
+            "Producción de marca privada Made in Italy",
+            "Ropa infantil, bebés y prendas cortadas y cosidas",
+            "Apoyo integral desde concepto hasta producción final"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "DDP"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8b3b6704-31d1-4b90-861a-743f1d7a40fa.jpeg",
+              "title": "Mida Tessile - Textil y Ropa"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6307d430-4dc3-494a-bc31-913f12efafa4.jpeg",
+              "title": "Mida Tessile - Textil y Ropa"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/38fd06f7-9a66-4677-a25a-a7badbdbd9cf.jpeg",
+              "title": "Mida Tessile - Textil y Ropa"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f3768bad-d2bf-4a2c-94fc-ac58e946feab.jpeg",
+              "title": "Mida Tessile - Textil y Tejido"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/mida-tessile-22235825"
+        },
+        {
+          "company_id": "22256356",
+          "name": "SOCOMAGE - CUSTOM MADE TEXTILES",
+          "cpp_url": "https://www.europages.es/es/company/socomage-custom-made-textiles-22256356",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/356dc303-0b8b-4502-8fb1-febbc5467bfa.gif",
+          "city": "Matosinhos",
+          "country_code": "PT",
+          "country_name": "PT",
+          "response_rate": 0.29,
+          "response_rate_label": "28 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 84,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1987,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Cuarenta años produciendo textiles personalizados con bordados.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fundada hace 40 años, SOCOMAGE es una empresa especializada en la Producción a Medida de todo tipo de TÊXTEIS, incluyendo Vestuario, Têxteis Publicitários, Têxtil Lar y Fardamentos. Producimos artículos respetando las especificaciones de los clientes, fabricando los tejidos, mallas y modelos en la calidad que deseen, tiñendo al color Pantone y personalizando con BORDADOS, JACQUARD y todo tipo de ESTAMPADOS. Portafolio: TOALLAS DE PLAYA, TOALLAS HAMMAM Y FOUTAS, TOALLAS PARA DEPORTE Y COSMÉTICOS, TOALLAS PARA HOTELES, ALBORNOZ, PONCHOS DE PLAYA, T-SHIRTS, POLOS, SWEAT-SHIRTS, SWEATS POLARES, MEDIAS, CAMISAS, PANTALONES CORTOS, PANTALONES, CAMISETAS, ABRIGOS, PIJAMAS, FARDAMENTOS, TÊXTIL LAR, MANTAS, DELANTALES, BOLSAS, PAÑOS DE COCINA, TOALLAS DE MESA, SERVILLETAS, INDIVIDUALES DE MESA, BOLSAS DE EDREDÓN, SÁBANAS, etc. Dependiendo del tipo de artículos, nuestras cantidades mínimas son de 100 a 500 unidades. Ventajas: Confección de todo tipo de têxteis; Producción a medida; Tiñendo al color Pantone; Bordados y estampados; Jacquard; Etiquetas personalizadas; Entregas rápidas.",
+          "homepage": "https://www.socomage.pt/?lang=en",
+          "fit_points": [
+            "Personalización con bordados, jacquard y estampados",
+            "Portafolio amplio: toallas, hogar y vestuario publicitario",
+            "Producción a medida respetando especificaciones exactas"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/socomage-custom-made-textiles-22256356"
+        },
+        {
+          "company_id": "22340109",
+          "name": "Limpid Textile",
+          "cpp_url": "https://www.europages.es/es/company/limpid-textile-22340109",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8c50ab0c-49e7-4ba2-8409-778dad26c5c1.jpeg",
+          "city": "Denizli",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate": 0.52,
+          "response_rate_label": "52 %",
+          "response_time": "24–48 horas",
+          "response_time_label": "24–48 horas",
+          "product_count": 85,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2016,
+          "employees_label": "5–9",
+          "roles": [
+            "Mayorista",
+            "Fabricante",
+            "Fabricación a medida"
+          ],
+          "certificates": [],
+          "pitch": "Más de trece años exportando algodón premium turco.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Limpid Textile es un fabricante y exportador turco líder en textiles con más de 13 años de experiencia en la producción de productos textiles de algodón y muselina de calidad premium. Con sede en Turquía, combinamos la artesanía tradicional, el diseño moderno y la producción sostenible para crear textiles elegantes, duraderos y cómodos para clientes globales. Nos especializamos en la elaboración de una amplia gama de productos textiles para hoteles y el hogar, incluyendo toallas, batas de baño, juegos de cama y productos textiles para bebés, diseñados para cumplir con los más altos estándares de lujo y funcionalidad. Nuestras colecciones son confiables para hoteles boutique, centros de belleza, spas y centros comerciales que buscan ofrecer a sus clientes una experiencia textil refinada a precios competitivos. Nuestras Principales Categorías de Productos • Toallas – Toallas ultra suaves, absorbentes y duraderas, ideales para hoteles, spas y centros de bienestar. • Batas de baño – Batas elegantes y acogedoras diseñadas para máxima comodidad y estilo. • Juegos de cama – Juegos de cama de muselina y algodón de alta calidad, diseñados para un sueño reparador y interiores sofisticados. • Productos textiles para bebés – Tejidos suaves y transpirables, perfectos para la piel sensible del bebé y la comodidad diaria. En Limpid Textile, estamos comprometidos con la calidad, la asequibilidad y la satisfacción del cliente. Nuestra experiencia en la industria a largo plazo y nuestros estándares de producción modernos nos convierten en un socio confiable para proyectos internacionales de venta al por mayor y marca privada. ¡Contáctenos para más información!",
+          "homepage": "https://www.limpidtextile.com/",
+          "fit_points": [
+            "Textiles premium de algodón y muselina sostenible",
+            "Enfoque en sector hotelero, hogar y bebé",
+            "Combinación de artesanía tradicional y diseño moderno"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c5f7bfda-09a7-4355-894a-deaec41b20e8.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0543dd14-52c4-42d6-8124-c734f8dacb4c.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6b6ac9bb-df0f-4a26-972b-ee91fa003ed9.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3532a599-a468-446d-aa7e-993d062daefd.png",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/limpid-textile-22340109"
+        },
+        {
+          "company_id": "22387061",
+          "name": "Saviano Creations S.r.l.",
+          "cpp_url": "https://www.europages.es/es/company/saviano-creations-srl-22387061",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/065e5090-8b4c-4c69-a1ca-117a7f697f2f.jpeg",
+          "city": "Napoli",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 61,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2008,
+          "employees_label": "10–19",
+          "roles": [
+            "Servicio",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [
+            "Global Recycled Standard (GRS)",
+            "GOTS",
+            "DIN EN ISO 9001"
+          ],
+          "pitch": "Desarrollo textil italiano con acabado totalmente local desde 2008.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Saviano Creations S.r.l. es un especialista textil italiano dedicado al desarrollo y producción de tejidos de moda de alta calidad para la industria de la confección. Fundada en 2008, la empresa combina la experiencia en abastecimiento internacional con procesos de acabado completamente italianos, asegurando calidad, innovación y flexibilidad consistentes para marcas de moda, fabricantes de prendas, mayoristas y minoristas en todo el mundo. La empresa ofrece una amplia gama de tejidos tejidos y de punto, incluyendo crepé de poliéster, satén, tejidos estilo Chanel, tejidos texturizados y materiales listos para impresión o teñido. Sus colecciones están diseñadas para apoyar tanto la moda rápida como los programas de producción planificada, proporcionando a los clientes soluciones de tejidos coordinadas para colecciones completas de prendas. Con instalaciones de producción en Italia y una red internacional de socios, Saviano Creations ofrece una gestión de la cadena de suministro confiable, un estricto control de calidad y plazos de entrega eficientes. La inversión continua en innovación, investigación de tendencias y prácticas de fabricación sostenibles permite a la empresa satisfacer los requisitos en evolución del mercado global de la moda. Saviano Creations es el socio ideal para compradores que buscan tejidos de moda, listos para impresión y teñido, que combinan el saber hacer textil italiano con capacidades de producción modernas. Ya sea para moda femenina, moda masculina, moda casual o colecciones contemporáneas, la empresa proporciona soluciones de tejidos adaptadas a las necesidades de abastecimiento B2B profesionales.",
+          "homepage": "https://www.savianocreations.com/",
+          "fit_points": [
+            "Abastecimiento internacional con acabado italiano completo",
+            "Tejidos crepé, satén y estilo Chanel",
+            "Soluciones flexibles para marcas y mayoristas globales"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d207d1b9-6188-44f1-8a38-57fb8e21a05b.png",
+              "title": "Foto de producción 1"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/555f954c-a332-4924-beea-e9506b3d0b6a.png",
+              "title": "Foto de producción 2"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/af8ae55b-6bde-4a64-8228-22f371d915a9.png",
+              "title": "Foto de producción 3"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/492348ad-e987-47a2-94db-a1ab80d6a2d5.png",
+              "title": "Foto de producción 4"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/saviano-creations-srl-22387061"
+        },
+        {
+          "company_id": "20759291",
+          "name": "MIRO GLOVES",
+          "cpp_url": "https://www.europages.es/es/company/miro-gloves-20759291",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ebd84af6-fcfb-443d-82bd-b4f8fdce9544.gif",
+          "city": "Olomouc",
+          "country_code": "CZ",
+          "country_name": "Chequia",
+          "response_rate": 0.91,
+          "response_rate_label": "91 %",
+          "response_time": "24–48 horas",
+          "response_time_label": "24–48 horas",
+          "product_count": 45,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1990,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Tradición checa desde 1948 en guantes de punto.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "MIRO GLOVES es un fabricante checo con una larga tradición en la producción de guantes de punto que se remonta a 1948. Hoy en día, operamos dos divisiones especializadas que atienden a clientes en toda Europa y en todo el mundo. ANTICUT – Guantes y Mangas Protectores Bajo nuestra división ANTICUT, desarrollamos y fabricamos guantes y mangas protectoras certificados para aplicaciones industriales. Nuestra gama incluye guantes y mangas resistentes a cortes, resistentes al calor y resistentes al frío, guantes protectores de punto y sumergidos, y otros productos de EPP fabricados de acuerdo con las normas EN 388, EN 407, EN 511 y EN ISO 21420. Nuestros productos se utilizan en las industrias automotriz, del vidrio, de procesamiento de carne, de metalurgia e ingeniería. Más información: www.anticut.com/en/ MIRO – Accesorios de Lana Merino También nos especializamos en accesorios de punto premium hechos de lana merino, cachemira y otras fibras naturales. Nuestra gama de productos incluye guantes, gorros, bufandas, cintas para la cabeza, calcetines y suéteres para marcas de outdoor, moda y estilo de vida. Ofrecemos fabricación de marca privada, desarrollo de productos, muestreo, colores personalizados, etiquetas, colgantes, empaques para venta al por menor y producción a granel. Con instalaciones de producción en la República Checa y Sri Lanka y una capacidad anual que supera los dos millones de pares, proporcionamos soluciones de fabricación flexibles para marcas de todos los tamaños. Más información: www.gloves.cz",
+          "homepage": "https://gloves.cz/en",
+          "fit_points": [
+            "Guantes protectores anticorte, calor y frío",
+            "Tradición histórica en fabricación de guantes de punto"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b77e5e0d-b73f-4bf0-b181-ef7039b5b52c.jpeg",
+              "title": "Guantes Miro Anti Cut"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0401b317-b68c-4ac2-91a9-8b4336c7b1f6.jpeg",
+              "title": "Guantes Anti Corte Miro"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/95a7c29f-7ed8-4230-816c-665abf7e7b9f.jpeg",
+              "title": "Guantes Miro"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/326b9a68-1c9b-45e9-9757-a081490c8208.jpeg",
+              "title": "Guantes Industriales Miro"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/miro-gloves-20759291"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22366825",
+            "name": "Meedin bv",
+            "paid": true,
+            "owner_company_id": "22366825",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b6f8d0e5-4acb-4d23-9739-d0e269c8cf01.png",
+            "cpp_url": "https://www.europages.es/es/company/meedin-bv-22366825"
+          },
+          {
+            "company_id": "4517340",
+            "name": "LANIFICIO BOTTO GIUSEPPE & FIGLI SPA",
+            "paid": true,
+            "owner_company_id": "4372967",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0dd57bb3-fbe2-44fb-bca4-0f870afce077.gif",
+            "cpp_url": "https://www.europages.es/es/company/lanificio-botto-giuseppe-figli-spa-4517340"
+          },
+          {
+            "company_id": "22287095",
+            "name": "Boriana JSC",
+            "paid": true,
+            "owner_company_id": "22287095",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/12d1ddb3-1d10-4cf7-a9ab-8933cd1b9dc6.png",
+            "cpp_url": "https://www.europages.es/es/company/boriana-jsc-22287095"
+          }
+        ],
+        "seats": [
+          "22366825",
+          "4517340",
+          "22287095"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certificados",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasa de respuesta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tiempo de respuesta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Productos",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona de suministro",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22366825",
+            "Name": "Meedin bv",
+            "Standort (Ort, Land)": "Staphorst, Países Bajos",
+            "Zertifikate": [],
+            "Antwortquote": "64 %",
+            "Antwortzeit": "48–72 horas",
+            "Produkte": 17,
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2021,
+            "Rollen": [
+              "Fabricante",
+              "Fabricación a medida",
+              "Mayorista"
+            ]
+          },
+          {
+            "company_id": "4517340",
+            "Name": "LANIFICIO BOTTO GIUSEPPE & FIGLI SPA",
+            "Standort (Ort, Land)": "Valle Mosso, Italia",
+            "Zertifikate": [],
+            "Liefergebiet": "Internacional",
+            "Rollen": [
+              "Fabricante"
+            ]
+          },
+          {
+            "company_id": "22287095",
+            "Name": "Boriana JSC",
+            "Standort (Ort, Land)": "Cherven bryag, BG",
+            "Zertifikate": [
+              "ISO 14001:2015",
+              "ISO 9001:2015",
+              "BSCI Audit",
+              "BSCI"
+            ],
+            "Antwortquote": "85 %",
+            "Antwortzeit": "24–48 horas",
+            "Produkte": 29,
+            "Liefergebiet": "Internacional",
+            "Gegründet": 1968,
+            "Rollen": [
+              "Fabricante",
+              "Fabricación a medida"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22366825",
+            "points": [
+              "Tecnología avanzada de tejido en 3D sin costuras",
+              "Producción local con reducción del 25% de residuos",
+              "Prendas de punto sin desperdicios y alta durabilidad"
+            ]
+          },
+          {
+            "company_id": "4517340",
+            "points": [
+              "Tejidos de jersey para moda masculina y femenina",
+              "Pura lana y mezclas con fibras nobles",
+              "Accesorios de cachemira y seda de alta calidad"
+            ]
+          },
+          {
+            "company_id": "22287095",
+            "points": [
+              "Ciclo de producción cerrado desde diseño a entrega",
+              "Desarrollo de producto según requisitos del cliente",
+              "Red de cooperación con fabricantes europeos y turcos"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Moda de punto sin costuras y producción local sostenible",
+          "company_id": "22366825",
+          "name": "Meedin bv",
+          "url": "https://www.europages.es/es/company/meedin-bv-22366825",
+          "points": [
+            "Suéteres, cárdigans, bufandas y gorros",
+            "Producción en una sola pieza",
+            "Máquinas de tejer de alta tecnología"
+          ]
+        },
+        {
+          "if": "Tejidos de jersey de pura lana y mezclas nobles",
+          "company_id": "4517340",
+          "name": "LANIFICIO BOTTO GIUSEPPE & FIGLI SPA",
+          "url": "https://www.europages.es/es/company/lanificio-botto-giuseppe-figli-spa-4517340",
+          "points": [
+            "Desarrollo e investigación de productos",
+            "Tecnologías modernas de fabricación",
+            "Inversiones en recursos humanos"
+          ]
+        },
+        {
+          "if": "Prendas de punto con certificación textil responsable",
+          "company_id": "22410515",
+          "name": "Bereket Textile",
+          "url": "https://www.europages.es/es/company/bereket-textile-22410515",
+          "points": [
+            "Certificación OCS, RCS y RWS",
+            "Estándar de contenido orgánico V3.0",
+            "Estándar de lana responsable V2.2"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué certificados tienen los proveedores?",
+          "a": "Boriana JSC cuenta con 4 certificados, entre ellos ISO 14001:2015, ISO 9001:2015, BSCI Audit."
+        },
+        {
+          "q": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+          "a": "Bereket Textile tiene una tasa de respuesta del 100 %."
+        },
+        {
+          "q": "¿De dónde vienen los proveedores?",
+          "a": "Los proveedores provienen de Italia (6), TR (3), Alemania (3), PT (2), GR (2), Países Bajos (1), BG (1), Chequia (1), Polonia (1)."
+        },
+        {
+          "q": "¿Cómo se seleccionan los proveedores?",
+          "a": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22366825",
+          "name": "Meedin bv",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9fcbccf1-d238-4f01-acb3-5669a83db6a0.jpeg",
+          "title": "Suéteres sin costuras",
+          "cpp_url": "https://www.europages.es/es/company/meedin-bv-22366825"
+        },
+        {
+          "company_id": "22235825",
+          "name": "MIDA TESSILE",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8b3b6704-31d1-4b90-861a-743f1d7a40fa.jpeg",
+          "title": "Mida Tessile - Textil y Ropa",
+          "cpp_url": "https://www.europages.es/es/company/mida-tessile-22235825"
+        },
+        {
+          "company_id": "22340109",
+          "name": "Limpid Textile",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c5f7bfda-09a7-4355-894a-deaec41b20e8.jpeg",
+          "title": "",
+          "cpp_url": "https://www.europages.es/es/company/limpid-textile-22340109"
+        },
+        {
+          "company_id": "22387061",
+          "name": "Saviano Creations S.r.l.",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d207d1b9-6188-44f1-8a38-57fb8e21a05b.png",
+          "title": "Foto de producción 1",
+          "cpp_url": "https://www.europages.es/es/company/saviano-creations-srl-22387061"
+        },
+        {
+          "company_id": "20759291",
+          "name": "MIRO GLOVES",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b77e5e0d-b73f-4bf0-b181-ef7039b5b52c.jpeg",
+          "title": "Guantes Miro Anti Cut",
+          "cpp_url": "https://www.europages.es/es/company/miro-gloves-20759291"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "en knitted fabrics",
+        "slug": "en-knitted-fabrics",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestsupplier/en-knitted-fabrics",
+        "og_title": "Tejidos de punto: Proveedores B2B y Certificaciones",
+        "og_description": "Compare proveedores de tejidos de punto. Encuentre fábricas con certificaciones GOTS, ISO y BSCI en Europa para su cadena de suministro textil.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestsupplier/en-knitted-fabrics",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué certificados tienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Boriana JSC cuenta con 4 certificados, entre ellos ISO 14001:2015, ISO 9001:2015, BSCI Audit."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Bereket Textile tiene una tasa de respuesta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿De dónde vienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los proveedores provienen de Italia (6), TR (3), Alemania (3), PT (2), GR (2), Países Bajos (1), BG (1), Chequia (1), Polonia (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se seleccionan los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Meedin bv",
+                "url": "https://www.europages.es/es/company/meedin-bv-22366825"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "LANIFICIO BOTTO GIUSEPPE & FIGLI SPA",
+                "url": "https://www.europages.es/es/company/lanificio-botto-giuseppe-figli-spa-4517340"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Boriana JSC",
+                "url": "https://www.europages.es/es/company/boriana-jsc-22287095"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Bereket Textile",
+                "url": "https://www.europages.es/es/company/bereket-textile-22410515"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "NUOVA CONFEZIONE SRL",
+                "url": "https://www.europages.es/es/company/nuova-confezione-srl-559740"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "MIDA TESSILE",
+                "url": "https://www.europages.es/es/company/mida-tessile-22235825"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "SOCOMAGE - CUSTOM MADE TEXTILES",
+                "url": "https://www.europages.es/es/company/socomage-custom-made-textiles-22256356"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Limpid Textile",
+                "url": "https://www.europages.es/es/company/limpid-textile-22340109"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Saviano Creations S.r.l.",
+                "url": "https://www.europages.es/es/company/saviano-creations-srl-22387061"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "MIRO GLOVES",
+                "url": "https://www.europages.es/es/company/miro-gloves-20759291"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "en knitted fabrics",
+                "item": "https://www.europages.es/es/bestsupplier/en-knitted-fabrics"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "en knitted fabrics",
+            "url": ""
+          }
+        ],
+        "title": "Tejidos de punto: proveedores B2B en Europa 2026",
+        "description": "Compare tejidos de punto con proveedores certificados ISO y OEKO-TEX®. Encuentre fabricantes en DE, IT, ES y TR para su cadena de suministro.",
+        "h1": "Proveedores de tejidos de punto"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/es/bestproduct/en-knitted-fabrics",
+          "name": "en knitted fabrics",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/silk-fabrics-materials",
+          "name": "Silk Fabrics & Materials",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/embroidery-machines.html",
+          "name": "embroidery machines",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/twill-fabric-textile-twill",
+          "name": "Twill Fabric & Textile Twill",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/custom-embroidery.html",
+          "name": "custom embroidery",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/fabric-wholesale",
+          "name": "Fabric Wholesale",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/bridal-fabrics-london",
+          "name": "bridal fabrics london",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/merino-wool.html",
+          "name": "merino wool",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/silk-scarf.html",
+          "name": "silk scarf",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/singer-sewing-machine",
+          "name": "singer sewing machine",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/textile-dyeing.html",
+          "name": "textile dyeing",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/textile-braid.html",
+          "name": "textile braid",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/urban-decoration.html",
+          "name": "urban decoration",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/keen-shoes-sandals-collection",
+          "name": "Keen Shoes & Sandals Collection",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/plastic-bags.html",
+          "name": "plastic bags",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/hello-kitty-plush",
+          "name": "hello kitty plush",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/short-sleeve-shirt",
+          "name": "short sleeve shirt",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/plaid-sofa-grande",
+          "name": "plaid sofa grande",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/leather-goods-and-accessories.html",
+          "name": "leather goods and accessories",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/linen-fibers.html",
+          "name": "linen fibers",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/juguetes-de-stitch",
+          "name": "juguetes de stitch",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/custom-decoration.html",
+          "name": "custom decoration",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/cartier-love-bracelet",
+          "name": "cartier love bracelet",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/camisetas-fruit-of-the-loom",
+          "name": "camisetas Fruit of the Loom",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/hoodies-for-women",
+          "name": "hoodies for women",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

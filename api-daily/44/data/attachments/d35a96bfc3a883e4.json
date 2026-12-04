@@ -1,0 +1,927 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 145,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:04 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestsupplier",
+      "slug": "hair-care-styling",
+      "topic": "Hair Care & Styling",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "Il panorama europeo dell'hair care B2B include distributori specializzati come Prodube, con un tasso di risposta del 100%, e produttori certificati come MEXON LTD., che detiene standard ISO 9001 e GMP. Per soluzioni private label ad alta personalizzazione, DEL'LA SOFT Cosmetics offre una produzione boutique con tempi di consegna rapidi.",
+        "summary": "La categoria Hair care e styling presenta operatori con modelli di business diversificati, dai grossisti internazionali ai produttori conto terzi con oltre 30 anni di esperienza. Le aziende coprono l'intera filiera, dalla formulazione chimica avanzata alla distribuzione di marchi professionali consolidati. La presenza di certificazioni quali ISO 22716:2007 e BSCI nei principali attori garantisce conformità agli standard europei di qualità e sicurezza. I fornitori operano su scala europea o internazionale, adattando le offerte a saloni, rivenditori e brand emergenti."
+      },
+      "entities": [
+        {
+          "company_id": "22418400",
+          "name": "Prodube",
+          "cpp_url": "https://www.europages.it/it/company/prodube-22418400",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b0e47289-cfeb-422f-8f39-571057be9d14.jpeg",
+          "city": "Lugo",
+          "country_code": "ES",
+          "country_name": "Spagna",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 10,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1998,
+          "employees_label": "20–49",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Prodotti professionali per capelli, colorazione e strumenti di alta qualità.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Prodube è specializzata in prodotti professionali per la cura dei capelli e della bellezza, offrendo un'ampia selezione per la pulizia, il condizionamento, la colorazione, il trattamento e lo styling dei capelli. Il suo catalogo include shampoo, balsami, maschere, oli e trattamenti mirati per esigenze come secchezza, crespo, mancanza di volume e mantenimento del colore. Opzioni dedicate per capelli ricci rendono facile esplorare prodotti che supportano idratazione, definizione e gestibilità quotidiana. Oltre alla cura dei capelli, Prodube offre colorazioni per capelli permanenti e semi-permanenti, schiarenti, sviluppatori e prodotti essenziali per lo styling, tra cui mousse, gel, cere, lacca e protettori termici. I suoi strumenti elettrici spaziano da asciugacapelli e piastre professionali a strumenti per arricciare, spazzole ad aria calda, tagliacapelli e rasoi, completati da spazzole, forbici e accessori pratici. La selezione si estende anche alla cura della barba, prodotti per la rasatura, cura delle unghie, cosmetici e forniture per la rimozione dei peli. Con marchi tra cui Wella Professionals, L’Oréal Professionnel, Olaplex, Redken, ghd e Only Curls, Prodube riunisce prodotti e strumenti per una vasta gamma di texture di capelli, routine di bellezza e servizi da salone.",
+          "homepage": "https://www.prodube.com/",
+          "fit_points": [
+            "Prodotti professionali cura capelli e bellezza",
+            "Ampia gamma per colorazione styling trattamento",
+            "Strumenti peluquería tijeras alicati qualità"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, DAP"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9cee8771-0363-4926-b857-c93cc0827c08.webp",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a774fc75-f7eb-418c-88ff-085950f3f58e.webp",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/prodube-22418400"
+        },
+        {
+          "company_id": "22418373",
+          "name": "AVANTI EGO SPÓŁKA Z O. O.",
+          "cpp_url": "https://www.europages.it/it/company/avanti-ego-społka-z-o-o-22418373",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3cffdd48-e676-49bb-bafe-5f75cc491971.png",
+          "city": "Lublin",
+          "country_code": "PL",
+          "country_name": "Polonia",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "24–48 ore",
+          "response_time_label": "24–48 ore",
+          "product_count": 10,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2022,
+          "employees_label": "5–9",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Grossista polacco specializzato in accessori per saloni e barbering a prezzi competitivi.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "AVANTI EGO Sp. z o.o. è un fornitore all'ingrosso che offre un'ampia gamma di prodotti professionali per la cura dei capelli e della bellezza a prezzi altamente competitivi. Serviamo parrucchieri, saloni di bellezza e professionisti in cerca di un assortimento vario per servizi quotidiani e trattamenti specialistici. Il nostro portafoglio di prodotti per la cura dei capelli include prodotti per la colorazione e la decolorazione, shampoo, balsami, maschere, formule per lo styling e trattamenti liscianti. Questa selezione consente ai professionisti di scegliere prodotti adatti a diversi tipi di capelli, tecniche e aspettative dei clienti, dalla pulizia e condizionamento allo styling e alla finitura. Insieme ai prodotti per la cura dei capelli, offriamo prodotti per la cura della pelle, della corpo, articoli per la toelettatura e accessori per ambienti professionali. Riunire queste categorie aiuta i nostri clienti a reperire forniture in base ai servizi che offrono e alle esigenze delle loro attività. Presso AVANTI EGO Sp. z o.o., riconosciamo che l'acquisto professionale richiede un'attenta considerazione della scelta dei prodotti, delle esigenze pratiche e dei costi. Il nostro approccio all'ingrosso combina un assortimento ampio con prezzi attraenti, offrendo ai clienti opzioni quando pianificano acquisti e riforniscono forniture essenziali. Ci concentriamo sull'offrire un'offerta professionale che rifletta le diverse esigenze del settore della bellezza e dei capelli. Che i clienti stiano selezionando prodotti per servizi consolidati o espandendo la loro gamma di trattamenti, il nostro portafoglio offre soluzioni per supportare il loro lavoro quotidiano e le priorità di acquisto.",
+          "homepage": "https://akumi.pl/en/",
+          "fit_points": [
+            "Fornitore all'ingrosso prodotti professionali",
+            "Portafoglio colorazione decolorazione styling lisciante",
+            "Accessori barbering peleryne pędzle rękawiczki"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/avanti-ego-społka-z-o-o-22418373"
+        },
+        {
+          "company_id": "22319383",
+          "name": "Neo Hair Care",
+          "cpp_url": "https://www.europages.it/it/company/neo-hair-care-22319383",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fd30511e-303d-420e-93e0-361ee427e083.png",
+          "city": "Ychoux",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 47,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2018,
+          "employees_label": "1–4",
+          "roles": [
+            "Distributore",
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Marchio francese di alta gamma progettato e fabbricato secondo norme rigorose.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Néo Hair Care – L'eccellenza capillare francese al servizio dei professionisti Néo Hair Care è un marchio francese di alta gamma dedicato ai professionisti della parrucchieria: saloni, distributori e grossisti. Tutti i nostri prodotti sono progettati e fabbricati in Francia secondo norme rigorose, per garantire sicurezza, efficacia e prestazioni. La nostra gamma comprende trattamenti per capelli innovativi, shampoo, prodotti per lo styling, oltre a trattamenti tecnici esclusivi come il nostro lisciante brasiliano senza formaldeide né acido glicolico, e due polveri decoloranti brevettate: all'argilla e alla gomma di guar. Il nostro Booster Polaire, premiato al Grand Prix de l'Innovation Paris 2025, si è affermato come un indispensabile per esaltare i biondi freddi. Pioniere nei complementi alimentari per capelli professionali, Néo Hair Care è oggi leader in metropoli e DOM-TOM. Le nostre formule sono arricchite con biotina, zinco, cheratina e collagene marino Cartidyss, per un'azione mirata sulla salute dei capelli, delle unghie e del cuoio capelluto. La nostra forza: un'innovazione continua tramite la nostra cellula di ricerca e sviluppo Hair Business Consulting, una rete di distribuzione solida e un supporto su misura per ogni partner. Néo Hair Care è la promessa di capelli sublimati, di un savoir-faire francese e di una performance professionale.",
+          "homepage": "https://neohaircare-cosmetics.com/fr/",
+          "fit_points": [
+            "Marchio francese alta gamma professionale",
+            "Lisciante brasiliano senza formaldeide acido glicolico",
+            "Polveri decoloranti brevettate innovative"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/20eaad5e-0c02-4fc0-9528-e6edf42786d8.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8c90d6b9-45ab-4b5d-9d12-d35bdab76924.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/896f0110-af27-4fd4-a298-d7559fba77cb.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f1bdbb17-1bf5-42a1-898a-80a13ba32248.jpeg",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/neo-hair-care-22319383"
+        },
+        {
+          "company_id": "871526",
+          "name": "LINEA ITALIANA DI BENAZZI ANNA & C. SAS",
+          "cpp_url": "https://www.europages.it/LINEA-ITALIANA-DI-BENAZZI-ANNA-C-SAS/SEAC004766525-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e9fd4227-e8ac-4cd3-8999-a3fe7360cc1d.png",
+          "city": "Galliera",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "employees_label": "1–4",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "LINEA ITALIANA da quasi 40 anni si occupa della produzione e distribuzione di prodotti professionali per capelli. Un’attenta ricerca di materie prime innovative e di alta qualità, costanti processi di studio e sviluppo ed una particolare attenzione ai trend di mercato, consentono a Linea Italiana risultati in grado di soddisfare una clientela sempre più varia ed esigente. LINEA ITALIANA takes care from 40 years of production and distribution of professional hair products. A careful research of innovative and high quality raw materials, constant processes of study and development and a particular attention to the market trend, allow to Linea Italiana results able to satisfy an increasingly varied and demanding clientele.",
+          "homepage": "http://www.lineaitalianabologna.net/",
+          "fit_points": [
+            "Produzione distribuzione prodotti professionali capelli",
+            "Ricerca materie prime innovative alta qualità",
+            "Attento studio sviluppo trend di mercato"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/LINEA-ITALIANA-DI-BENAZZI-ANNA-C-SAS/SEAC004766525-001.html"
+        },
+        {
+          "company_id": "22232160",
+          "name": "DEL'LA SOFT Cosmetics",
+          "cpp_url": "https://www.europages.it/it/company/della-soft-cosmetics-22232160",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/873b4d54-fd6d-4b59-bda7-72be9c399b8d.gif",
+          "city": "Istanbul",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate": 0.87,
+          "response_rate_label": "87 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 93,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2020,
+          "employees_label": "50–99",
+          "roles": [
+            "Produttore",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Produzione boutique di trattamenti cheratina, sieri argan e shampoo vegani senza solfati.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "DEL'LA SOFT | Produzione Cosmetica Boutique & Soluzioni Private Label Produzione Boutique & Eccellenza nella Cura dei Capelli Siamo specializzati nella produzione privata e a contratto per la cura dei capelli ad alte prestazioni. La nostra esperienza include sistemi di riparazione alla cheratina, sieri all'argan, shampoo vegani senza solfati e idrosolati botanici. La nostra strategia boutique supporta i proprietari di marchi e le startup con un MOQ ridotto di 500 unità. Offriamo qualità da salone per i mercati europei e del Regno Unito. Soluzioni Avanzate per la Cura della Pelle & Personale TRUEDERM offre sieri di grado clinico, maschere per il viso al collagene e cura del corpo botanica. Con sede a Istanbul, forniamo un rapido time-to-market con un tempo di consegna standard di 3-4 settimane. Il supporto completo include formulazione personalizzata, fornitura all'ingrosso e imballaggio professionale. Qualità, Conformità & Esportazione Globale Allineiamo la produzione agli standard internazionali per un ingresso senza soluzione di continuità nei mercati UE/UK: • Certificazioni: ISO 22716 (GMP), GHP, ISO 9001 • Supporto Normativo: Piena conformità con EC 1223/2009. Assistenza per dossier tecnici e registrazione CPNP. • Standard Etici: Formulazioni 100% vegane e cruelty-free. Portafoglio Marchi: • DEL'LA SOFT: Cura Professionale dei Capelli, Spray per il Corpo & Fragranze per Ambienti • TRUEDERM: Cura della Pelle Clinica, Saponi Naturali & Sieri Specializzati • NUTROILS: Oli Puri Pressati a Freddo & Oli Essenziali",
+          "homepage": "https://www.dellasoft.net/",
+          "fit_points": [
+            "Produzione boutique private label haircare",
+            "Sistemi cheratina sieri argan shampoo vegani",
+            "MOQ ridotto supporto brand startup"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, CIF, DAP, EXW, FOB, FCA"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3a12e7ed-71c3-4d17-b86b-00d693549fc8.jpeg",
+              "title": "DEL'LA SOFT EAU DE COLOGNE SET"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fb1f3448-30c7-4355-b23a-390a2fb5b20b.jpeg",
+              "title": "ANTIBACTERIAL WIPES"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/305ae897-b4a3-48de-95fd-60cbf3f86b17.jpeg",
+              "title": "SAPONE PER MANI - LiQUiD"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7da7f19f-6857-406a-ae30-310d853d062a.jpeg",
+              "title": "CERTIFICATO VEGANO"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/della-soft-cosmetics-22232160"
+        },
+        {
+          "company_id": "142911592",
+          "name": "Ce.is.Co",
+          "cpp_url": "https://www.europages.it/it/company/ceisco-22367806",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/231a1f5e-77db-401d-811f-afaa266548fd.webp",
+          "city": "Rezzato (BS)",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1996,
+          "employees_label": "10–19",
+          "roles": [
+            "Produzione su misura",
+            "Produttore"
+          ],
+          "certificates": [
+            "ISO 22716:2007",
+            "ISO 9001:2015"
+          ],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Da oltre vent'anni Ceisco S.r.l. è specializzata nella produzione conto terzi di cosmetici per capelli, viso e corpo, offrendo soluzioni private label personalizzate. Accompagniamo i nostri clienti in ogni fase, dalla formulazione e la scelta del packaging fino alla consulenza marketing e agli affari regolatori. In questo modo forniamo tutto il supporto e l’assistenza necessari per portare il vostro brand al successo nel mercato di riferimento. L'appartenenza allo storico Gruppo R.C.M. (dal 1984) ci permette inoltre di mettere a diretta disposizione dei nostri clienti l'ampio portfolio dei marchi di proprietà. Offriamo così una risposta flessibile a ogni esigenza di mercato, combinando la produzione personalizzata alla forza di brand già consolidati come Everline, Abyssi, Everlinespa, Vision Cosmetics e Nee Make Up. (https://www.rcmitalia.com/)",
+          "homepage": "https://www.ceisco.it/chi-siamo",
+          "fit_points": [
+            "Produzione conto terzi cosmetici personalizzati",
+            "Supporto formulazione packaging consulenza marketing",
+            "Appartenenza storico Gruppo R.C.M."
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, FOB"
+          },
+          "pdp_url": "https://www.europages.it/it/company/ceisco-22367806"
+        },
+        {
+          "company_id": "138345313",
+          "name": "TOP BEAUTY COSMETICS SL",
+          "cpp_url": "https://www.europages.it/it/company/top-beauty-cosmetics-sl-22353043",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f94583d8-748d-4e21-83e1-4c6ca9ffaeff.png",
+          "city": "Coruña (A)",
+          "country_code": "ES",
+          "country_name": "Spagna",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2020,
+          "employees_label": "1–4",
+          "roles": [
+            "Distributore",
+            "Produttore",
+            "Produzione su misura",
+            "Servizio",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Siamo un laboratorio con ampia esperienza nell'industria cosmetica, specializzato nello sviluppo di formule efficaci, sicure e adattate al settore professionale. Lavoriamo con innovazione e tecnologia per creare soluzioni per capelli e per la cura della pelle che soddisfano i più elevati standard europei. Dalla Galizia operiamo con una struttura agile in grado di produrre piccole partite o grandi volumi, mantenendo il controllo tecnico, la tracciabilità e tempi rapidi. Questo ci rende uno dei laboratori con la produzione più agile della Spagna, un vantaggio per distributori, marchi e saloni che cercano un'implementazione immediata. Nel settore dei capelli sviluppiamo formule di lisciatura e trattamenti avanzati basati su scuole brasiliane, europee e asiatiche. Siamo un punto di riferimento nelle tecnologie di lisciatura, controllo del crespo, riparazione, rigenerazione e caduta dei capelli. Tutte le nostre formule sono dermatologicamente testate. Nella cura della pelle creiamo linee complete per uso professionale e retail: anti-invecchiamento, idratazione, mantenimento e routine specifiche, sempre secondo criteri rigorosi di sicurezza. Private Label Disponiamo di una divisione specializzata nella produzione a marchio privato per distributori, catene, e-commerce e marchi emergenti. Gestiamo formulazione, produzione, confezionamento, design, packaging e documentazione, offrendo soluzioni rapide, scalabili e pronte per i mercati nazionali e internazionali.",
+          "homepage": "https://www.uniqueprofesional.com/",
+          "fit_points": [
+            "Laboratorio specializzato formule professionali efficaci",
+            "Produzione piccola partita grandi volumi agile",
+            "Soluzioni capelli pelle standard europei"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/top-beauty-cosmetics-sl-22353043"
+        },
+        {
+          "company_id": "151389107",
+          "name": "Powder - Ube Latte Club",
+          "cpp_url": "https://www.europages.it/it/company/powder-ube-latte-club-22372082",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e0f0cbb3-d9cf-442c-9156-de6d02b0e9bc.png",
+          "city": "AYTRE",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "employees_label": "1–4",
+          "roles": [
+            "Distributore",
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "POWDER è un marchio francese di prodotti per la cura dei capelli certificati biologici, specializzato nei trattamenti in polveri vegetali di ispirazione ayurvedica. Le sue formule 100% naturali e senza conservanti mirano a soddisfare le principali esigenze dei capelli: eccesso di sebo, caduta dei capelli, secchezza o mancanza di volume. Certificati biologici, valutati 100/100 su Yuka e apprezzati dalle utenti (4,9/5), i prodotti sono fabbricati in Francia in un ESAT della Drôme. POWDER sviluppa anche UBE LATTE CLUB, un marchio specializzato nella polvere di ube (igname viola), superfood naturalmente colorato con proprietà antiossidanti. Questa bevanda viola è disponibile in tre gusti (naturale, vaniglia, nocciola). Per negozi di alimentari, concept store, ristoranti, caffè. Sito: www.ubelatteclub.com Entrambi i marchi si inseriscono in un approccio clean, minimalista ed ecosostenibile, e cercano partner distributori, rivenditori specializzati (bio, gastronomie, concept store) e professionisti CHR in Francia e a livello internazionale.",
+          "homepage": "https://www.natural-powder.fr/collections",
+          "fit_points": [
+            "Trattamenti polveri vegetali ayurvediche biologiche",
+            "Fabbricazione Francia ESAT Drôme"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/powder-ube-latte-club-22372082"
+        },
+        {
+          "company_id": "22083287",
+          "name": "LABORATORI COSMETICI MIRAGE",
+          "cpp_url": "https://www.europages.it/it/company/laboratori-cosmetici-mirage-22083287",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/957ef3c5-5b89-45c6-933f-af097189b895.webp",
+          "city": "Castel Volturno (ce)",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate": 0.52,
+          "response_rate_label": "52 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 10,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2004,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Laboratorio italiano focalizzato su ricerca tricologica e sviluppo formulazioni cosmetiche innovative.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Laboratori Cosmetici Mirage è un’azienda italiana specializzata nella ricerca, sviluppo e produzione di prodotti cosmetici, con un focus sul settore tricologico e hair care. Il laboratorio rappresenta il cuore dell’attività, dove competenze tecniche e innovazione permettono di sviluppare formulazioni efficaci e in linea con le esigenze del mercato. L’azienda offre servizi completi che coprono tutte le fasi del processo produttivo: dalla progettazione delle formule alla produzione e al confezionamento. Tra le principali attività rientrano la produzione conto terzi, lo sviluppo di linee personalizzate e il supporto tecnico per brand che desiderano creare o ampliare la propria gamma cosmetica. Sul fronte prodotti, Laboratori Cosmetici Mirage realizza soluzioni per la cura dei capelli e del cuoio capelluto, tra cui shampoo, maschere, sieri, oli e prodotti styling, studiati per rispondere a diverse esigenze come idratazione, riparazione e protezione. Da questa esperienza nasce Mirage Professional, linea cosmetica destinata sia al canale B2B sia al B2C, rivolta a grossisti, negozi e consumatori finali. Il brand rappresenta l’espressione diretta del know-how del laboratorio, offrendo prodotti professionali affidabili e di qualità.",
+          "homepage": "https://mirageprofessional.com/",
+          "fit_points": [
+            "Focus settore tricologico hair care",
+            "Servizi completi progettazione produzione confezionamento",
+            "Produzione conto terzi linee personalizzate"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/laboratori-cosmetici-mirage-22083287"
+        },
+        {
+          "company_id": "22362756",
+          "name": "DB Cosmetici Srls",
+          "cpp_url": "https://www.europages.it/it/company/db-cosmetici-srls-22362756",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/409c53aa-48b7-46fa-b0b9-913b52cf023f.png",
+          "city": "Napoli",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate": 0.11,
+          "response_rate_label": "11 %",
+          "response_time": "> 72 ore",
+          "response_time_label": "> 72 ore",
+          "product_count": 10,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "DB Cosmetici Srls è un’azienda Made in Italy specializzata nella produzione conto terzi di cosmetici Haircare, Skincare, Bodycare e Tattoo Care in formula White Label e Private Label. Supportiamo brand, startup, saloni e centri estetici nello sviluppo di linee cosmetiche personalizzate, offrendo un servizio completo e altamente professionale. Grazie al reparto interno di Ricerca & Sviluppo realizziamo formule su misura, completamente personalizzabili e in linea con la Brand Identity del cliente. Offriamo inoltre supporto regolatorio secondo la normativa europea, ricerca packaging, sourcing materie prime, graphic design e progettazione dell’immagine coordinata. Seguiamo ogni fase del progetto: dall’idea iniziale alla produzione e confezionamento, fino alla logistica e spedizione. Produciamo in svariati formati e packaging con capacità produttiva fino a 500 kg, garantendo flessibilità, qualità e prezzi competitivi. DB Cosmetici Srls è il partner ideale per chi desidera creare una linea cosmetica esclusiva, sicura e conforme agli standard di mercato, con un servizio chiavi in mano orientato alla qualità e alla soddisfazione del cliente.",
+          "homepage": "https://www.dbcosmetici.com/",
+          "fit_points": [
+            "Produzione conto terzi white private label",
+            "Reparto interno ricerca sviluppo formule su misura",
+            "Supporto regolatorio sourcing materiali packaging"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/db-cosmetici-srls-22362756"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22418400",
+            "name": "Prodube",
+            "paid": true,
+            "owner_company_id": "22418400",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b0e47289-cfeb-422f-8f39-571057be9d14.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/prodube-22418400"
+          },
+          {
+            "company_id": "22418373",
+            "name": "AVANTI EGO SPÓŁKA Z O. O.",
+            "paid": true,
+            "owner_company_id": "22418373",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3cffdd48-e676-49bb-bafe-5f75cc491971.png",
+            "cpp_url": "https://www.europages.it/it/company/avanti-ego-społka-z-o-o-22418373"
+          },
+          {
+            "company_id": "22319383",
+            "name": "Neo Hair Care",
+            "paid": true,
+            "owner_company_id": "22319383",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fd30511e-303d-420e-93e0-361ee427e083.png",
+            "cpp_url": "https://www.europages.it/it/company/neo-hair-care-22319383"
+          }
+        ],
+        "seats": [
+          "22418400",
+          "22418373",
+          "22319383"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasso di risposta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tempo di risposta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Prodotti",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona di consegna",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22418400",
+            "Name": "Prodube",
+            "Standort (Ort, Land)": "Lugo, Spagna",
+            "Antwortquote": "100 %",
+            "Antwortzeit": "< 24 ore",
+            "Produkte": 10,
+            "Liefergebiet": "Europeo",
+            "Gegründet": 1998,
+            "Rollen": [
+              "Distributore",
+              "Grossista"
+            ]
+          },
+          {
+            "company_id": "22418373",
+            "Name": "AVANTI EGO SPÓŁKA Z O. O.",
+            "Standort (Ort, Land)": "Lublin, Polonia",
+            "Antwortquote": "100 %",
+            "Antwortzeit": "24–48 ore",
+            "Produkte": 10,
+            "Liefergebiet": "Internazionale",
+            "Gegründet": 2022,
+            "Rollen": [
+              "Distributore",
+              "Grossista"
+            ]
+          },
+          {
+            "company_id": "22319383",
+            "Name": "Neo Hair Care",
+            "Standort (Ort, Land)": "Ychoux, Francia",
+            "Produkte": 47,
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2018,
+            "Rollen": [
+              "Distributore",
+              "Produttore"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22418400",
+            "points": [
+              "Prodotti professionali cura capelli e bellezza",
+              "Ampia gamma per colorazione styling trattamento",
+              "Strumenti peluquería tijeras alicati qualità"
+            ]
+          },
+          {
+            "company_id": "22418373",
+            "points": [
+              "Fornitore all'ingrosso prodotti professionali",
+              "Portafoglio colorazione decolorazione styling lisciante",
+              "Accessori barbering peleryne pędzle rękawiczki"
+            ]
+          },
+          {
+            "company_id": "22319383",
+            "points": [
+              "Marchio francese alta gamma professionale",
+              "Lisciante brasiliano senza formaldeide acido glicolico",
+              "Polveri decoloranti brevettate innovative"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Cercasi strumenti professionali per taglio e manicure di alta qualità",
+          "company_id": "22418400",
+          "name": "Prodube",
+          "url": "https://www.europages.it/it/company/prodube-22418400",
+          "points": [
+            "Tijeras y herramientas de peluquería calidad superior",
+            "Alicate Cuticulas Inox o Niquel disponibili"
+          ]
+        },
+        {
+          "if": "Acquisto all'ingrosso di accessori monouso per saloni di bellezza",
+          "company_id": "22418373",
+          "name": "AVANTI EGO SPÓŁKA Z O. O.",
+          "url": "https://www.europages.it/it/company/avanti-ego-społka-z-o-o-22418373",
+          "points": [
+            "Folie barberskie e peleryny fryzjerskie in stock",
+            "Ręczniki jednorazowe e rękawiczki barberskie inclusi"
+          ]
+        },
+        {
+          "if": "Brand emergente cerca produzione cosmetica con bassi quantitativi minimi",
+          "company_id": "22232160",
+          "name": "DEL'LA SOFT Cosmetics",
+          "url": "https://www.europages.it/it/company/della-soft-cosmetics-22232160",
+          "points": [
+            "Idrosolati botanici e shampoo senza solfati",
+            "Qualità da salone per piccole startup"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali certificati hanno i fornitori?",
+          "a": "MEXON LTD. dispone di 5 certificati, tra cui ISO 22716:2007, EN ISO 9001:2015, ISO 9001."
+        },
+        {
+          "q": "Quali fornitori hanno la quota di risposta più alta?",
+          "a": "Prodube ha una quota di risposta del 100 %."
+        },
+        {
+          "q": "Da dove vengono i fornitori?",
+          "a": "I fornitori provengono da Italia (6), Francia (3), Paesi Bassi (3), Spagna (2), Polonia (2), TR (1), BG (1), Belgio (1), Germania (1)."
+        },
+        {
+          "q": "Come vengono selezionati i fornitori?",
+          "a": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22418400",
+          "name": "Prodube",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9cee8771-0363-4926-b857-c93cc0827c08.webp",
+          "title": "",
+          "cpp_url": "https://www.europages.it/it/company/prodube-22418400"
+        },
+        {
+          "company_id": "22319383",
+          "name": "Neo Hair Care",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/20eaad5e-0c02-4fc0-9528-e6edf42786d8.jpeg",
+          "title": "",
+          "cpp_url": "https://www.europages.it/it/company/neo-hair-care-22319383"
+        },
+        {
+          "company_id": "22232160",
+          "name": "DEL'LA SOFT Cosmetics",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3a12e7ed-71c3-4d17-b86b-00d693549fc8.jpeg",
+          "title": "DEL'LA SOFT EAU DE COLOGNE SET",
+          "cpp_url": "https://www.europages.it/it/company/della-soft-cosmetics-22232160"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "Hair Care & Styling",
+        "slug": "hair-care-styling",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestsupplier/hair-care-styling",
+        "og_title": "Hair care e styling: Fornitori B2B 2026 – selezione di fornitori",
+        "og_description": "Confronta fornitori di Hair Care & Styling. Certificazioni ISO 9001 e 22716, sedi in ES, FR, IT, PL, TR. Trova partner affidabili ora. Fornitori a confronto.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestsupplier/hair-care-styling",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali certificati hanno i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "MEXON LTD. dispone di 5 certificati, tra cui ISO 22716:2007, EN ISO 9001:2015, ISO 9001."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quali fornitori hanno la quota di risposta più alta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Prodube ha una quota di risposta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Da dove vengono i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori provengono da Italia (6), Francia (3), Paesi Bassi (3), Spagna (2), Polonia (2), TR (1), BG (1), Belgio (1), Germania (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come vengono selezionati i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Prodube",
+                "url": "https://www.europages.it/it/company/prodube-22418400"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "AVANTI EGO SPÓŁKA Z O. O.",
+                "url": "https://www.europages.it/it/company/avanti-ego-społka-z-o-o-22418373"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Neo Hair Care",
+                "url": "https://www.europages.it/it/company/neo-hair-care-22319383"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "LINEA ITALIANA DI BENAZZI ANNA & C. SAS",
+                "url": "https://www.europages.it/LINEA-ITALIANA-DI-BENAZZI-ANNA-C-SAS/SEAC004766525-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "DEL'LA SOFT Cosmetics",
+                "url": "https://www.europages.it/it/company/della-soft-cosmetics-22232160"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Ce.is.Co",
+                "url": "https://www.europages.it/it/company/ceisco-22367806"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "TOP BEAUTY COSMETICS SL",
+                "url": "https://www.europages.it/it/company/top-beauty-cosmetics-sl-22353043"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Powder - Ube Latte Club",
+                "url": "https://www.europages.it/it/company/powder-ube-latte-club-22372082"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "LABORATORI COSMETICI MIRAGE",
+                "url": "https://www.europages.it/it/company/laboratori-cosmetici-mirage-22083287"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "DB Cosmetici Srls",
+                "url": "https://www.europages.it/it/company/db-cosmetici-srls-22362756"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Hair Care & Styling",
+                "item": "https://www.europages.it/it/bestsupplier/hair-care-styling"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "Hair Care & Styling",
+            "url": ""
+          }
+        ],
+        "title": "Hair Care & Styling: Fornitori B2B 2026 – selezione di fornitori",
+        "description": "Confronta fornitori di Hair Care & Styling. Certificazioni ISO 9001 e 22716, sedi in ES, FR, IT, PL, TR. Trova partner affidabili ora. Fornitori a confronto.",
+        "h1": "Fornitori di Hair Care & Styling"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/it/bestproduct/hair-care-styling",
+          "name": "Hair Care & Styling",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/styling-capelli-ricci.html",
+          "name": "styling capelli ricci",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/pantene-ricci-naturali-crema-styling",
+          "name": "pantene ricci naturali crema styling",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/hair-studio.html",
+          "name": "hair studio",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/hair-stylist-uomo",
+          "name": "hair stylist uomo",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/hair-stylist.html",
+          "name": "hair stylist",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/hair-gel.html",
+          "name": "hair gel",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/olive-oil-for-hair",
+          "name": "olive oil for hair",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/black-hair-shampoo",
+          "name": "black hair shampoo",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/prodotti-hair-care.html",
+          "name": "prodotti hair care",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/hair-care.html",
+          "name": "hair care",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/look-sportivo-donna.html",
+          "name": "look sportivo donna",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/look-casual-uomo.html",
+          "name": "look casual uomo",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/styler-per-capelli",
+          "name": "styler per capelli",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/look-estivi-donna.html",
+          "name": "look estivi donna",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/look-estivi",
+          "name": "look estivi",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/look-estivi-uomo.html",
+          "name": "look estivi uomo",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/acconciature-per-capelli-ricci-naturali",
+          "name": "acconciature per capelli ricci naturali",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/acconciature-eleganti-per-capelli-ricci.html",
+          "name": "acconciature eleganti per capelli ricci",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/acconciature-per-capelli-corti-ricci",
+          "name": "acconciature per capelli corti ricci",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/look-uomo-casual.html",
+          "name": "look uomo casual",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/look-da-cerimonia.html",
+          "name": "look da cerimonia",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

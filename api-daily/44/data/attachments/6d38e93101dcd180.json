@@ -1,0 +1,1146 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 151,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:03 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.fr",
+      "pageType": "bestproduct",
+      "slug": "b2b-marketplace",
+      "topic": "B2B Marketplace",
+      "lang": "fr",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+      "intro": {
+        "lede": "La plateforme FulFra GmbH propose un service de logistique multicanal depuis son centre de 6 000 m² à Lehrte pour les ventes sur Otto, Kaufland et eBay. Gaming Marketplace Supply Service fournit des produits de jeu en gros, incluant des consoles comme la PlayStation 5 slim 1 To, destinés aux places de marché telles qu'Amazon. Nirtec Asset Store met à disposition des ressources d'automatisation et des modèles virtuels publiés par une communauté de créateurs.",
+        "summary": "Cette sélection présente des solutions variées allant de la logistique e-commerce à l'approvisionnement de produits gaming et aux plateformes B2B spécialisées. Les offres couvrent le traitement complet des flux de marchandises, la distribution en gros d'électronique ludique et des marchés dédiés au secteur pharmaceutique ou à l'apprentissage technique. Chaque fournisseur cible des besoins spécifiques, qu'il s'agisse de connectivité mondiale pour les acheteurs ou de services d'exécution rapides pour les vendeurs."
+      },
+      "entities": [
+        {
+          "company_id": "2731131",
+          "name": "Marketplace et e-commerce B2B / Antesy",
+          "cpp_url": "https://www.europages.fr/fr/company/antesy-22358136",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c2e8f7f8-9987-4076-8954-94c072e26263.jpeg",
+          "city": "Baillonville",
+          "country_code": "BE",
+          "country_name": "Belgique",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": "2024",
+          "employees_label": "1–4",
+          "roles": [
+            "Service"
+          ],
+          "certificates": [],
+          "pitch": "Antesy crée des marketplaces B2B sur mesure pour catalogues complexes.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2731131",
+          "description": "Antesy accompagne les entreprises dans la création de marketplaces et de plateformes e-commerce B2B sur mesure, conçues pour structurer, simplifier et développer leurs ventes professionnelles. Nos solutions répondent aux enjeux concrets du B2B : catalogues complexes, règles commerciales spécifiques, cycles de vente longs et relations clients personnalisées. Nous intervenons dès les premières étapes pour clarifier le modèle économique, les parcours clients et les règles métiers, afin de concevoi",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/3b34fb01-f616-11f0-9d7b-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/antesy-22358136/products/marketplace-et-e-commerce-b2b-antesy-36509342",
+          "owner_name": "Antesy",
+          "owner_company_id": "142627531",
+          "owner_slug": "36509342",
+          "sparse_attrs": {
+            "Standort": "Baillonville",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2024",
+            "Rollen": "Service"
+          },
+          "fit_points": [
+            "Marketplaces B2B sur mesure",
+            "Structuration des ventes professionnelles complexes",
+            "Conception de parcours clients spécifiques"
+          ]
+        },
+        {
+          "company_id": "4560557",
+          "name": "Marketplace Entwicklung für B2B & B2C – Individuelle Handelsplattformen wie Kleinanzeigen, eBay oder Amazon entwickeln lassen",
+          "cpp_url": "https://www.europages.fr/fr/company/tecram-inh-ramez-alsaidawi-22363902",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/24b42cd8-df59-4471-9634-b05d99c2bf85.jpeg",
+          "city": "Köln",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time": "24–48 h",
+          "response_time_label": "24–48 h",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "5–9",
+          "roles": [
+            "Service"
+          ],
+          "certificates": [],
+          "pitch": "Tecram développe des plateformes B2B et B2C individuelles selon besoins.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4560557",
+          "description": "Tecram développe des solutions de marketplace sur mesure pour les entreprises, les start-ups et les organisations souhaitant créer des plateformes de commerce ou d'intermédiation numériques. Que ce soit un marketplace B2B, une plateforme B2C, un portail d'annonces, un annuaire sectoriel ou une plateforme d'intermédiation – chaque solution est planifiée et mise en œuvre individuellement selon les exigences du client. De la conception au design et au développement, en passant par l'hébergement, l",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/de7b6725-a5e1-42f2-bb51-cd69d85359d7.png",
+          "pdp_url": "https://www.europages.fr/fr/company/tecram-inh-ramez-alsaidawi-22363902/products/marketplace-entwicklung-fuer-b2b-b2c-individuelle-handelsplattformen-wie-kleinanzeigen-ebay-oder-amazon-entwickeln-lassen-38286126",
+          "owner_name": "Tecram, Inh. Ramez Alsaidawi",
+          "owner_company_id": "142812683",
+          "owner_slug": "38286126",
+          "sparse_attrs": {
+            "Standort": "Köln",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Service"
+          },
+          "fit_points": [
+            "Plateformes intermédiation numériques personnalisées",
+            "Développement complet conception hébergement",
+            "Solutions B2B et B2C adaptatives"
+          ]
+        },
+        {
+          "company_id": "ea678aa1-c761-572b-9a50-017cd646c57e",
+          "name": "MARCHÉ EN LIGNE B2B - Pour les fournisseurs de pharmacies",
+          "cpp_url": "https://www.europages.fr/PHARMA-SOLUTIONS/00000005303354-610391001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c125f4fb-8804-4bc0-95c8-68908c976e64.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": "2017",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Smartpharmacist augmente les ventes via une marketplace dédiée aux pharmacies.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "ea678aa1-c761-572b-9a50-017cd646c57e",
+          "description": "Le site www.smartpharmacist.gr est la solution pour augmenter les ventes de toutes les entreprises opérant dans le secteur de la pharmacie. Grâce à la...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0a3306c8-6cb7-11ef-a116-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/pharma-solutions-20103057/products/b2b-online-marketplace--35435189",
+          "owner_name": "PHARMA SOLUTIONS",
+          "owner_company_id": "2415773",
+          "owner_slug": "pharma-solutions-20103057",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Augmentation ventes secteur pharmacie",
+            "Solution dédiée fournisseurs pharmaceutiques"
+          ]
+        },
+        {
+          "company_id": "16637e4f-ff30-47b6-90ae-0db58e5e8175",
+          "name": "Marché B2B Mondial pour Acheteurs et Fournisseurs",
+          "cpp_url": "https://www.europages.fr/fr/company/expomega-22416352",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/87527c11-69c6-480f-b3b3-38b27b638b03.png",
+          "city": "Konya",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "distribution_area": "International",
+          "distribution_area_label": "",
+          "employees_label": "5-9",
+          "roles": [],
+          "certificates": [],
+          "pitch": "ExpoMega connecte acheteurs et fournisseurs industriels à l'échelle mondiale.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "16637e4f-ff30-47b6-90ae-0db58e5e8175",
+          "description": "ExpoMega est une place de marché B2B mondiale conçue pour connecter les acheteurs, les fabricants, les fournisseurs, les grossistes et les exportateur...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ece0996c-4637-448d-911c-a0ba54033c21.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/expomega-22416352/products/global-b2b-marketplace-for-buyers-and-suppliers-38809586",
+          "owner_name": "ExpoMega",
+          "owner_company_id": "153574052",
+          "owner_slug": "expomega-22416352",
+          "sparse_attrs": {
+            "Standort": "Konya, TR",
+            "Mitarbeiter": "5-9",
+            "Liefergebiet": "International"
+          },
+          "fit_points": [
+            "Connexion mondiale acheteurs fournisseurs",
+            "Réseau grossistes exportateurs fabricants"
+          ]
+        },
+        {
+          "company_id": "5f73df98-b0a8-41c6-8112-b068428ebaef",
+          "name": "AUCTIGO Global - Marché B2B de l'Électronique",
+          "cpp_url": "https://www.europages.fr/fr/company/auctigo-global-inh-roman-lipkin-22430264",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2021c85c-bdb0-4e53-8d5a-e426be787ff0.png",
+          "city": "Münster",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "distribution_area": "International",
+          "distribution_area_label": "",
+          "employees_label": "5-9",
+          "roles": [],
+          "certificates": [],
+          "pitch": "AUCTIGO Global facilite le commerce professionnel de smartphones et électronique.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "5f73df98-b0a8-41c6-8112-b068428ebaef",
+          "description": "AUCTIGO Global est une plateforme B2B pour le commerce professionnel de smartphones et d'électronique grand public. Explorez les offres de produits, d...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ed5834ed-49ff-4dcc-8cdf-4c876a2aae9c.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/auctigo-global-inh-roman-lipkin-22430264/products/auctigo-global-b2b-electronics-marketplace-39693429",
+          "owner_name": "Auctigo. Global, Inh. Roman Lipkin",
+          "owner_company_id": "153977953",
+          "owner_slug": "auctigo-global-inh-roman-lipkin-22430264",
+          "sparse_attrs": {
+            "Standort": "Münster, DE",
+            "Mitarbeiter": "5-9",
+            "Liefergebiet": "International"
+          },
+          "fit_points": [
+            "Commerce électronique smartphones grand public",
+            "Offres produits électroniques professionnels"
+          ]
+        },
+        {
+          "company_id": "4820007",
+          "name": "BIDHANDLERS.COM est une place de marché B2B privée conçue pour les manutentionnaires de navires, les entreprises industrielles et les PME.",
+          "cpp_url": "https://www.europages.fr/fr/company/bidhandlerscom-22405366",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2bdfbcde-2a51-484f-a5c1-42d0498abf30.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Bidhandlers sert les manutentionnaires navals et PME via achats privés.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "4820007",
+          "description": "BIDHANDLERS.COM est une place de marché B2B privée conçue pour les manutentionnaires de navires, les entreprises industrielles et les PME afin d'achet...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c2c73fdf-47e0-489a-b389-44af1bc3c2b5.png",
+          "pdp_url": "https://www.europages.fr/fr/company/bidhandlerscom-22405366/products/bidhandlerscom-is-a-private-b2b-marketplace-38546512",
+          "owner_name": "Bidhandlers.com",
+          "owner_company_id": "153157958",
+          "owner_slug": "bidhandlerscom-22405366",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Place privée manutentionnaires navires",
+            "Achats PME entreprises industrielles"
+          ]
+        },
+        {
+          "company_id": "1900527",
+          "name": "ebiz-trader Logiciel de Marché - Le Logiciel Multi-Vendeur International",
+          "cpp_url": "https://www.europages.fr/fr/company/ceha-deutschland-gmbh-1744224",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/35816f91-bdbe-4644-aa6c-684f155bf378.png",
+          "city": "Rottenburg",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "2013",
+          "employees_label": "20–49",
+          "roles": [
+            "Service",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "ebiz-trader propose un logiciel international multi-vendeur pour créer des marchés.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1900527",
+          "description": "Le logiciel de marché ebiz-trader est un logiciel international multi-vendeur pour la création de marchés de commerce électronique. Il a été conçu ...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/94f5dc7c-6cf3-11ef-a75d-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/ebiz-consult-gmbh-co-kg-22192072/products/ebiz-trader-marktplatz-software-die-internationale-multi-vendor-software-35763129",
+          "owner_name": "EBIZ-CONSULT GMBH & CO. KG",
+          "owner_company_id": "1744224",
+          "owner_slug": "ebiz-consult-gmbh-co-kg-22192072",
+          "sparse_attrs": {
+            "Standort": "Rottenburg",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2013",
+            "Rollen": "Service, Grossiste"
+          },
+          "fit_points": [
+            "Logiciel international multi-vendeur",
+            "Création marchés e-commerce génériques"
+          ]
+        },
+        {
+          "company_id": "2699215",
+          "name": "Soluzioni logistiche E-commerce omnicanale con integrazione marketplace, corrieri e packaging personalizzato",
+          "cpp_url": "https://www.europages.fr/TRASPORTI-INTERNAZIONALI-AGENZIA-MARITTIMA-SAVINO-DEL-BENE/SEAC000995364-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e64b5526-3ef0-4152-9f18-baff644ba15b.jpeg",
+          "city": "Scandicci",
+          "country_code": "IT",
+          "country_name": "Italie",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1899",
+          "employees_label": "MoreThan1000",
+          "roles": [
+            "Service"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001",
+            "DIN EN ISO 14001",
+            "EcoVadis",
+            "IATA"
+          ],
+          "pitch": "Solutions logistiques omnicanale intégrant marketplaces et expéditions personnalisées.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2699215",
+          "description": "Le service E-commerce est conçu pour soutenir les entreprises et les marques dans la gestion logistique omnicanale, en offrant des solutions intégrées et évolutives pour la préparation, l'expédition et la livraison des commandes provenant de plateformes de vente en ligne, de marketplaces et de canaux directs. L'objectif est de garantir une expérience d'achat fluide, efficace et fiable pour le client final. Grâce à notre Warehouse Management System (WMS), nous nous interfaceons directement avec",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/5cccb22b-52af-11f1-8b83-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/savino-del-bene-global-logistics-and-forwarding-company-22230015/products/soluzioni-logistiche-e-commerce-omnicanale-con-integrazione-marketplace-corrieri-36483865",
+          "owner_name": "Savino Del Bene Global Logistics and Forwarding Company",
+          "owner_company_id": "2732385",
+          "owner_slug": "36483865",
+          "sparse_attrs": {
+            "Standort": "Scandicci",
+            "Mitarbeiter": "MoreThan1000",
+            "Gegründet": "1899",
+            "Rollen": "Service"
+          },
+          "fit_points": [
+            "Logistique omnicanale intégrée marketplace",
+            "Gestion WMS expédition commandes"
+          ]
+        },
+        {
+          "company_id": "4820017",
+          "name": "Multi-Marketplace Fulfillment | Otto, Kaufland & eBay Logistik, Pick&Pack, Retouren",
+          "cpp_url": "https://www.europages.fr/fr/company/fulfra-gmbh-22402037",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e92b68df-eb91-4aae-b952-0c5177a69381.webp",
+          "city": "Hannover",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 24,
+          "distribution_area": "International",
+          "distribution_area_label": "",
+          "founding_year": 2024,
+          "employees_label": "10–19",
+          "roles": [
+            "Service"
+          ],
+          "certificates": [],
+          "pitch": "FulFra gère la logistique multicanal depuis son centre de 6000 m².",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4820017",
+          "description": "Fulfillment multicanal évolutif pour Otto, Kaufland.de et eBay Vous vendez sur des places de marché allemandes et recherchez un partenaire logistique 3PL fiable ? La FulFra GmbH prend en charge l'ensemble du traitement de vos ventes sur Kaufland, Otto Market, eBay et d'autres plateformes B2C. Depuis notre centre logistique de 6 000 m² à Lehrte (région de Hanovre), nous gérons l'ensemble de votre flux de marchandises – de l'entreposage au picking, jusqu'à la livraison le jour même à vos clients",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/26e2aa99-f4fc-4c57-a162-528686ae5698.png",
+          "pdp_url": "https://www.europages.fr/fr/company/fulfra-gmbh-22402037/products/multi-marketplace-fulfillment-otto-kaufland-ebay-logistik-pick-pack-retouren-38546573",
+          "owner_name": "FulFra GmbH",
+          "owner_company_id": "153102531",
+          "owner_slug": "38546573",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/16a27914-f671-44f2-b126-c4bbb0a8eee9.webp",
+              "title": ""
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Hannover",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2024",
+            "Rollen": "Service"
+          },
+          "fit_points": [
+            "Fulfillment Otto Kaufland eBay",
+            "Centre logistique 6000 m² Hanovre"
+          ]
+        },
+        {
+          "company_id": "1889792",
+          "name": "DEAL",
+          "cpp_url": "https://www.europages.fr/SELMANI-HOT-DIP-GALVANIZING-STEEL-CONSTRUCTION/00000004520420-324275001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a488bda7-15f6-44b7-94ea-e6948c068924.gif",
+          "city": "Tirana",
+          "country_code": "AL",
+          "country_name": "AL",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1994",
+          "employees_label": "100–199",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015",
+            "DIN EN ISO 3834",
+            "DIN EN 1090-1 EXC3"
+          ],
+          "pitch": "Plateforme DEAL présentant des offres commerciales spécifiques.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1889792",
+          "description": "OFFRE",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/8172b292-6cef-11ef-a868-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/selmani-hot-dip-galvanizing-steel-construction-22259741/products/deal-35743978",
+          "owner_name": "SELMANI - HOT DIP GALVANIZING & STEEL CONSTRUCTION",
+          "owner_company_id": "27394462",
+          "owner_slug": "35743978",
+          "sparse_attrs": {
+            "Standort": "Tirana",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "1994",
+            "Rollen": "Fabricant"
+          },
+          "fit_points": [
+            "Plateforme DEAL présentant des offres commerciales spécifiques."
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "2731131",
+            "name": "Marketplace et e-commerce B2B / Antesy",
+            "paid": true,
+            "owner_company_id": "142627531",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c2e8f7f8-9987-4076-8954-94c072e26263.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/antesy-22358136",
+            "pdp_url": "https://www.europages.fr/fr/company/antesy-22358136/products/marketplace-et-e-commerce-b2b-antesy-36509342"
+          },
+          {
+            "company_id": "4560557",
+            "name": "Marketplace Entwicklung für B2B & B2C – Individuelle Handelsplattformen wie Kleinanzeigen, eBay oder Amazon entwickeln lassen",
+            "paid": true,
+            "owner_company_id": "142812683",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/24b42cd8-df59-4471-9634-b05d99c2bf85.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/tecram-inh-ramez-alsaidawi-22363902",
+            "pdp_url": "https://www.europages.fr/fr/company/tecram-inh-ramez-alsaidawi-22363902/products/marketplace-entwicklung-fuer-b2b-b2c-individuelle-handelsplattformen-wie-kleinanzeigen-ebay-oder-amazon-entwickeln-lassen-38286126"
+          },
+          {
+            "company_id": "2699215",
+            "name": "Soluzioni logistiche E-commerce omnicanale con integrazione marketplace, corrieri e packaging personalizzato",
+            "paid": true,
+            "owner_company_id": "2732385",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e64b5526-3ef0-4152-9f18-baff644ba15b.jpeg",
+            "cpp_url": "https://www.europages.fr/TRASPORTI-INTERNAZIONALI-AGENZIA-MARITTIMA-SAVINO-DEL-BENE/SEAC000995364-001.html",
+            "pdp_url": "https://www.europages.fr/fr/company/savino-del-bene-global-logistics-and-forwarding-company-22230015/products/soluzioni-logistiche-e-commerce-omnicanale-con-integrazione-marketplace-corrieri-36483865"
+          }
+        ],
+        "seats": [
+          "2731131",
+          "4560557",
+          "2699215"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nom",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Fournisseur",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Localisation (ville, pays)",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Type de fournisseur",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Création",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "2731131",
+            "Name": "Marketplace et e-commerce B2B / Antesy",
+            "Anbieter": "Antesy",
+            "Mitarbeiter": "1–4",
+            "Standort": "Baillonville",
+            "Rollen": "Service",
+            "Gegründet": "2024"
+          },
+          {
+            "company_id": "4560557",
+            "Name": "Marketplace Entwicklung für B2B & B2C – Individuelle Handelsplattformen wie Kleinanzeigen, eBay oder Amazon entwickeln lassen",
+            "Anbieter": "Tecram, Inh. Ramez Alsaidawi",
+            "Mitarbeiter": "5–9",
+            "Standort": "Köln",
+            "Rollen": "Service"
+          },
+          {
+            "company_id": "2699215",
+            "Name": "Soluzioni logistiche E-commerce omnicanale con integrazione marketplace, corrieri e packaging personalizzato",
+            "Anbieter": "Savino Del Bene Global Logistics and Forwarding Company",
+            "Mitarbeiter": "MoreThan1000",
+            "Standort": "Scandicci",
+            "Rollen": "Service",
+            "Gegründet": "1899"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "2731131",
+            "points": [
+              "Marketplaces B2B sur mesure",
+              "Structuration des ventes professionnelles complexes",
+              "Conception de parcours clients spécifiques"
+            ]
+          },
+          {
+            "company_id": "4560557",
+            "points": [
+              "Plateformes intermédiation numériques personnalisées",
+              "Développement complet conception hébergement",
+              "Solutions B2B et B2C adaptatives"
+            ]
+          },
+          {
+            "company_id": "2699215",
+            "points": [
+              "Logistique omnicanale intégrée marketplace",
+              "Gestion WMS expédition commandes"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Si vous vendez des smartphones et électronique grand public",
+          "company_id": "5f73df98-b0a8-41c6-8112-b068428ebaef",
+          "name": "AUCTIGO Global - Marché B2B de l'Électronique",
+          "url": "https://www.europages.fr/fr/company/auctigo-global-inh-roman-lipkin-22430264",
+          "points": [
+            "Plateforme spécialisée produits technologiques",
+            "Commerce professionnel électronique grand public"
+          ]
+        },
+        {
+          "if": "Si vous êtes fournisseur pharmaceutique cherchant à vendre en ligne",
+          "company_id": "ea678aa1-c761-572b-9a50-017cd646c57e",
+          "name": "MARCHÉ EN LIGNE B2B - Pour les fournisseurs de pharmacies",
+          "url": "https://www.europages.fr/PHARMA-SOLUTIONS/00000005303354-610391001.html",
+          "points": [
+            "Site dédié secteur pharmacie",
+            "Solution augmentation ventes B2B santé"
+          ]
+        },
+        {
+          "if": "Si vous cherchez un logiciel multi-vendeur international générique",
+          "company_id": "1900527",
+          "name": "ebiz-trader Logiciel de Marché - Le Logiciel Multi-Vendeur International",
+          "url": "https://www.europages.fr/fr/company/ceha-deutschland-gmbh-1744224",
+          "points": [
+            "Logiciel création marché e-commerce",
+            "Solution internationale multi-vendeurs"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quels types de produits sont disponibles via Gaming Marketplace Supply Service ?",
+          "a": "L'offre comprend des produits liés au jeu tels que les consoles Nintendo Switch2, PlayStation 5 slim 1 To, Xbox Series, ainsi que des manettes et cartes de jeu."
+        },
+        {
+          "q": "Où est situé le centre logistique de FulFra GmbH ?",
+          "a": "Le centre logistique de 6 000 m² est situé à Lehrte, dans la région de Hanovre."
+        },
+        {
+          "q": "Qui publie les contenus sur Nirtec Asset Store ?",
+          "a": "Les ressources sont publiées par différents vendeurs et auteurs qui proposent leurs propres modèles, scènes et programmes, tous les articles n'étant pas développés par Nirtec."
+        },
+        {
+          "q": "Quel est l'objectif principal de la plateforme ExpoMega ?",
+          "a": "ExpoMega est conçue pour connecter les acheteurs, les fabricants, les fournisseurs, les grossistes et les exportateurs à l'échelle mondiale."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Logistique Fulfillment",
+          "material": "N/A",
+          "ideal": "Ventes sur Otto, Kaufland, eBay",
+          "anbieter": "Multi-Marketplace Fulfillment | Otto, Kaufland & eBay Logistik, Pick&Pack, Retouren",
+          "company_id": "4820017",
+          "pdp_url": "https://www.europages.fr/fr/company/fulfra-gmbh-22402037/products/multi-marketplace-fulfillment-otto-kaufland-ebay-logistik-pick-pack-retouren-38546573"
+        },
+        {
+          "typ": "Ressources d'automatisation",
+          "material": "Modèles numériques",
+          "ideal": "Machines Simulator",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Approvisionnement Gaming",
+          "material": "Consoles et accessoires",
+          "ideal": "Places de marché Amazon, eBay",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Marketplace Pharmacie",
+          "material": "N/A",
+          "ideal": "Fournisseurs de pharmacies",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Place de marché B2B",
+          "material": "N/A",
+          "ideal": "Connecter acheteurs et fournisseurs",
+          "anbieter": "Marché B2B Mondial pour Acheteurs et Fournisseurs",
+          "company_id": "16637e4f-ff30-47b6-90ae-0db58e5e8175",
+          "pdp_url": "https://www.europages.fr/fr/company/expomega-22416352/products/global-b2b-marketplace-for-buyers-and-suppliers-38809586"
+        },
+        {
+          "typ": "Marketplace Électronique",
+          "material": "Smartphones",
+          "ideal": "Commerce professionnel",
+          "anbieter": "AUCTIGO Global - Marché B2B de l'Électronique",
+          "company_id": "5f73df98-b0a8-41c6-8112-b068428ebaef",
+          "pdp_url": "https://www.europages.fr/fr/company/auctigo-global-inh-roman-lipkin-22430264/products/auctigo-global-b2b-electronics-marketplace-39693429"
+        }
+      ],
+      "norms": {
+        "intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "items": [
+          "DIN EN 1090-1 EXC3",
+          "DIN EN ISO 14001",
+          "DIN EN ISO 3834",
+          "DIN EN ISO 9001",
+          "DIN EN ISO 9001:2015",
+          "EcoVadis",
+          "IATA"
+        ]
+      },
+      "portfolio": [
+        {
+          "company_id": "4820017",
+          "name": "Multi-Marketplace Fulfillment | Otto, Kaufland & eBay Logistik, Pick&Pack, Retouren",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/16a27914-f671-44f2-b126-c4bbb0a8eee9.webp",
+          "title": "",
+          "cpp_url": "https://www.europages.fr/fr/company/fulfra-gmbh-22402037"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparaison détaillée",
+        "nav_overview": "Aperçu Top 10",
+        "nav_scenario": "Fournisseurs adaptés",
+        "nav_faq": "FAQ & demande",
+        "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+        "norms_intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "no_data": "n. d.",
+        "col_fit": "Points forts"
+      },
+      "nav": [
+        "Comparaison détaillée",
+        "Aperçu Top 10",
+        "Fournisseurs adaptés",
+        "FAQ & demande"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.fr",
+        "lang": "fr",
+        "topic": "B2B Marketplace",
+        "slug": "b2b-marketplace",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.fr/fr/bestproduct/b2b-marketplace",
+        "og_title": "Place de marché B2B : 10 fournisseurs comparés",
+        "og_description": "Comparez les places de marché B2B. Découvrez des solutions sur mesure pour catalogues complexes et règles commerciales spécifiques. Trouvez votre partenaire.",
+        "og_type": "website",
+        "og_url": "https://www.europages.fr/fr/bestproduct/b2b-marketplace",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quels types de produits sont disponibles via Gaming Marketplace Supply Service ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "L'offre comprend des produits liés au jeu tels que les consoles Nintendo Switch2, PlayStation 5 slim 1 To, Xbox Series, ainsi que des manettes et cartes de jeu."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Où est situé le centre logistique de FulFra GmbH ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Le centre logistique de 6 000 m² est situé à Lehrte, dans la région de Hanovre."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Qui publie les contenus sur Nirtec Asset Store ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les ressources sont publiées par différents vendeurs et auteurs qui proposent leurs propres modèles, scènes et programmes, tous les articles n'étant pas développés par Nirtec."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quel est l'objectif principal de la plateforme ExpoMega ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ExpoMega est conçue pour connecter les acheteurs, les fabricants, les fournisseurs, les grossistes et les exportateurs à l'échelle mondiale."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Marketplace et e-commerce B2B / Antesy",
+                "url": "https://www.europages.fr/fr/company/antesy-22358136"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Marketplace Entwicklung für B2B & B2C – Individuelle Handelsplattformen wie Kleinanzeigen, eBay oder Amazon entwickeln lassen",
+                "url": "https://www.europages.fr/fr/company/tecram-inh-ramez-alsaidawi-22363902"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "MARCHÉ EN LIGNE B2B - Pour les fournisseurs de pharmacies",
+                "url": "https://www.europages.fr/PHARMA-SOLUTIONS/00000005303354-610391001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Marché B2B Mondial pour Acheteurs et Fournisseurs",
+                "url": "https://www.europages.fr/fr/company/expomega-22416352"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "AUCTIGO Global - Marché B2B de l'Électronique",
+                "url": "https://www.europages.fr/fr/company/auctigo-global-inh-roman-lipkin-22430264"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "BIDHANDLERS.COM est une place de marché B2B privée conçue pour les manutentionnaires de navires, les entreprises industrielles et les PME.",
+                "url": "https://www.europages.fr/fr/company/bidhandlerscom-22405366"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "ebiz-trader Logiciel de Marché - Le Logiciel Multi-Vendeur International",
+                "url": "https://www.europages.fr/fr/company/ceha-deutschland-gmbh-1744224"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Soluzioni logistiche E-commerce omnicanale con integrazione marketplace, corrieri e packaging personalizzato",
+                "url": "https://www.europages.fr/TRASPORTI-INTERNAZIONALI-AGENZIA-MARITTIMA-SAVINO-DEL-BENE/SEAC000995364-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Multi-Marketplace Fulfillment | Otto, Kaufland & eBay Logistik, Pick&Pack, Retouren",
+                "url": "https://www.europages.fr/fr/company/fulfra-gmbh-22402037"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "DEAL",
+                "url": "https://www.europages.fr/SELMANI-HOT-DIP-GALVANIZING-STEEL-CONSTRUCTION/00000004520420-324275001.html"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.europages.fr"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "B2B Marketplace",
+                "item": "https://www.europages.fr/fr/bestproduct/b2b-marketplace"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Accueil",
+            "url": "https://www.europages.fr"
+          },
+          {
+            "name": "B2B Marketplace",
+            "url": ""
+          }
+        ],
+        "title": "Marketplace B2B : Trouvez des fournisseurs vérifiés en 2026",
+        "description": "Comparez les places de marché B2B pour vos achats. Accédez à une large gamme de produits et services professionnels, puis contactez les vendeurs.",
+        "h1": "Marketplace B2B"
+      },
+      "products": [
+        {
+          "auction_id": "2731131",
+          "name": "Marketplace et e-commerce B2B / Antesy",
+          "pdp_url": "https://www.europages.fr/fr/company/antesy-22358136/products/marketplace-et-e-commerce-b2b-antesy-36509342",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/3b34fb01-f616-11f0-9d7b-0a58a9feac02.jpeg",
+          "owner_company_id": "142627531",
+          "owner_name": "Antesy",
+          "owner_slug": "36509342",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Marketplaces B2B sur mesure",
+            "Structuration des ventes professionnelles complexes",
+            "Conception de parcours clients spécifiques"
+          ],
+          "pitch": "Antesy crée des marketplaces B2B sur mesure pour catalogues complexes.",
+          "sparse_attrs": {
+            "Standort": "Baillonville",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2024",
+            "Rollen": "Service"
+          }
+        },
+        {
+          "auction_id": "4560557",
+          "name": "Marketplace Entwicklung für B2B & B2C – Individuelle Handelsplattformen wie Kleinanzeigen, eBay oder Amazon entwickeln lassen",
+          "pdp_url": "https://www.europages.fr/fr/company/tecram-inh-ramez-alsaidawi-22363902/products/marketplace-entwicklung-fuer-b2b-b2c-individuelle-handelsplattformen-wie-kleinanzeigen-ebay-oder-amazon-entwickeln-lassen-38286126",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/de7b6725-a5e1-42f2-bb51-cd69d85359d7.png",
+          "owner_company_id": "142812683",
+          "owner_name": "Tecram, Inh. Ramez Alsaidawi",
+          "owner_slug": "38286126",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Plateformes intermédiation numériques personnalisées",
+            "Développement complet conception hébergement",
+            "Solutions B2B et B2C adaptatives"
+          ],
+          "pitch": "Tecram développe des plateformes B2B et B2C individuelles selon besoins.",
+          "sparse_attrs": {
+            "Standort": "Köln",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Service"
+          }
+        },
+        {
+          "auction_id": "ea678aa1-c761-572b-9a50-017cd646c57e",
+          "name": "MARCHÉ EN LIGNE B2B - Pour les fournisseurs de pharmacies",
+          "pdp_url": "https://www.europages.fr/fr/company/pharma-solutions-20103057/products/b2b-online-marketplace--35435189",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0a3306c8-6cb7-11ef-a116-0a58a9feac02.jpeg",
+          "owner_company_id": "2415773",
+          "owner_name": "PHARMA SOLUTIONS",
+          "owner_slug": "pharma-solutions-20103057",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Augmentation ventes secteur pharmacie",
+            "Solution dédiée fournisseurs pharmaceutiques"
+          ],
+          "pitch": "Smartpharmacist augmente les ventes via une marketplace dédiée aux pharmacies.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "16637e4f-ff30-47b6-90ae-0db58e5e8175",
+          "name": "Marché B2B Mondial pour Acheteurs et Fournisseurs",
+          "pdp_url": "https://www.europages.fr/fr/company/expomega-22416352/products/global-b2b-marketplace-for-buyers-and-suppliers-38809586",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ece0996c-4637-448d-911c-a0ba54033c21.jpeg",
+          "owner_company_id": "153574052",
+          "owner_name": "ExpoMega",
+          "owner_slug": "expomega-22416352",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Connexion mondiale acheteurs fournisseurs",
+            "Réseau grossistes exportateurs fabricants"
+          ],
+          "pitch": "ExpoMega connecte acheteurs et fournisseurs industriels à l'échelle mondiale.",
+          "sparse_attrs": {
+            "Standort": "Konya, TR",
+            "Mitarbeiter": "5-9",
+            "Liefergebiet": "International"
+          }
+        },
+        {
+          "auction_id": "5f73df98-b0a8-41c6-8112-b068428ebaef",
+          "name": "AUCTIGO Global - Marché B2B de l'Électronique",
+          "pdp_url": "https://www.europages.fr/fr/company/auctigo-global-inh-roman-lipkin-22430264/products/auctigo-global-b2b-electronics-marketplace-39693429",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ed5834ed-49ff-4dcc-8cdf-4c876a2aae9c.jpeg",
+          "owner_company_id": "153977953",
+          "owner_name": "Auctigo. Global, Inh. Roman Lipkin",
+          "owner_slug": "auctigo-global-inh-roman-lipkin-22430264",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Commerce électronique smartphones grand public",
+            "Offres produits électroniques professionnels"
+          ],
+          "pitch": "AUCTIGO Global facilite le commerce professionnel de smartphones et électronique.",
+          "sparse_attrs": {
+            "Standort": "Münster, DE",
+            "Mitarbeiter": "5-9",
+            "Liefergebiet": "International"
+          }
+        },
+        {
+          "auction_id": "4820007",
+          "name": "BIDHANDLERS.COM est une place de marché B2B privée conçue pour les manutentionnaires de navires, les entreprises industrielles et les PME.",
+          "pdp_url": "https://www.europages.fr/fr/company/bidhandlerscom-22405366/products/bidhandlerscom-is-a-private-b2b-marketplace-38546512",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c2c73fdf-47e0-489a-b389-44af1bc3c2b5.png",
+          "owner_company_id": "153157958",
+          "owner_name": "Bidhandlers.com",
+          "owner_slug": "bidhandlerscom-22405366",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Place privée manutentionnaires navires",
+            "Achats PME entreprises industrielles"
+          ],
+          "pitch": "Bidhandlers sert les manutentionnaires navals et PME via achats privés.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1900527",
+          "name": "ebiz-trader Logiciel de Marché - Le Logiciel Multi-Vendeur International",
+          "pdp_url": "https://www.europages.fr/fr/company/ebiz-consult-gmbh-co-kg-22192072/products/ebiz-trader-marktplatz-software-die-internationale-multi-vendor-software-35763129",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/94f5dc7c-6cf3-11ef-a75d-0a58a9feac02.jpeg",
+          "owner_company_id": "1744224",
+          "owner_name": "EBIZ-CONSULT GMBH & CO. KG",
+          "owner_slug": "ebiz-consult-gmbh-co-kg-22192072",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Logiciel international multi-vendeur",
+            "Création marchés e-commerce génériques"
+          ],
+          "pitch": "ebiz-trader propose un logiciel international multi-vendeur pour créer des marchés.",
+          "sparse_attrs": {
+            "Standort": "Rottenburg",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2013",
+            "Rollen": "Service, Grossiste"
+          }
+        },
+        {
+          "auction_id": "2699215",
+          "name": "Soluzioni logistiche E-commerce omnicanale con integrazione marketplace, corrieri e packaging personalizzato",
+          "pdp_url": "https://www.europages.fr/fr/company/savino-del-bene-global-logistics-and-forwarding-company-22230015/products/soluzioni-logistiche-e-commerce-omnicanale-con-integrazione-marketplace-corrieri-36483865",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/5cccb22b-52af-11f1-8b83-0a58a9feac02.jpeg",
+          "owner_company_id": "2732385",
+          "owner_name": "Savino Del Bene Global Logistics and Forwarding Company",
+          "owner_slug": "36483865",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Logistique omnicanale intégrée marketplace",
+            "Gestion WMS expédition commandes"
+          ],
+          "pitch": "Solutions logistiques omnicanale intégrant marketplaces et expéditions personnalisées.",
+          "sparse_attrs": {
+            "Standort": "Scandicci",
+            "Mitarbeiter": "MoreThan1000",
+            "Gegründet": "1899",
+            "Rollen": "Service"
+          }
+        },
+        {
+          "auction_id": "4820017",
+          "name": "Multi-Marketplace Fulfillment | Otto, Kaufland & eBay Logistik, Pick&Pack, Retouren",
+          "pdp_url": "https://www.europages.fr/fr/company/fulfra-gmbh-22402037/products/multi-marketplace-fulfillment-otto-kaufland-ebay-logistik-pick-pack-retouren-38546573",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/26e2aa99-f4fc-4c57-a162-528686ae5698.png",
+          "owner_company_id": "153102531",
+          "owner_name": "FulFra GmbH",
+          "owner_slug": "38546573",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Fulfillment Otto Kaufland eBay",
+            "Centre logistique 6000 m² Hanovre"
+          ],
+          "pitch": "FulFra gère la logistique multicanal depuis son centre de 6000 m².",
+          "sparse_attrs": {
+            "Standort": "Hannover",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2024",
+            "Rollen": "Service"
+          }
+        },
+        {
+          "auction_id": "1889792",
+          "name": "DEAL",
+          "pdp_url": "https://www.europages.fr/fr/company/selmani-hot-dip-galvanizing-steel-construction-22259741/products/deal-35743978",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/8172b292-6cef-11ef-a868-0a58a9feac02.jpeg",
+          "owner_company_id": "27394462",
+          "owner_name": "SELMANI - HOT DIP GALVANIZING & STEEL CONSTRUCTION",
+          "owner_slug": "35743978",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Plateforme DEAL présentant des offres commerciales spécifiques."
+          ],
+          "pitch": "Plateforme DEAL présentant des offres commerciales spécifiques.",
+          "sparse_attrs": {
+            "Standort": "Tirana",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "1994",
+            "Rollen": "Fabricant"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/entreprises/marketplace-b2b.html",
+          "name": "marketplace b2b",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/marketplace.html",
+          "name": "marketplace",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/marketplaces.html",
+          "name": "marketplaces",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/office-furniture-marketplace",
+          "name": "Office Furniture Marketplace",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-b2b.html",
+          "name": "plateforme b2b",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-web.html",
+          "name": "plateforme web",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-web-sur-mesure.html",
+          "name": "plateforme web sur mesure",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-pour-commerce-en-ligne.html",
+          "name": "plateforme pour commerce en ligne",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-logistique.html",
+          "name": "plateforme logistique",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/store-a-fromage.html",
+          "name": "store a fromage",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/big-bag-market.html",
+          "name": "big bag market",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-de-marque.html",
+          "name": "plateforme de marque",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-industrielle.html",
+          "name": "plateforme industrielle",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-professionnelle.html",
+          "name": "plateforme professionnelle",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/chaussure-plateforme-femme",
+          "name": "chaussure plateforme femme",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/plateforme-en-aluminium",
+          "name": "Plateforme En Aluminium",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/plateforme-internet.html",
+          "name": "plateforme internet",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/store-en-aluminium.html",
+          "name": "store en aluminium",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/apple-store-entreprise",
+          "name": "apple store entreprise",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/retail.html",
+          "name": "retail",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/concept-store.html",
+          "name": "concept store",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,902 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 157,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:04 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestsupplier",
+      "slug": "edicole-e-cartoleria-all-ingrosso",
+      "topic": "Edicole e Cartoleria all'Ingrosso",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "Questa sezione presenta fornitori specializzati in edicole e cartoleria all'ingrosso, offrendo soluzioni per la distribuzione di articoli di cancelleria, carta e materiali promozionali. I partner commerciali garantiscono consegne efficienti in Europa e a livello internazionale, coprendo diverse esigenze logistiche e produttive.",
+        "summary": "Il mercato dell'ingrosso di edicole e cartoleria include produttori storici e distributori specializzati che operano principalmente in Germania, Spagna, Italia e Francia. Le aziende offrono un'ampia gamma di prodotti, dalle etichette e scatole pieghevoli ai calendari pubblicitari e agli articoli in pelle, spesso con certificazioni come ISO 9001 e FSC. La capacità di risposta varia significativamente tra i fornitori, con tempi di consegna rapidi per gli ordini standard e servizi personalizzati per grandi volumi o produzioni su misura."
+      },
+      "entities": [
+        {
+          "company_id": "13584",
+          "name": "harder-online GmbH",
+          "cpp_url": "https://www.europages.it/it/company/harder-online-gmbh-1636662",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ce989caa-ea2d-4b9c-9dfb-0d7a39d522d3.jpeg",
+          "city": "Zeithain",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1960,
+          "employees_label": "100–199",
+          "roles": [
+            "Produttore",
+            "Servizio",
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2008",
+            "HACCP",
+            "ISO 9001:2015"
+          ],
+          "pitch": "Fornitore europeo di stampa e cancelleria con 60 anni di esperienza.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die harder-online GmbH fornisce come fornitore di sistemi per prodotti di stampa da 60 anni clienti in tutta Europa con etichette, scatole pieghevoli, foglietti illustrativi e articoli di cancelleria - Tutto da un'unica fonte Grazie a un'elevata competenza IT, oltre ai processi di ordinazione online completamente automatizzati, le soluzioni personalizzate per i clienti per l'ottimizzazione dei processi e il risparmio sui costi sono parte della routine quotidiana. VANTAGGI: ● Calcolo online di tutti i prodotti ● Sconti individuali per grandi clienti e rivenditori PRODOTTI ● Etichette (digitali / convenzionali; su rotolo / foglio) -&gt; Etichette monostrato da etichetta standard a etichetta di sicurezza -&gt; Etichette multistrato in molte varianti ● Scatole pieghevoli -&gt; Alette, fondo a incastro, fondo automatico, gancio Euro, altre scatole, fustellati ● Imballaggi in cartone ondulato -&gt; Scatole pieghevoli in cartone ondulato (con linguetta, fondo a incastro, fondo automatico) -&gt; Imballaggi per spedizione in cartone ondulato (scatola pieghevole, imballaggio incrociato, scatola di cartone, scatola con coperchio pieghevole, fustellati in cartone ondulato, scatola per spedizione con nastro adesivo ● Imballaggi in sacchetto -&gt; imballaggi flessibili come Doypack - sacchetti a fondo piatto in formati fissi, sacchetti a fondo piatto K-Seal e sacchetti piatti in formati liberi ● Tubetti per piccole e medie tirature (laminato, bianco, trasparente, metallico), stampati e rifiniti, tubetti per articoli promozionali ● Foglietti illustrativi per l'industria e il commercio",
+          "homepage": "https://www.labelprint24.com/de/",
+          "fit_points": [
+            "Fornitore sistemi stampa etichette cancelleria",
+            "Soluzioni personalizzate ottimizzazione processi"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/harder-online-gmbh-1636662"
+        },
+        {
+          "company_id": "4568446",
+          "name": "Bühner Werbemittel GmbH",
+          "cpp_url": "https://www.europages.it/it/company/buehner-werbemittel-gmbh-315373",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d51dafeb-833d-477d-8da5-5b033b6b06cf.png",
+          "city": "Ostfildern",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "employees_label": "20–49",
+          "roles": [
+            "Produttore",
+            "Servizio",
+            "Distributore",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Produttore di calendari promozionali personalizzati attivo dal 1970.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Bühner Werbemittel GmbH sviluppa e produce dal 1970 calendari pubblicitari, articoli promozionali in carta e quaderni per aziende. L'assortimento comprende calendari da parete, calendari mensili, pianificatori annuali, calendari da affissione, calendari da tavolo, calendari da libro, calendari tascabili, oltre a quaderni, note adesive e altri articoli promozionali in carta – personalizzati con logo aziendale, stampa a caldo o design proprio. Per gli acquirenti, Bühner offre un ampio spettro di prodotti da un'unica fonte – dai calendari standard ai calendari pubblicitari personalizzati. Varianti sostenibili in carta riciclata o in carta di erba, così come numerosi prodotti certificati FSC, completano l'offerta. La produzione avviene principalmente in Germania. Inoltre, l'azienda supporta con sviluppo prodotto, servizio dati, imballaggio, spedizione e negozi online personalizzati per un approvvigionamento e una distribuzione efficienti degli articoli promozionali. Le aziende beneficiano di supporti pubblicitari durevoli con alta visibilità nella vita quotidiana in ufficio, di una consulenza personale e di una gestione affidabile dalla progettazione alla consegna. Se stai cercando calendari pubblicitari o articoli promozionali in carta per la tua azienda, richiedi subito la tua offerta personalizzata o chiedi consulenza su soluzioni adatte.",
+          "homepage": "https://www.kalender.de/",
+          "fit_points": [
+            "Produzione calendari pubblicitari articoli carta",
+            "Personalizzazione logo stampa a caldo",
+            "Assortimento completo da fonte unica"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "pdp_url": "https://www.europages.it/it/company/buehner-werbemittel-gmbh-315373"
+        },
+        {
+          "company_id": "12141",
+          "name": "Kim Kranholdt GmbH",
+          "cpp_url": "https://www.europages.it/it/company/kim-kranholdt-gmbh-1256855",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fb805325-f2f9-470b-9331-116fb924784a.jpeg",
+          "city": "Sinn",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2005,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore",
+            "Servizio",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Specialista in soluzioni organizzative su misura in cartone e plastica.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fornitore specializzato in materiali per presentazioni e organizzazione in cartone e plastica. Prodotti: Klarsichthüllen, Impfpasshüllen, Ringbücher, Klemmbretter, Dokumententaschen, Sichttaschen, Ordner Siamo un'azienda flessibile, creativa e moderna, specializzata in produzioni su misura nei settori dell'organizzazione, della presentazione e della pubblicità. I nostri punti di forza sono consulenza, invio di campioni, consegne puntuali, rapida elaborazione delle offerte (di solito entro 24 ore), prezzi competitivi, buona qualità e il nostro \"Rundum-Sorglos-Paket\". Con il \"Rundum-Sorglos-Paket\" vogliamo offrirvi possibilità che vanno dall'idea, attraverso il concetto, la produzione della merce fino alla spedizione, inclusa la confezione. Per farlo, dovete semplicemente comunicarci la quantità (sia grande che piccola), l'articolo desiderato, l'indirizzo, il numero di telefono e il referente via fax, telefono o e-mail. La protezione del cliente per i rivenditori è ovviamente garantita!! Inoltre, offriamo un'ampia gamma di articoli standard. Attualmente abbiamo più di 1000 articoli nel nostro assortimento. Tutti i prodotti sono immediatamente disponibili dal nostro magazzino. Il nostro portafoglio prodotti comprende tra l'altro: fornitore specializzato in materiali per presentazioni e organizzazione in cartone e plastica. Prodotti: Klarsichthüllen, Impfpasshüllen, Ringbücher, Klemmbretter, Dokumententaschen, Sichttaschen, Ordner, Klemmmappen, Register, Ringmappen, Prospekthüllen, Schneidematten, Fächertaschen, Reinigungsmittel, Eckspanner, Gummizugmappen, Werbemittel, Büroartikel, Siebdruck, Tampondruck, Offsetdruck, Digitaldruck. Ulteriori informazioni sui nostri articoli standard sono disponibili su: www.megaguenstig.com Informazioni sui nostri articoli stampati su misura possono essere trovate su www.kranholdt.de",
+          "homepage": "http://www.kranholdt.de/",
+          "fit_points": [
+            "Specializzato materiali presentazione cartone plastica",
+            "Produzioni su misura organizzazione pubblicità",
+            "Consulenza invio campioni consegne puntuali"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/kim-kranholdt-gmbh-1256855"
+        },
+        {
+          "company_id": "23482",
+          "name": "FINDUELL GmbH",
+          "cpp_url": "https://www.europages.it/it/company/finduell-gmbh-23482",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9cc477cf-7875-4331-a913-4f9e142be762.png",
+          "city": "Landau",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2011,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Progettazione completa di imballaggi, etichette e stampe commerciali.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Progettiamo, creiamo e forniamo imballaggi, etichette, stampe commerciali, stampe pubblicitarie, lettere di trasporto aereo, biglietti da visita, carta continua, copertine, carta da fotocopia, carta per pizza, articoli da ufficio e pubblicitari. Imballaggi ed etichette sono il nostro campo di specializzazione. Ti accompagniamo dall'idea al primo concetto, alla visualizzazione digitale, al design di stampa / ai dati di stampa finali e alla produzione di campioni e finale. Siamo anche il tuo punto di riferimento per calendari, timbri, carta da fotocopia, intestazioni, buste, articoli da ufficio e pubblicitari, inchiostri e toner. Forniamo i nostri clienti in tutto il paese con articoli a magazzino entro 24 ore. Poiché attribuiamo grande importanza alla sostenibilità, utilizziamo i processi e le tecnologie più recenti. Consideriamo prestazioni di prima classe come un impegno nei confronti dei nostri clienti. La consulenza dettagliata e personale e l'assistenza intensiva fino al completamento di ogni ordine sono per noi una cosa ovvia. L'uso della tecnologia più moderna nella progettazione + grafica, pre-stampa, produzione e spedizione garantisce la massima qualità e assoluta puntualità. Che si tratti di consegna entro 24 ore, Just in Time, a date fisse o su richiesta. • Fidati di noi, i tuoi interessi sono sempre al primo posto. • Fidati di noi, ogni progetto è in mani competenti. • Fidati di noi, tutte le possibilità di soluzione sono esaminate in modo completo e solo il meglio viene realizzato. La tua Finduell GmbH",
+          "homepage": "http://www.finduell.de/",
+          "fit_points": [
+            "Specializzazione imballaggi ed etichette",
+            "Servizio completo dall'idea alla produzione",
+            "Fornitura stampe commerciali e ufficio"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/finduell-gmbh-23482"
+        },
+        {
+          "company_id": "22326056",
+          "name": "CARPISA PLV",
+          "cpp_url": "https://www.europages.it/it/company/carpisa-plv-22326056",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d81fd6e7-1799-41a1-b3fc-49602e74b32d.png",
+          "city": "Humanes de Madrid",
+          "country_code": "ES",
+          "country_name": "Spagna",
+          "response_rate": 0.39,
+          "response_rate_label": "39 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 25,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1988,
+          "employees_label": "50–99",
+          "roles": [
+            "Produzione su misura",
+            "Produttore",
+            "Grossista",
+            "Servizio"
+          ],
+          "certificates": [
+            "ISO 9001",
+            "FSC",
+            "FSC® Chain-of-Custody Certification"
+          ],
+          "pitch": "Leader spagnolo in articoli da cartone rivestito dal 1988.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "CARPISAPLV è un'azienda leader in Spagna nella produzione di articoli in cartone rivestito e rilegatura in spirale metallica, plastica e wire’o. Dal 1988, ci specializziamo nell'offrire soluzioni di alta qualità per presentazione, protezione e archiviazione, adattandoci alle esigenze specifiche di ogni cliente. Dispone di oltre 9.000 m² di strutture dotate di tecnologia all'avanguardia, il che ci consente di garantire una produzione efficiente, flessibile e con finiture impeccabili. La nostra esperienza ci permette di gestire sia grandi produzioni che piccole partite, mantenendo sempre i più alti standard di qualità. In CARPISAPLV comprendiamo l'importanza della personalizzazione. Per questo motivo, offriamo la possibilità di incorporare il logo e/o il nome della sua azienda in ogni prodotto, apportando un valore aggiunto e un'immagine professionale al suo marchio. Il nostro impegno è offrire soluzioni funzionali, durevoli e personalizzate che rispondano alle esigenze del mercato B2B. Lavoriamo per essere il suo alleato strategico nella presentazione e rilegatura.",
+          "homepage": "https://carpisaplv.es/",
+          "fit_points": [
+            "Produzione cartone rivestito rilegature metalliche",
+            "Soluzioni presentazione protezione archiviazione",
+            "Strutture tecnologia all'avanguardia flessibile"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/259bdb0e-4a98-4019-afd1-c03269a9c870.png",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/carpisa-plv-22326056"
+        },
+        {
+          "company_id": "22308630",
+          "name": "ALGARIX PARTNERS S.L",
+          "cpp_url": "https://www.europages.it/it/company/algarix-partners-sl-22308630",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/92ab9f05-4b19-417f-a98d-161504c3a084.jpeg",
+          "city": "Elche",
+          "country_code": "ES",
+          "country_name": "Spagna",
+          "response_rate": 0.15,
+          "response_rate_label": "15 %",
+          "response_time": "24–48 ore",
+          "response_time_label": "24–48 ore",
+          "product_count": 51,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2008,
+          "employees_label": "20–49",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Distributore all'ingrosso di prodotti per fumatori con 1.800 referenze.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Algarix Partners, S.L. è un'azienda spagnola leader nella distribuzione all'ingrosso di prodotti per fumatori, con sede a Elche, Alicante. Con oltre un decennio di esperienza, Algarix Partners si distingue per offrire un catalogo ampio e variegato, composto da circa 1.800 referenze di alta qualità. Tra i suoi prodotti si includono carta da rollare, filtri, accendini, paraphernalia e articoli per shisha, coprendo così le esigenze di un mercato sempre più esigente. Grazie alla sua rete di distribuzione efficiente, Algarix Partners rifornisce oltre 4.500 clienti in tutta la Spagna, inclusi tabaccherie, growshops, stazioni di servizio, negozi aperti 24 ore e attività di vending. L'azienda è orgogliosa di fornire prodotti delle migliori marche del settore, garantendo la soddisfazione dei suoi clienti e un servizio di alta qualità. Con un approccio orientato alla soddisfazione del cliente e alla crescita continua, Algarix Partners ha consolidato la sua presenza come un punto di riferimento nel mercato all'ingrosso di prodotti per fumatori. Se cerchi un fornitore affidabile e con una vasta gamma di prodotti per la tua attività, Algarix Partners è la tua migliore opzione.",
+          "homepage": "https://algarix.es/",
+          "fit_points": [
+            "Distribuzione ingrosso prodotti fumatori",
+            "Rete distribuzione efficiente clienti tabacchi"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2b9eed37-038c-4ab3-ab62-c75a93edfc38.jpeg",
+              "title": "MAGAZZINO"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a834b76b-e78f-4512-803c-00489df611eb.jpeg",
+              "title": "INSTALLAZIONI"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f7397838-f741-4593-a3da-f5a13dd8d463.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2c53b271-4c7b-48dc-939b-7580600e49f1.jpeg",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/algarix-partners-sl-22308630"
+        },
+        {
+          "company_id": "22326179",
+          "name": "Hermanos Cebrián",
+          "cpp_url": "https://www.europages.it/it/company/hermanos-cebrian-22326179",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/001d18a2-d6ba-460d-b4dd-1c993fe0f946.png",
+          "city": "QUART DE POBLET - VALENCIA",
+          "country_code": "ES",
+          "country_name": "Spagna",
+          "response_rate": 0.05,
+          "response_rate_label": "5 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 55,
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": 1991,
+          "employees_label": "20–49",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [
+            "FSC"
+          ],
+          "pitch": "Distributore di carte per stampa con oltre trent'anni di attività.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Da oltre trenta anni, Hermanos Cebrián mette a disposizione una gamma completa di carte che soddisfa tutte le esigenze di stampa. Tutto è iniziato negli anni ottanta, quando una famiglia di manipolatori di carta ha cominciato a servire clienti nel loro territorio. Con impegno, dedizione e attenzione al cliente, sono cresciuti in dimensioni, esperienza e catalogo fino a diventare un distributore di primo livello che serve clienti della Comunità Valenciana, Murcia e Albacete. Nell'era digitale, la carta rimane essenziale: i documenti più importanti richiedono ancora materiale tangibile. Per questo, nell'aprile 2015 si sono associati con il gruppo Ofiexperts, e nel marzo 2018 si sono uniti come soci capitalisti, acquisendo partecipazione per rispondere alle nuove domande tecnologiche. Ofiexperts riunisce professionisti della fornitura di ufficio in Spagna da oltre vent'anni, esperti in cancelleria e servizi associati, che cercano non solo migliori condizioni di acquisto, ma anche di promuovere il successo commerciale dei loro soci attraverso esperienza congiunta e negoziazione diretta con i produttori. In Hermanos Cebrián possono coprire tutte le esigenze di stampa in un termine di 48 ore, offrendo un servizio su misura per ogni cliente e una gamma che spazia da carte per fotocopie di base a qualità satinate, bianche e specifiche per inkjet e laser a colori. Inoltre, dispongono di materiale e macchinari per rilegatura, archiviazione, bobine per plotter, cartone piuma, ma...",
+          "homepage": "https://hermanos-cebrian.es/",
+          "fit_points": [
+            "Distributore carte esigenze stampa",
+            "Gamma completa materiale tangibile documenti",
+            "Esperienza manipolazione carta crescita catalogo"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6a44d5e9-72f5-4a9c-aaf5-1bfdd8f13f85.jpeg",
+              "title": "Facciata 1"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/de3394a9-cd57-4c4a-996c-e8523af1bfea.jpeg",
+              "title": "Facciata 2"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/hermanos-cebrian-22326179"
+        },
+        {
+          "company_id": "152282410",
+          "name": "FG IMPORTS",
+          "cpp_url": "https://www.europages.it/it/company/fg-imports-22390181",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a698bc75-1adf-41e4-a5df-b6b2115cbd49.png",
+          "city": "saint brevin les pins",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2008,
+          "employees_label": "1–4",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Grossista specializzato in decorazione, benessere e articoli regalo.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "FG Imports è un fornitore professionale specializzato nella vendita all'ingrosso e nello svuotamento di prodotti di decorazione, benessere e articoli regalo. Ci rivolgiamo a grossisti, distributori, rivenditori, outlet, negozi di decorazione, boutique, concept store e e-commerce in cerca di prodotti da acquistare in quantità. Offriamo in particolare diffusori di aromi, oli essenziali, illuminazione d'atmosfera, vasi, portacandele, oggetti decorativi, profumi per interni, fiori secchi, articoli zen e accessori per il benessere. Una parte importante della nostra attività è dedicata allo svuotamento, alle fine serie e alla vendita in lotti. A seconda dei riferimenti disponibili, offriamo da diverse centinaia a diverse migliaia di pezzi, con tariffe adattate ai volumi ordinati. Alcuni riferimenti possono anche essere oggetto di monitoraggio per garantire una continuità di approvvigionamento. Stai cercando un fornitore di decorazioni all'ingrosso, lotti di svuotamento o nuovi riferimenti per la tua rete di distribuzione, negozio o e-commerce? Contatta FG Imports per conoscere i nostri stock disponibili, le quantità minime e le condizioni professionali.",
+          "homepage": "https://www.fgimports.fr/",
+          "fit_points": [
+            "Vendita ingrosso decorazione benessere regali",
+            "Prodotti diffusori oli illuminazione vasi",
+            "Attività svuotamento stock grossisti outlet"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/fg-imports-22390181"
+        },
+        {
+          "company_id": "483902",
+          "name": "ASTOR SPA",
+          "cpp_url": "https://www.europages.it/ASTOR-SPA/SEAC000212233-002.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/116aa0a0-e376-433e-846c-f6cee0bf5690.jpeg",
+          "city": "Bologna",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Attivo da 26 anni nel settore carta e cellulosa professionale.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "L’azienda Astor, in attività da oltre ventisei anni, opera con professionalità e serietà nel settore cartario, offrendo articoli di carta e cellulosa di elevata qualità e in grado di soddisfare le più svariate richieste del mercato. È stata tra le prime a recepire le esigenze della moderna distribuzione. La linea industriale dell’azienda offre tutti i prodotti per l'utenza professionale: articoli monouso per alimenti e per pulizie, buste portatovagliolo, bobine in cellulosa o ovatta per asciugamani monouso, distributori di asciugamani, rotoli di carta per la cucina, lenzuola di cellulosa, carta igienica, carta in rotoli per uso igienico e domestico, sacchetti, dosatori di sapone e supporti di distribuzione. Tovaglie di carta stampate e tovaglioli monouso: tovaglioli in carta bianchi, colorati e stampati, tovaglie bianche e colorate anche in rotolo. Rotoli in ovatta di cellulosa anche maxi, asciugatutto, fazzolettini di carta, portabobina per carta asciugamani. L’azienda Astor ed il suo qualificato staff, sempre cortese e disponibile, vi aspettano per qualsiasi informazione ed esigenza presso la propria sede commerciale localizzata in Via Tornitore a Bologna, dal lunedì al venerdì alle ore 08:30 alle 17:00.",
+          "homepage": "http://www.astorcarta.it/",
+          "fit_points": [
+            "Settore cartario articoli cellulosa qualità",
+            "Linea industriale utenza professionale monouso",
+            "Buste portatovagliolo rotoli cucina lenzuola"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/ASTOR-SPA/SEAC000212233-002.html"
+        },
+        {
+          "company_id": "22170498",
+          "name": "GENOVESE PELLETTERIE",
+          "cpp_url": "https://www.europages.it/it/company/genovese-pelletterie-22170498",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/62534e50-da59-458f-aa1f-eed3809b4659.jpeg",
+          "city": "Nola",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate": 0.8,
+          "response_rate_label": "80 %",
+          "response_time": "> 72 ore",
+          "response_time_label": "> 72 ore",
+          "product_count": 139,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1996,
+          "employees_label": "10–19",
+          "roles": [
+            "Distributore"
+          ],
+          "certificates": [],
+          "pitch": "Ingresso pelletteria con ampio assortimento e showroom dedicato.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Se cerchi un ingrosso di pelletteria con un ampio assortimento di prodotti di alta qualità e i prezzi più competitivi sul mercato, Genovese Pelletterie è la scelta ideale per te. Il nostro reparto dedicato alla vendita all’ingrosso di articoli di pelletteria offre un vasto assortimento di prodotti esposti nel nostro grande showroom. Inoltre, puoi acquistare comodamente online dal tuo negozio, grazie al nostro catalogo digitale sempre aggiornato. La nostra collezione all’ingrosso comprende un’ampia gamma di articoli, tra cui: accessori da viaggio, beauty case, articoli vari di pelletteria, borse da cerimonia, borse donna, borsoni e zaini, cartelle professionali, set ufficio, cinture per bambino, donna e uomo, confezioni regalo, portamonete donna, portafogli e portamonete uomo, tracolle, borselli, marsupi e borse monospalla. Offriamo solo il meglio nel settore della pelletteria, con marchi prestigiosi e di tendenza. La nostra lunga esperienza nel settore, unita alla qualità dei prodotti e alle novità proposte dal mercato, fa di Genovese Pelletterie uno dei punti di riferimento più importanti nel Sud Italia e oltre. Spediamo in tutta Italia e nel mondo con costi di spedizione agevolati. Cosa aspetti? Scopri subito il nostro vasto assortimento all’ingrosso di pelletteria di alta qualità! Ti aspettiamo!",
+          "homepage": "https://www.genovesepelletterie.com/",
+          "fit_points": [
+            "Ingrosso pelletteria alta qualità prezzi",
+            "Ampio assortimento showroom digitale aggiornato",
+            "Accessori viaggio beauty case borse"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/genovese-pelletterie-22170498"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "13584",
+            "name": "harder-online GmbH",
+            "paid": true,
+            "owner_company_id": "13584",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ce989caa-ea2d-4b9c-9dfb-0d7a39d522d3.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/harder-online-gmbh-1636662"
+          },
+          {
+            "company_id": "4568446",
+            "name": "Bühner Werbemittel GmbH",
+            "paid": true,
+            "owner_company_id": "12412",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d51dafeb-833d-477d-8da5-5b033b6b06cf.png",
+            "cpp_url": "https://www.europages.it/it/company/buehner-werbemittel-gmbh-315373"
+          },
+          {
+            "company_id": "12141",
+            "name": "Kim Kranholdt GmbH",
+            "paid": true,
+            "owner_company_id": "12141",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fb805325-f2f9-470b-9331-116fb924784a.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/kim-kranholdt-gmbh-1256855"
+          }
+        ],
+        "seats": [
+          "13584",
+          "4568446",
+          "12141"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certificazioni",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona di consegna",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "13584",
+            "Name": "harder-online GmbH",
+            "Standort (Ort, Land)": "Zeithain, Germania",
+            "Zertifikate": [
+              "DIN EN ISO 9001:2008",
+              "HACCP",
+              "ISO 9001:2015"
+            ],
+            "Liefergebiet": "Europeo",
+            "Gegründet": 1960,
+            "Rollen": [
+              "Produttore",
+              "Servizio",
+              "Distributore",
+              "Grossista"
+            ]
+          },
+          {
+            "company_id": "4568446",
+            "Name": "Bühner Werbemittel GmbH",
+            "Standort (Ort, Land)": "Ostfildern, Germania",
+            "Zertifikate": [],
+            "Liefergebiet": "Europeo",
+            "Rollen": [
+              "Produttore",
+              "Servizio",
+              "Distributore",
+              "Produzione su misura"
+            ]
+          },
+          {
+            "company_id": "12141",
+            "Name": "Kim Kranholdt GmbH",
+            "Standort (Ort, Land)": "Sinn, Germania",
+            "Zertifikate": [],
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2005,
+            "Rollen": [
+              "Produttore",
+              "Servizio",
+              "Grossista"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "13584",
+            "points": [
+              "Fornitore sistemi stampa etichette cancelleria",
+              "Soluzioni personalizzate ottimizzazione processi"
+            ]
+          },
+          {
+            "company_id": "4568446",
+            "points": [
+              "Produzione calendari pubblicitari articoli carta",
+              "Personalizzazione logo stampa a caldo",
+              "Assortimento completo da fonte unica"
+            ]
+          },
+          {
+            "company_id": "12141",
+            "points": [
+              "Specializzato materiali presentazione cartone plastica",
+              "Produzioni su misura organizzazione pubblicità",
+              "Consulenza invio campioni consegne puntuali"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Acquisto all'ingrosso di carta da rollare, filtri e accendini per tabaccherie",
+          "company_id": "22308630",
+          "name": "ALGARIX PARTNERS S.L",
+          "url": "https://www.europages.it/it/company/algarix-partners-sl-22308630",
+          "points": [
+            "Catalogo ampio circa 1.800 referenze alta qualità",
+            "Articoli shisha paraphernalia esigenze mercato esigente"
+          ]
+        },
+        {
+          "if": "Ordini online automatizzati con calcolo preventivo immediato per etichette e cancelleria",
+          "company_id": "13584",
+          "name": "harder-online GmbH",
+          "url": "https://www.europages.it/it/company/harder-online-gmbh-1636662",
+          "points": [
+            "Processi ordinazione online completamente automatizzati",
+            "Calcolo online costi risparmio quotidiano"
+          ]
+        },
+        {
+          "if": "Produzione su misura di calendari pubblicitari e quaderni personalizzati dal 1970",
+          "company_id": "4568446",
+          "name": "Bühner Werbemittel GmbH",
+          "url": "https://www.europages.it/it/company/buehner-werbemittel-gmbh-315373",
+          "points": [
+            "Quaderni note adesive articoli promozionali carta",
+            "Pianificatori annuali calendari affissione tavolo libro"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali certificati hanno i fornitori?",
+          "a": "Schwarzach Packaging GmbH dispone di 11 certificati, tra cui ÖNORM EN ISO 9001, DIN EN ISO 50001, FSC."
+        },
+        {
+          "q": "Quali fornitori hanno la quota di risposta più alta?",
+          "a": "GENOVESE PELLETTERIE ha una quota di risposta del 80 %."
+        },
+        {
+          "q": "Da dove vengono i fornitori?",
+          "a": "I fornitori provengono da Germania (9), Spagna (3), Italia (3), Austria (2), PT (2), Francia (1)."
+        },
+        {
+          "q": "Come vengono selezionati i fornitori?",
+          "a": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22326056",
+          "name": "CARPISA PLV",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/259bdb0e-4a98-4019-afd1-c03269a9c870.png",
+          "title": "",
+          "cpp_url": "https://www.europages.it/it/company/carpisa-plv-22326056"
+        },
+        {
+          "company_id": "22308630",
+          "name": "ALGARIX PARTNERS S.L",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2b9eed37-038c-4ab3-ab62-c75a93edfc38.jpeg",
+          "title": "MAGAZZINO",
+          "cpp_url": "https://www.europages.it/it/company/algarix-partners-sl-22308630"
+        },
+        {
+          "company_id": "22326179",
+          "name": "Hermanos Cebrián",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6a44d5e9-72f5-4a9c-aaf5-1bfdd8f13f85.jpeg",
+          "title": "Facciata 1",
+          "cpp_url": "https://www.europages.it/it/company/hermanos-cebrian-22326179"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "Edicole e Cartoleria all'Ingrosso",
+        "slug": "edicole-e-cartoleria-all-ingrosso",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestsupplier/edicole-e-cartoleria-all-ingrosso",
+        "og_title": "Edicole e cartoleria all'ingrosso: fornitori B2B 2026",
+        "og_description": "Confronta i migliori fornitori di edicole e cartoleria. Il mercato offre certificazioni come FSC e ISO 9001 in DE, ES, FR e IT. Richiedi subito preventivi.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestsupplier/edicole-e-cartoleria-all-ingrosso",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali certificati hanno i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Schwarzach Packaging GmbH dispone di 11 certificati, tra cui ÖNORM EN ISO 9001, DIN EN ISO 50001, FSC."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quali fornitori hanno la quota di risposta più alta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "GENOVESE PELLETTERIE ha una quota di risposta del 80 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Da dove vengono i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori provengono da Germania (9), Spagna (3), Italia (3), Austria (2), PT (2), Francia (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come vengono selezionati i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "harder-online GmbH",
+                "url": "https://www.europages.it/it/company/harder-online-gmbh-1636662"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Bühner Werbemittel GmbH",
+                "url": "https://www.europages.it/it/company/buehner-werbemittel-gmbh-315373"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Kim Kranholdt GmbH",
+                "url": "https://www.europages.it/it/company/kim-kranholdt-gmbh-1256855"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "FINDUELL GmbH",
+                "url": "https://www.europages.it/it/company/finduell-gmbh-23482"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "CARPISA PLV",
+                "url": "https://www.europages.it/it/company/carpisa-plv-22326056"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "ALGARIX PARTNERS S.L",
+                "url": "https://www.europages.it/it/company/algarix-partners-sl-22308630"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Hermanos Cebrián",
+                "url": "https://www.europages.it/it/company/hermanos-cebrian-22326179"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "FG IMPORTS",
+                "url": "https://www.europages.it/it/company/fg-imports-22390181"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "ASTOR SPA",
+                "url": "https://www.europages.it/ASTOR-SPA/SEAC000212233-002.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "GENOVESE PELLETTERIE",
+                "url": "https://www.europages.it/it/company/genovese-pelletterie-22170498"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Edicole e Cartoleria all'Ingrosso",
+                "item": "https://www.europages.it/it/bestsupplier/edicole-e-cartoleria-all-ingrosso"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "Edicole e Cartoleria all'Ingrosso",
+            "url": ""
+          }
+        ],
+        "title": "Edicole e Cartoleria all'Ingrosso: Fornitori B2B 2026",
+        "description": "Confronta fornitori di edicole e cartoleria all'ingrosso. Accesso a certificazioni FSC, ISO 9001 e OEKO-TEX da partner europei verificati. Richiedi preventivi.",
+        "h1": "Edicole e Cartoleria all'Ingrosso"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/it/bestproduct/edicole-e-cartoleria-all-ingrosso",
+          "name": "Edicole e Cartoleria all'Ingrosso",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/edicole.html",
+          "name": "edicole",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/ingrosso-per-edicole",
+          "name": "ingrosso per edicole",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/arredamento-edicole.html",
+          "name": "arredamento edicole",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/edicola-vicino-a-me-aperte",
+          "name": "edicola vicino a me aperte",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/edicola-2000",
+          "name": "edicola 2000",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/edicola-vicini-a-me",
+          "name": "edicola vicini a me",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/ingrosso-cartolerie",
+          "name": "ingrosso cartolerie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/cartolerie.html",
+          "name": "cartolerie",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/edicola-vicina-a-me",
+          "name": "edicola vicina a me",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/librerie-e-scaffalature.html",
+          "name": "librerie e scaffalature",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/allestimenti-di-tabaccherie.html",
+          "name": "allestimenti di tabaccherie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/arredamenti-per-tabaccherie.html",
+          "name": "arredamenti per tabaccherie",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/arredamento-tabaccherie",
+          "name": "Arredamento tabaccherie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/articoli-per-tabaccherie.html",
+          "name": "articoli per tabaccherie",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/tabaccherie.html",
+          "name": "tabaccherie",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/librerie-da-salotto",
+          "name": "librerie da salotto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/librerie-moderne-soggiorno",
+          "name": "librerie moderne soggiorno",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/librerie-per-negozi.html",
+          "name": "librerie per negozi",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/librerie-per-ufficio.html",
+          "name": "librerie per ufficio",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/librerie-da-parete",
+          "name": "librerie da parete",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

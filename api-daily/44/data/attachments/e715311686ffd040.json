@@ -1,0 +1,1237 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 173,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:03 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.fr",
+      "pageType": "bestproduct",
+      "slug": "bernachtung-in-deutschland",
+      "topic": "Übernachtung in Deutschland",
+      "lang": "fr",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+      "intro": {
+        "lede": "Découvrez une sélection d'offres B2B dédiées à l'hébergement en Allemagne, couvrant aussi bien les solutions de logement modulaire que l'équipement intérieur professionnel. Cette page présente des produits variés pour répondre aux besoins spécifiques des hôtels, des chantiers et des établissements de soins.",
+        "summary": "Le marché de l'hébergement en Allemagne propose des solutions diversifiées allant des conteneurs modulaires habitables aux textiles hôteliers durables fabriqués localement. Les fournisseurs offrent des équipements fonctionnels tels que des chaises pour seniors, des couettes techniques et des aménagements complets pour chambres d'hôtes. Ces produits mettent l'accent sur la robustesse, le confort et la conformité aux normes environnementales ou sanitaires requises dans le secteur B2B."
+      },
+      "entities": [
+        {
+          "company_id": "3535527",
+          "name": "Hotel- & Beherbergungsdatenbank für Vertrieb, Leadgenerierung und Market Research | Business Target Group",
+          "cpp_url": "https://www.europages.fr/fr/company/business-target-group-gmbh-1572446",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b764e0b8-b3fa-418a-94e8-4d92c8f9f60e.png",
+          "city": "Scheeßel",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": "1996",
+          "employees_label": "20–49",
+          "roles": [
+            "Service"
+          ],
+          "certificates": [],
+          "pitch": "Plus de 25 ans d'expérience en ciblage hôtelier DACH.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3535527",
+          "description": "Données professionnelles sur les hôtels et l'hébergement pour la vente, la génération de leads et la recherche de marché : la Business Target Group aide les entreprises à identifier et à cibler avec succès des hôtels, des pensions, des auberges, des gîtes, des campings et d'autres établissements d'hébergement dans la région DACH. Avec plus de 25 ans d'expérience sur le marché hors domicile, la Business Target Group propose une base de données spécialisée contenant des informations détaillées sur",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2fc821dc-f5bb-4f72-b3c1-5acc71dd76ff.png",
+          "pdp_url": "https://www.europages.fr/fr/company/business-target-group-gmbh-1572446/products/hotel-beherbergungsdatenbank-f-r-vertrieb-leadgenerierung-und-market-research-bu-37291227",
+          "owner_name": "Business Target Group GmbH",
+          "owner_company_id": "4706323",
+          "owner_slug": "37291227",
+          "sparse_attrs": {
+            "Standort": "Scheeßel",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1996",
+            "Rollen": "Service"
+          },
+          "fit_points": [
+            "Base de données spécialisée pour la région DACH",
+            "Expérience de plus de 25 ans hors domicile",
+            "Ciblage hôtels pensions auberges campings"
+          ]
+        },
+        {
+          "company_id": "2835772",
+          "name": "Übernachtungszimmer",
+          "cpp_url": "https://www.europages.fr/fr/company/shopbuero-marktplatz-fuer-gewerbebedarf-22324662",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bee2beb5-f72b-43e9-a433-e97e9c394074.png",
+          "city": "Lüneburg",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "2008",
+          "employees_label": "5–9",
+          "roles": [
+            "Grossiste",
+            "Distributeur"
+          ],
+          "certificates": [],
+          "pitch": "Équipement fonctionnel et professionnel pour l'hébergement quotidien.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2835772",
+          "description": "Notre équipement pour les chambres d'hôtes soutient un aménagement fonctionnel et de haute qualité pour l'exploitation quotidienne des invités. Il assure confort, ordre et une impression professionnelle dans la chambre. Idéal pour les hôtels, les pensions et les locations de vacances. - Confort et ordre dans la chambre d'invité - Équipement professionnel pour le quotidien - Idéal pour les hôtels et les hébergements",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cf38626b-1b4f-11f1-92ab-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.fr/fr/company/shopbuero-marktplatz-f-r-gewerbebedarf-22324662/products/bernachtungszimmer-36594486",
+          "owner_name": "shopbuero - Marktplatz für Gewerbebedarf",
+          "owner_company_id": "132270222",
+          "owner_slug": "36594486",
+          "sparse_attrs": {
+            "Standort": "Lüneburg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2008",
+            "Rollen": "Grossiste, Distributeur"
+          },
+          "fit_points": [
+            "Aménagement fonctionnel et de haute qualité",
+            "Équipement professionnel pour l'exploitation quotidienne",
+            "Idéal pour hôtels pensions locations vacances"
+          ]
+        },
+        {
+          "company_id": "2189230",
+          "name": "Containeranlage / EkoBox Containersysteme Deutschland",
+          "cpp_url": "https://www.europages.fr/fr/company/belcont-gmbh-22302716",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e1b8759f-acd9-47aa-b7ee-f4f11f7e1454.png",
+          "city": "Bad Homburg v. d. Höhe",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "employees_label": "200–499",
+          "roles": [
+            "Fabricant",
+            "Fabrication sur mesure",
+            "Distributeur"
+          ],
+          "certificates": [],
+          "pitch": "Systèmes modulaires pour entreprises, municipalités et chantiers.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2189230",
+          "description": "EkoBox Deutschland, une marque de Belcont GmbH, propose des systèmes de conteneurs modulaires pour les entreprises, les municipalités, les chantiers et les projets industriels en Allemagne. Le portefeuille comprend des conteneurs de bureau, des conteneurs sanitaires, des conteneurs de stockage, des conteneurs d'habitation ainsi que des installations de conteneurs complètes et des solutions de construction modulaire. Les systèmes sont flexibles en termes de planification, rapidement livrables et",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/bf16e457-6e0a-4eb7-a707-dc81704bec93.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/belcont-gmbh-22302716/products/containeranlage-ekobox-containersysteme-deutschland-36059470",
+          "owner_name": "Belcont GmbH",
+          "owner_company_id": "92286142",
+          "owner_slug": "36059470",
+          "sparse_attrs": {
+            "Standort": "Bad Homburg v. d. Höhe",
+            "Mitarbeiter": "200–499",
+            "Rollen": "Fabricant, Fabrication sur mesure, Distributeur"
+          },
+          "fit_points": [
+            "Systèmes de conteneurs modulaires flexibles",
+            "Portefeuille complet bureaux sanitaires stockage habitation"
+          ]
+        },
+        {
+          "company_id": "2445340",
+          "name": "Stapelbarer Senioren Armlehnstuhl PORTO HIGH EMP CB aus Buche mit robustem Polsterbezug für Pflege und Hotel",
+          "cpp_url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d7c52e4a-30e3-4bd0-98b2-2a91bf44ca64.jpeg",
+          "city": "Wesel",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "2011",
+          "employees_label": "5–9",
+          "roles": [
+            "Grossiste",
+            "Distributeur",
+            "Service"
+          ],
+          "certificates": [
+            "Öko-Tex-Standard 100",
+            "PEFC",
+            "FSC",
+            "EU Ecolabel",
+            "Fairtrade",
+            "GOTS",
+            "DIN ISO 45001",
+            "DIN ISO 14001"
+          ],
+          "pitch": "Fauteuil senior robuste avec plus de 40 ans d'expertise.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2445340",
+          "description": "Le fauteuil à accoudoirs pour seniors PORTO HIGH EMP CB de Hantermann Deutschland GmbH & Co. KG se distingue comme un meuble professionnel pour une utilisation dans les établissements de soins, les résidences pour seniors, les hôpitaux et les hôtels. Fort de plus de 40 ans d'expérience dans l'équipement de l'hôtellerie et de la restauration, Hantermann Deutschland propose un produit qui répond aux exigences les plus élevées en matière de stabilité, d'hygiène et de confort. Le cadre stable du fa",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/489ded8e-58bd-11f0-a1ea-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644/products/stapelbarer-senioren-armlehnstuhl-porto-high-emp-cb-aus-buche-mit-robustem-polsterbezug-fuer-pflege-und-hotel-36289396",
+          "owner_name": "Hantermann Deutschland GmbH & Co. KG",
+          "owner_company_id": "291132",
+          "owner_slug": "36289396",
+          "sparse_attrs": {
+            "Standort": "Wesel",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2011",
+            "Rollen": "Grossiste, Distributeur, Service"
+          },
+          "fit_points": [
+            "Fauteuil senior stable hygiénique confortable",
+            "Plus de 40 ans expérience hôtellerie restauration",
+            "Utilisation soins résidences hôpitaux hôtels"
+          ]
+        },
+        {
+          "company_id": "2629191",
+          "name": "Wohncontainer kaufen – Unterkunftscontainer 600 x 240 cm NEU",
+          "cpp_url": "https://www.europages.fr/fr/company/module-t-deutschland-gmbh-22339497",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9843ab45-deb5-4dae-8a47-96c7c9e6664b.png",
+          "city": "München",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": "2010",
+          "employees_label": "50–99",
+          "roles": [
+            "Fabricant",
+            "Fabrication sur mesure",
+            "Grossiste",
+            "Service",
+            "Distributeur"
+          ],
+          "certificates": [],
+          "pitch": "Conteneur séjour neuf robuste pour usage professionnel temporaire.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2629191",
+          "description": "🏢 Conteneur de séjour 20 pieds – CH-30 | Conteneur de pause & d’équipe | Neuf | MODULE-T Deutschland Le conteneur de séjour CH-30 de MODULE-T Deutschland GmbH est un système modulaire robuste et de haute qualité, conçu pour un usage professionnel sur les chantiers, dans les installations industrielles, lors d'événements ou pour des projets temporaires. Avec ses doubles portes pratiques, sa surface intérieure spacieuse et son utilisation flexible de l'espace, ce conteneur de séjour de 20 pieds",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/e486b462-c44c-11f0-a301-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/module-t-deutschland-gmbh-22339497/products/wohncontainer-kaufen-unterkunftscontainer-600-x-240-cm-neu-36445011",
+          "owner_name": "Module T Deutschland GmbH",
+          "owner_company_id": "138019018",
+          "owner_slug": "36445011",
+          "sparse_attrs": {
+            "Standort": "München",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "2010",
+            "Rollen": "Fabricant, Fabrication sur mesure, Grossiste, Service, Distributeur"
+          },
+          "fit_points": [
+            "Conteneur séjour robuste système modulaire",
+            "Usage professionnel chantiers installations événements",
+            "Double porte surface intérieure spacieuse flexible"
+          ]
+        },
+        {
+          "company_id": "2396018",
+          "name": "Chaussons en laine de mouton naturelle - laine vierge",
+          "cpp_url": "https://www.europages.fr/fr/company/regina-schlafkomfort-gmbh-639719",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/244a471f-95b5-41e2-9193-6c7f672464c5.png",
+          "city": "Vöcklamarkt",
+          "country_code": "AT",
+          "country_name": "Autriche",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "1977",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Chaussons laine naturelle offerts avec chaque matelas commandé.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2396018",
+          "description": "Regina Schlafkomfort propose une action exclusive pour l'automne, où pour chaque matelas exclusif commandé, une paire de chaussons en laine de mouton de haute qualité est offerte gratuitement. Ces chaussons en laine de mouton naturelle sont parfaits pour des moments de détente en automne et offrent une excellente régulation de la chaleur, maintenant les pieds agréablement au chaud sans les surchauffer. Les chaussons en laine de mouton sont respirants et évacuent l'humidité, permettant ainsi de g",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/13c354d5-5380-11f1-b4ac-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/regina-schlafkomfort-gmbh-639719/products/chaussons-en-laine-de-mouton-naturelle-laine-vierge-36248251",
+          "owner_name": "REGINA Schlafkomfort GmbH",
+          "owner_company_id": "46454",
+          "owner_slug": "36248251",
+          "sparse_attrs": {
+            "Standort": "Vöcklamarkt",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1977",
+            "Rollen": "Fabricant"
+          },
+          "fit_points": [
+            "Chaussons laine mouton naturelle respirante",
+            "Régulation thermique sans surchauffe pieds",
+            "Évacuation humidité confort automne détente"
+          ]
+        },
+        {
+          "company_id": "2943434",
+          "name": "Nachhaltige Bettwaren Hotel – umweltfreundliche Bettwaren Made in Germany",
+          "cpp_url": "https://www.europages.fr/fr/company/luxecosy-gmbh-20026831",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/889d1299-7d4b-4fd0-baf4-fc4bc090e06c.png",
+          "city": "Berlin",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time": "24–48 h",
+          "response_time_label": "24–48 h",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": "2022",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant",
+            "Fabrication sur mesure",
+            "Distributeur",
+            "Service"
+          ],
+          "certificates": [],
+          "pitch": "Literie durable made in Germany optimisée pour le B2B.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2943434",
+          "description": "Description du produit : Produits de literie durables pour hôtels Matériaux et processus respectueux des ressources Qualité durable pour réduire les déchets Résistant au lavage et robuste Tissus doux pour la peau et testés Respirant et confortable Adapté aux concepts hôteliers modernes Fabrication transparente en Allemagne Combinaison de confort et de durabilité Optimisé pour les exigences B2B Avantages : Soutien aux stratégies d'entreprise durables Impact positif auprès des clients soucieux",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/554010bf-3c8a-11f1-844c-0a58a9feac02.webp",
+          "pdp_url": "https://www.europages.fr/fr/company/luxecosy-gmbh-20026831/products/nachhaltige-bettwaren-hotel-umweltfreundliche-bettwaren-made-in-germany-36697259",
+          "owner_name": "LuxeCosy GmbH",
+          "owner_company_id": "16097",
+          "owner_slug": "36697259",
+          "sparse_attrs": {
+            "Standort": "Berlin",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2022",
+            "Rollen": "Fabricant, Fabrication sur mesure, Distributeur, Service"
+          },
+          "fit_points": [
+            "Literie durable fabrication transparente Allemagne",
+            "Matériaux respectueux ressources réduction déchets",
+            "Optimisé exigences B2B concepts modernes"
+          ]
+        },
+        {
+          "company_id": "1807097",
+          "name": "HAMBURG, DEUTSCHLAND - Komplette Ausstattung der Hotels mit Möbeln",
+          "cpp_url": "https://www.europages.fr/FURNIMEB/00000003706041-000020432001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1b09ee79-c08b-4b9c-8e8e-d9f19d6df47a.gif",
+          "city": "Wroblew",
+          "country_code": "PL",
+          "country_name": "Pologne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1985",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Aménagement complet d'hôtel selon design client à Hambourg.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1807097",
+          "description": "Aménagement d'un nouvel hôtel avec des meubles de chambre, des meubles de réception et de restaurant, selon un design convenu avec le client.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/9b61618b-6cd3-11ef-8c04-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/furnimeb-22190842/products/hamburg-deutschland-komplette-ausstattung-der-hotels-mit-m-beln-35589211",
+          "owner_name": "FURNIMEB",
+          "owner_company_id": "496138",
+          "owner_slug": "35589211",
+          "sparse_attrs": {
+            "Standort": "Wroblew",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1985",
+            "Rollen": "Fabricant"
+          },
+          "fit_points": [
+            "Aménagement complet mobilier hôtelier nouveau",
+            "Chambre réception restaurant selon design client",
+            "Projet global Hambourg Allemagne"
+          ]
+        },
+        {
+          "company_id": "2979871",
+          "name": "Couettes pour B2B – solutions durables et faciles d'entretien pour l'hôtellerie et le secteur commercial",
+          "cpp_url": "https://www.europages.fr/fr/company/naumann-steppdeckenfabrik-gmbh-1832052",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a7cd791d-0493-4b10-a331-54f5b9c24e34.png",
+          "city": "Emmendingen",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": "1951",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant",
+            "Fabrication sur mesure",
+            "Service"
+          ],
+          "certificates": [
+            "GOTS"
+          ],
+          "pitch": "Couettes durables conçues spécifiquement pour l'hôtellerie B2B.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2979871",
+          "description": "Les couettes de la Naumann Steppdeckenmanufaktur sont spécialement conçues pour un usage professionnel dans le B2B. Elles allient une grande durabilité à un confort de sommeil constant et répondent aux exigences des hôtels, des établissements de soins ainsi que du commerce spécialisé. Grâce à l'utilisation de matériaux sélectionnés et à une technique de piquage précise, une répartition uniforme de la chaleur est assurée. La production a lieu en Allemagne en tenant compte de normes durables et de",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/05b18eb5-445b-11f1-94f6-0a58a9feac02.webp",
+          "pdp_url": "https://www.europages.fr/fr/company/naumann-steppdeckenfabrik-gmbh-1832052/products/couettes-pour-b2b-solutions-durables-et-faciles-d-entretien-pour-l-h-tellerie-et-36743232",
+          "owner_name": "Naumann Steppdeckenfabrik GmbH",
+          "owner_company_id": "1541427",
+          "owner_slug": "36743232",
+          "sparse_attrs": {
+            "Standort": "Emmendingen",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1951",
+            "Rollen": "Fabricant, Fabrication sur mesure, Service"
+          },
+          "fit_points": [
+            "Couettes durables usage professionnel B2B",
+            "Production allemande normes durables",
+            "Technique piquage précise chaleur uniforme"
+          ]
+        },
+        {
+          "company_id": "688782",
+          "name": "Bürocontainer",
+          "cpp_url": "https://www.europages.fr/fr/company/hacobau-hallen-und-containersysteme-gmbh-1373570",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c2083ce9-b658-45b8-a79c-95ec41a604fa.jpeg",
+          "city": "Hameln",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": "1995",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant",
+            "Service"
+          ],
+          "certificates": [
+            "OHSAS 18001",
+            "DIN 4102",
+            "DIN ISO 14001",
+            "DIN ISO 9001"
+          ],
+          "pitch": "Bureaux conteneurs modernes basés sur 500 références automobiles.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "688782",
+          "description": "Bureau conteneurs pour Mercedes-Benz Stuttgart, planifié et construit par Hacobau GmbH. Aucun client ne se perd. Transparence sur le parc automobile d'occasion. Présence au point de vente. Pavillons de vente / bureaux conteneurs modernes pour le secteur automobile. Sur la base de plus de 500 références de toutes les marques automobiles, les clients peuvent définir la direction créative et recevoir des esquisses d'exécution individualisées gratuites et sans engagement, ainsi qu'une offre juste",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/33e831db-8c48-11ee-990c-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/hacobau-hallen-und-containersysteme-gmbh-1373570/products/b-rocontainer-33444734",
+          "owner_name": "Hacobau Hallen- und Containersysteme GmbH",
+          "owner_company_id": "13096",
+          "owner_slug": "33444734",
+          "sparse_attrs": {
+            "Standort": "Hameln",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1995",
+            "Rollen": "Fabricant, Service"
+          },
+          "fit_points": [
+            "Bureaux conteneurs secteur automobile moderne",
+            "Planification construction par Hacobau GmbH",
+            "Esquisses individualisées gratuites sans engagement"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "3535527",
+            "name": "Hotel- & Beherbergungsdatenbank für Vertrieb, Leadgenerierung und Market Research | Business Target Group",
+            "paid": true,
+            "owner_company_id": "4706323",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b764e0b8-b3fa-418a-94e8-4d92c8f9f60e.png",
+            "cpp_url": "https://www.europages.fr/fr/company/business-target-group-gmbh-1572446",
+            "pdp_url": "https://www.europages.fr/fr/company/business-target-group-gmbh-1572446/products/hotel-beherbergungsdatenbank-f-r-vertrieb-leadgenerierung-und-market-research-bu-37291227"
+          },
+          {
+            "company_id": "2835772",
+            "name": "Übernachtungszimmer",
+            "paid": true,
+            "owner_company_id": "132270222",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bee2beb5-f72b-43e9-a433-e97e9c394074.png",
+            "cpp_url": "https://www.europages.fr/fr/company/shopbuero-marktplatz-fuer-gewerbebedarf-22324662",
+            "pdp_url": "https://www.europages.fr/fr/company/shopbuero-marktplatz-f-r-gewerbebedarf-22324662/products/bernachtungszimmer-36594486"
+          },
+          {
+            "company_id": "2189230",
+            "name": "Containeranlage / EkoBox Containersysteme Deutschland",
+            "paid": true,
+            "owner_company_id": "92286142",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e1b8759f-acd9-47aa-b7ee-f4f11f7e1454.png",
+            "cpp_url": "https://www.europages.fr/fr/company/belcont-gmbh-22302716",
+            "pdp_url": "https://www.europages.fr/fr/company/belcont-gmbh-22302716/products/containeranlage-ekobox-containersysteme-deutschland-36059470"
+          }
+        ],
+        "seats": [
+          "3535527",
+          "2835772",
+          "2189230"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nom",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Fournisseur",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Type de fournisseur",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Localisation (ville, pays)",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Création",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "3535527",
+            "Name": "Hotel- & Beherbergungsdatenbank für Vertrieb, Leadgenerierung und Market Research | Business Target Group",
+            "Anbieter": "Business Target Group GmbH",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Service",
+            "Standort": "Scheeßel",
+            "Gegründet": "1996"
+          },
+          {
+            "company_id": "2835772",
+            "Name": "Übernachtungszimmer",
+            "Anbieter": "shopbuero - Marktplatz für Gewerbebedarf",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Grossiste, Distributeur",
+            "Standort": "Lüneburg",
+            "Gegründet": "2008"
+          },
+          {
+            "company_id": "2189230",
+            "Name": "Containeranlage / EkoBox Containersysteme Deutschland",
+            "Anbieter": "Belcont GmbH",
+            "Mitarbeiter": "200–499",
+            "Rollen": "Fabricant, Fabrication sur mesure, Distributeur",
+            "Standort": "Bad Homburg v. d. Höhe"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "3535527",
+            "points": [
+              "Base de données spécialisée pour la région DACH",
+              "Expérience de plus de 25 ans hors domicile",
+              "Ciblage hôtels pensions auberges campings"
+            ]
+          },
+          {
+            "company_id": "2835772",
+            "points": [
+              "Aménagement fonctionnel et de haute qualité",
+              "Équipement professionnel pour l'exploitation quotidienne",
+              "Idéal pour hôtels pensions locations vacances"
+            ]
+          },
+          {
+            "company_id": "2189230",
+            "points": [
+              "Systèmes de conteneurs modulaires flexibles",
+              "Portefeuille complet bureaux sanitaires stockage habitation"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Recherche de prospects hébergement en zone DACH",
+          "company_id": "3535527",
+          "name": "Hotel- & Beherbergungsdatenbank für Vertrieb, Leadgenerierung und Market Research | Business Target Group",
+          "url": "https://www.europages.fr/fr/company/business-target-group-gmbh-1572446",
+          "points": [
+            "Informations détaillées sur établissements régionaux",
+            "Identification ciblée pour vente efficace"
+          ]
+        },
+        {
+          "if": "Achat conteneur neuf pour chantier temporaire",
+          "company_id": "2629191",
+          "name": "Wohncontainer kaufen – Unterkunftscontainer 600 x 240 cm NEU",
+          "url": "https://www.europages.fr/fr/company/module-t-deutschland-gmbh-22339497",
+          "points": [
+            "Conteneur séjour 20 pieds neuf",
+            "Idéal projets temporaires industriels"
+          ]
+        },
+        {
+          "if": "Literie écologique pour hôtels durables",
+          "company_id": "2943434",
+          "name": "Nachhaltige Bettwaren Hotel – umweltfreundliche Bettwaren Made in Germany",
+          "url": "https://www.europages.fr/fr/company/luxecosy-gmbh-20026831",
+          "points": [
+            "Tissus doux testés respirants confortables",
+            "Réduit déchets via qualité durable"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quels types de solutions de logement sont disponibles ?",
+          "a": "Les offres incluent des conteneurs de séjour neufs de 20 pieds, des systèmes de conteneurs modulaires pour habitation, ainsi que des aménagements complets de chambres d'hôtes et d'hôtels."
+        },
+        {
+          "q": "Quelles caractéristiques distinguent les meubles pour hébergement ?",
+          "a": "Les meubles proposés, comme les fauteuils PORTO HIGH EMP CB, se distinguent par leur stabilité, leur hygiène, leur confort et leur adaptation aux exigences élevées des établissements de soins et des hôtels."
+        },
+        {
+          "q": "Comment les textiles hôteliers contribuent-ils au développement durable ?",
+          "a": "Certains produits de literie et couettes sont fabriqués en Allemagne avec des matériaux respectueux des ressources, offrant une résistance au lavage et une fabrication transparente pour réduire les déchets."
+        },
+        {
+          "q": "À quels secteurs professionnels s'adressent ces équipements ?",
+          "a": "Ces produits ciblent principalement les hôtels, les pensions, les locations de vacances, les chantiers, les installations industrielles et les établissements de soins ou de résidence pour seniors."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Conteneur de séjour",
+          "material": "Système modulaire robuste",
+          "ideal": "Chantiers, installations industrielles, événements",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Fauteuil à accoudoirs",
+          "material": "Hêtre avec polystère",
+          "ideal": "Établissements de soins, résidences seniors, hôtels",
+          "anbieter": "Stapelbarer Senioren Armlehnstuhl PORTO HIGH EMP CB aus Buche mit robustem Polsterbezug für Pflege und Hotel",
+          "company_id": "2445340",
+          "pdp_url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644/products/stapelbarer-senioren-armlehnstuhl-porto-high-emp-cb-aus-buche-mit-robustem-polsterbezug-fuer-pflege-und-hotel-36289396"
+        },
+        {
+          "typ": "Literie durable",
+          "material": "Matériaux respectueux des ressources",
+          "ideal": "Concepts hôteliers modernes",
+          "anbieter": "Nachhaltige Bettwaren Hotel – umweltfreundliche Bettwaren Made in Germany",
+          "company_id": "2943434",
+          "pdp_url": "https://www.europages.fr/fr/company/luxecosy-gmbh-20026831/products/nachhaltige-bettwaren-hotel-umweltfreundliche-bettwaren-made-in-germany-36697259"
+        },
+        {
+          "typ": "Couette professionnelle",
+          "material": "Technique de piquage précise",
+          "ideal": "Hôtellerie, établissement de soins, commerce spécialisé",
+          "anbieter": "Couettes pour B2B – solutions durables et faciles d'entretien pour l'hôtellerie et le secteur commercial",
+          "company_id": "2979871",
+          "pdp_url": "https://www.europages.fr/fr/company/naumann-steppdeckenfabrik-gmbh-1832052/products/couettes-pour-b2b-solutions-durables-et-faciles-d-entretien-pour-l-h-tellerie-et-36743232"
+        },
+        {
+          "typ": "Conteneurs modulaires",
+          "material": "Construction modulaire",
+          "ideal": "Entreprises, municipalités, projets industriels",
+          "anbieter": "Containeranlage / EkoBox Containersysteme Deutschland",
+          "company_id": "2189230",
+          "pdp_url": "https://www.europages.fr/fr/company/belcont-gmbh-22302716/products/containeranlage-ekobox-containersysteme-deutschland-36059470"
+        },
+        {
+          "typ": "Chaussons en laine",
+          "material": "Laine de mouton naturelle",
+          "ideal": "Moments de détente, régulation thermique",
+          "anbieter": "Chaussons en laine de mouton naturelle - laine vierge",
+          "company_id": "2396018",
+          "pdp_url": "https://www.europages.fr/fr/company/regina-schlafkomfort-gmbh-639719/products/chaussons-en-laine-de-mouton-naturelle-laine-vierge-36248251"
+        }
+      ],
+      "norms": {
+        "intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "items": [
+          "DIN 4102",
+          "DIN ISO 14001",
+          "DIN ISO 45001",
+          "DIN ISO 9001",
+          "EU Ecolabel",
+          "FSC",
+          "Fairtrade",
+          "GOTS",
+          "OHSAS 18001",
+          "PEFC",
+          "Öko-Tex-Standard 100"
+        ]
+      },
+      "portfolio": null,
+      "labels": {
+        "nav_compare": "Comparaison détaillée",
+        "nav_overview": "Aperçu Top 10",
+        "nav_scenario": "Fournisseurs adaptés",
+        "nav_faq": "FAQ & demande",
+        "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+        "norms_intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "no_data": "n. d.",
+        "col_fit": "Points forts"
+      },
+      "nav": [
+        "Comparaison détaillée",
+        "Aperçu Top 10",
+        "Fournisseurs adaptés",
+        "FAQ & demande"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.fr",
+        "lang": "fr",
+        "topic": "Übernachtung in Deutschland",
+        "slug": "bernachtung-in-deutschland",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.fr/fr/bestproduct/bernachtung-in-deutschland",
+        "og_title": "Hébergement en Allemagne : Comparatif des solutions B2B",
+        "og_description": "Comparez les hébergements professionnels en Allemagne. Découvrez une large gamme de solutions pour hôtels et chantiers. Trouvez le partenaire idéal.",
+        "og_type": "website",
+        "og_url": "https://www.europages.fr/fr/bestproduct/bernachtung-in-deutschland",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quels types de solutions de logement sont disponibles ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les offres incluent des conteneurs de séjour neufs de 20 pieds, des systèmes de conteneurs modulaires pour habitation, ainsi que des aménagements complets de chambres d'hôtes et d'hôtels."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quelles caractéristiques distinguent les meubles pour hébergement ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les meubles proposés, comme les fauteuils PORTO HIGH EMP CB, se distinguent par leur stabilité, leur hygiène, leur confort et leur adaptation aux exigences élevées des établissements de soins et des hôtels."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment les textiles hôteliers contribuent-ils au développement durable ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Certains produits de literie et couettes sont fabriqués en Allemagne avec des matériaux respectueux des ressources, offrant une résistance au lavage et une fabrication transparente pour réduire les déchets."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "À quels secteurs professionnels s'adressent ces équipements ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ces produits ciblent principalement les hôtels, les pensions, les locations de vacances, les chantiers, les installations industrielles et les établissements de soins ou de résidence pour seniors."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Hotel- & Beherbergungsdatenbank für Vertrieb, Leadgenerierung und Market Research | Business Target Group",
+                "url": "https://www.europages.fr/fr/company/business-target-group-gmbh-1572446"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Übernachtungszimmer",
+                "url": "https://www.europages.fr/fr/company/shopbuero-marktplatz-fuer-gewerbebedarf-22324662"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Containeranlage / EkoBox Containersysteme Deutschland",
+                "url": "https://www.europages.fr/fr/company/belcont-gmbh-22302716"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Stapelbarer Senioren Armlehnstuhl PORTO HIGH EMP CB aus Buche mit robustem Polsterbezug für Pflege und Hotel",
+                "url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Wohncontainer kaufen – Unterkunftscontainer 600 x 240 cm NEU",
+                "url": "https://www.europages.fr/fr/company/module-t-deutschland-gmbh-22339497"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Chaussons en laine de mouton naturelle - laine vierge",
+                "url": "https://www.europages.fr/fr/company/regina-schlafkomfort-gmbh-639719"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Nachhaltige Bettwaren Hotel – umweltfreundliche Bettwaren Made in Germany",
+                "url": "https://www.europages.fr/fr/company/luxecosy-gmbh-20026831"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "HAMBURG, DEUTSCHLAND - Komplette Ausstattung der Hotels mit Möbeln",
+                "url": "https://www.europages.fr/FURNIMEB/00000003706041-000020432001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Couettes pour B2B – solutions durables et faciles d'entretien pour l'hôtellerie et le secteur commercial",
+                "url": "https://www.europages.fr/fr/company/naumann-steppdeckenfabrik-gmbh-1832052"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Bürocontainer",
+                "url": "https://www.europages.fr/fr/company/hacobau-hallen-und-containersysteme-gmbh-1373570"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.europages.fr"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Übernachtung in Deutschland",
+                "item": "https://www.europages.fr/fr/bestproduct/bernachtung-in-deutschland"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Accueil",
+            "url": "https://www.europages.fr"
+          },
+          {
+            "name": "Übernachtung in Deutschland",
+            "url": ""
+          }
+        ],
+        "title": "Hébergement en Allemagne : Trouvez votre partenaire B2B",
+        "description": "Comparez les solutions d'hébergement professionnelles en Allemagne. Accédez à une large sélection de fournisseurs qualifiés et lancez vos demandes de devis.",
+        "h1": "Hébergement professionnel en Allemagne"
+      },
+      "products": [
+        {
+          "auction_id": "3535527",
+          "name": "Hotel- & Beherbergungsdatenbank für Vertrieb, Leadgenerierung und Market Research | Business Target Group",
+          "pdp_url": "https://www.europages.fr/fr/company/business-target-group-gmbh-1572446/products/hotel-beherbergungsdatenbank-f-r-vertrieb-leadgenerierung-und-market-research-bu-37291227",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2fc821dc-f5bb-4f72-b3c1-5acc71dd76ff.png",
+          "owner_company_id": "4706323",
+          "owner_name": "Business Target Group GmbH",
+          "owner_slug": "37291227",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Base de données spécialisée pour la région DACH",
+            "Expérience de plus de 25 ans hors domicile",
+            "Ciblage hôtels pensions auberges campings"
+          ],
+          "pitch": "Plus de 25 ans d'expérience en ciblage hôtelier DACH.",
+          "sparse_attrs": {
+            "Standort": "Scheeßel",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1996",
+            "Rollen": "Service"
+          }
+        },
+        {
+          "auction_id": "2835772",
+          "name": "Übernachtungszimmer",
+          "pdp_url": "https://www.europages.fr/fr/company/shopbuero-marktplatz-f-r-gewerbebedarf-22324662/products/bernachtungszimmer-36594486",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cf38626b-1b4f-11f1-92ab-0a58a9feac02.png",
+          "owner_company_id": "132270222",
+          "owner_name": "shopbuero - Marktplatz für Gewerbebedarf",
+          "owner_slug": "36594486",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Aménagement fonctionnel et de haute qualité",
+            "Équipement professionnel pour l'exploitation quotidienne",
+            "Idéal pour hôtels pensions locations vacances"
+          ],
+          "pitch": "Équipement fonctionnel et professionnel pour l'hébergement quotidien.",
+          "sparse_attrs": {
+            "Standort": "Lüneburg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2008",
+            "Rollen": "Grossiste, Distributeur"
+          }
+        },
+        {
+          "auction_id": "2189230",
+          "name": "Containeranlage / EkoBox Containersysteme Deutschland",
+          "pdp_url": "https://www.europages.fr/fr/company/belcont-gmbh-22302716/products/containeranlage-ekobox-containersysteme-deutschland-36059470",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/bf16e457-6e0a-4eb7-a707-dc81704bec93.jpeg",
+          "owner_company_id": "92286142",
+          "owner_name": "Belcont GmbH",
+          "owner_slug": "36059470",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Systèmes de conteneurs modulaires flexibles",
+            "Portefeuille complet bureaux sanitaires stockage habitation"
+          ],
+          "pitch": "Systèmes modulaires pour entreprises, municipalités et chantiers.",
+          "sparse_attrs": {
+            "Standort": "Bad Homburg v. d. Höhe",
+            "Mitarbeiter": "200–499",
+            "Rollen": "Fabricant, Fabrication sur mesure, Distributeur"
+          }
+        },
+        {
+          "auction_id": "2445340",
+          "name": "Stapelbarer Senioren Armlehnstuhl PORTO HIGH EMP CB aus Buche mit robustem Polsterbezug für Pflege und Hotel",
+          "pdp_url": "https://www.europages.fr/fr/company/hantermann-deutschland-gmbh-co-kg-1698644/products/stapelbarer-senioren-armlehnstuhl-porto-high-emp-cb-aus-buche-mit-robustem-polsterbezug-fuer-pflege-und-hotel-36289396",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/489ded8e-58bd-11f0-a1ea-0a58a9feac02.png",
+          "owner_company_id": "291132",
+          "owner_name": "Hantermann Deutschland GmbH & Co. KG",
+          "owner_slug": "36289396",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Fauteuil senior stable hygiénique confortable",
+            "Plus de 40 ans expérience hôtellerie restauration",
+            "Utilisation soins résidences hôpitaux hôtels"
+          ],
+          "pitch": "Fauteuil senior robuste avec plus de 40 ans d'expertise.",
+          "sparse_attrs": {
+            "Standort": "Wesel",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2011",
+            "Rollen": "Grossiste, Distributeur, Service"
+          }
+        },
+        {
+          "auction_id": "2629191",
+          "name": "Wohncontainer kaufen – Unterkunftscontainer 600 x 240 cm NEU",
+          "pdp_url": "https://www.europages.fr/fr/company/module-t-deutschland-gmbh-22339497/products/wohncontainer-kaufen-unterkunftscontainer-600-x-240-cm-neu-36445011",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/e486b462-c44c-11f0-a301-0a58a9feac02.jpeg",
+          "owner_company_id": "138019018",
+          "owner_name": "Module T Deutschland GmbH",
+          "owner_slug": "36445011",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Conteneur séjour robuste système modulaire",
+            "Usage professionnel chantiers installations événements",
+            "Double porte surface intérieure spacieuse flexible"
+          ],
+          "pitch": "Conteneur séjour neuf robuste pour usage professionnel temporaire.",
+          "sparse_attrs": {
+            "Standort": "München",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "2010",
+            "Rollen": "Fabricant, Fabrication sur mesure, Grossiste, Service, Distributeur"
+          }
+        },
+        {
+          "auction_id": "2396018",
+          "name": "Chaussons en laine de mouton naturelle - laine vierge",
+          "pdp_url": "https://www.europages.fr/fr/company/regina-schlafkomfort-gmbh-639719/products/chaussons-en-laine-de-mouton-naturelle-laine-vierge-36248251",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/13c354d5-5380-11f1-b4ac-0a58a9feac02.jpeg",
+          "owner_company_id": "46454",
+          "owner_name": "REGINA Schlafkomfort GmbH",
+          "owner_slug": "36248251",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Chaussons laine mouton naturelle respirante",
+            "Régulation thermique sans surchauffe pieds",
+            "Évacuation humidité confort automne détente"
+          ],
+          "pitch": "Chaussons laine naturelle offerts avec chaque matelas commandé.",
+          "sparse_attrs": {
+            "Standort": "Vöcklamarkt",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1977",
+            "Rollen": "Fabricant"
+          }
+        },
+        {
+          "auction_id": "2943434",
+          "name": "Nachhaltige Bettwaren Hotel – umweltfreundliche Bettwaren Made in Germany",
+          "pdp_url": "https://www.europages.fr/fr/company/luxecosy-gmbh-20026831/products/nachhaltige-bettwaren-hotel-umweltfreundliche-bettwaren-made-in-germany-36697259",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/554010bf-3c8a-11f1-844c-0a58a9feac02.webp",
+          "owner_company_id": "16097",
+          "owner_name": "LuxeCosy GmbH",
+          "owner_slug": "36697259",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Literie durable fabrication transparente Allemagne",
+            "Matériaux respectueux ressources réduction déchets",
+            "Optimisé exigences B2B concepts modernes"
+          ],
+          "pitch": "Literie durable made in Germany optimisée pour le B2B.",
+          "sparse_attrs": {
+            "Standort": "Berlin",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2022",
+            "Rollen": "Fabricant, Fabrication sur mesure, Distributeur, Service"
+          }
+        },
+        {
+          "auction_id": "1807097",
+          "name": "HAMBURG, DEUTSCHLAND - Komplette Ausstattung der Hotels mit Möbeln",
+          "pdp_url": "https://www.europages.fr/fr/company/furnimeb-22190842/products/hamburg-deutschland-komplette-ausstattung-der-hotels-mit-m-beln-35589211",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/9b61618b-6cd3-11ef-8c04-0a58a9feac02.jpeg",
+          "owner_company_id": "496138",
+          "owner_name": "FURNIMEB",
+          "owner_slug": "35589211",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Aménagement complet mobilier hôtelier nouveau",
+            "Chambre réception restaurant selon design client",
+            "Projet global Hambourg Allemagne"
+          ],
+          "pitch": "Aménagement complet d'hôtel selon design client à Hambourg.",
+          "sparse_attrs": {
+            "Standort": "Wroblew",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1985",
+            "Rollen": "Fabricant"
+          }
+        },
+        {
+          "auction_id": "2979871",
+          "name": "Couettes pour B2B – solutions durables et faciles d'entretien pour l'hôtellerie et le secteur commercial",
+          "pdp_url": "https://www.europages.fr/fr/company/naumann-steppdeckenfabrik-gmbh-1832052/products/couettes-pour-b2b-solutions-durables-et-faciles-d-entretien-pour-l-h-tellerie-et-36743232",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/05b18eb5-445b-11f1-94f6-0a58a9feac02.webp",
+          "owner_company_id": "1541427",
+          "owner_name": "Naumann Steppdeckenfabrik GmbH",
+          "owner_slug": "36743232",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Couettes durables usage professionnel B2B",
+            "Production allemande normes durables",
+            "Technique piquage précise chaleur uniforme"
+          ],
+          "pitch": "Couettes durables conçues spécifiquement pour l'hôtellerie B2B.",
+          "sparse_attrs": {
+            "Standort": "Emmendingen",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1951",
+            "Rollen": "Fabricant, Fabrication sur mesure, Service"
+          }
+        },
+        {
+          "auction_id": "688782",
+          "name": "Bürocontainer",
+          "pdp_url": "https://www.europages.fr/fr/company/hacobau-hallen-und-containersysteme-gmbh-1373570/products/b-rocontainer-33444734",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/33e831db-8c48-11ee-990c-0a58a9feac02.jpeg",
+          "owner_company_id": "13096",
+          "owner_name": "Hacobau Hallen- und Containersysteme GmbH",
+          "owner_slug": "33444734",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Bureaux conteneurs secteur automobile moderne",
+            "Planification construction par Hacobau GmbH",
+            "Esquisses individualisées gratuites sans engagement"
+          ],
+          "pitch": "Bureaux conteneurs modernes basés sur 500 références automobiles.",
+          "sparse_attrs": {
+            "Standort": "Hameln",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1995",
+            "Rollen": "Fabricant, Service"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/fr/bestsupplier/bernachtung-in-deutschland",
+          "name": "Übernachtung in Deutschland",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/deutsche-domains-berblick",
+          "name": "Deutsche Domains Überblick",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestsupplier/urlaubsreisen-pauschalangebote",
+          "name": "Urlaubsreisen & Pauschalangebote",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/steinernema-feltiae",
+          "name": "Steinernema feltiae",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/aluplast-ideal-4000",
+          "name": "Aluplast IDEAL 4000",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/oxygenotherapie.html",
+          "name": "oxygenotherapie",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/cremone.html",
+          "name": "cremone",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/cremone-de-porte.html",
+          "name": "cremone de porte",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/parfum-proben-bestellen",
+          "name": "parfum proben bestellen",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/faulhaber-motoren-und-antriebssysteme",
+          "name": "Faulhaber Motoren und Antriebssysteme",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/sonnenklar-tv-angebote-reisen",
+          "name": "Sonnenklar TV Angebote & Reisen",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/schw-mme-deutschland",
+          "name": "Schwämme Deutschland",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/tenue-peaky-blinders-homme",
+          "name": "tenue peaky blinders homme",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/installations-pour-oxygenotherapie.html",
+          "name": "installations pour oxygenotherapie",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/scubapro-seahawk",
+          "name": "Scubapro Seahawk",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/global-spedition.html",
+          "name": "global spedition",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/byphasse-solution-micellaire.html",
+          "name": "byphasse solution micellaire",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/klarfit-haushalts-und-elektronikger-te",
+          "name": "Klarfit Haushalts- und Elektronikgeräte",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/motoreducteurs-a-vis-sans-fin.html",
+          "name": "motoreducteurs a vis sans fin",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/phototherapie.html",
+          "name": "phototherapie",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/hibisque.html",
+          "name": "hibisque",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/fenetres-aluplast.html",
+          "name": "fenetres aluplast",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/tourtel-sans-alcool",
+          "name": "tourtel sans alcool",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/tables-pour-physiotherapie.html",
+          "name": "tables pour physiotherapie",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/blondme-schwarzkopf",
+          "name": "BlondMe Schwarzkopf",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/byphasse-demaquillant",
+          "name": "Byphasse démaquillant",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/nike-p-6000-homme",
+          "name": "nike p-6000 homme",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

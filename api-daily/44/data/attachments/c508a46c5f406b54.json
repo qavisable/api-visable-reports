@@ -1,0 +1,1185 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 171,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:02 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestproduct",
+      "slug": "impresi-n-3d-servicios-y-cotizaciones",
+      "topic": "Impresión 3D: Servicios y Cotizaciones",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "Explore servicios de impresión 3D y cotizaciones personalizadas para prototipos, piezas funcionales y pequeñas series. Obtenga ofertas a medida que optimizan el desarrollo de productos mediante tecnologías aditivas avanzadas.",
+        "summary": "Los proveedores ofrecen soluciones integrales que abarcan desde el diseño CAD hasta la fabricación final con procesos como FDM, SLA, SLS y MJF. Se destaca la capacidad para producir componentes técnicos con materiales variados, incluyendo PLA, PETG, PA12 y plásticos reforzados. El servicio incluye análisis de datos CAD para cálculos de costos precisos y permite la validación rápida de diseños o ensamblajes. Además, se brindan opciones de post-procesamiento como pintura y escaneo 3D para ingeniería inversa."
+      },
+      "entities": [
+        {
+          "company_id": "2410101",
+          "name": "European B2B and Industrial 3D Printing Service",
+          "cpp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cef45f9c-89a8-4618-bac9-ed58513f8682.png",
+          "city": "Rumia",
+          "country_code": "PL",
+          "country_name": "Polonia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2024",
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Impresión FDM, SLA, SLS y MJF para prototipos de alta calidad.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2410101",
+          "description": "En Layer Tech, nuestros servicios de impresión 3D están diseñados para dar vida a tus ideas con precisión, rapidez y eficiencia. Al aprovechar tecnologías de vanguardia como FDM, SLA, SLS y MJF, entregamos prototipos de alta calidad adaptados a las necesidades únicas de diversas industrias y aplicaciones. Ya sea que estés desarrollando un único prototipo funcional o necesites una producción corta, nuestras avanzadas capacidades de impresión 3D permiten la transformación rápida y rentable de tus",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/54084726-5386-11f1-996b-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785/products/european-b2b-and-industrial-3d-printing-service-36255321",
+          "owner_name": "Layer Tech Sp. z o.o.",
+          "owner_company_id": "99598386",
+          "owner_slug": "36255321",
+          "sparse_attrs": {
+            "Standort": "Rumia",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2024",
+            "Rollen": "Fabricante, Servicio"
+          },
+          "fit_points": [
+            "Tecnologías FDM, SLA, SLS y MJF",
+            "Prototipos de alta calidad multiindustria",
+            "Producción corta rápida y rentable"
+          ]
+        },
+        {
+          "company_id": "1884776",
+          "name": "3D printing",
+          "cpp_url": "https://www.europages.es/PLASTICOS-CLOSSA/00000005420907-757029001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ec983c5c-ae57-44c3-9d8e-4e468c203f46.gif",
+          "city": "Lezo",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1990",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Piezas funcionales en tiempo corto para validación o lotes pequeños.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1884776",
+          "description": "Piezas completamente funcionales En colaboración con una empresa externa, ofrecemos un servicio de impresión 3D. En caso de necesidad, podemos imprimir piezas completamente funcionales. Personalización individual Pueden ser utilizadas para validar un diseño, para probar la ensamblabilidad o para usarse en producción, si son lotes pequeños. Todo esto, en un tiempo muy corto y con la posibilidad de personalizar las piezas de manera individual.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/660d309b-53ba-11f1-8b83-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/plasticos-clossa-22156396/products/3d-printing-35289781",
+          "owner_name": "PLÁSTICOS CLOSSA",
+          "owner_company_id": "341439",
+          "owner_slug": "35289781",
+          "sparse_attrs": {
+            "Standort": "Lezo",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1990",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Piezas funcionales vía colaboración externa",
+            "Validación de diseño y ensamblabilidad",
+            "Personalización individual en lotes pequeños"
+          ]
+        },
+        {
+          "company_id": "2415463",
+          "name": "Prototipazione e stampa 3D - sviluppare nuovi prodotti in modo rapido ed efficiente e con tecnologie avanzate",
+          "cpp_url": "https://www.europages.es/RBMSTAMPLAST-SRL/00000005472100-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2338430c-e87d-4b7f-93a8-298d5ca945f8.png",
+          "city": "Cervere",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida"
+          ],
+          "certificates": [],
+          "pitch": "Prototipos funcionales rápidos con tecnologías avanzadas para reducir costos.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2415463",
+          "description": "RBM Stamplast ofrece servicios de prototipado e impresión 3D para ayudar a los clientes a desarrollar y probar nuevos productos de manera rápida y eficiente. Utilizando tecnologías avanzadas de impresión 3D, somos capaces de crear prototipos funcionales que permiten evaluar las características técnicas y de comportamiento de los productos antes de la producción a gran escala. Este enfoque reduce costos y acelera los tiempos de desarrollo, ofreciendo una ventaja competitiva significativa. Nuestr",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a0981a1b-485c-11f0-ad64-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.es/es/company/rbmstamplast-srl-22209335/products/prototipazione-e-stampa-3d-sviluppare-nuovi-prodotti-in-modo-rapido-ed-efficiente-e-con-tecnologie-avanzate-36270662",
+          "owner_name": "R.B.M.STAMPLAST SRL",
+          "owner_company_id": "2691154",
+          "owner_slug": "36270662",
+          "sparse_attrs": {
+            "Standort": "Cervere",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Fabricante, Fabricación a medida"
+          },
+          "fit_points": [
+            "Prototipado para desarrollo rápido de productos",
+            "Evaluación técnica antes de producción masiva",
+            "Reducción de costos y tiempos de desarrollo"
+          ]
+        },
+        {
+          "company_id": "1006102",
+          "name": "Kostenberechnung für den 3D-Druck durch InnoWAmess: Individuelle Angebote für maßgeschneiderte Projekte",
+          "cpp_url": "https://www.europages.es/es/company/innowa-industriedienstleistungen-1666636",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1f090c0f-28e4-4cd0-bc46-7b80e45bc695.jpeg",
+          "city": "Sonneberg",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nacional",
+          "distribution_area_label": "Nacional",
+          "founding_year": "2008",
+          "employees_label": "5–9",
+          "roles": [
+            "Distribuidor",
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "Cálculo personalizado analizando datos CAD para presupuestos precisos.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1006102",
+          "description": "InnoWAmess ofrece un cálculo de costos personalizado para la impresión 3D, con el fin de presentar a los clientes ofertas individuales para sus proyectos específicos. Nuestros expertos analizan los conjuntos de datos CAD y los requisitos del cliente para elaborar presupuestos precisos y personalizados para proyectos de impresión 3D. Nuestros servicios incluyen: - Análisis de los conjuntos de datos CAD y los requisitos del cliente para un cálculo exacto de los costos de impresión 3D. - Elabora",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/9dd51f47-52a1-11f1-8b83-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/innowa-industriedienstleistungen-1666636/products/kostenberechnung-f-r-den-3d-druck-durch-innowamess-individuelle-angebote-f-r-ma--33457308",
+          "owner_name": "InnoWA-Industriedienstleistungen",
+          "owner_company_id": "22165",
+          "owner_slug": "33457308",
+          "sparse_attrs": {
+            "Standort": "Sonneberg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2008",
+            "Rollen": "Distribuidor, Fabricante, Servicio"
+          },
+          "fit_points": [
+            "Cálculo personalizado de costos impresión 3D",
+            "Análisis experto de datos CAD"
+          ]
+        },
+        {
+          "company_id": "2532466",
+          "name": "3D-Druck & Konstruktion - SLA & FDM Fertigung",
+          "cpp_url": "https://www.europages.es/es/company/sicken-drehtechnik-gmbh-1499622",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/113aa8da-99ff-4e69-992e-c3f84ca5d95f.png",
+          "city": "Hönningen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nacional",
+          "distribution_area_label": "Nacional",
+          "founding_year": "1987",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Servicio integral desde construcción CAD hasta impresión SLA y FDM.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2532466",
+          "description": "Ofrecemos servicios profesionales de impresión 3D desde la construcción hasta el producto terminado. Ya sea un prototipo funcional, una pieza de diseño o una pieza de repuesto personalizada, lo acompañamos desde la idea hasta la implementación. Nuestros servicios: • Construcción y programación CAD según especificaciones del cliente • Impresión FDM (componentes de alta resistencia, prototipos, componentes funcionales) • Impresión SLA (modelos de alta precisión y detalle con superficie lisa)",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/62fabf16-896e-11f0-9b46-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/sicken-drehtechnik-gmbh-1499622/products/3d-druck-konstruktion-sla-fdm-fertigung-36360248",
+          "owner_name": "Sicken Drehtechnik GmbH",
+          "owner_company_id": "541561",
+          "owner_slug": "36360248",
+          "sparse_attrs": {
+            "Standort": "Hönningen",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1987",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Servicio integral desde construcción CAD",
+            "Impresión FDM componentes alta resistencia",
+            "Impresión SLA modelos alta precisión"
+          ]
+        },
+        {
+          "company_id": "1442554",
+          "name": "Piezas de Impresión 3D - Impresión Aditiva 3D-piezas industriales",
+          "cpp_url": "https://www.europages.es/INDUPLAST-PLASTICOS-DE-INGENIERIA/00000005408978-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0d1f639a-9717-4050-a5f4-3368f2bcdf0c.gif",
+          "city": "Barcelona",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2004",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Variedad de procesos aditivos para piezas de alta precisión y acabado.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1442554",
+          "description": "Variedad de procesos de impresión aditiva 3D, para piezas con altas exigencias de precisión, acabado y aspecto visual de calidad.Consulta nuestros servicios sin compromiso, el mundo 3D tiene infinidad de posibilidades, poco conocidas en el mundo de la fabricación industrial.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/715184ae-52b4-11f1-8b83-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/induplast-pl-sticos-de-ingenier-a-22143810/products/piezas-de-impresi-n-3d-impresi-n-aditiva-3d-piezas-industriales-35557915",
+          "owner_name": "INDUPLAST PLÁSTICOS DE INGENIERÍA",
+          "owner_company_id": "2228256",
+          "owner_slug": "35557915",
+          "sparse_attrs": {
+            "Standort": "Barcelona",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2004",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Procesos aditivos para piezas industriales",
+            "Alta exigencia precisión y acabado visual",
+            "Soluciones poco conocidas fabricación industrial"
+          ]
+        },
+        {
+          "company_id": "2270153",
+          "name": "3D-Druckservice mit Schnelligkeit und Flexibilität",
+          "cpp_url": "https://www.europages.es/es/company/3d-boy-inh-philipp-boy-22294878",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a03b4e93-0707-4563-a414-59aee6f115fc.jpeg",
+          "city": "Gärtringen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2021",
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida",
+            "Servicio",
+            "Distribuidor"
+          ],
+          "certificates": [],
+          "pitch": "Procesamiento rápido y flexible desde prototipos hasta producción en serie.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2270153",
+          "description": "3D-Boy es un proveedor de confianza para servicios de impresión 3D de alta calidad y ofrece soluciones personalizadas, desde prototipos hasta producción en serie. Rapidez Flexibilidad Alta satisfacción del cliente Nuestro servicio se destaca por un procesamiento rápido, una capacidad de adaptación flexible y un enfoque claro en el beneficio del cliente.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/df6ddd4a-0e3e-11f0-ba1d-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/3d-boy-inh-philipp-boy-22294878/products/3d-druckservice-mit-schnelligkeit-und-flexibilitaet-36111145",
+          "owner_name": "3D-Boy Inh. Philipp Boy",
+          "owner_company_id": "84513433",
+          "owner_slug": "36111145",
+          "sparse_attrs": {
+            "Standort": "Gärtringen",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2021",
+            "Rollen": "Fabricante, Fabricación a medida, Servicio, Distribuidor"
+          },
+          "fit_points": [
+            "Soluciones personalizadas prototipos a serie",
+            "Procesamiento rápido y flexible",
+            "Enfoque claro beneficio cliente"
+          ]
+        },
+        {
+          "company_id": "1342857",
+          "name": "3D-Druck mit anschließender Nasslackierung",
+          "cpp_url": "https://www.europages.es/es/company/rgenau-industries-gmbh-cokg-1604174",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c6ea957f-6271-415b-966b-03047480dda2.jpeg",
+          "city": "Meerane",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "2012",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [
+            "ISO 9001"
+          ],
+          "pitch": "Solución completa en Sajonia: diseño, impresión 3D y pintura final.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1342857",
+          "description": "Servicio de impresión 3D de alta precisión en Meerane, Sajonia – Todo de una sola mano Nuestro servicio de impresión 3D en Meerane, Sajonia, le ofrece soluciones innovadoras y completas para la fabricación de piezas técnicas de plástico: desde el diseño hasta la pintura final, todo de una sola mano. Con la tecnología de impresión 3D más avanzada y un amplio portafolio de servicios, apoyamos a compradores, ingenieros y empresas a llevar a cabo sus proyectos de manera eficiente y económica. Nuest",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7180d734-53bf-11f1-b4ac-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/rgenau-industries-gmbh-co-kg-1604174/products/3d-druck-mit-anschlie-ender-nasslackierung-35202958",
+          "owner_name": "RGenau Industries GmbH & Co.KG",
+          "owner_company_id": "16130",
+          "owner_slug": "35202958",
+          "sparse_attrs": {
+            "Standort": "Meerane",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2012",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Fabricación plásticos técnicos todo incluido",
+            "Diseño hasta pintura final una mano",
+            "Tecnología avanzada alta precisión"
+          ]
+        },
+        {
+          "company_id": "1270070",
+          "name": "3D-Scan-Service | Bauteilvermessung & Reverse Engineering für Maschinenbau & Fertigung",
+          "cpp_url": "https://www.europages.es/es/company/oezyer-engineering-22267508",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/de01b519-34d5-4620-82ca-3e2de674cc9a.jpeg",
+          "city": "Wächtersbach",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2023",
+          "employees_label": "1–4",
+          "roles": [
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Escaneo 3D preciso e ingeniería inversa con equipos de última generación.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1270070",
+          "description": "Özyer-Engineering es su socio confiable para servicios de escaneo e impresión 3D de primera calidad. Nuestro uso de escáneres 3D de última generación garantiza una calidad de escaneo precisa y confiable, que cumple con los más altos estándares y es ideal para diversas aplicaciones. Entendemos las necesidades individuales de nuestros clientes y ofrecemos soluciones personalizadas, ya sea proporcionando datos CAD exactos o realizando proyectos de impresión 3D complejos. Nuestra experiencia abarca",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2af9577e-0ee1-11f0-972a-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.es/es/company/zyer-engineering-22267508/products/3d-scan-service-bauteilvermessung-reverse-engineering-f-r-maschinenbau-fertigung-35193726",
+          "owner_name": "Özyer-Engineering",
+          "owner_company_id": "34636286",
+          "owner_slug": "35193726",
+          "sparse_attrs": {
+            "Standort": "Wächtersbach",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2023",
+            "Rollen": "Servicio"
+          },
+          "fit_points": [
+            "Escaneo 3D generación última",
+            "Reverse engineering para ingeniería mecánica",
+            "Datos CAD exactos complejos proyectos impresión"
+          ]
+        },
+        {
+          "company_id": "5333817",
+          "name": "3D-Druck-Service für technische Bauteile und Kleinserien in Deutschland",
+          "cpp_url": "https://www.europages.es/es/company/miloshev-machinery-inh-marko-miloshev-22421615",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2d0f2dc2-a302-4345-8b40-485df959df6d.png",
+          "city": "Schleswig",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "2024",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida"
+          ],
+          "certificates": [
+            "ISO 9001:2020"
+          ],
+          "pitch": "Impresión FDM con más de 20 materiales técnicos para componentes funcionales.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5333817",
+          "description": "Nuestro servicio de impresión 3D fabrica componentes para empresas que necesitan prototipos, componentes funcionales o piezas recurrentes. Imprimimos mediante el proceso FDM y gestionamos solicitudes desde piezas únicas hasta pedidos en serie. Con más de 20 materiales técnicos, se pueden seleccionar componentes adecuados para el uso previsto, como prototipos de PLA o PETG, así como piezas funcionales de PA12, PC-ABS o plásticos reforzados con fibra. Para su solicitud necesitamos: - un archivo 3",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c7cad07d-51fd-4e6a-aa8a-df21d52259ec.png",
+          "pdp_url": "https://www.europages.es/es/company/miloshev-machinery-inh-marko-miloshev-22421615/products/3d-druck-service-f-r-technische-bauteile-und-kleinserien-in-deutschland-39266471",
+          "owner_name": "Miloshev Machinery, Inh. Marko Miloshev",
+          "owner_company_id": "153781370",
+          "owner_slug": "39266471",
+          "sparse_attrs": {
+            "Standort": "Schleswig",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2024",
+            "Rollen": "Fabricante, Fabricación a medida"
+          },
+          "fit_points": [
+            "Componentes técnicos mediante proceso FDM",
+            "Más de 20 materiales técnicos disponibles",
+            "Piezas PLA PETG PA12 PC-ABS fibra"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "2410101",
+            "name": "European B2B and Industrial 3D Printing Service",
+            "paid": true,
+            "owner_company_id": "99598386",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cef45f9c-89a8-4618-bac9-ed58513f8682.png",
+            "cpp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785",
+            "pdp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785/products/european-b2b-and-industrial-3d-printing-service-36255321"
+          },
+          {
+            "company_id": "1884776",
+            "name": "3D printing",
+            "paid": true,
+            "owner_company_id": "341439",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ec983c5c-ae57-44c3-9d8e-4e468c203f46.gif",
+            "cpp_url": "https://www.europages.es/PLASTICOS-CLOSSA/00000005420907-757029001.html",
+            "pdp_url": "https://www.europages.es/es/company/plasticos-clossa-22156396/products/3d-printing-35289781"
+          },
+          {
+            "company_id": "2415463",
+            "name": "Prototipazione e stampa 3D - sviluppare nuovi prodotti in modo rapido ed efficiente e con tecnologie avanzate",
+            "paid": true,
+            "owner_company_id": "2691154",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2338430c-e87d-4b7f-93a8-298d5ca945f8.png",
+            "cpp_url": "https://www.europages.es/RBMSTAMPLAST-SRL/00000005472100-001.html",
+            "pdp_url": "https://www.europages.es/es/company/rbmstamplast-srl-22209335/products/prototipazione-e-stampa-3d-sviluppare-nuovi-prodotti-in-modo-rapido-ed-efficiente-e-con-tecnologie-avanzate-36270662"
+          }
+        ],
+        "seats": [
+          "2410101",
+          "1884776",
+          "2415463"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Proveedor",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "2410101",
+            "Name": "European B2B and Industrial 3D Printing Service",
+            "Anbieter": "Layer Tech Sp. z o.o.",
+            "Mitarbeiter": "1–4",
+            "Rollen": "Fabricante, Servicio",
+            "Standort": "Rumia",
+            "Gegründet": "2024"
+          },
+          {
+            "company_id": "1884776",
+            "Name": "3D printing",
+            "Anbieter": "PLÁSTICOS CLOSSA",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Fabricante",
+            "Standort": "Lezo",
+            "Gegründet": "1990"
+          },
+          {
+            "company_id": "2415463",
+            "Name": "Prototipazione e stampa 3D - sviluppare nuovi prodotti in modo rapido ed efficiente e con tecnologie avanzate",
+            "Anbieter": "R.B.M.STAMPLAST SRL",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Fabricante, Fabricación a medida",
+            "Standort": "Cervere"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "2410101",
+            "points": [
+              "Tecnologías FDM, SLA, SLS y MJF",
+              "Prototipos de alta calidad multiindustria",
+              "Producción corta rápida y rentable"
+            ]
+          },
+          {
+            "company_id": "1884776",
+            "points": [
+              "Piezas funcionales vía colaboración externa",
+              "Validación de diseño y ensamblabilidad",
+              "Personalización individual en lotes pequeños"
+            ]
+          },
+          {
+            "company_id": "2415463",
+            "points": [
+              "Prototipado para desarrollo rápido de productos",
+              "Evaluación técnica antes de producción masiva",
+              "Reducción de costos y tiempos de desarrollo"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Necesito un presupuesto exacto antes de iniciar el proyecto",
+          "company_id": "1006102",
+          "name": "Kostenberechnung für den 3D-Druck durch InnoWAmess: Individuelle Angebote für maßgeschneiderte Projekte",
+          "url": "https://www.europages.es/es/company/innowa-industriedienstleistungen-1666636",
+          "points": [
+            "Ofertas individuales para proyectos específicos",
+            "Presupuestos precisos y personalizados"
+          ]
+        },
+        {
+          "if": "Requiero piezas con acabado visual y pintura final",
+          "company_id": "1342857",
+          "name": "3D-Druck mit anschließender Nasslackierung",
+          "url": "https://www.europages.es/es/company/rgenau-industries-gmbh-cokg-1604174",
+          "points": [
+            "Pintura final incluida en servicio",
+            "Soluciones completas de una sola mano"
+          ]
+        },
+        {
+          "if": "Busco producir series pequeñas o repuestos únicos",
+          "company_id": "2270153",
+          "name": "3D-Druckservice mit Schnelligkeit und Flexibilität",
+          "url": "https://www.europages.es/es/company/3d-boy-inh-philipp-boy-22294878",
+          "points": [
+            "Producción en serie disponible",
+            "Capacidad de adaptación flexible"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué tecnologías de impresión 3D están disponibles?",
+          "a": "Se utilizan tecnologías de vanguardia como FDM, SLA, SLS y MJF, además de procesos de impresión aditiva para piezas con altas exigencias de precisión."
+        },
+        {
+          "q": "¿Cómo se calculan los precios para proyectos personalizados?",
+          "a": "Los expertos analizan los conjuntos de datos CAD y los requisitos del cliente para elaborar presupuestos precisos y ofertas individuales para cada proyecto específico."
+        },
+        {
+          "q": "¿Es posible obtener piezas con acabado visual de calidad?",
+          "a": "Sí, se ofrecen servicios de impresión 3D de alta precisión con posterior pintura húmeda (Nasslackierung) todo de una sola mano, garantizando un buen aspecto visual."
+        },
+        {
+          "q": "¿Qué materiales técnicos se pueden procesar?",
+          "a": "Disponible más de 20 materiales técnicos, incluyendo PLA y PETG para prototipos, así como PA12, PC-ABS y plásticos reforzados con fibra para piezas funcionales."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Prototipos de alta calidad",
+          "material": "FDM, SLA, SLS, MJF",
+          "ideal": "Diversas industrias y aplicaciones",
+          "anbieter": "European B2B and Industrial 3D Printing Service",
+          "company_id": "2410101",
+          "pdp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785/products/european-b2b-and-industrial-3d-printing-service-36255321"
+        },
+        {
+          "typ": "Piezas completamente funcionales",
+          "material": "No especificado",
+          "ideal": "Validación de diseño, prueba de ensamblaje, lotes pequeños",
+          "anbieter": "European B2B and Industrial 3D Printing Service",
+          "company_id": "2410101",
+          "pdp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785/products/european-b2b-and-industrial-3d-printing-service-36255321"
+        },
+        {
+          "typ": "Componentes de alta resistencia",
+          "material": "FDM",
+          "ideal": "Prototipos y componentes funcionales",
+          "anbieter": "3D-Druck & Konstruktion - SLA & FDM Fertigung",
+          "company_id": "2532466",
+          "pdp_url": "https://www.europages.es/es/company/sicken-drehtechnik-gmbh-1499622/products/3d-druck-konstruktion-sla-fdm-fertigung-36360248"
+        },
+        {
+          "typ": "Modelos de alta precisión",
+          "material": "SLA",
+          "ideal": "Superficie lisa y detalle fino",
+          "anbieter": "3D-Druck & Konstruktion - SLA & FDM Fertigung",
+          "company_id": "2532466",
+          "pdp_url": "https://www.europages.es/es/company/sicken-drehtechnik-gmbh-1499622/products/3d-druck-konstruktion-sla-fdm-fertigung-36360248"
+        },
+        {
+          "typ": "Piezas técnicas de plástico",
+          "material": "Plástico",
+          "ideal": "Fabricación con pintura final incluida",
+          "anbieter": "3D-Druck mit anschließender Nasslackierung",
+          "company_id": "1342857",
+          "pdp_url": "https://www.europages.es/es/company/rgenau-industries-gmbh-co-kg-1604174/products/3d-druck-mit-anschlie-ender-nasslackierung-35202958"
+        },
+        {
+          "typ": "Componentes técnicos y series pequeñas",
+          "material": "PLA, PETG, PA12, PC-ABS, fibra",
+          "ideal": "Prototipos, componentes funcionales, piezas recurrentes",
+          "anbieter": "3D-Druck-Service für technische Bauteile und Kleinserien in Deutschland",
+          "company_id": "5333817",
+          "pdp_url": "https://www.europages.es/es/company/miloshev-machinery-inh-marko-miloshev-22421615/products/3d-druck-service-f-r-technische-bauteile-und-kleinserien-in-deutschland-39266471"
+        }
+      ],
+      "norms": {
+        "intro": "Normas y pruebas registradas en esta selección:",
+        "items": [
+          "DIN EN ISO 9001:2015",
+          "ISO 9001",
+          "ISO 9001:2020"
+        ]
+      },
+      "portfolio": null,
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "Impresión 3D: Servicios y Cotizaciones",
+        "slug": "impresi-n-3d-servicios-y-cotizaciones",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestproduct/impresi-n-3d-servicios-y-cotizaciones",
+        "og_title": "Servicios de Impresión 3D: Cotizaciones y Proveedores",
+        "og_description": "Compare servicios de impresión 3D con cotizaciones a medida. Amplia variedad de tecnologías (FDM, SLA) disponible. Solicite ofertas sin compromiso.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestproduct/impresi-n-3d-servicios-y-cotizaciones",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué tecnologías de impresión 3D están disponibles?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Se utilizan tecnologías de vanguardia como FDM, SLA, SLS y MJF, además de procesos de impresión aditiva para piezas con altas exigencias de precisión."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se calculan los precios para proyectos personalizados?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los expertos analizan los conjuntos de datos CAD y los requisitos del cliente para elaborar presupuestos precisos y ofertas individuales para cada proyecto específico."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Es posible obtener piezas con acabado visual de calidad?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí, se ofrecen servicios de impresión 3D de alta precisión con posterior pintura húmeda (Nasslackierung) todo de una sola mano, garantizando un buen aspecto visual."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué materiales técnicos se pueden procesar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Disponible más de 20 materiales técnicos, incluyendo PLA y PETG para prototipos, así como PA12, PC-ABS y plásticos reforzados con fibra para piezas funcionales."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "European B2B and Industrial 3D Printing Service",
+                "url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "3D printing",
+                "url": "https://www.europages.es/PLASTICOS-CLOSSA/00000005420907-757029001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Prototipazione e stampa 3D - sviluppare nuovi prodotti in modo rapido ed efficiente e con tecnologie avanzate",
+                "url": "https://www.europages.es/RBMSTAMPLAST-SRL/00000005472100-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Kostenberechnung für den 3D-Druck durch InnoWAmess: Individuelle Angebote für maßgeschneiderte Projekte",
+                "url": "https://www.europages.es/es/company/innowa-industriedienstleistungen-1666636"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "3D-Druck & Konstruktion - SLA & FDM Fertigung",
+                "url": "https://www.europages.es/es/company/sicken-drehtechnik-gmbh-1499622"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Piezas de Impresión 3D - Impresión Aditiva 3D-piezas industriales",
+                "url": "https://www.europages.es/INDUPLAST-PLASTICOS-DE-INGENIERIA/00000005408978-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "3D-Druckservice mit Schnelligkeit und Flexibilität",
+                "url": "https://www.europages.es/es/company/3d-boy-inh-philipp-boy-22294878"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "3D-Druck mit anschließender Nasslackierung",
+                "url": "https://www.europages.es/es/company/rgenau-industries-gmbh-cokg-1604174"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "3D-Scan-Service | Bauteilvermessung & Reverse Engineering für Maschinenbau & Fertigung",
+                "url": "https://www.europages.es/es/company/oezyer-engineering-22267508"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "3D-Druck-Service für technische Bauteile und Kleinserien in Deutschland",
+                "url": "https://www.europages.es/es/company/miloshev-machinery-inh-marko-miloshev-22421615"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Impresión 3D: Servicios y Cotizaciones",
+                "item": "https://www.europages.es/es/bestproduct/impresi-n-3d-servicios-y-cotizaciones"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "Impresión 3D: Servicios y Cotizaciones",
+            "url": ""
+          }
+        ],
+        "title": "Servicios de impresión 3D y cotización a medida",
+        "description": "Compare proveedores de servicios de impresión 3D. La oferta abarca desde prototipos FDM hasta piezas de gran formato, con precios individuales calculados.",
+        "h1": "Servicios de impresión 3D"
+      },
+      "products": [
+        {
+          "auction_id": "2410101",
+          "name": "European B2B and Industrial 3D Printing Service",
+          "pdp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785/products/european-b2b-and-industrial-3d-printing-service-36255321",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/54084726-5386-11f1-996b-0a58a9feac02.jpeg",
+          "owner_company_id": "99598386",
+          "owner_name": "Layer Tech Sp. z o.o.",
+          "owner_slug": "36255321",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Tecnologías FDM, SLA, SLS y MJF",
+            "Prototipos de alta calidad multiindustria",
+            "Producción corta rápida y rentable"
+          ],
+          "pitch": "Impresión FDM, SLA, SLS y MJF para prototipos de alta calidad.",
+          "sparse_attrs": {
+            "Standort": "Rumia",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2024",
+            "Rollen": "Fabricante, Servicio"
+          }
+        },
+        {
+          "auction_id": "1884776",
+          "name": "3D printing",
+          "pdp_url": "https://www.europages.es/es/company/plasticos-clossa-22156396/products/3d-printing-35289781",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/660d309b-53ba-11f1-8b83-0a58a9feac02.jpeg",
+          "owner_company_id": "341439",
+          "owner_name": "PLÁSTICOS CLOSSA",
+          "owner_slug": "35289781",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Piezas funcionales vía colaboración externa",
+            "Validación de diseño y ensamblabilidad",
+            "Personalización individual en lotes pequeños"
+          ],
+          "pitch": "Piezas funcionales en tiempo corto para validación o lotes pequeños.",
+          "sparse_attrs": {
+            "Standort": "Lezo",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1990",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "2415463",
+          "name": "Prototipazione e stampa 3D - sviluppare nuovi prodotti in modo rapido ed efficiente e con tecnologie avanzate",
+          "pdp_url": "https://www.europages.es/es/company/rbmstamplast-srl-22209335/products/prototipazione-e-stampa-3d-sviluppare-nuovi-prodotti-in-modo-rapido-ed-efficiente-e-con-tecnologie-avanzate-36270662",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a0981a1b-485c-11f0-ad64-0a58a9feac02.png",
+          "owner_company_id": "2691154",
+          "owner_name": "R.B.M.STAMPLAST SRL",
+          "owner_slug": "36270662",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Prototipado para desarrollo rápido de productos",
+            "Evaluación técnica antes de producción masiva",
+            "Reducción de costos y tiempos de desarrollo"
+          ],
+          "pitch": "Prototipos funcionales rápidos con tecnologías avanzadas para reducir costos.",
+          "sparse_attrs": {
+            "Standort": "Cervere",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Fabricante, Fabricación a medida"
+          }
+        },
+        {
+          "auction_id": "1006102",
+          "name": "Kostenberechnung für den 3D-Druck durch InnoWAmess: Individuelle Angebote für maßgeschneiderte Projekte",
+          "pdp_url": "https://www.europages.es/es/company/innowa-industriedienstleistungen-1666636/products/kostenberechnung-f-r-den-3d-druck-durch-innowamess-individuelle-angebote-f-r-ma--33457308",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/9dd51f47-52a1-11f1-8b83-0a58a9feac02.jpeg",
+          "owner_company_id": "22165",
+          "owner_name": "InnoWA-Industriedienstleistungen",
+          "owner_slug": "33457308",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Cálculo personalizado de costos impresión 3D",
+            "Análisis experto de datos CAD"
+          ],
+          "pitch": "Cálculo personalizado analizando datos CAD para presupuestos precisos.",
+          "sparse_attrs": {
+            "Standort": "Sonneberg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2008",
+            "Rollen": "Distribuidor, Fabricante, Servicio"
+          }
+        },
+        {
+          "auction_id": "2532466",
+          "name": "3D-Druck & Konstruktion - SLA & FDM Fertigung",
+          "pdp_url": "https://www.europages.es/es/company/sicken-drehtechnik-gmbh-1499622/products/3d-druck-konstruktion-sla-fdm-fertigung-36360248",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/62fabf16-896e-11f0-9b46-0a58a9feac02.jpeg",
+          "owner_company_id": "541561",
+          "owner_name": "Sicken Drehtechnik GmbH",
+          "owner_slug": "36360248",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Servicio integral desde construcción CAD",
+            "Impresión FDM componentes alta resistencia",
+            "Impresión SLA modelos alta precisión"
+          ],
+          "pitch": "Servicio integral desde construcción CAD hasta impresión SLA y FDM.",
+          "sparse_attrs": {
+            "Standort": "Hönningen",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1987",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "1442554",
+          "name": "Piezas de Impresión 3D - Impresión Aditiva 3D-piezas industriales",
+          "pdp_url": "https://www.europages.es/es/company/induplast-pl-sticos-de-ingenier-a-22143810/products/piezas-de-impresi-n-3d-impresi-n-aditiva-3d-piezas-industriales-35557915",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/715184ae-52b4-11f1-8b83-0a58a9feac02.jpeg",
+          "owner_company_id": "2228256",
+          "owner_name": "INDUPLAST PLÁSTICOS DE INGENIERÍA",
+          "owner_slug": "35557915",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Procesos aditivos para piezas industriales",
+            "Alta exigencia precisión y acabado visual",
+            "Soluciones poco conocidas fabricación industrial"
+          ],
+          "pitch": "Variedad de procesos aditivos para piezas de alta precisión y acabado.",
+          "sparse_attrs": {
+            "Standort": "Barcelona",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2004",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "2270153",
+          "name": "3D-Druckservice mit Schnelligkeit und Flexibilität",
+          "pdp_url": "https://www.europages.es/es/company/3d-boy-inh-philipp-boy-22294878/products/3d-druckservice-mit-schnelligkeit-und-flexibilitaet-36111145",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/df6ddd4a-0e3e-11f0-ba1d-0a58a9feac02.jpeg",
+          "owner_company_id": "84513433",
+          "owner_name": "3D-Boy Inh. Philipp Boy",
+          "owner_slug": "36111145",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Soluciones personalizadas prototipos a serie",
+            "Procesamiento rápido y flexible",
+            "Enfoque claro beneficio cliente"
+          ],
+          "pitch": "Procesamiento rápido y flexible desde prototipos hasta producción en serie.",
+          "sparse_attrs": {
+            "Standort": "Gärtringen",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2021",
+            "Rollen": "Fabricante, Fabricación a medida, Servicio, Distribuidor"
+          }
+        },
+        {
+          "auction_id": "1342857",
+          "name": "3D-Druck mit anschließender Nasslackierung",
+          "pdp_url": "https://www.europages.es/es/company/rgenau-industries-gmbh-co-kg-1604174/products/3d-druck-mit-anschlie-ender-nasslackierung-35202958",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7180d734-53bf-11f1-b4ac-0a58a9feac02.jpeg",
+          "owner_company_id": "16130",
+          "owner_name": "RGenau Industries GmbH & Co.KG",
+          "owner_slug": "35202958",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Fabricación plásticos técnicos todo incluido",
+            "Diseño hasta pintura final una mano",
+            "Tecnología avanzada alta precisión"
+          ],
+          "pitch": "Solución completa en Sajonia: diseño, impresión 3D y pintura final.",
+          "sparse_attrs": {
+            "Standort": "Meerane",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2012",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "1270070",
+          "name": "3D-Scan-Service | Bauteilvermessung & Reverse Engineering für Maschinenbau & Fertigung",
+          "pdp_url": "https://www.europages.es/es/company/zyer-engineering-22267508/products/3d-scan-service-bauteilvermessung-reverse-engineering-f-r-maschinenbau-fertigung-35193726",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2af9577e-0ee1-11f0-972a-0a58a9feac02.png",
+          "owner_company_id": "34636286",
+          "owner_name": "Özyer-Engineering",
+          "owner_slug": "35193726",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Escaneo 3D generación última",
+            "Reverse engineering para ingeniería mecánica",
+            "Datos CAD exactos complejos proyectos impresión"
+          ],
+          "pitch": "Escaneo 3D preciso e ingeniería inversa con equipos de última generación.",
+          "sparse_attrs": {
+            "Standort": "Wächtersbach",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2023",
+            "Rollen": "Servicio"
+          }
+        },
+        {
+          "auction_id": "5333817",
+          "name": "3D-Druck-Service für technische Bauteile und Kleinserien in Deutschland",
+          "pdp_url": "https://www.europages.es/es/company/miloshev-machinery-inh-marko-miloshev-22421615/products/3d-druck-service-f-r-technische-bauteile-und-kleinserien-in-deutschland-39266471",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c7cad07d-51fd-4e6a-aa8a-df21d52259ec.png",
+          "owner_company_id": "153781370",
+          "owner_name": "Miloshev Machinery, Inh. Marko Miloshev",
+          "owner_slug": "39266471",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Componentes técnicos mediante proceso FDM",
+            "Más de 20 materiales técnicos disponibles",
+            "Piezas PLA PETG PA12 PC-ABS fibra"
+          ],
+          "pitch": "Impresión FDM con más de 20 materiales técnicos para componentes funcionales.",
+          "sparse_attrs": {
+            "Standort": "Schleswig",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2024",
+            "Rollen": "Fabricante, Fabricación a medida"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/es/bestsupplier/impresi-n-3d-servicios-y-cotizaciones",
+          "name": "Impresión 3D: Servicios y Cotizaciones",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/clases-de-ingles",
+          "name": "clases de ingles",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/materias-primas.html",
+          "name": "materias primas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/materias-primas-para-la-industria-cosmetica.html",
+          "name": "materias primas para la industria cosmetica",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/asesoria-laboral-madrid.html",
+          "name": "asesoria laboral madrid",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/impermeabilizaciones-industriales.html",
+          "name": "impermeabilizaciones industriales",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/piezas-aeronauticas-de-materiales-compuestos.html",
+          "name": "piezas aeronauticas de materiales compuestos",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/estudios-para-la-cotizacion-de-empresas-en-la-bolsa.html",
+          "name": "estudios para la cotizacion de empresas en la bolsa",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/publicaciones-mensuales.html",
+          "name": "publicaciones mensuales",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/publicaciones-periodicas.html",
+          "name": "publicaciones periodicas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/cursos-de-marketing-online.html",
+          "name": "cursos de marketing online",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/cursos-de-marketing-digital.html",
+          "name": "cursos de marketing digital",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/cursos-de-marketing.html",
+          "name": "cursos de marketing",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/servicios-de-asesoria-en-seguridad-informatica.html",
+          "name": "servicios de asesoria en seguridad informatica",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/aplicaciones-informaticas-para-control-de-produccion.html",
+          "name": "aplicaciones informaticas para control de produccion",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/mantenimiento-redes-informaticas.html",
+          "name": "mantenimiento redes informaticas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/redes-informaticas.html",
+          "name": "redes informaticas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/seguridad-de-redes-informaticas.html",
+          "name": "seguridad de redes informaticas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/aplicaciones-informaticas.html",
+          "name": "aplicaciones informaticas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/soluciones-informaticas.html",
+          "name": "soluciones informaticas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/cursos-desarrollo-personal.html",
+          "name": "cursos desarrollo personal",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,941 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 155,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:22:03 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.fr",
+      "pageType": "bestsupplier",
+      "slug": "persiennes-en-bois",
+      "topic": "Persiennes en bois",
+      "lang": "fr",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+      "intro": {
+        "lede": "Pour la fabrication de persiennes en bois sur mesure, SARGAM MENUISERIE INDUSTRIELLE BOIS propose des volets spéciaux persiennés en chêne massif ou autres essences. FENEX TIMBER WINDOWS offre une large gamme de volets en bois, pliants et coulissants, certifiés CE avec une isolation thermique performante. ISORALLONGE fournit des accessoires spécifiques pour l'installation de volets battants compatibles avec tous diamètres de gonds.",
+        "summary": "Le marché des persiennes en bois regroupe des fabricants spécialisés dans la menuiserie extérieure et intérieure ainsi que des fournisseurs d'accessoires dédiés. Les offres couvrent des solutions sur mesure en bois massif, lamellé-collé ou mixte, souvent adaptées aux exigences techniques du secteur résidentiel et tertiaire. Plusieurs acteurs disposent d'une capacité de production européenne, garantissant des délais de livraison variés selon les zones géographiques desservies."
+      },
+      "entities": [
+        {
+          "company_id": "1686762",
+          "name": "ALBERTINI SAS",
+          "cpp_url": "https://www.europages.fr/ALBERTINI-DI-ALBERTINI-PIERANGELO-C-SNC/SEAC000690483-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1662edda-114a-414b-ad0b-5895119ebf5b.png",
+          "city": "Bertinoro",
+          "country_code": "IT",
+          "country_name": "Italie",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1993,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabrication sur mesure",
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Spécialiste volets bois depuis 1975, atelier de 4 500 m².",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La Albertini Pierangelo sas, fondée en 1975, est une entreprise spécialisée dans la production d'accessoires pour fenêtres en bois, aluminium et PVC, avec une attention particulière aux volets et persiennes. Située dans la zone artisanale de Bertinoro (Forlì Cesena), l'entreprise s'étend sur une superficie de 10 000 m², dont 4 500 m² couverts. Grâce à une équipe qualifiée et à un atelier à la pointe de la technologie, la Albertini Pierangelo sas s'est imposée dans le secteur de la production d'articles pour menuiseries et de quincaillerie métallique. L'entreprise dispose de six départements principaux : estampage à froid de bande et de fil, moulage sous pression de zama, tournage de barre, soudage, peinture en poudre et un atelier pour la construction et l'entretien des moules. Cette organisation permet un contrôle complet sur la qualité et le timing de production, garantissant un service rapide et précis. La philosophie de l'entreprise se concentre sur la satisfaction du client, créant des relations durables grâce à la qualité des produits, un excellent rapport qualité/prix et la capacité de répondre rapidement aux demandes du marché. La Albertini Pierangelo sas propose une large gamme d'articles en catalogue, mais est également capable de réaliser des produits sur mesure, personnalisés avec un logo et disponibles dans différentes couleurs, répondant aux besoins spécifiques de chaque client.",
+          "homepage": "https://www.albertiniapb.info/",
+          "fit_points": [
+            "Production accessoires volets persiennes bois alu PVC",
+            "Atelier technologique articles menuiseries quincaillerie métallique"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/ALBERTINI-DI-ALBERTINI-PIERANGELO-C-SNC/SEAC000690483-001.html"
+        },
+        {
+          "company_id": "22266522",
+          "name": "WIN 2 TRADE",
+          "cpp_url": "https://www.europages.fr/fr/company/win-2-trade-22266522",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/53fbb71c-f600-43b3-991b-ed5fafd501f8.gif",
+          "city": "Bialystok",
+          "country_code": "PL",
+          "country_name": "Pologne",
+          "response_rate": 0.96,
+          "response_rate_label": "96 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 39,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2011,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricant",
+            "Distributeur"
+          ],
+          "certificates": [],
+          "pitch": "Menuiseries bois sur mesure pour patrimoine, plus de 17 ans d'expérience.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Win2Trade fabrique des fenêtres, portes et systèmes de portes en bois sur mesure pour la rénovation du patrimoine, les bâtiments classés et les projets architecturaux haut de gamme. Avec plus de 17 ans d'expérience, nous soutenons les architectes, les entrepreneurs, les promoteurs et les spécialistes du patrimoine, en particulier en France. Nous produisons des menuiseries en bois et en aluminium-bois conformes aux normes du patrimoine, alliant savoir-faire traditionnel et normes de performance modernes. Nos solutions sont conçues pour : • Rénovations patrimoniales et historiques • Bâtiments classés et protégés • Projets publics et institutionnels • Développements résidentiels et architecturaux haut de gamme Chaque projet est entièrement personnalisé, y compris : • Systèmes de profilés (68, 78 et 92 mm) • Dimensions et systèmes d'ouverture • Essences de bois, couleurs et finitions • Vitrage et détails spécifiques au patrimoine Notre gamme de produits comprend : • Fenêtres cintrées, rondes, triangulaires et polygonales • Fenêtres françaises et anglaises traditionnelles • Fenêtres avec tapée • Fenêtres en bois GDL \"Gueule de loup\" • Portes coupe-feu, de panique et de sortie de secours Nos fenêtres HTR (HisToRic) recréent l'apparence authentique de la menuiserie française traditionnelle tout en respectant les normes modernes d'isolation. Nous proposons des solutions sur mesure pour des projets architecturaux et patrimoniaux exigeants. Vous avez un projet en tête ? Contactez Win2Trade pour discuter de vos besoins et trouver la solution adaptée à votre projet.",
+          "homepage": "https://win2trade.eu/",
+          "fit_points": [
+            "Menuiseries bois aluminium-bois normes patrimoine historique",
+            "Solutions rénovation bâtiments classés projets haut de gamme"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CIF, CIP, CPT, DAP, FCA, DPU"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/67620d2c-76ba-44e0-9a57-8818bf4617eb.jpeg",
+              "title": "FS portes pliantes en bois"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b4d55eeb-b21d-4283-ba71-463350a1ddd2.jpeg",
+              "title": "Fenêtres de balcon en bois"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/151f8c5a-8233-48cb-a064-68636cbbff10.jpeg",
+              "title": "Fenêtres Heritage - HTR"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0feadf75-c37c-496c-9cf8-f1dfcd17fac8.jpeg",
+              "title": "Porte d'entrée"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/win-2-trade-22266522"
+        },
+        {
+          "company_id": "22248689",
+          "name": "ARCHWOOD",
+          "cpp_url": "https://www.europages.fr/fr/company/archwood-22248689",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/201ffa00-59c3-47f4-9eb2-26ffe82c4ab6.png",
+          "city": "Bucharest",
+          "country_code": "RO",
+          "country_name": "RO",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 25,
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 2007,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricant",
+            "Fabrication sur mesure"
+          ],
+          "certificates": [],
+          "pitch": "Menuiserie bois alliant technologie avancée et plus de 15 ans d'expérience.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "L'expérience combinée à l'innovation technologique rend la production de bois plus simple et plus accessible à tous. Chez Archwood, nous allions technologie avancée et plus de 15 ans d'expérience pour fournir des solutions de menuiserie en bois de haute qualité accessibles à tous les publics. Nos processus technologiques optimisés nous permettent de contrôler efficacement les coûts internes, garantissant que chaque produit est fabriqué sur commande avec le même savoir-faire et la même attention aux détails. Chaque pièce est créée par une équipe de menuisiers qualifiés qui ont évolué avec notre usine depuis 2007, garantissant la durabilité et l'esthétique de chaque projet. Ce qui nous distingue, c'est notre engagement envers une qualité exceptionnelle et une accessibilité, soutenu par une équipe expérimentée et un équipement à la pointe de la technologie. Nous offrons un large éventail d'options de peinture écologiques, garantissant des choix de couleurs vives pour vos projets. Nos produits excellent en termes de durabilité, d'isolation acoustique, d'efficacité thermique et d'attrait esthétique, avec la commodité supplémentaire de la peinture à base de polyuréthane pour une désinfection facile. La qualité remarquable de notre menuiserie, ainsi que nos prix compétitifs, ont suscité des recommandations de la part de clients, tant en Roumanie qu'en Europe. L'usine Archwood a une capacité de production d'environ 800 mètres carrés pour les fenêtres en bois lamellé-collé et 400 portes intérieures et extérieures. De plus, les volets sont fabriqués à la main, avec une grande attention portée à chaque lame, montée sur le cadre. ArchWood Tradition et avenir dans l'artisanat du bois",
+          "homepage": "https://archwood.ro/en/",
+          "fit_points": [
+            "Fabrication sur commande bois haute qualité accessible",
+            "Processus technologiques optimisés contrôle coûts internes"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "DAP"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6f428688-c06b-4c2e-a5b5-435d1cab2a80.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9621ed9d-cb9e-4f54-90b3-8ad2e96e4fc1.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/68f50ca0-c59c-48c4-af7e-7bcc5035aa9b.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6cb1224c-fab0-44f7-8191-24673de1dde5.jpeg",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/archwood-22248689"
+        },
+        {
+          "company_id": "22213868",
+          "name": "RS CONCEPT",
+          "cpp_url": "https://www.europages.fr/fr/company/rs-concept-22213868",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cfa43f86-c480-4cb3-9902-717adb08719a.png",
+          "city": "Łomża",
+          "country_code": "PL",
+          "country_name": "Pologne",
+          "response_rate": 0.98,
+          "response_rate_label": "98 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 406,
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 2021,
+          "employees_label": "20–49",
+          "roles": [
+            "Distributeur",
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Fournisseur B2B polonais de volets et systèmes bois-aluminium pour l'UE.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "RS Concept est un fournisseur B2B polonais de fenêtres et portes en PVC et en aluminium, de systèmes en bois et bois-aluminium, de solutions coulissantes / à levage et coulissement, de volets et de portes d'entrée. Nous travaillons avec des entrepreneurs en rénovation, des installateurs et des acheteurs de projets à travers l'UE. Les systèmes incluent Aluplast, Rehau, Gealan, Salamander, Aluprof et des gammes associées. Menuiserie provenant d'usine avec livraison à travers l'Europe. Demandez un devis avec les dimensions d'ouverture : https://www.rs-concept.pl/",
+          "homepage": "https://www.rs-concept.pl/",
+          "fit_points": [
+            "Fournisseur B2B systèmes bois bois-aluminium volets",
+            "Gamme Aluplast Rehau Gealan Salamander Aluprof"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "DPU, DAP"
+          },
+          "pdp_url": "https://www.europages.fr/fr/company/rs-concept-22213868"
+        },
+        {
+          "company_id": "20041879",
+          "name": "AG FENETRES SP. Z O.O.",
+          "cpp_url": "https://www.europages.fr/fr/company/ag-fenetres-sp-z-oo-20041879",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3f373f8f-d6ba-438c-b416-489b24848901.gif",
+          "city": "Poznań",
+          "country_code": "PL",
+          "country_name": "Pologne",
+          "response_rate": 0.99,
+          "response_rate_label": "99 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 34,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2004,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Distribution menuiseries toutes dimensions avec support client en français.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Vente et distribution de menuiseries intérieures et extérieures dans toutes les dimensions. Notre équipe assure un contact facile, la préparation de devis et la réalisation de commandes en français, anglais et allemand. Dans notre offre, une gamme complète de systèmes pour fenêtres, façades et portes. Systèmes de fenêtres et de portes en aluminium sur profil Aliplast et PVC sur profil Aluplast. Fenêtres et portes en bois et en bois-aluminium (pin, meranti, chêne). De plus : portails ; volets ; clôtures ; portes intérieures ; stores extérieurs et auvents.",
+          "homepage": "http://agfenetres.eu/",
+          "fit_points": [
+            "Vente distribution menuiseries toutes dimensions sur mesure",
+            "Bois meranti chêne pin volets stores extérieurs"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/edbd3f42-df49-4a04-ae39-624f453b7cc6.jpeg",
+              "title": "Image"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c1389822-f4af-4d72-ab74-fa2bcaf5c30a.jpeg",
+              "title": "Image"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2395c2ef-e73e-448f-a3c7-1b1774e5d9a9.jpeg",
+              "title": "Image"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/49f67273-4f37-47b9-a929-0c1492ca2868.jpeg",
+              "title": "Image"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/ag-fenetres-sp-z-oo-20041879"
+        },
+        {
+          "company_id": "20047114",
+          "name": "BAZA NOVA LTD.",
+          "cpp_url": "https://www.europages.fr/fr/company/baza-nova-ltd-20047114",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1cfce0d2-121e-45d2-9811-9c02a4690d77.gif",
+          "city": "Varna",
+          "country_code": "BG",
+          "country_name": "BG",
+          "response_rate": 0.16,
+          "response_rate_label": "16 %",
+          "response_time": "24–48 h",
+          "response_time_label": "24–48 h",
+          "product_count": 40,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2012,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Exportation mondiale de fenêtres fondée en 2012, 12 ans d'expérience.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Baza Nova Ltd. a été fondée en 2012 à Varna, Bulgarie. Au fil des ans, Baza Nova Ltd. a gagné la confiance de ses clients sur les marchés de l'UE et du Moyen-Orient et a établi des connexions durables et fiables. Avec nos 12 années d'expérience, nous sommes devenus hautement spécialisés dans l'ensemble du processus d'ingénierie, de fabrication, d'installation et d'exportation mondiale de fenêtres, portes et volets. Nous proposons des fenêtres en PVC et en aluminium ainsi que des systèmes de façade en verre rideau de différentes marques. Les vitrages et les quincailleries que nous utilisons sont de haute qualité et nos produits possèdent tous les certificats européens nécessaires.",
+          "homepage": "http://baza-nova.com/",
+          "fit_points": [
+            "Ingénierie fabrication installation export mondiale volets fenêtres",
+            "Spécialisation processus complet marché UE Moyen-Orient"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "DAP, DPU, EXW, FAS, FCA, FOB"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/acd6ceaa-6ae5-4a14-bf06-5f6123bf51e6.jpeg",
+              "title": "production de PVC"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ce150729-9f43-4ebe-ba1b-8f7684867534.jpeg",
+              "title": "entrepôt"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/beee4b01-4ca4-438a-94dc-38ddcaee908e.jpeg",
+              "title": "fenêtres non standard"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4bf4c0fe-e5fe-4671-ae43-52d5cf9d86a3.jpeg",
+              "title": "PVC Joinery"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/baza-nova-ltd-20047114"
+        },
+        {
+          "company_id": "22291454",
+          "name": "Mandalari Group",
+          "cpp_url": "https://www.europages.fr/fr/company/mandalari-group-22291454",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fcd75170-6103-444d-9170-281511f6fe39.png",
+          "city": "CONDOFURI",
+          "country_code": "IT",
+          "country_name": "Italie",
+          "response_rate": 0.15,
+          "response_rate_label": "15 %",
+          "response_time": "> 72 h",
+          "response_time_label": "> 72 h",
+          "product_count": 57,
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1981,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Fabricant italien établi en 1981 spécialisé volets roulants et fer forgé.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Mandalari Group, basé à Condofuri dans la province de Reggio Calabria, a été fondé en 1981 en produisant des fenêtres en aluminium, mais grâce au sérieux et au professionnalisme qui le caractérisent, il a par la suite élargi sa production avec des portes blindées, des volets roulants, des moustiquaires, des ouvrages en fer et de la zinguerie. La croissance et le changement sont les lignes directrices de Mandalari Group, unies à la recherche continue de l'innovation du processus de production, opération fondamentale pour satisfaire les besoins du client en termes de qualité, de contenu technologique et de performances. Mandalari Group s'affirme comme une entreprise de référence d'excellence pour sa production. La qualité, la fiabilité et l'organisation industrielle sont ses principales caractéristiques. Une entreprise hautement technologique et spécialisée, capable de croire et d'investir de plus en plus dans l'innovation des machines, du processus de production mais aussi des phases d'organisation, jusqu'à l'étude de design. La recherche et une attention absolue aux détails sont la base de la création de produits de grande qualité.",
+          "homepage": "https://mandalarigroup.it/",
+          "fit_points": [
+            "Production volets roulants portes blindées moustiquaires",
+            "Ouvrages fer zinguerie innovation processus production"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/mandalari-group-22291454"
+        },
+        {
+          "company_id": "23473",
+          "name": "DECO - WOLLNER GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/deco-wollner-gmbh-1151498",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5b6b31b7-19f6-4cdb-a4aa-12a9bed1d10a.png",
+          "city": "Erfurt",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1993,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricant",
+            "Service",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Production protection solaire et décoration fenêtres active depuis 1993.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Nous produisons et distribuons depuis 1993 une large gamme de systèmes de protection solaire et de décoration intérieure et de fenêtres. Nous produisons et distribuons des installations de protection solaire et de décoration de fenêtres. Sur nos sites Internet, vous trouverez de nombreuses informations sur les ombrages intérieurs et extérieurs tels que des rideaux, des voiles, des panneaux, des stores plissés, des rouleaux, des stores enrouleurs, des jalousies, des jalousies verticales, des protections de véranda, des auvents, des volets roulants, des murs d'images et des textiles d'extérieur.",
+          "homepage": "http://www.deco-wollner.de/",
+          "fit_points": [
+            "Protection solaire décoration intérieure extérieure volets roulants",
+            "Stores plissés rouleaux jalousies auvents textiles extérieur"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/deco-wollner-gmbh-1151498"
+        },
+        {
+          "company_id": "13890",
+          "name": "Haack Jalousien GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/haack-jalousien-gmbh-649928",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2a122581-0e83-45f3-9ba1-d492f3cfd65e.png",
+          "city": "Berlin",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 1976,
+          "employees_label": "5–9",
+          "roles": [
+            "Distributeur",
+            "Fabricant",
+            "Service"
+          ],
+          "certificates": [],
+          "pitch": "Entreprise familiale berlinoise vendant volets et automatisation depuis 1976.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Vente de stores, volets, rideaux, automatisation, capteurs de lumière, capteurs de pluie, capteurs de vent, protection contre les insectes, couvertures de fenêtres de sous-sol, fenêtres, portes, systèmes d'alarme. Haack Jalousien, Berlin : Jalousien Markisen Rollos Rollläden Stores. En tant qu'entreprise familiale de maîtrise, nous sommes depuis 1976 – maintenant en deuxième génération, votre partenaire fiable et compétent pour tout ce qui concerne les thèmes de la protection visuelle et solaire, de la sécurité des objets, ainsi que des fenêtres et des portes. Nous sommes un revendeur agréé de fabricants renommés et de marques éprouvées. De plus, nous vous offrons un service complet pour les produits que nous commercialisons : • Commandes, technologie d'automatisation et de motorisation • Jalousies, rideaux ou stores à lamelles, plissés ou rouleaux • Stores pour balcons, terrasses, fenêtres ou vérandas • Volets pour fenêtres et portes ou applications industrielles • Grilles roulantes et grilles à ciseaux pour sécuriser des objets • Portes pour garages, maisons et cours, entrepôts ou halls de fabrication De plus, nous sommes à votre disposition en tant qu'expert TÜV pour l'inspection de fenêtres, portes ou portails électriques/automatiques. Notre gamme de services Nous vous proposons les services suivants pour les produits que nous commercialisons : • Conseil & planification • Fabrication & montage • Entretien & réparation De plus, nous offrons : • Restauration & remise en état • Inspection TÜV par un expert avec certificat • Service d'urgence 24 heures sur 24 à Berlin et dans les environs",
+          "homepage": "http://www.haack-jalousien.de/",
+          "fit_points": [
+            "Automatisation capteurs lumière pluie vent sécurité objets",
+            "Revendeur agréé protection visuelle solaire fenêtres portes"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/haack-jalousien-gmbh-649928"
+        },
+        {
+          "company_id": "15628",
+          "name": "ROLLOMEISTER (eine Marke der Oskar Widmer GmbH)",
+          "cpp_url": "https://www.europages.fr/fr/company/rollomeister-eine-marke-der-oskar-widmer-gmbh-1709497",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9cda3fac-4029-444b-bf04-03172ec96297.jpeg",
+          "city": "Lorsch",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1886,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant",
+            "Service",
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [
+            "DIN ISO 9001:2015"
+          ],
+          "pitch": "Fabricant allemand stores et jalousies sur mesure via boutique en ligne.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fabricant de systèmes de protection visuelle et solaire sur mesure, tels que des stores, des plissés, des jalousies et des rouleaux, avec sa propre boutique en ligne. Rollomeister.de - Votre portail en ligne pour des stores, plissés, rouleaux, jalousies sur mesure et bien plus encore. Protection visuelle et solaire de haute qualité sur mesure ! Sur Rollomeister.de, vous pouvez facilement composer vos systèmes de protection visuelle et solaire et les commander directement en ligne, par exemple : - des plissés colorés, - des rouleaux polyvalents, - des stores à cassette modernes et des stores à lamelles, ainsi que - des rouleaux doubles exclusifs. Vous êtes un client professionnel ? N'hésitez pas à nous contacter. Nous vous offrons des services complets autour du thème de la protection visuelle et solaire. Informez-vous sur nos pages, testez notre offre. Vous verrez à quel point c'est simple. Pourquoi acheter des stores, plissés, jalousies et rouleaux chez Rollomeister.de ? Parce que nous vous aidons à rendre votre maison, votre bureau ou votre entreprise meilleur et plus beau.",
+          "homepage": "https://www.rollomeister.de/",
+          "fit_points": [
+            "Fabricant sur mesure stores plissés jalousies rouleaux",
+            "Boutique en ligne composition systèmes protection solaire"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/rollomeister-eine-marke-der-oskar-widmer-gmbh-1709497"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "1686762",
+            "name": "ALBERTINI SAS",
+            "paid": true,
+            "owner_company_id": "2247387",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1662edda-114a-414b-ad0b-5895119ebf5b.png",
+            "cpp_url": "https://www.europages.fr/ALBERTINI-DI-ALBERTINI-PIERANGELO-C-SNC/SEAC000690483-001.html"
+          },
+          {
+            "company_id": "22266522",
+            "name": "WIN 2 TRADE",
+            "paid": true,
+            "owner_company_id": "22266522",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/53fbb71c-f600-43b3-991b-ed5fafd501f8.gif",
+            "cpp_url": "https://www.europages.fr/fr/company/win-2-trade-22266522"
+          },
+          {
+            "company_id": "22248689",
+            "name": "ARCHWOOD",
+            "paid": true,
+            "owner_company_id": "22248689",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/201ffa00-59c3-47f4-9eb2-26ffe82c4ab6.png",
+            "cpp_url": "https://www.europages.fr/fr/company/archwood-22248689"
+          }
+        ],
+        "seats": [
+          "1686762",
+          "22266522",
+          "22248689"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nom",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Localisation (ville, pays)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Taux de réponse (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Délai de réponse (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produits",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zone de livraison",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Création",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Type de fournisseur",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "1686762",
+            "Name": "ALBERTINI SAS",
+            "Standort (Ort, Land)": "Bertinoro, Italie",
+            "Liefergebiet": "Européen",
+            "Gegründet": 1993,
+            "Rollen": [
+              "Fabrication sur mesure",
+              "Fabricant"
+            ]
+          },
+          {
+            "company_id": "22266522",
+            "Name": "WIN 2 TRADE",
+            "Standort (Ort, Land)": "Bialystok, Pologne",
+            "Antwortquote": "96 %",
+            "Antwortzeit": "< 24 h",
+            "Produkte": 39,
+            "Liefergebiet": "International",
+            "Gegründet": 2011,
+            "Rollen": [
+              "Fabricant",
+              "Distributeur"
+            ]
+          },
+          {
+            "company_id": "22248689",
+            "Name": "ARCHWOOD",
+            "Standort (Ort, Land)": "Bucharest, RO",
+            "Produkte": 25,
+            "Liefergebiet": "Européen",
+            "Gegründet": 2007,
+            "Rollen": [
+              "Fabricant",
+              "Fabrication sur mesure"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "1686762",
+            "points": [
+              "Production accessoires volets persiennes bois alu PVC",
+              "Atelier technologique articles menuiseries quincaillerie métallique"
+            ]
+          },
+          {
+            "company_id": "22266522",
+            "points": [
+              "Menuiseries bois aluminium-bois normes patrimoine historique",
+              "Solutions rénovation bâtiments classés projets haut de gamme"
+            ]
+          },
+          {
+            "company_id": "22248689",
+            "points": [
+              "Fabrication sur commande bois haute qualité accessible",
+              "Processus technologiques optimisés contrôle coûts internes"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Besoin de quincaillerie et accessoires pour persiennes bois",
+          "company_id": "1686762",
+          "name": "ALBERTINI SAS",
+          "url": "https://www.europages.fr/ALBERTINI-DI-ALBERTINI-PIERANGELO-C-SNC/SEAC000690483-001.html",
+          "points": [
+            "Accessoires spécifiques volets persiennes",
+            "Production dédiée fenêtre bois alu PVC"
+          ]
+        },
+        {
+          "if": "Persiennes sur mesure pour rénovation patrimoine classé",
+          "company_id": "22266522",
+          "name": "WIN 2 TRADE",
+          "url": "https://www.europages.fr/fr/company/win-2-trade-22266522",
+          "points": [
+            "Savoir-faire traditionnel normes performance",
+            "Accompagnement architectes promoteurs France"
+          ]
+        },
+        {
+          "if": "Recherche prix compétitifs menuiserie bois industrielle",
+          "company_id": "22248689",
+          "name": "ARCHWOOD",
+          "url": "https://www.europages.fr/fr/company/archwood-22248689",
+          "points": [
+            "Innovation technologique production simplifiée",
+            "Contrôle coûts interne efficace"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelles certifications les fournisseurs ont-ils ?",
+          "a": "ROLLOMEISTER (eine Marke der Oskar Widmer GmbH) détient 1 certifications, dont DIN ISO 9001:2015."
+        },
+        {
+          "q": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+          "a": "AG FENETRES SP. Z O.O. affiche un taux de réponse de 99 %."
+        },
+        {
+          "q": "D'où viennent les fournisseurs ?",
+          "a": "Les fournisseurs viennent de Allemagne (4), Pologne (3), Italie (2), France (2), RO (1), BG (1), Espagne (1)."
+        },
+        {
+          "q": "Comment les fournisseurs sont-ils sélectionnés ?",
+          "a": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22266522",
+          "name": "WIN 2 TRADE",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/67620d2c-76ba-44e0-9a57-8818bf4617eb.jpeg",
+          "title": "FS portes pliantes en bois",
+          "cpp_url": "https://www.europages.fr/fr/company/win-2-trade-22266522"
+        },
+        {
+          "company_id": "22248689",
+          "name": "ARCHWOOD",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6f428688-c06b-4c2e-a5b5-435d1cab2a80.jpeg",
+          "title": "",
+          "cpp_url": "https://www.europages.fr/fr/company/archwood-22248689"
+        },
+        {
+          "company_id": "20041879",
+          "name": "AG FENETRES SP. Z O.O.",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/edbd3f42-df49-4a04-ae39-624f453b7cc6.jpeg",
+          "title": "Image",
+          "cpp_url": "https://www.europages.fr/fr/company/ag-fenetres-sp-z-oo-20041879"
+        },
+        {
+          "company_id": "20047114",
+          "name": "BAZA NOVA LTD.",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/acd6ceaa-6ae5-4a14-bf06-5f6123bf51e6.jpeg",
+          "title": "production de PVC",
+          "cpp_url": "https://www.europages.fr/fr/company/baza-nova-ltd-20047114"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparaison détaillée",
+        "nav_overview": "Aperçu Top 10",
+        "nav_scenario": "Fournisseurs adaptés",
+        "nav_faq": "FAQ & demande",
+        "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+        "norms_intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "no_data": "n. d.",
+        "col_fit": "Points forts"
+      },
+      "nav": [
+        "Comparaison détaillée",
+        "Aperçu Top 10",
+        "Fournisseurs adaptés",
+        "FAQ & demande"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.fr",
+        "lang": "fr",
+        "topic": "Persiennes en bois",
+        "slug": "persiennes-en-bois",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.fr/fr/bestsupplier/persiennes-en-bois",
+        "og_title": "Persienne en bois : fournisseurs B2B vérifiés",
+        "og_description": "Comparez les fabricants de persiennes en bois. 5 pays européens représentés, dont l'Allemagne et la Pologne. Trouvez votre partenaire fiable dès aujourd'hui.",
+        "og_type": "website",
+        "og_url": "https://www.europages.fr/fr/bestsupplier/persiennes-en-bois",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quelles certifications les fournisseurs ont-ils ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ROLLOMEISTER (eine Marke der Oskar Widmer GmbH) détient 1 certifications, dont DIN ISO 9001:2015."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "AG FENETRES SP. Z O.O. affiche un taux de réponse de 99 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "D'où viennent les fournisseurs ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les fournisseurs viennent de Allemagne (4), Pologne (3), Italie (2), France (2), RO (1), BG (1), Espagne (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment les fournisseurs sont-ils sélectionnés ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ALBERTINI SAS",
+                "url": "https://www.europages.fr/ALBERTINI-DI-ALBERTINI-PIERANGELO-C-SNC/SEAC000690483-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "WIN 2 TRADE",
+                "url": "https://www.europages.fr/fr/company/win-2-trade-22266522"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ARCHWOOD",
+                "url": "https://www.europages.fr/fr/company/archwood-22248689"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "RS CONCEPT",
+                "url": "https://www.europages.fr/fr/company/rs-concept-22213868"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "AG FENETRES SP. Z O.O.",
+                "url": "https://www.europages.fr/fr/company/ag-fenetres-sp-z-oo-20041879"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "BAZA NOVA LTD.",
+                "url": "https://www.europages.fr/fr/company/baza-nova-ltd-20047114"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Mandalari Group",
+                "url": "https://www.europages.fr/fr/company/mandalari-group-22291454"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "DECO - WOLLNER GmbH",
+                "url": "https://www.europages.fr/fr/company/deco-wollner-gmbh-1151498"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Haack Jalousien GmbH",
+                "url": "https://www.europages.fr/fr/company/haack-jalousien-gmbh-649928"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "ROLLOMEISTER (eine Marke der Oskar Widmer GmbH)",
+                "url": "https://www.europages.fr/fr/company/rollomeister-eine-marke-der-oskar-widmer-gmbh-1709497"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.europages.fr"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Persiennes en bois",
+                "item": "https://www.europages.fr/fr/bestsupplier/persiennes-en-bois"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Accueil",
+            "url": "https://www.europages.fr"
+          },
+          {
+            "name": "Persiennes en bois",
+            "url": ""
+          }
+        ],
+        "title": "Persiennes en bois : fournisseurs B2B vérifiés",
+        "description": "Comparez les fabricants de persiennes en bois. Trouvez des partenaires certifiés et réactifs pour vos projets d'ombrage. Demandez vos devis gratuits.",
+        "h1": "Fournisseurs de Persiennes en Bois"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/entreprises/persiennes.html",
+          "name": "persiennes",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/persiennes-en-aluminium.html",
+          "name": "persiennes en aluminium",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/persiennes-en-bois",
+          "name": "Persiennes en bois",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/fabricant-de-persiennes-aluminium",
+          "name": "fabricant de persiennes aluminium",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/persiennes-a-battants.html",
+          "name": "persiennes a battants",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/volets-persienne-bois",
+          "name": "VOLETS PERSIENNE BOIS",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/persienne-en-pvc.html",
+          "name": "persienne en pvc",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/persienne-en-aluminium.html",
+          "name": "persienne en aluminium",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/porte-de-placard-persienne-coulissante",
+          "name": "porte de placard persienne coulissante",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/stores-pour-fenetres",
+          "name": "Stores pour Fenêtres",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/rideaux-de-fenetres",
+          "name": "rideaux de fenêtres",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/rideaux-pour-fenetres",
+          "name": "Rideaux pour fenêtres",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/stores-pour-baies-coulissantes",
+          "name": "Stores pour baies coulissantes",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/fenetres-coulissantes-en-pvc",
+          "name": "fenêtres coulissantes en pvc",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/reparation-rideaux.html",
+          "name": "reparation rideaux",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/fenetres-pvc-double-vitrage",
+          "name": "fenêtres PVC double vitrage",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/fenetres-en-pvc-double-vitrage",
+          "name": "fenêtres en PVC double vitrage",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/fenetres-double-vitrage",
+          "name": "fenêtres double vitrage",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/volets-et-rideaux-en-gros.html",
+          "name": "volets et rideaux en gros",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/fenetres-en-metal",
+          "name": "fenêtres en métal",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/persiennes-automatiques-motorisees.html",
+          "name": "persiennes automatiques motorisees",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}
