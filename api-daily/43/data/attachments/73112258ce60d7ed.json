@@ -1,0 +1,957 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 124,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:41 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestsupplier",
+      "slug": "impresi-n-3d-servicios-y-cotizaciones",
+      "topic": "Impresión 3D: Servicios y Cotizaciones",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "Esta página ofrece una visión general de servicios de impresión 3D y cotizaciones para empresas que buscan fabricación aditiva. Encuentre proveedores especializados en prototipado, producción en serie y piezas técnicas a medida.",
+        "summary": "Los proveedores listados abarcan desde la impresión 3D clásica en plástico y metal hasta tecnologías avanzadas como SLM, MJF y SLA. Las capacidades incluyen escaneo 3D, diseño CAD, ingeniería inversa y post-procesamiento como lijado o cromado. Los materiales procesados van desde termoplásticos estándar hasta compuestos reforzados con fibra de carbono y polímeros técnicos. La cobertura geográfica es principalmente europea e internacional, con opciones de distribución nacional en algunos casos."
+      },
+      "entities": [
+        {
+          "company_id": "20006988",
+          "name": "3DDRUCKLIFE, Inh. Sascha Surbanoski",
+          "cpp_url": "https://www.europages.es/es/company/3ddrucklife-inh-sascha-surbanoski-20006988",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8f6ba991-f99d-41ca-810f-c153ebc45bc5.png",
+          "city": "Zweibrücken",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate": 0.95,
+          "response_rate_label": "95 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 82,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2017,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricación a medida",
+            "Distribuidor",
+            "Fabricante",
+            "Mayorista",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Impresión 3D en Zweibrücken con piezas de gran formato.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "3DDRUCKLIFE es un proveedor especializado de servicios de impresión 3D con sede en Zweibrücken, que acompaña a las empresas desde la idea hasta la pieza terminada. El rango de servicios abarca desde la impresión 3D clásica en plástico, metal, resina o materiales compuestos de carbono, hasta piezas de gran formato de hasta dos metros de longitud. Además de la fabricación pura, la empresa ofrece escaneo 3D, diseño CAD y optimización técnica de piezas existentes. De este modo, se pueden reconstruir piezas de repuesto, desarrollar prototipos o implementar soluciones personalizadas de manera eficiente. También se incluye en la oferta el recubrimiento profesional, como el lijado, pintado, alisado químico, cromado duro o niquelado. Otro aspecto se centra en la asesoría a empresas que desean integrar la impresión 3D en sus propios procesos. 3DDRUCKLIFE apoya en la selección de métodos de impresión, materiales y sistemas adecuados, así como en análisis de viabilidad económica. Con conocimientos técnicos, asesoría práctica y una amplia gama de materiales, 3DDRUCKLIFE se posiciona como un socio flexible para la industria, la artesanía, el desarrollo y el diseño.",
+          "homepage": "http://3ddrucklife.de/",
+          "fit_points": [
+            "Escaneo 3D y diseño CAD integrados",
+            "Piezas de gran formato hasta dos metros",
+            "Optimización técnica de piezas existentes"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "pdp_url": "https://www.europages.es/es/company/3ddrucklife-inh-sascha-surbanoski-20006988"
+        },
+        {
+          "company_id": "22305785",
+          "name": "Layer Tech Sp. z o.o.",
+          "cpp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cef45f9c-89a8-4618-bac9-ed58513f8682.png",
+          "city": "Rumia",
+          "country_code": "PL",
+          "country_name": "Polonia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 26,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2024,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Fabricación industrial FDM, SLA y moldeo por inyección.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Layer Tech es una empresa de fabricación e ingeniería especializada en impresión 3D industrial y producción de componentes plásticos, desde prototipos funcionales hasta fabricación en serie y de alto volumen. Las capacidades internas incluyen producción en serie FDM, SLA de precisión en sistemas Formlabs y moldeo por inyección de corta tirada con moldes impresos en 3D. El moldeo por inyección convencional de alto volumen y MJF se realiza a través de socios calificados. Apoyamos a OEMs y equipos de ingeniería en la construcción de máquinas, automatización, electrónica, automoción y robótica, produciendo piezas de uso final, prototipos funcionales y herramientas de producción como plantillas, fijaciones, ayudas de ensamblaje, medidores y herramientas personalizadas. Procesamos termoplásticos de grado ingenieril y fotopolímeros técnicos, incluyendo PPS-CF, PA-CF, PA-GF, materiales seguros para ESD y UL94 V-0, además de Formlabs Rigid 10K. Para la producción repetida, cada pieza se trata como un proceso definido con material especificado, parámetros de proceso y puntos de inspección. El moldeo por inyección de corta tirada permite a los clientes validar piezas en el material y proceso de moldeo real antes de invertir en herramientas convencionales, proporcionando una visión realista del comportamiento del material, el rendimiento mecánico y la funcionalidad. Seleccionamos el método de fabricación basado en la función, el material, el volumen y el costo total, ayudando a los clientes a escalar desde el prototipo a través de la validación y la producción en serie hasta volúmenes más altos con un único socio de fabricación.",
+          "homepage": "https://layertech.pl/",
+          "fit_points": [
+            "Moldeo por inyección con moldes impresos",
+            "Producción en serie FDM y SLA precisión",
+            "Soporte a OEMs en ingeniería y automatización"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, DAP"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/05c6324a-ca6c-43c8-a9f2-e9889c0ecdf8.jpeg",
+              "title": "Impresión 3D FDM"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7e1e410a-c497-42d3-b490-2eb46dae85ee.jpeg",
+              "title": "Impresión 3D SLA"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/226ae562-9c7a-4220-87dd-d23c7de0a8b2.jpeg",
+              "title": "Impresión 3D SLS"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8e26c0d0-a38d-41af-b60c-c9142b5c2927.jpeg",
+              "title": "Moldeo por inyección"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785"
+        },
+        {
+          "company_id": "22382227",
+          "name": "FPH-3D e.U – Fellner Printhub 3D Inhaber: Julian Fellner",
+          "cpp_url": "https://www.europages.es/es/company/fph-3d-eu-fellner-printhub-3d-inhaber-julian-fellner-22382227",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/92c9a087-10b0-4659-b96c-df5b9469ffb4.jpeg",
+          "city": "Götzis",
+          "country_code": "AT",
+          "country_name": "Austria",
+          "response_rate": 0.45,
+          "response_rate_label": "45 %",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "product_count": 233,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2024,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Soluciones personalizadas desde prototipos hasta series pequeñas.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "FPH-3D representa soluciones innovadoras de impresión 3D, fabricación de alta calidad y productos personalizados a medida. Le apoyamos en la realización precisa de ideas creativas y requisitos técnicos en la realidad, desde piezas únicas hasta series pequeñas y prototipos. Al combinar tecnologías modernas de impresión 3D con diseño creativo, se generan soluciones a medida para clientes particulares y empresariales de diversas industrias. Nuestro espectro de servicios incluye productos de impresión 3D personalizados como litofanes, componentes funcionales, objetos de diseño y fabricaciones especiales individuales. Además, ofrecemos servicios profesionales en las áreas de modelado 3D, prototipado y fabricación de series pequeñas. Para ello, apostamos por métodos de producción modernos, materiales de alta calidad y máxima precisión en los detalles, para ofrecerle resultados duraderos y de calidad convincente. La flexibilidad, los procesos eficientes y los tiempos de entrega rápidos nos permiten llevar a cabo proyectos de cualquier tamaño de manera confiable. Ya sea una idea de regalo creativa, un componente técnico o el desarrollo de un producto innovador, desarrollamos junto a usted la solución adecuada. Apueste por la individualidad, la precisión y la tecnología de impresión 3D más avanzada: contáctenos ahora y haga realidad sus ideas con FPH-3D.",
+          "homepage": "https://fph3d.com/",
+          "fit_points": [
+            "Litofanes y objetos de diseño personalizados",
+            "Componentes funcionales y series pequeñas",
+            "Soluciones para clientes particulares y empresariales"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8b9d87c4-a93d-4b3a-928c-094fada019b8.webp",
+              "title": "Impresión 3D Austria"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/35953957-a3ff-4904-b7a5-633d818b0c74.webp",
+              "title": "impresión 3D"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f58864b0-00f8-4b97-ac8a-49e4dee7afb6.webp",
+              "title": "Servicio de Fabricación Aditiva"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a8e25aad-c90c-4474-aa11-ef53cc8f73ba.webp",
+              "title": "Servicio de escaneo 3D"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/fph-3d-eu-fellner-printhub-3d-inhaber-julian-fellner-22382227"
+        },
+        {
+          "company_id": "125339491",
+          "name": "Print3dMuc Inh. Dominik Rath",
+          "cpp_url": "https://www.europages.es/es/company/print3dmuc-inh-dominik-rath-22320603",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/75a90a8e-8273-4278-8946-024e8fae8846.jpeg",
+          "city": "München",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nacional",
+          "distribution_area_label": "Nacional",
+          "founding_year": 2025,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricación a medida",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Prototipos funcionales y producción económica de series pequeñas.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Print3dMuc es su socio competente para la impresión 3D precisa, desde la idea hasta la serie. Como empresa experimentada en el ámbito de la fabricación aditiva, ofrecemos soluciones de impresión 3D personalizadas para la industria y el comercio. Nuestro rango de servicios abarca desde el desarrollo de prototipos funcionales hasta piezas técnicas individuales y la producción económica de series pequeñas y grandes. Para ello, utilizamos tecnologías de impresión de vanguardia como FDM, SLA y SLS, para implementar de manera flexible y confiable una amplia variedad de materiales y requisitos. Lo que nos distingue es la atención personal, la comunicación transparente y un compromiso inquebrantable con la calidad \"Made in Germany\". Acompañamos a nuestros clientes a lo largo de todo el proceso de desarrollo del producto: rápido, preciso y eficiente. Ya sean geometrías complejas o componentes mecánicamente resistentes: en Print3dMuc obtendrá soluciones individuales que cumplen con los más altos estándares. Benefíciese de tiempos de entrega cortos, experiencia técnica y un socio sólido que convierte su visión en una realidad tangible. Confíe en Print3dMuc: para soluciones profesionales de impresión 3D, desde el prototipo hasta la serie. Solicite ahora una consulta personalizada y comience su proyecto.",
+          "homepage": "https://www.loxone.com/dede/partner/80995-m%C3%BCnchen/dominik-rath/",
+          "fit_points": [
+            "Prototipos funcionales y piezas técnicas individuales",
+            "Producción económica de series grandes",
+            "Implementación flexible de materiales variados"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/print3dmuc-inh-dominik-rath-22320603"
+        },
+        {
+          "company_id": "22380366",
+          "name": "3Dzings S.L.",
+          "cpp_url": "https://www.europages.es/es/company/3dzings-sl-22380366",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/668fba66-2837-4940-a5a0-3d86b1b74987.png",
+          "city": "MALAGA",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "48–72 horas",
+          "response_time_label": "48–72 horas",
+          "product_count": 25,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2014,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricación a medida",
+            "Fabricante",
+            "Mayorista",
+            "Distribuidor"
+          ],
+          "certificates": [],
+          "pitch": "Componentes técnicos a medida en plásticos y resinas.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "3D ZINGS ADDITIVE TECH SL es una empresa especializada en fabricación aditiva e impresión 3D industrial, orientada al desarrollo de soluciones técnicas para empresas que requieren componentes personalizados, prototipos funcionales y piezas finales. Nuestro trabajo abarca servicios de impresión 3D industrial, fabricación de piezas técnicas a medida en plásticos, resinas y otros materiales adecuados para cada aplicación, así como pequeñas y medianas series de producción destinadas a diferentes sectores industriales. Complementamos estos servicios con consultoría de diseño, desarrollo y optimización de modelos para impresión 3D, escaneado 3D de alta precisión e ingeniería inversa para facilitar la mejora y evolución de productos existentes. También ofrecemos asesoramiento técnico en proyectos de fabricación aditiva, acompañando a cada cliente desde la definición del concepto hasta la fabricación y entrega de la pieza. Nuestra experiencia incluye proyectos para automoción, maquinaria, ingeniería, sector médico, diseño de producto, arte, escultura, inventos y repuestos, adaptándonos a las necesidades específicas de cada aplicación. Además, cuando el proyecto lo requiere, ampliamos el proceso con producción mediante inyección de plástico y mecanizado.",
+          "homepage": "https://www.3dzings.es/",
+          "fit_points": [
+            "Consultoría de diseño y optimización técnica",
+            "Piezas finales en plásticos y resinas",
+            "Series medianas para sectores industriales"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ca343371-0d81-4f76-beab-2017b6ff7ec2.jpeg",
+              "title": "impresión industrial"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1976ad6c-6568-47f8-ba23-7ee6b38ad5cf.jpeg",
+              "title": "impresión 3D"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d4665e23-818e-43cc-b6f3-d147ae9fd019.jpeg",
+              "title": "fabricación aditiva"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e19333b0-3e6b-41da-8f33-6162eea802c3.jpeg",
+              "title": "piezas técnicas"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/3dzings-sl-22380366"
+        },
+        {
+          "company_id": "22335350",
+          "name": "ADDIVAL 3DP S.L.",
+          "cpp_url": "https://www.europages.es/es/company/addival-3dp-sl-22335350",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/15c1f823-73e1-4e99-9c4a-2d7871fb5bbb.jpeg",
+          "city": "Barcelona",
+          "country_code": "ES",
+          "country_name": "España",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 17,
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2023,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Piezas metálicas y polímeros reforzados para uso final.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "ADDiVAL es una empresa especializada en fabricación aditiva industrial, centrada en el diseño, desarrollo, producción y comercialización de piezas mediante tecnologías avanzadas de impresión 3D. Su actividad se basa en trabajar con materiales metálicos y polímeros reforzados, lo que le permite fabricar componentes complejos, resistentes y precisos, aptos para uso final en sectores como la automoción, el ferroviario o la industria energética. Ofrece soluciones a medida, desde el diseño técnico hasta la producción en serie, ayudando a sus clientes a optimizar procesos, reducir tiempos y costes, y mejorar la flexibilidad en sus líneas de producción. Además de fabricar piezas, ADDiVAL brinda servicios de ingeniería, asesoría técnica, soporte en I+D y formación especializada en manufactura aditiva, posicionándose como un aliado estratégico en la transformación digital e industrial.",
+          "homepage": "https://www.addival.com/",
+          "fit_points": [
+            "Materiales metálicos y polímeros reforzados",
+            "Sector automoción, ferroviario y energético",
+            "Reducción de tiempos y costes productivos"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CPT"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ada04125-0e0f-4860-a1e6-d1b65046a729.jpeg",
+              "title": "Impresión 3D"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4b34e75b-8c09-4e86-82d1-aac42894d502.jpeg",
+              "title": "Impresión 3D"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/85b44bbd-f484-4255-90cd-00701f173d49.jpeg",
+              "title": "Impresión 3D"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/77db11d3-1d49-4afc-8d30-795d5a86eaa2.jpeg",
+              "title": "Impresión 3D"
+            }
+          ],
+          "pdp_url": "https://www.europages.es/es/company/addival-3dp-sl-22335350"
+        },
+        {
+          "company_id": "132320780",
+          "name": "3D-F Aleksej Frajnd",
+          "cpp_url": "https://www.europages.es/es/company/3d-f-aleksej-frajnd-22326064",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/809770eb-a55f-49fa-8df7-543e467039a6.jpeg",
+          "city": "Unterwachingen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nacional",
+          "distribution_area_label": "Nacional",
+          "founding_year": 2022,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricación a medida"
+          ],
+          "certificates": [],
+          "pitch": "Impresión FDM y SLA con materiales PLA, ABS y TPU.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "¿Está buscando un servicio de impresión 3D confiable y experimentado que ejecute sus proyectos de manera rápida, precisa y económica? Con nosotros, obtendrá soluciones de impresión 3D personalizadas, adaptadas exactamente a sus requisitos. Le ofrecemos impresiones de alta calidad en diferentes procesos (FDM y SLA) y con una variedad de materiales como PLA, ABS, PETG, TPU y más. Ya sea que necesite prototipos simples, piezas de repuesto funcionales o diseños complejos, ¡damos vida a sus ideas! Con años de experiencia en la tecnología de impresión 3D, garantizamos resultados exactos y detallados que reflejan perfectamente sus expectativas. Nuestro servicio incluye una amplia gama de procesos de impresión 3D, entre ellos FDM (Fused Deposition Modeling) para modelos robustos y SLA (Stereolithography) para impresiones especialmente precisas y detalladas. Además, le ofrecemos una amplia selección de materiales: PLA, ABS, PETG, TPU y muchos más, que son adecuados para diversas aplicaciones, desde prototipos estables hasta componentes flexibles y resistentes a altas temperaturas. Además de la impresión 3D pura, también le ofrecemos asesoría en diseño y construcción. Si ya tiene una idea pero necesita apoyo en su implementación, estamos a su disposición con nuestra experiencia para lograr el mejor resultado. Simplemente contáctenos y encontraremos la mejor solución para su proyecto. Contáctenos hoy mismo para discutir su proyecto.",
+          "homepage": "",
+          "fit_points": [
+            "Impresión rápida y económica personalizada",
+            "Diseños complejos y repuestos funcionales",
+            "Alta calidad en PLA, ABS, PETG, TPU"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/3d-f-aleksej-frajnd-22326064"
+        },
+        {
+          "company_id": "152341561",
+          "name": "sansil3D",
+          "cpp_url": "https://www.europages.es/es/company/sansil3d-22391067",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3b1ecc30-59bb-433c-a5b7-37ee1807e2dc.png",
+          "city": "Morsang-sur-Orge",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2025,
+          "employees_label": "1–4",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida"
+          ],
+          "certificates": [],
+          "pitch": "Series de 1 a 1000 piezas con fabricación propia.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "SANSIL3D está especializado en la impresión 3D profesional y la fabricación aditiva para empresas, oficinas de estudios e industriales. Realizamos prototipos rápidos, piezas técnicas a medida, así como pequeñas y medianas series de 1 a 1000 piezas. Gracias a nuestro parque de máquinas eficiente y a una fabricación completamente realizada en nuestro taller, garantizamos resultados precisos, fiables y económicos. Le acompañamos en cada etapa de su proyecto, desde la modelación 3D hasta la fabricación de piezas funcionales como carcasas electrónicas, herramientas, componentes mecánicos o piezas de repuesto. Trabajamos con numerosos materiales técnicos, incluyendo PLA, ABS, PETG, TPU, Nylon, PA12 y compuestos de carbono, para satisfacer las exigencias de diferentes sectores industriales. Nuestros clientes valoran especialmente nuestra reactividad, nuestros plazos cortos, nuestro acompañamiento personalizado, la confidencialidad de sus proyectos y nuestra excelente relación calidad-precio. Gracias a una organización flexible, aseguramos una producción rápida y un envío a toda Francia. ¿Está buscando un socio fiable para el prototipado rápido o la fabricación de piezas técnicas en impresión 3D? Contacte a SANSIL3D para dar vida a sus proyectos.",
+          "homepage": "https://www.sansil3d.fr/",
+          "fit_points": [
+            "Carcasas electrónicas y herramientas mecánicas",
+            "Modelado 3D y fabricación propia"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/sansil3d-22391067"
+        },
+        {
+          "company_id": "153781370",
+          "name": "Miloshev Machinery, Inh. Marko Miloshev",
+          "cpp_url": "https://www.europages.es/es/company/miloshev-machinery-inh-marko-miloshev-22421615",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2d0f2dc2-a302-4345-8b40-485df959df6d.png",
+          "city": "Schleswig",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2024,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida"
+          ],
+          "certificates": [
+            "ISO 9001:2020"
+          ],
+          "pitch": "Más de 20 materiales técnicos para series hasta 10.000 unidades.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Nosotros en Miloshev Machinery fabricamos piezas de impresión 3D FDM para empresas en Alemania, Austria y Suiza. Nuestro servicio de impresión 3D le apoya en prototipos, series pequeñas y aplicaciones finales – desde una sola pieza hasta la producción en serie de 10 a 10,000 unidades. Para ello, están disponibles más de 20 materiales técnicos, incluyendo PA12, ABS, PC-ABS, ASA, TPU y plásticos reforzados con fibra de carbono. Así se crean, por ejemplo, carcasas ignífugas, componentes resistentes al calor y a los rayos UV, juntas flexibles, así como soportes funcionales y piezas mecánicas. Usted carga su archivo de diseño en STEP, STL, 3MF o OBJ y recibe una oferta inmediata con retroalimentación sobre la fabricación. Nuestra producción en Schleswig combina caminos cortos con control de calidad y materiales verificados. Dependiendo del pedido, son posibles la fabricación exprés y prioritaria, así como un envío rápido. Además de la fabricación por encargo de impresión 3D, le apoyamos con prototipado rápido, construcción de prototipos, desarrollo de productos e ingeniería inversa. También las piezas de repuesto y la fabricación junto con el envío para sus ideas de productos forman parte de nuestra oferta. Envíenos su archivo o discuta su proyecto con nuestro equipo – crearemos una oferta adecuada para sus piezas de impresión 3D.",
+          "homepage": "https://miloshevmachinery.com/",
+          "fit_points": [
+            "Más de 20 materiales técnicos disponibles",
+            "Carcasas ignífugas y resistentes al calor",
+            "Serie pequeña hasta producción masiva"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/miloshev-machinery-inh-marko-miloshev-22421615"
+        },
+        {
+          "company_id": "13855",
+          "name": "Rapidobject GmbH",
+          "cpp_url": "https://www.europages.es/es/company/rapidobject-gmbh-1727090",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ae40a918-e02b-4b6b-8d8a-647a2436077d.png",
+          "city": "Leipzig",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2006,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015",
+            "DIN EN ISO/IEC 27001:2013",
+            "ISO 27001",
+            "ISO 52920:2023"
+          ],
+          "pitch": "Proveedor líder alemán con calidad TÜV certificada desde 2006.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Rapidobject – Su primer contacto para impresión 3D profesional. Desde 2006, Rapidobject es uno de los proveedores líderes en fabricación aditiva en Alemania. Como socio experimentado en Rapid Prototyping, producción en serie y diseño 3D, le ofrecemos calidad TÜV-certificada de un solo proveedor. Ya sean prototipos funcionales, componentes complejos o series de plástico, metal o silicona, realizamos su proyecto con los métodos de impresión 3D más modernos, incluyendo el potente MJF para producción en serie exigente. Además de MJF, ofrecemos los siguientes métodos de fabricación: SLM, SLS, FDM, Poligrafía y Estereolitografía. Nuestros clientes se benefician de tiempos de entrega rápidos, altos grados de libertad en el diseño y una producción a menudo más económica en comparación con los métodos de fabricación convencionales. Acompañamos todo el ciclo de vida del producto: desde la idea, pasando por la asesoría y selección de materiales, hasta la pieza impresa en 3D terminada y el post-procesamiento. A través de nuestra tienda en línea, puede cargar fácilmente sus datos 3D: www.rapidobject.com/upload También ofrecemos asesoría integral sobre sus propias consideraciones de fabricación interna de impresión 3D. Benefíciese de nuestra experiencia. Visítenos en la Fábrica 3D de Cristal - la primera producción de impresión 3D con visitas guiadas por especialistas experimentados. Además, organizamos eventos corporativos, conferencias y capacitaciones sobre impresión 3D. Rapidobject - ¡los pioneros de la impresión 3D!",
+          "homepage": "https://www.rapidobject.com/",
+          "fit_points": [
+            "MJF para producción en serie exigente",
+            "Silicona, metal y plástico combinados"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/rapidobject-gmbh-1727090"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "20006988",
+            "name": "3DDRUCKLIFE, Inh. Sascha Surbanoski",
+            "paid": true,
+            "owner_company_id": "20006988",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8f6ba991-f99d-41ca-810f-c153ebc45bc5.png",
+            "cpp_url": "https://www.europages.es/es/company/3ddrucklife-inh-sascha-surbanoski-20006988"
+          },
+          {
+            "company_id": "22305785",
+            "name": "Layer Tech Sp. z o.o.",
+            "paid": true,
+            "owner_company_id": "22305785",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cef45f9c-89a8-4618-bac9-ed58513f8682.png",
+            "cpp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785"
+          },
+          {
+            "company_id": "22382227",
+            "name": "FPH-3D e.U – Fellner Printhub 3D Inhaber: Julian Fellner",
+            "paid": true,
+            "owner_company_id": "22382227",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/92c9a087-10b0-4659-b96c-df5b9469ffb4.jpeg",
+            "cpp_url": "https://www.europages.es/es/company/fph-3d-eu-fellner-printhub-3d-inhaber-julian-fellner-22382227"
+          }
+        ],
+        "seats": [
+          "20006988",
+          "22305785",
+          "22382227"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasa de respuesta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tiempo de respuesta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Productos",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona de suministro",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "20006988",
+            "Name": "3DDRUCKLIFE, Inh. Sascha Surbanoski",
+            "Standort (Ort, Land)": "Zweibrücken, Alemania",
+            "Antwortquote": "95 %",
+            "Antwortzeit": "< 24 horas",
+            "Produkte": 82,
+            "Liefergebiet": "Internacional",
+            "Gegründet": 2017,
+            "Rollen": [
+              "Fabricación a medida",
+              "Distribuidor",
+              "Fabricante",
+              "Mayorista",
+              "Servicio"
+            ]
+          },
+          {
+            "company_id": "22305785",
+            "Name": "Layer Tech Sp. z o.o.",
+            "Standort (Ort, Land)": "Rumia, Polonia",
+            "Produkte": 26,
+            "Liefergebiet": "Europeo",
+            "Gegründet": 2024,
+            "Rollen": [
+              "Fabricante",
+              "Servicio"
+            ]
+          },
+          {
+            "company_id": "22382227",
+            "Name": "FPH-3D e.U – Fellner Printhub 3D Inhaber: Julian Fellner",
+            "Standort (Ort, Land)": "Götzis, Austria",
+            "Antwortquote": "45 %",
+            "Antwortzeit": "< 24 horas",
+            "Produkte": 233,
+            "Liefergebiet": "Internacional",
+            "Gegründet": 2024,
+            "Rollen": [
+              "Fabricante",
+              "Servicio"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "20006988",
+            "points": [
+              "Escaneo 3D y diseño CAD integrados",
+              "Piezas de gran formato hasta dos metros",
+              "Optimización técnica de piezas existentes"
+            ]
+          },
+          {
+            "company_id": "22305785",
+            "points": [
+              "Moldeo por inyección con moldes impresos",
+              "Producción en serie FDM y SLA precisión",
+              "Soporte a OEMs en ingeniería y automatización"
+            ]
+          },
+          {
+            "company_id": "22382227",
+            "points": [
+              "Litofanes y objetos de diseño personalizados",
+              "Componentes funcionales y series pequeñas",
+              "Soluciones para clientes particulares y empresariales"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Necesito imprimir piezas de hasta dos metros en carbono",
+          "company_id": "20006988",
+          "name": "3DDRUCKLIFE, Inh. Sascha Surbanoski",
+          "url": "https://www.europages.es/es/company/3ddrucklife-inh-sascha-surbanoski-20006988",
+          "points": [
+            "Impresión clásica en plástico, metal y resina"
+          ]
+        },
+        {
+          "if": "Busco prototipos funcionales con tecnología SLA Formlabs",
+          "company_id": "22305785",
+          "name": "Layer Tech Sp. z o.o.",
+          "url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785",
+          "points": [
+            "Ingeniería especializada en impresión 3D industrial"
+          ]
+        },
+        {
+          "if": "Requiero componentes complejos en polímeros reforzados para automoción",
+          "company_id": "22335350",
+          "name": "ADDIVAL 3DP S.L.",
+          "url": "https://www.europages.es/es/company/addival-3dp-sl-22335350",
+          "points": [
+            "Fabricación aditiva centrada en diseño técnico"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué certificados tienen los proveedores?",
+          "a": "FACTUREE - Der Online-Fertiger cuenta con 10 certificados, entre ellos ISO 9001:2015, Klimaneutrales Unternehmen, DIN EN ISO 13485."
+        },
+        {
+          "q": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+          "a": "3Dzings S.L. tiene una tasa de respuesta del 100 %."
+        },
+        {
+          "q": "¿De dónde vienen los proveedores?",
+          "a": "Los proveedores provienen de Alemania (8), España (3), Polonia (2), Francia (2), Italia (2), Austria (1), Países Bajos (1), PT (1)."
+        },
+        {
+          "q": "¿Cómo se seleccionan los proveedores?",
+          "a": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22305785",
+          "name": "Layer Tech Sp. z o.o.",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/05c6324a-ca6c-43c8-a9f2-e9889c0ecdf8.jpeg",
+          "title": "Impresión 3D FDM",
+          "cpp_url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785"
+        },
+        {
+          "company_id": "22382227",
+          "name": "FPH-3D e.U – Fellner Printhub 3D Inhaber: Julian Fellner",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8b9d87c4-a93d-4b3a-928c-094fada019b8.webp",
+          "title": "Impresión 3D Austria",
+          "cpp_url": "https://www.europages.es/es/company/fph-3d-eu-fellner-printhub-3d-inhaber-julian-fellner-22382227"
+        },
+        {
+          "company_id": "22380366",
+          "name": "3Dzings S.L.",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ca343371-0d81-4f76-beab-2017b6ff7ec2.jpeg",
+          "title": "impresión industrial",
+          "cpp_url": "https://www.europages.es/es/company/3dzings-sl-22380366"
+        },
+        {
+          "company_id": "22335350",
+          "name": "ADDIVAL 3DP S.L.",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ada04125-0e0f-4860-a1e6-d1b65046a729.jpeg",
+          "title": "Impresión 3D",
+          "cpp_url": "https://www.europages.es/es/company/addival-3dp-sl-22335350"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "Impresión 3D: Servicios y Cotizaciones",
+        "slug": "impresi-n-3d-servicios-y-cotizaciones",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestsupplier/impresi-n-3d-servicios-y-cotizaciones",
+        "og_title": "Impresión 3D: Servicios y Cotizaciones de Proveedores",
+        "og_description": "Compare proveedores de impresión 3D. Con certificaciones ISO y presencia en 5 países, obtenga cotizaciones precisas para sus proyectos industriales hoy.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestsupplier/impresi-n-3d-servicios-y-cotizaciones",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué certificados tienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "FACTUREE - Der Online-Fertiger cuenta con 10 certificados, entre ellos ISO 9001:2015, Klimaneutrales Unternehmen, DIN EN ISO 13485."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "3Dzings S.L. tiene una tasa de respuesta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿De dónde vienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los proveedores provienen de Alemania (8), España (3), Polonia (2), Francia (2), Italia (2), Austria (1), Países Bajos (1), PT (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se seleccionan los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "3DDRUCKLIFE, Inh. Sascha Surbanoski",
+                "url": "https://www.europages.es/es/company/3ddrucklife-inh-sascha-surbanoski-20006988"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Layer Tech Sp. z o.o.",
+                "url": "https://www.europages.es/es/company/layer-tech-sp-z-oo-22305785"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "FPH-3D e.U – Fellner Printhub 3D Inhaber: Julian Fellner",
+                "url": "https://www.europages.es/es/company/fph-3d-eu-fellner-printhub-3d-inhaber-julian-fellner-22382227"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Print3dMuc Inh. Dominik Rath",
+                "url": "https://www.europages.es/es/company/print3dmuc-inh-dominik-rath-22320603"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "3Dzings S.L.",
+                "url": "https://www.europages.es/es/company/3dzings-sl-22380366"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "ADDIVAL 3DP S.L.",
+                "url": "https://www.europages.es/es/company/addival-3dp-sl-22335350"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "3D-F Aleksej Frajnd",
+                "url": "https://www.europages.es/es/company/3d-f-aleksej-frajnd-22326064"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "sansil3D",
+                "url": "https://www.europages.es/es/company/sansil3d-22391067"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Miloshev Machinery, Inh. Marko Miloshev",
+                "url": "https://www.europages.es/es/company/miloshev-machinery-inh-marko-miloshev-22421615"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Rapidobject GmbH",
+                "url": "https://www.europages.es/es/company/rapidobject-gmbh-1727090"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Impresión 3D: Servicios y Cotizaciones",
+                "item": "https://www.europages.es/es/bestsupplier/impresi-n-3d-servicios-y-cotizaciones"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "Impresión 3D: Servicios y Cotizaciones",
+            "url": ""
+          }
+        ],
+        "title": "Impresión 3D: Servicios y Cotizaciones B2B en Europa",
+        "description": "Compare proveedores de impresión 3D. Empresas con certificaciones ISO 9001/14001 en DE, AT, FR, IT y PL. Solicite cotizaciones personalizadas hoy.",
+        "h1": "Servicios de Impresión 3D y Cotizaciones"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/es/bestproduct/impresi-n-3d-servicios-y-cotizaciones",
+          "name": "Impresión 3D: Servicios y Cotizaciones",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/clases-de-ingles",
+          "name": "clases de ingles",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/materias-primas.html",
+          "name": "materias primas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/materias-primas-para-la-industria-cosmetica.html",
+          "name": "materias primas para la industria cosmetica",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/asesoria-laboral-madrid.html",
+          "name": "asesoria laboral madrid",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/impermeabilizaciones-industriales.html",
+          "name": "impermeabilizaciones industriales",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/piezas-aeronauticas-de-materiales-compuestos.html",
+          "name": "piezas aeronauticas de materiales compuestos",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/estudios-para-la-cotizacion-de-empresas-en-la-bolsa.html",
+          "name": "estudios para la cotizacion de empresas en la bolsa",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/publicaciones-mensuales.html",
+          "name": "publicaciones mensuales",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/publicaciones-periodicas.html",
+          "name": "publicaciones periodicas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/cursos-de-marketing-online.html",
+          "name": "cursos de marketing online",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/cursos-de-marketing-digital.html",
+          "name": "cursos de marketing digital",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/cursos-de-marketing.html",
+          "name": "cursos de marketing",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/servicios-de-asesoria-en-seguridad-informatica.html",
+          "name": "servicios de asesoria en seguridad informatica",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/aplicaciones-informaticas-para-control-de-produccion.html",
+          "name": "aplicaciones informaticas para control de produccion",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/mantenimiento-redes-informaticas.html",
+          "name": "mantenimiento redes informaticas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/redes-informaticas.html",
+          "name": "redes informaticas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/seguridad-de-redes-informaticas.html",
+          "name": "seguridad de redes informaticas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/aplicaciones-informaticas.html",
+          "name": "aplicaciones informaticas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/soluciones-informaticas.html",
+          "name": "soluciones informaticas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/cursos-desarrollo-personal.html",
+          "name": "cursos desarrollo personal",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

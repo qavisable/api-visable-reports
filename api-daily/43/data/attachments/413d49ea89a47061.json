@@ -1,0 +1,63 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 2556,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:15 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "categoryName": "Transformatorenstationen",
+      "categorySubtitle": "",
+      "categoryType": "leaf",
+      "categoryLogoUrl": null,
+      "categoryTitle": "Transformatorenstationen auf wlw.de : 0 Lieferanten & 0 Produkte online",
+      "totalCompanyCount": 0,
+      "totalProductCount": 0,
+      "childNodes": null,
+      "supplierRecom": null,
+      "supplierCards": null,
+      "products": null,
+      "productList": null,
+      "breadCrumbs": [
+        {
+          "categoryName": "Elektrotechnik",
+          "categoryId": "100038",
+          "categoryUrl": "elektrotechnik-100038"
+        },
+        {
+          "categoryName": "Transformatorenstationen",
+          "categoryId": "605764",
+          "categoryUrl": null
+        }
+      ],
+      "internalLinks": null,
+      "meta": {
+        "keywords": "Transformatorenstationen",
+        "metaKeywords": "Transformatorenstationen",
+        "title": "Transformatorenstationen auf wlw.de : 0 Lieferanten & 0 Produkte online",
+        "site": "wlw.de",
+        "description": "Transformatorenstationen auf wlw.de : 0 Lieferanten & 0 Produkte online",
+        "canonicalUrl": "/de/showroom-cate/transformatorenstationen-605764",
+        "h1": null,
+        "alternates": [],
+        "index": null,
+        "follow": null
+      },
+      "paging": null,
+      "pageSize": 0,
+      "filters": null
+    }
+  }
+}

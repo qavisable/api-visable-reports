@@ -1,0 +1,821 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 128,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:40 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestsupplier",
+      "slug": "wd-red-3tb-hard-drives",
+      "topic": "WD Red 3TB hard drives",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "In dieser Kategorie finden Sie Anbieter für WD Red 3TB Festplatten und passende IT-Infrastrukturlösungen. Die gelisteten Unternehmen decken Bereiche wie Server-Konfiguration, Storage-Distribution und Datensicherheit ab.",
+        "summary": "Die angebotenen Dienstleistungen umfassen den Vertrieb von Hardwarekomponenten wie HDDs und SSDs sowie spezialisierte Services zur Datenarchivierung und Systemintegration. Einige Anbieter sind auf internationale Distribution oder zertifizierte Datenschutzprozesse ausgerichtet. Das Portfolio reicht vom individuellen Server-Aufbau bis hin zu Langzeitarchivierungslösungen für KMU und Enterprise-Kunden."
+      },
+      "entities": [
+        {
+          "company_id": "20018692",
+          "name": "Serverbilliger.de powered by 2nd Source GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/serverbilliger-de-powered-by-2nd-source-gmbh-20018692",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/539ca0bf-b767-45a9-b8d6-8362c8b6302c.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "",
+          "paid": false,
+          "src": "deapi",
+          "description": "Server-Konfigurator von Serverbilliger.de powered by 2nd Source GmbH Konfigurieren Sie einen leistungsstarken Server nach Ihren Anforderungen. Einfach & schnell zum individuellen Server! Bei uns ist das Server konfigurieren leicht gemacht. Entdecken Sie unseren Server Konfigurator. Egal ob es sich um einen individuellen Server für ein Kleinunternehmen oder für eine große Firma handelt: Bei uns finden Sie garantiert für jede Anforderung das optimale Server-System. Bei uns im Shop können Sie Ihr professionelles Server-System nach Ihren Wünschen selbst zusammenstellen. Prozessoren, Arbeitsspeic",
+          "homepage": "",
+          "fit_points": [
+            "Individuelle Server-Konfiguration für Unternehmen",
+            "Zusammenstellung nach eigenen Anforderungen"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/serverbilliger-de-powered-by-2nd-source-gmbh-20018692"
+        },
+        {
+          "company_id": "1927036",
+          "name": "ESUS IT GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/esus-it-gmbh-1927036",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/33377ea2-525e-4f19-846a-7930ef0e266a.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "",
+          "paid": false,
+          "src": "deapi",
+          "description": "Wir verkaufen umfassende Hardware. Unsere Auswahl an Produkten umfasst Arbeitsspeicher, Prozessoren, SSDs & HDD, Netzteile sowie Produkte aus den Kategorien Netzwerk,&nbsp;Storage und Server.",
+          "homepage": "",
+          "fit_points": [
+            "Umfassender Hardware-Verkauf inklusive Storage",
+            "Produkte aus Netzwerk und Server-Bereich"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/esus-it-gmbh-1927036"
+        },
+        {
+          "company_id": "1827814",
+          "name": "Bell IT GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/bell-it-gmbh-1827814",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4d0da2d2-427e-41f2-9009-1dd825291c1e.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Handelsunternehmen für Storage- und Netzwerktechnik mit internationaler Ausrichtung.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Bell IT ist ein auf den internationalen Markt ausgerichtetes Handelsunternehmen, das seit Jahren erfolgreich im Bereich der Storage- und Netzwerktechnik tätig ist, indem es Produkte für EDV- und Technologie-Anwendungen vertreibt und optimale Verfügbarkeit im Rahmen der Informationsspeicherung gewährleistet. Mit dem Vertriebsmodell von Bell IT bieten wir Ihrem Unternehmen im Hinblick auf unsere Schwerpunktleistungen wie der Distribution von Recertified-Produkten sowie dem Bereitstellen von Volumengeschäften und OEM-Ware einen kundenorientierten Ansatz. Anstatt eines herkömmlichen, herstellerba",
+          "homepage": "",
+          "fit_points": [
+            "Internationaler Handel mit Storage-Technik",
+            "Distribution von Recertified-Produkten und OEM-Ware"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/bell-it-gmbh-1827814"
+        },
+        {
+          "company_id": "974240",
+          "name": "Stor IT Back",
+          "cpp_url": "https://www.wlw.de/de/firma/stor-it-back-974240",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/af67daca-9b37-4177-b18e-8821e98034be.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "",
+          "paid": false,
+          "src": "deapi",
+          "description": "Stor IT Back - Beratung, Vertrieb und Schulung von Storage (FC, iSCSI, NAS, Backup und Server-Virtualisierung (VMware, Hyper-V",
+          "homepage": "",
+          "fit_points": [
+            "Beratung und Vertrieb von Storage-Lösungen",
+            "Spezialisierung auf Backup und Virtualisierung"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/stor-it-back-974240"
+        },
+        {
+          "company_id": "22295264",
+          "name": "Micropolis GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/micropolis-gmbh-22295264",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c6065d1b-f58f-4f53-bfbe-0805f21338f0.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "",
+          "paid": false,
+          "src": "deapi",
+          "description": "Die Micropolis GmbH bietet Ihren Kunden Bausteine für hoch-performante Datenspeicher-Lösungen. Als Hersteller, Integrator und Reseller implementieren wir effiziente Hot- und Nearline Storage Systeme. Für KMU, Prosumer und Enterprise. On-Premise, mit Cloud Integrationen und Langzeitarchivierungs-Optionen. So helfen wir Kunden, Daten im täglichen Geschäft zu verwalten, zu sichern und nutzbar zu machen. Sprechen Sie uns auch an für die Migration oder Rettung Ihrer magnetischen Datenträger. Als Experten für Legacy-Storage bieten wir Ihnen Support für MFM und SCSI Speicherhardware der Marke Microp",
+          "homepage": "",
+          "fit_points": [
+            "Implementierung von Hot- und Nearline-Storage",
+            "Support für Legacy-Speicherhardware und Migration"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/micropolis-gmbh-22295264"
+        },
+        {
+          "company_id": "1856385",
+          "name": "PIO Remarketing GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/pio-remarketing-gmbh-1856385",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/80dcf094-43ca-467c-ab08-16742ded167b.jpeg",
+          "city": "Mönchengladbach",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 2,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2009,
+          "employees_label": "20–49",
+          "roles": [
+            "Dienstleister"
+          ],
+          "certificates": [
+            "BS EN ISO 9001:2015",
+            "DIN EN ISO 14001:2015",
+            "ISO 14001",
+            "ISO 9001"
+          ],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Im IT-Remarketing sind wir in ganz Europa vertreten und arbeiten mit unterschiedlich großen Unternehmen zusammen, welche an uns kleine bis große Mengen gebrauchte Hardware verkaufen. In unserem B2B-Geschäft nehmen wir daher sowohl Aufträge ab 20 Hardware-Einheiten als auch Ankäufe in Containern an. Egal um welchen Auftrag es sich handelt – wir pflegen mit jedem unserer Geschäftskunden einen engen und persönlichen Kontakt, denn wir stehen zu 100% hinter unserer Arbeit.",
+          "homepage": "https://server-ankauf.de/",
+          "fit_points": [
+            "IT-Remarketing in ganz Europa",
+            "Ankauf gebrauchter Hardware in B2B-Mengen"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/10ff9dfe-f574-4241-b656-bfe52bebf5b9.png",
+              "title": "Firmenlogo"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e46d5f43-e649-4ecb-a9b5-fd07b7a4f581.png",
+              "title": "Firmengebäude"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/49b6fda3-9ca6-46bf-b907-6d390e8fbcf5.jpeg",
+              "title": "Datenschutz"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/046ffe05-98e5-42bc-89c8-2d75aabb15d3.jpeg",
+              "title": "IT-Ankauf"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/pio-remarketing-gmbh-1856385"
+        },
+        {
+          "company_id": "142788720",
+          "name": "Futureproof Systems GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/futureproof-systems-gmbh-22362452",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5610dea5-e5a5-49cd-9104-5817f852017d.jpeg",
+          "city": "Mömbris",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2025,
+          "employees_label": "1–4",
+          "roles": [
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Seit über 25 Jahren sind wir Ihr zuverlässiger Partner für professionelle IT-Lösungen mit klarem Fokus auf leistungsstarke Workstations. Seit mehr als 13 Jahren spezialisieren wir uns gezielt auf diesen Bereich und kennen die technischen sowie wirtschaftlichen Anforderungen unserer Kunden bis ins Detail. Als zertifizierter HP Workstation Partner verfügen wir über regelmäßig erneuerte Qualifikationen und arbeiten stets auf dem neuesten Stand der Technologie. Für Sie bedeutet das: zukunftssichere Systeme, geprüfte Qualität und Lösungen, die exakt zu Ihren Geschäftsprozessen passen. Wir beraten Sie persönlich und entwickeln maßgeschneiderte Konzepte für Ihre IT-Infrastruktur – von der Auswahl und Konfiguration geeigneter Workstations bis hin zur langfristigen Betreuung. Unser Anspruch ist es, nicht nur Produkte zu liefern, sondern nachhaltige Lösungen zu schaffen, die Ihre Produktivität steigern. Dabei stehen Qualität, Transparenz und ein erstklassiger Support über die gesamte Lebensdauer Ihrer Systeme im Mittelpunkt. Vertrauen Sie auf unsere Erfahrung und lassen Sie uns gemeinsam Ihre IT-Infrastruktur optimal aufstellen – kontaktieren Sie uns jetzt für eine individuelle Beratung.",
+          "homepage": "https://www.futureproof-systems.de/",
+          "fit_points": [
+            "Fokus auf professionelle IT-Lösungen",
+            "Spezialisierung auf leistungsstarke Workstations"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "DDP"
+          },
+          "pdp_url": "https://www.wlw.de/de/firma/futureproof-systems-gmbh-22362452"
+        },
+        {
+          "company_id": "537752",
+          "name": "abass GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/abass-gmbh-1664577",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/329a0acd-3790-4ff9-938f-92ae760612a1.png",
+          "city": "Langen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 1993,
+          "employees_label": "20–49",
+          "roles": [
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die ABASS GmbH ist Ihr zuverlässiger IT-Partner für mittelständische Unternehmen, Stadtwerke und öffentliche Einrichtungen. Seit über 30 Jahren realisieren wir individuelle IT-Lösungen mit Fokus auf Systemintegration. Unser Ziel: die digitale Leistungsfähigkeit unserer Kunden gezielt steigern. Unser Leistungsportfolio umfasst unter anderem IT-Sicherheit mit einem praxiserprobten Informationssicherheitskonzept, einen reaktionsschnellen IT-Support durch unseren ServiceDesk sowie die Umsetzung anspruchsvoller IT-Projekte. Wir sorgen für einen sicheren, performanten und stabilen IT-Betrieb – abgestimmt auf Ihre individuellen Anforderungen. Als familiengeführtes IT-Systemhaus aus Hessen betreuen wir über 400 Kunden mit mehr als 17.000 Arbeitsplätzen und 3.000 Servern. Unsere Lösungen sind systemoffen, skalierbar und wirtschaftlich – für einen langfristigen Geschäftserfolg. Setzen Sie auf Erfahrung, Innovationskraft und persönlichen Service. ABASS – IT, die wirkt.",
+          "homepage": "https://www.abass.de/",
+          "fit_points": [
+            "Systemintegration für mittelständische Unternehmen",
+            "IT-Sicherheit und reaktionsschneller Support"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/abass-gmbh-1664577"
+        },
+        {
+          "company_id": "153681063",
+          "name": "SYSTEMHAUS RUHR GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/systemhaus-ruhr-gmbh-22417879",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8f28983f-f356-43e4-a4d1-6816b693ab35.png",
+          "city": "Essen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 2001,
+          "employees_label": "10–19",
+          "roles": [
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Kein Bock auf IT-Stress? Serverausfälle, Sicherheitslücken, Backup-Panik – muss nicht sein. Das Systemhaus Ruhr übernimmt Ihre komplette IT: zuverlässig, persönlich, seit über 20 Jahren.",
+          "homepage": "https://shr.nrw/",
+          "fit_points": [
+            "Komplette IT-Übernahme für Kunden",
+            "Service bei Serverausfällen und Backups"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CPT, CFR, DAP, DPU"
+          },
+          "pdp_url": "https://www.wlw.de/de/firma/systemhaus-ruhr-gmbh-22417879"
+        },
+        {
+          "company_id": "291493",
+          "name": "BSG WÜST Data Security GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/bsg-wuest-data-security-gmbh-948000",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ec89244f-c981-43cb-84f6-cd12c029bd07.png",
+          "city": "Frankfurt",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2001,
+          "employees_label": "50–99",
+          "roles": [
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015",
+            "Datenschutzauditor (zertifiziert)",
+            "Datenschutzbeauftragter (zertifiziert)",
+            "Qualitätssiegel Datenschutz",
+            "Certified Data & IT Security Expert"
+          ],
+          "pitch": "",
+          "paid": true,
+          "src": "local_pool",
+          "description": "BSG WÜST Data Security GmbH – Sichere Lösungen für Datenschutz, Archivierung und Datenlogistik Die BSG WÜST Data Security GmbH ist ein spezialisierter Dienstleister für Datensicherheit, Datenträgerlogistik und Datenschutzlösungen für Unternehmen unterschiedlichster Branchen. Mit langjähriger Erfahrung unterstützt das Unternehmen seine Kunden dabei, sensible Daten zuverlässig zu schützen, gesetzliche Vorgaben einzuhalten und interne Sicherheitsprozesse effizient zu gestalten. Zum Leistungsportfolio zählen die sichere Datenträgerlagerung und Langzeitarchivierung, der geschützte Transport von Backup-Medien, ein strukturiertes Datenträgermanagement sowie die fachgerechte Datenträgervernichtung nach geltenden Datenschutz- und Compliance-Richtlinien. Ergänzend bietet BSG Wüst die Stellung externer Datenschutz- und IT-Sicherheitsbeauftragter inklusive Beratung, Audits und Dokumentation. Die Lösungen sind auf die Anforderungen von IT-Abteilungen, Datenschutzverantwortlichen und Einkäufern ausgerichtet und lassen sich flexibel an bestehende Sicherheitskonzepte anpassen. Hohe Sicherheitsstandards, transparente Prozesse und zuverlässige Servicequalität stehen dabei im Mittelpunkt. Die BSG WÜST Data Security GmbH ist ein kompetenter Partner für Unternehmen, die Wert auf DSGVO-konforme Datensicherheit, revisionssichere Archivierung und zuverlässige Datenlogistik legen.",
+          "homepage": "http://www.datadepot.de/",
+          "fit_points": [
+            "Dienstleister für Datensicherheit und Archivierung",
+            "Sichere Datenträgerlogistik und Transport"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/bsg-wuest-data-security-gmbh-948000"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "1856385",
+            "name": "PIO Remarketing GmbH",
+            "paid": true,
+            "owner_company_id": "2236703",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/80dcf094-43ca-467c-ab08-16742ded167b.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/pio-remarketing-gmbh-1856385"
+          },
+          {
+            "company_id": "142788720",
+            "name": "Futureproof Systems GmbH",
+            "paid": true,
+            "owner_company_id": "142788720",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5610dea5-e5a5-49cd-9104-5817f852017d.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/futureproof-systems-gmbh-22362452"
+          },
+          {
+            "company_id": "537752",
+            "name": "abass GmbH",
+            "paid": true,
+            "owner_company_id": "537752",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/329a0acd-3790-4ff9-938f-92ae760612a1.png",
+            "cpp_url": "https://www.wlw.de/de/firma/abass-gmbh-1664577"
+          }
+        ],
+        "seats": [
+          "1856385",
+          "142788720",
+          "537752"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Zertifikate",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produkte",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Liefergebiet",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "1856385",
+            "Name": "PIO Remarketing GmbH",
+            "Standort (Ort, Land)": "Mönchengladbach, Deutschland",
+            "Zertifikate": [
+              "BS EN ISO 9001:2015",
+              "DIN EN ISO 14001:2015",
+              "ISO 14001",
+              "ISO 9001"
+            ],
+            "Produkte": 2,
+            "Liefergebiet": "International",
+            "Gegründet": 2009,
+            "Rollen": [
+              "Dienstleister"
+            ]
+          },
+          {
+            "company_id": "142788720",
+            "Name": "Futureproof Systems GmbH",
+            "Standort (Ort, Land)": "Mömbris, Deutschland",
+            "Zertifikate": [],
+            "Liefergebiet": "Europaweit",
+            "Gegründet": 2025,
+            "Rollen": [
+              "Vertrieb/Händler",
+              "Großhändler"
+            ]
+          },
+          {
+            "company_id": "537752",
+            "Name": "abass GmbH",
+            "Standort (Ort, Land)": "Langen, Deutschland",
+            "Zertifikate": [],
+            "Liefergebiet": "Europaweit",
+            "Gegründet": 1993,
+            "Rollen": [
+              "Dienstleister"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "1856385",
+            "points": [
+              "IT-Remarketing in ganz Europa",
+              "Ankauf gebrauchter Hardware in B2B-Mengen"
+            ]
+          },
+          {
+            "company_id": "142788720",
+            "points": [
+              "Fokus auf professionelle IT-Lösungen",
+              "Spezialisierung auf leistungsstarke Workstations"
+            ]
+          },
+          {
+            "company_id": "537752",
+            "points": [
+              "Systemintegration für mittelständische Unternehmen",
+              "IT-Sicherheit und reaktionsschneller Support"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Benötigen Sie eine WD Red 3TB für einen maßgeschneiderten NAS-Server?",
+          "company_id": "20018692",
+          "name": "Serverbilliger.de powered by 2nd Source GmbH",
+          "url": "https://www.wlw.de/de/firma/serverbilliger-de-powered-by-2nd-source-gmbh-20018692",
+          "points": [
+            "Konfiguration individueller Server nach Anforderungen",
+            "Optimale Systeme für Kleinunternehmen"
+          ]
+        },
+        {
+          "if": "Suchen Sie breite Hardware-Auswahl inklusive HDDs und SSDs?",
+          "company_id": "1927036",
+          "name": "ESUS IT GmbH",
+          "url": "https://www.wlw.de/de/firma/esus-it-gmbh-1927036",
+          "points": [
+            "Verkauf von Arbeitsspeicher und Prozessoren",
+            "Netzteile aus dem Sortiment verfügbar"
+          ]
+        },
+        {
+          "if": "Brauchen Sie günstige Recertified-Festplatten für voluminöse Storage-Projekte?",
+          "company_id": "1827814",
+          "name": "Bell IT GmbH",
+          "url": "https://www.wlw.de/de/firma/bell-it-gmbh-1827814",
+          "points": [
+            "Bereitstellung von Volumina für Unternehmen",
+            "Gewährleistung optimaler Verfügbarkeit der Daten"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Zertifikate haben die Anbieter?",
+          "a": "Lacon Electronic GmbH weist 11 Zertifikate auf, darunter IATF 16949:2016, ATEX 2014/34/EU, DIN EN 15085-2."
+        },
+        {
+          "q": "Welche Anbieter haben die höchste Antwortquote?",
+          "a": "NOTEDECO hat eine Antwortquote von 95 %."
+        },
+        {
+          "q": "Woher kommen die Anbieter?",
+          "a": "Die Anbieter kommen aus Deutschland (11), Österreich (1), Polen (1)."
+        },
+        {
+          "q": "Wie werden die Anbieter ausgewählt?",
+          "a": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "1856385",
+          "name": "PIO Remarketing GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/10ff9dfe-f574-4241-b656-bfe52bebf5b9.png",
+          "title": "Firmenlogo",
+          "cpp_url": "https://www.wlw.de/de/firma/pio-remarketing-gmbh-1856385"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "WD Red 3TB hard drives",
+        "slug": "wd-red-3tb-hard-drives",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestsupplier/wd-red-3tb-hard-drives",
+        "og_title": "WD Red 3TB Festplatten Lieferanten & Anbieter 2026",
+        "og_description": "Vergleichen Sie WD Red 3TB Festplatten Anbieter. Bell IT GmbH vertreibt Storage-Technik für optimale Verfügbarkeit. Jetzt B2B-Lieferanten kontaktieren.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestsupplier/wd-red-3tb-hard-drives",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Zertifikate haben die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Lacon Electronic GmbH weist 11 Zertifikate auf, darunter IATF 16949:2016, ATEX 2014/34/EU, DIN EN 15085-2."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Anbieter haben die höchste Antwortquote?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "NOTEDECO hat eine Antwortquote von 95 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Woher kommen die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Anbieter kommen aus Deutschland (11), Österreich (1), Polen (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie werden die Anbieter ausgewählt?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Serverbilliger.de powered by 2nd Source GmbH",
+                "url": "https://www.wlw.de/de/firma/serverbilliger-de-powered-by-2nd-source-gmbh-20018692"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "ESUS IT GmbH",
+                "url": "https://www.wlw.de/de/firma/esus-it-gmbh-1927036"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Bell IT GmbH",
+                "url": "https://www.wlw.de/de/firma/bell-it-gmbh-1827814"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Stor IT Back",
+                "url": "https://www.wlw.de/de/firma/stor-it-back-974240"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Micropolis GmbH",
+                "url": "https://www.wlw.de/de/firma/micropolis-gmbh-22295264"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "PIO Remarketing GmbH",
+                "url": "https://www.wlw.de/de/firma/pio-remarketing-gmbh-1856385"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Futureproof Systems GmbH",
+                "url": "https://www.wlw.de/de/firma/futureproof-systems-gmbh-22362452"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "abass GmbH",
+                "url": "https://www.wlw.de/de/firma/abass-gmbh-1664577"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "SYSTEMHAUS RUHR GmbH",
+                "url": "https://www.wlw.de/de/firma/systemhaus-ruhr-gmbh-22417879"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "BSG WÜST Data Security GmbH",
+                "url": "https://www.wlw.de/de/firma/bsg-wuest-data-security-gmbh-948000"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "WD Red 3TB hard drives",
+                "item": "https://www.wlw.de/de/bestsupplier/wd-red-3tb-hard-drives"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "WD Red 3TB hard drives",
+            "url": ""
+          }
+        ],
+        "title": "WD Red Festplatten 3TB: B2B-Anbietervergleich 2026",
+        "description": "Vergleichen Sie WD Red 3TB Festplatten im B2B. Viele Anbieter mit ISO-Zertifikaten in Deutschland. Jetzt Lieferanten für Ihre NAS-Speicherlösung finden.",
+        "h1": "WD Red Festplatten 3TB"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/de/showroom/iphone-16-pro-max-1tb",
+          "name": "iPhone 16 Pro Max 1TB",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/iphone-15-pro-max-1tb",
+          "name": "iPhone 15 Pro Max 1TB",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/iphone-16-pro-1tb",
+          "name": "iPhone 16 Pro 1TB",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/iphone-15-pro-1tb",
+          "name": "iPhone 15 Pro 1TB",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/macbook-pro-1tb",
+          "name": "MacBook Pro 1TB",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/external-ssd-2tb",
+          "name": "External SSD 2TB",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/macbook-pro-2tb",
+          "name": "MacBook Pro 2TB",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/ps5-slim-1tb",
+          "name": "PS5 Slim 1TB",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/external-ssd-1tb",
+          "name": "External SSD 1TB",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/wd-red-plus",
+          "name": "WD Red Plus",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/wd-bearings",
+          "name": "wd bearings",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/compact-pci-bus-systeme",
+          "name": "compact pci bus systeme",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/scsi-adapter",
+          "name": "scsi adapter",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/pci-controller",
+          "name": "pci controller",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/resin-transfer-moulding-rtm",
+          "name": "resin transfer moulding rtm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/iphone-13-pro-max-256gb-media-markt",
+          "name": "iphone 13 pro max 256gb media markt",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/sata-festplatte-ssd",
+          "name": "sata festplatte ssd",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/pci-express-karte",
+          "name": "pci express karte",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/web-based-training-wbt",
+          "name": "web based training wbt",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/pci-express-grafikkarte",
+          "name": "PCI Express Grafikkarte",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

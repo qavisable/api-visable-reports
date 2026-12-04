@@ -1,0 +1,1391 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 146,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:40 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestproduct",
+      "slug": "0-5-mm-bohrer",
+      "topic": "0,5 mm Bohrer",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Diese Seite bietet einen Überblick über präzise Bohrlösungen, insbesondere für kleine Durchmesser wie den 0,5-mm-Bereich. Entdecken Sie spezialisierte Werkzeuge für die Mikrozerspanung sowie vielseitige Spiral- und Stufenbohrer für verschiedene Materialien.",
+        "summary": "Das Sortiment umfasst hochpräzise Kleinstbohrer ab einem Durchmesser von 0,03 mm bis hin zu robusten Metall- und Universalbohrern. Neben Standard-Spiralbohrern nach DIN-Norm finden sich auch spezialisierte Stufenbohrer für gratfreie Bohrungen in mehreren Durchmessern. Die angebotenen Werkzeuge decken ein breites Einsatzspektrum von der Medizintechnik über die Luft- und Raumfahrt bis zur allgemeinen zerspanenden Fertigung ab."
+      },
+      "entities": [
+        {
+          "company_id": "765152",
+          "name": "Kleinstbohrer",
+          "cpp_url": "https://www.wlw.de/de/firma/rabensteiner-praezisionswerkzeuge-gmbh-co-kg-139368",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/43f60059-83fa-4021-9365-c43762bf7661.jpeg",
+          "city": "Sierning",
+          "country_code": "AT",
+          "country_name": "Österreich",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1969",
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "ISO 9001:2015",
+            "ISO 14001:2015"
+          ],
+          "pitch": "Mikrobohrer ab 0,05 mm Durchmesser für höchste Leistungsansprüche.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "765152",
+          "description": "Mikrobohr- und Fräswerkzeuge ab Durchmesser 0,03 mm Die Kernkompetenz der Sphinx Werkzeuge AG liegt ab einem Durchmesser von 0,05mm bis 20,0mm. Die millionenfach bewährten Mikrobohrer garantieren für höchste Leistungsansprüche. Dünner als ein menschliches Haar! Sphinx bietet ein umfangreiches Sortiment an HSSE- und VHM-Kleinstbohr-Werkzeugen ab 0,05mm.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/e3cff510-e9cd-11ed-b9df-0a58a9feac02.png",
+          "pdp_url": "https://www.wlw.de/de/firma/rabensteiner-praezisionswerkzeuge-gmbh-co-kg-139368/produkte/kleinstbohrer-17246497",
+          "owner_name": "Rabensteiner Präzisionswerkzeuge GmbH & Co KG",
+          "owner_company_id": "290326",
+          "owner_slug": "17246497",
+          "sparse_attrs": {
+            "Standort": "Sierning",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1969",
+            "Rollen": "Hersteller",
+            "Material": "HSSE, VHM",
+            "Einsatzbereich": "Mikrobohren, Fräsen",
+            "Maße": "Ab Ø 0,05 mm bis 20,0 mm",
+            "Varianten": "Kleinstbohrer, Mikrobohrwerkzeuge",
+            "Besondere Funktionen": "Höchste Leistungsansprüche",
+            "Leistungen": "Mikrobohren, Fräsen"
+          },
+          "fit_points": [
+            "Mikrobohrer ab 0,05 mm Durchmesser",
+            "HSSE- und VHM-Kleinstbohr-Werkzeuge",
+            "Sortiment bis 20,0 mm Durchmesser"
+          ]
+        },
+        {
+          "company_id": "5703470",
+          "name": "Bohrer",
+          "cpp_url": "https://www.wlw.de/de/firma/paulis-befestigungstechnik-gmbh-1764496",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8a7cc496-e754-4fb6-8759-aa919939b033.jpeg",
+          "city": "Tann",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2001",
+          "employees_label": "10–19",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Breites Sortiment an Hammer-, Stein- und Metallbohrern verfügbar.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5703470",
+          "description": "Hammerbohrer, Steinbohrer, Universalbohrer, Metallbohrer, Holzbohrer, Schalungsbohrer, u.v.m.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2cb86946-1f52-4d88-9e81-d64f49490b59.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/paulis-befestigungstechnik-gmbh-1764496/produkte/bohrer-39867897",
+          "owner_name": "Paulis Befestigungstechnik GmbH",
+          "owner_company_id": "14595",
+          "owner_slug": "39867897",
+          "sparse_attrs": {
+            "Standort": "Tann",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2001",
+            "Rollen": "Hersteller",
+            "Leistungen": "Hammer-, Stein-, Universal-, Metall-, Holz-, Schalungsbohrer",
+            "Einsatzbereich": "Stein, Metall, Holz",
+            "Maße": "0,5 mm (Kategorie)",
+            "Varianten": "Hammer-, Universal-, Schalungsbohrer"
+          },
+          "fit_points": [
+            "Hammer-, Stein- und Universalbohrer",
+            "Metall- und Holzbohrer im Sortiment",
+            "Schalungsbohrer für Baustellen"
+          ]
+        },
+        {
+          "company_id": "5218822",
+          "name": "Stufenbohrer",
+          "cpp_url": "https://www.wlw.de/de/firma/just-handelsgesellschaft-mbh-cokg-1926822",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6e92700c-1d91-4dc0-86b1-26e8c318aeeb.png",
+          "city": "Müllheim (im Schwarzwald)",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "1993",
+          "employees_label": "10–19",
+          "roles": [
+            "Hersteller",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Stufenbohrer erzeugen gratfreie Bohrungen ohne Werkzeugwechsel in einem Gang.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5218822",
+          "description": "Stufenbohrer in Profiqualität für saubere, gratfreie Bohrungen mit mehreren Durchmessern in einem Arbeitsgang. Die Kategorie Stufenbohrer umfasst spezielle Bohrer, mit denen mehrere Durchmesser ohne Werkzeugwechsel gebohrt werden können. Ob klassische Stufenbohrer, Mehrfasenbohrer oder beschichtete Stufenbohrer – mit dem passenden Stufenbohrer entstehen saubere, gratfreie Bohrungen. Typische Produktgruppen: Stufenbohrer-Kassetten Mehrfasenbohrer fein (1625) Mehrfasenbohrer mittel (1626",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1e5bae3f-df4c-4d7a-b487-b37eb7f94f0e.webp",
+          "pdp_url": "https://www.wlw.de/de/firma/just-handelsgesellschaft-mbh-co-kg-1926822/produkte/stufenbohrer-38929489",
+          "owner_name": "Just Handelsgesellschaft mbH & Co.KG",
+          "owner_company_id": "18702",
+          "owner_slug": "38929489",
+          "sparse_attrs": {
+            "Standort": "Müllheim (im Schwarzwald)",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1993",
+            "Rollen": "Hersteller, Vertrieb/Händler, Großhändler",
+            "Besondere Funktionen": "Mehrere Durchmesser in einem Arbeitsgang",
+            "Varianten": "Klassisch, Mehrfasen, Beschichtet",
+            "Qualität": "Profiqualität",
+            "Material": "HSS-TiN, TiAlN-beschichtet",
+            "Einsatzbereich": "Metall, Kunststoff, Bleche",
+            "Maße": "1,0 - 13,0 mm x 0,5 mm",
+            "Leistungen": "Saubere, gratfreie Bohrungen",
+            "Normen": "DIN 338 Typ N",
+            "Lieferumfang": "220-teilig im Metallkoffer",
+            "Funktionen": "Mehrere Durchmesser ohne Werkzeugwechsel",
+            "Ergebnis": "Saubere, gratfreie Bohrungen",
+            "Schaftausführung": "3-Flächenschaft, Sechskant (¼\")",
+            "Anwendungsbereiche": "Elektrobau, Schaltschrankbau, Montage"
+          },
+          "fit_points": [
+            "Mehrere Durchmesser ohne Werkzeugwechsel",
+            "Saubere, gratfreie Bohrungen",
+            "Beschichtete Stufen- und Mehrfasenbohrer"
+          ]
+        },
+        {
+          "company_id": "1285145",
+          "name": "Bohrer und Kernbohrer für Metall",
+          "cpp_url": "https://www.wlw.de/de/firma/helo-vertrieb-gmbh-1296230",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/795ebfc7-7385-41ad-bef6-97f4026e144a.jpeg",
+          "city": "Trierweiler",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "1996",
+          "employees_label": "1–4",
+          "roles": [
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Präzise Bohrer für Stahl, Aluminium und Edelstahl entwickelt.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1285145",
+          "description": "Unsere Bohrer und Kernbohrer für Metall bieten präzise und zuverlässige Lösungen für Ihre Bohranwendungen. Wir bieten eine umfangreiche Auswahl an Spiralbohrern, Gewindebohrern und Blechschälbohrern, die speziell für das Bohren in verschiedenen Metallen entwickelt wurden. Egal, ob Sie Stahl, Aluminium oder Edelstahl bearbeiten, unsere Bohrer liefern exakte und saubere Bohrungen. Spiralbohrer sind das Standardwerkzeug für die meisten Bohranwendungen. Sie sind vielseitig einsetzbar und ermögliche",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/966a650a-5954-11ef-9582-0a58a9feac02.webp",
+          "pdp_url": "https://www.wlw.de/de/firma/helo-vertrieb-gmbh-1296230/produkte/bohrer-und-kernbohrer-fuer-metall-35215735",
+          "owner_name": "Helo Vertrieb GmbH",
+          "owner_company_id": "4313514",
+          "owner_slug": "35215735",
+          "sparse_attrs": {
+            "Standort": "Trierweiler",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "1996",
+            "Rollen": "Vertrieb/Händler",
+            "Einsatzbereich": "Stahl, Aluminium, Edelstahl",
+            "Varianten": "Spiral-, Gewinde-, Blechschälbohrer",
+            "Material": "Hochwertiger Stahl",
+            "Leistungen": "Spiral-, Gewinde-, Kernbohrer, Blechschälbohrer",
+            "Besondere Funktionen": "Präzise Bohrungen, lange Lebensdauer"
+          },
+          "fit_points": [
+            "Bohrer für Stahl, Aluminium, Edelstahl",
+            "Spiral-, Gewinde- und Blechschälbohrer",
+            "Präzise Kernbohrer für Metall"
+          ]
+        },
+        {
+          "company_id": "475374",
+          "name": "Dormer A095 Spiralbohrer Set 1,0-10,5mm x 0,5mm + Kernlochbohrer 24 teilig DIN338",
+          "cpp_url": "https://www.wlw.de/de/firma/dormer-pramet-zn-der-sandvik-tooling-deutschland-gmbh-1236571",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c17e7730-509d-4112-a84b-a494f8b99d71.jpeg",
+          "city": "Erlangen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "1913",
+          "employees_label": "10–19",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "BS OHSAS 18001:2007",
+            "DIN EN ISO 14001:2015",
+            "BS EN ISO 9001:2015",
+            "ISO 14001",
+            "OHSAS 18001"
+          ],
+          "pitch": "24-teiliges HSS-Spiralbohrerset mit TiN-Beschichtung nach DIN 338.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "475374",
+          "description": "\"Bohrersatz 24-teilig, HSS Spiralbohrer mit Zylinderschaft DIN 338 N 118° TiN Kopfbeschichtet 4xD A002: 1.0 - 10.5 mm x 0,5 mm + 3.3 - 4.2 - 6.8 - 10.2 mm\" \"Bohrersatz 24-teilig, HSS Spiralbohrer mit Zylinderschaft DIN 338 N 118° TiN Kopfbeschichtet 4xD für Stahl <850 N/mm², Guss, Aluminium Legierungen Si<0,5%, synthetische Materialien wie thermoplastische Harze und duroplastischen Kunststoffen A002: 1.0 - 10.5 mm x 0,5 mm + 3.3 - 4.2 - 6.8 - 10.2 mm\" Anschliff: Kreuzanschliff Bearbeitun",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2aa85447-dea8-11ed-b96f-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/dormer-pramet-zn-der-sandvik-tooling-deutschland-gmbh-1236571/produkte/dormer-a095-spiralbohrer-set-10-105mm-x-05mm-kernlochbohrer-24-teilig-din338-26530297",
+          "owner_name": "Dormer Pramet ZN der Sandvik Tooling Deutschland GmbH",
+          "owner_company_id": "17316",
+          "owner_slug": "26530297",
+          "sparse_attrs": {
+            "Standort": "Erlangen",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1913",
+            "Rollen": "Hersteller",
+            "Material": "HSS",
+            "Normen": "DIN 338",
+            "Maße": "1,0 - 10,5 mm x 0,5 mm",
+            "Besondere Funktionen": "TiN Kopfbeschichtet, 4xD, Kreuzanschliff",
+            "Einsatzbereich": "Stahl <850 N/mm², Guss, Alu-Legierungen, Kunststoffe",
+            "Beschichtung": "TiN Kopfbeschichtet",
+            "Geometrie": "118° Anschliff, Kreuzanschliff, 4xD",
+            "Schaftausführung": "Zylinderschaft",
+            "Spitzenwinkel": "118°",
+            "Bearbeitungstiefe": "4xD",
+            "Anschliff": "Kreuzanschliff"
+          },
+          "fit_points": [
+            "HSS Spiralbohrer mit TiN Kopfbeschichtung",
+            "Einsatz in Stahl, Guss, Alu-Legierungen"
+          ]
+        },
+        {
+          "company_id": "1342470",
+          "name": "Bohren",
+          "cpp_url": "https://www.wlw.de/de/firma/jenaer-feinblech-gmbh-443110",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/463cc025-2452-4573-906f-ca4c558f4859.png",
+          "city": "Jena",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1992",
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "DIN EN ISO 3834-2",
+            "DIN EN ISO 9001:2015",
+            "DIN EN ISO 3834-2:2006"
+          ],
+          "pitch": "Grundlegendes Zerspanungsverfahren für verschiedene Materialarten und Anwendungen.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1342470",
+          "description": "Bohren ist ein grundlegendes Verfahren in der zerspanenden Fertigung, das in einer Vielzahl von Industrien weit verbreitet ist. Es bezieht sich auf den Prozess, bei dem ein Loch in ein Werkstück gebohrt wird, indem ein rotierender Bohrer in das Material eindringt und es schneidet. Je nach Anwendung und Werkstückmaterial gibt es verschiedene Arten von Bohrern, wie Spiralbohrer, Zentrierbohrer oder Gewindebohrer. Die Wahl des richtigen Bohrers und der geeigneten Schnittgeschwindigkeit ist entschei",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/60bc263b-3532-11ef-a53e-0a58a9feac02.png",
+          "pdp_url": "https://www.wlw.de/de/firma/jenaer-feinblech-gmbh-443110/produkte/bohren-35187460",
+          "owner_name": "Jenaer Feinblech GmbH",
+          "owner_company_id": "15319",
+          "owner_slug": "35187460",
+          "sparse_attrs": {
+            "Standort": "Jena",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1992",
+            "Rollen": "Hersteller",
+            "Leistungen": "Spiral-, Zentrier-, Gewindebohrer",
+            "Varianten": "Spiral-, Zentrier-, Gewindebohrer",
+            "Einsatzbereich": "Zerspanende Fertigung, diverse Industrien",
+            "Verfahren": "Zerspanende Fertigung"
+          },
+          "fit_points": [
+            "Grundlegendes Verfahren der zerspanenden Fertigung",
+            "Rotierender Bohrer schneidet Material",
+            "Auswahl nach Werkstückmaterial und Anwendung"
+          ]
+        },
+        {
+          "company_id": "1983478",
+          "name": "Bohrwerkzeuge mit Wendeplatten",
+          "cpp_url": "https://www.wlw.de/de/firma/jongen-werkzeugtechnik-gmbh-484257",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ccd8e5e1-b18c-4613-a92a-06687cc01701.jpeg",
+          "city": "Willich",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time": "> 72 Stunden",
+          "response_time_label": "> 72 Stunden",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "1974",
+          "employees_label": "200–499",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Hochleistungs-Wendeplattenbohrer bis 5xD für Prozesssicherheit und Wirtschaftlichkeit.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1983478",
+          "description": "Unsere universell einsetzbaren Hochleistungs-Bohrer zum Einsatz auf Dreh- und Fräszentren. Für die Hochleistungszerspanung von Stahl, Edelstahl, schwer zerspanbaren Materialien, Guss und Aluminium. Ausführung mit einer Nutztiefe von 3xD und jetzt neu mit 5xD. Sie bieten höchste Wirtschaftlichkeit und Prozesssicherheit bei einfachster Handhabung und geringstmöglichen Lagerkosten.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/497a3859-9516-11ef-ba20-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/jongen-werkzeugtechnik-gmbh-484257/produkte/bohrwerkzeuge-mit-wendeplatten-35870205",
+          "owner_name": "Jongen Werkzeugtechnik GmbH",
+          "owner_company_id": "20669",
+          "owner_slug": "35870205",
+          "sparse_attrs": {
+            "Standort": "Willich",
+            "Mitarbeiter": "200–499",
+            "Gegründet": "1974",
+            "Rollen": "Vertrieb/Händler, Hersteller",
+            "Einsatzbereich": "Stahl, Edelstahl, Guss, Aluminium",
+            "Material": "Wendeplatten",
+            "Besondere Funktionen": "Hochleistungszerspanung",
+            "Maße": "Nutztiefe 3xD und 5xD",
+            "Zielmaterialien": "Stahl, Edelstahl, Guss, Aluminium",
+            "Varianten": "Bohrwerkzeuge mit Wendeplatten",
+            "Maschinen": "Dreh- und Fräszentren",
+            "Leistungen": "Hochleistungszerspanung auf Dreh- und Fräszentren",
+            "Ausführung": "Mit Wendeplatten",
+            "Nutztiefe": "3xD, 5xD",
+            "Maschinenart": "Dreh- und Fräszentren"
+          },
+          "fit_points": [
+            "Wendeplatten-Bohrer für Dreh- und Fräszentren",
+            "Nutztiefen von 3xD und 5xD verfügbar",
+            "Für schwer zerspanbare Materialien geeignet"
+          ]
+        },
+        {
+          "company_id": "2802847",
+          "name": "Diamond orifice 0,25 mm, 2610D, 014155-10",
+          "cpp_url": "https://www.wlw.de/de/firma/aqualon-waterjet-technology-sweden-ab-22356691",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/64b0c202-e696-4587-89aa-bcac9d655c0d.jpeg",
+          "city": "KARLSKRONA",
+          "country_code": "SE",
+          "country_name": "Schweden",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2019",
+          "employees_label": "10–19",
+          "roles": [
+            "Hersteller",
+            "Vertrieb/Händler",
+            "kundenindividuelle Fertigung",
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "Diamantbohrer 0,25 mm für Wasserstrahlschneiden mit hoher Kantenqualität.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2802847",
+          "description": "Präzisionsgefertigter Diamantbohrer für Wasserstrahlschneiden in ECL / Type 26-Klasse, mit einem Durchmesser von 0,25 mm. Identifiziert als Modell 2610D und Artikelnummer 014155-10. Ideal für Anwendungen, die feine Detailgenauigkeit, geringe thermische Beeinflussung und hohe Kantenqualität erfordern – beispielsweise in der Luft- und Raumfahrt, Medizintechnik und Prototypenentwicklung. Die Mikrostruktur und der Poliergrad des Diamanten gewährleisten einen konstanten Strahlfokus und minimieren das",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/38ee7461-1610-11f1-a4c4-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/aqualon-waterjet-technology-sweden-ab-22356691/produkte/diamond-orifice-0-25-mm-2610d-014155-10-36571575",
+          "owner_name": "Aqualon waterjet technology Sweden AB",
+          "owner_company_id": "142574212",
+          "owner_slug": "36571575",
+          "sparse_attrs": {
+            "Standort": "KARLSKRONA",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2019",
+            "Rollen": "Hersteller, Vertrieb/Händler, kundenindividuelle Fertigung, Dienstleister",
+            "Material": "Diamant",
+            "Maße": "Ø 0,25 mm",
+            "Modell": "2610D",
+            "Einsatzbereich": "Wasserstrahlschneiden",
+            "Anwendung": "Wasserstrahlschneiden",
+            "Artikelnummer": "014155-10",
+            "Zielbranchen": "Luft- und Raumfahrt, Medizintechnik, Prototypen",
+            "Kompatibilität": "FLOW-Intensifizierer, Type 26 Systeme"
+          },
+          "fit_points": [
+            "Diamantbohrer für Wasserstrahlschneiden",
+            "Anwendung in Luftfahrt und Medizintechnik",
+            "Konstanter Strahlfokus durch Mikrostruktur"
+          ]
+        },
+        {
+          "company_id": "925077",
+          "name": "Multi-step drill bit DIN Standard Industrial Cutting Tool",
+          "cpp_url": "https://www.wlw.de/de/firma/raimund-volz-gmbh-bohrwerkzeuge-474868",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c83b8cbb-d34c-4001-a942-23c31efbaef5.gif",
+          "city": "Deilingen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1960",
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2008"
+          ],
+          "pitch": "Kundenspezifische Mehrstufenbohrer nach DIN-Standardspezifikationen gefertigt.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "925077",
+          "description": "Der Mehrstufenbohrer ist ein spezialisiertes Schneidwerkzeug, das gemäß den DIN-Standardspezifikationen und den Anforderungen der Kunden hergestellt wird. Die Produktion folgt strengen DIN-Standardrichtlinien, um eine konsistente Maßgenauigkeit und geometrische Präzision für alle Einheiten sicherzustellen. Die kundenspezifischen Fertigungsmöglichkeiten ermöglichen die Erstellung von Werkzeugen basierend auf spezifischen Kundenanforderungen und nicht nur auf Katalogartikeln. Die Bohrwerkzeu",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/efdb4cfd-de97-11ed-b081-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/raimund-volz-gmbh-bohrwerkzeuge-474868/produkte/mehrfasen-stufenbohrer-7818608",
+          "owner_name": "Raimund Volz GmbH Bohrwerkzeuge",
+          "owner_company_id": "828648",
+          "owner_slug": "7818608",
+          "sparse_attrs": {
+            "Standort": "Deilingen",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1960",
+            "Rollen": "Hersteller",
+            "Typ": "Mehrstufenbohrer",
+            "Normen": "DIN Standard",
+            "Besonderheit": "Kundenspezifische Fertigung möglich",
+            "Produkttyp": "Mehrstufiger Bohrer",
+            "Leistungen": "Kundenspezifische Fertigung",
+            "Einsatzbereich": "Industrie-Schneidwerkzeug, globale Märkte"
+          },
+          "fit_points": [
+            "Kundenspezifische Fertigung möglich",
+            "Hohe Maßgenauigkeit und Präzision"
+          ]
+        },
+        {
+          "company_id": "1951899",
+          "name": "Mèche Foret à percer trous débouchants",
+          "cpp_url": "https://www.wlw.de/de/firma/aff-tages-profilages-des-pays-de-loire-appl-1987286",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2c868d2b-21d8-4d68-9163-ff6b5885715d.png",
+          "city": "Chemillé En Anjou",
+          "country_code": "FR",
+          "country_name": "Frankreich",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "1980",
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Spezielle Bohrer zur Herstellung von Durchgangslöchern im Werkstück.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1951899",
+          "description": "Bohrer für Durchgangslöcher",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/45f06372-8fa7-11ef-8ca3-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/aff-tages-profilages-des-pays-de-loire-appl-20143105/produkte/m-che-foret-percer-trous-d-bouchants-35839754",
+          "owner_name": "AFFÛTAGES PROFILAGES DES PAYS DE LOIRE APPL",
+          "owner_company_id": "1987286",
+          "owner_slug": "35839754",
+          "sparse_attrs": {
+            "Standort": "Chemillé En Anjou",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1980",
+            "Rollen": "Hersteller",
+            "Funktion": "Bohren von Durchgangslöchern",
+            "Besondere Funktionen": "Für Durchgangslöcher"
+          },
+          "fit_points": [
+            "Spezialwerkzeug für Durchgangslöcher",
+            "Französische Bezeichnung Mèche Foret"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "5703470",
+            "name": "Bohrer",
+            "paid": true,
+            "owner_company_id": "14595",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8a7cc496-e754-4fb6-8759-aa919939b033.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/paulis-befestigungstechnik-gmbh-1764496",
+            "pdp_url": "https://www.wlw.de/de/firma/paulis-befestigungstechnik-gmbh-1764496/produkte/bohrer-39867897"
+          },
+          {
+            "company_id": "5218822",
+            "name": "Stufenbohrer",
+            "paid": true,
+            "owner_company_id": "18702",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6e92700c-1d91-4dc0-86b1-26e8c318aeeb.png",
+            "cpp_url": "https://www.wlw.de/de/firma/just-handelsgesellschaft-mbh-cokg-1926822",
+            "pdp_url": "https://www.wlw.de/de/firma/just-handelsgesellschaft-mbh-co-kg-1926822/produkte/stufenbohrer-38929489"
+          },
+          {
+            "company_id": "765152",
+            "name": "Kleinstbohrer",
+            "paid": true,
+            "owner_company_id": "290326",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/43f60059-83fa-4021-9365-c43762bf7661.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/rabensteiner-praezisionswerkzeuge-gmbh-co-kg-139368",
+            "pdp_url": "https://www.wlw.de/de/firma/rabensteiner-praezisionswerkzeuge-gmbh-co-kg-139368/produkte/kleinstbohrer-17246497"
+          }
+        ],
+        "seats": [
+          "5703470",
+          "5218822",
+          "765152"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Anbieter",
+            "type": "text"
+          },
+          {
+            "key": "Material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "Einsatzbereich",
+            "label": "Einsatzbereich",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "5703470",
+            "Name": "Bohrer",
+            "Anbieter": "Paulis Befestigungstechnik GmbH",
+            "Einsatzbereich": "Stein, Metall, Holz",
+            "Gegründet": "2001",
+            "Mitarbeiter": "10–19",
+            "Rollen": "Hersteller",
+            "Standort": "Tann"
+          },
+          {
+            "company_id": "5218822",
+            "Name": "Stufenbohrer",
+            "Anbieter": "Just Handelsgesellschaft mbH & Co.KG",
+            "Material": "HSS-TiN, TiAlN-beschichtet",
+            "Einsatzbereich": "Metall, Kunststoff, Bleche",
+            "Gegründet": "1993",
+            "Mitarbeiter": "10–19",
+            "Rollen": "Hersteller, Vertrieb/Händler, Großhändler",
+            "Standort": "Müllheim (im Schwarzwald)"
+          },
+          {
+            "company_id": "765152",
+            "Name": "Kleinstbohrer",
+            "Anbieter": "Rabensteiner Präzisionswerkzeuge GmbH & Co KG",
+            "Material": "HSSE, VHM",
+            "Einsatzbereich": "Mikrobohren, Fräsen",
+            "Gegründet": "1969",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Hersteller",
+            "Standort": "Sierning"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "5703470",
+            "points": [
+              "Hammer-, Stein- und Universalbohrer",
+              "Metall- und Holzbohrer im Sortiment",
+              "Schalungsbohrer für Baustellen"
+            ],
+            "fit_points": [
+              "Hammer-, Stein- und Universalbohrer",
+              "Metall- und Holzbohrer im Sortiment",
+              "Schalungsbohrer für Baustellen"
+            ]
+          },
+          {
+            "company_id": "5218822",
+            "points": [
+              "Mehrere Durchmesser ohne Werkzeugwechsel",
+              "Saubere, gratfreie Bohrungen",
+              "Beschichtete Stufen- und Mehrfasenbohrer"
+            ],
+            "fit_points": [
+              "Mehrere Durchmesser ohne Werkzeugwechsel",
+              "Saubere, gratfreie Bohrungen",
+              "Beschichtete Stufen- und Mehrfasenbohrer"
+            ]
+          },
+          {
+            "company_id": "765152",
+            "points": [
+              "Mikrobohrer ab 0,05 mm Durchmesser",
+              "HSSE- und VHM-Kleinstbohr-Werkzeuge",
+              "Sortiment bis 20,0 mm Durchmesser"
+            ],
+            "fit_points": [
+              "Mikrobohrer ab 0,05 mm Durchmesser",
+              "HSSE- und VHM-Kleinstbohr-Werkzeuge",
+              "Sortiment bis 20,0 mm Durchmesser"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Wenn extrem feine Bohrungen ab 0,05 mm Durchmesser benötigt werden",
+          "company_id": "765152",
+          "name": "Kleinstbohrer",
+          "url": "https://www.wlw.de/de/firma/rabensteiner-praezisionswerkzeuge-gmbh-co-kg-139368",
+          "points": [
+            "Millionenfach bewährte Mikrobohrer",
+            "Höchste Leistungsansprüche garantiert"
+          ]
+        },
+        {
+          "if": "Wenn präzise Kernlochbohrer für Stahl und Guss im Set gesucht sind",
+          "company_id": "475374",
+          "name": "Dormer A095 Spiralbohrer Set 1,0-10,5mm x 0,5mm + Kernlochbohrer 24 teilig DIN338",
+          "url": "https://www.wlw.de/de/firma/dormer-pramet-zn-der-sandvik-tooling-deutschland-gmbh-1236571",
+          "points": [
+            "Kreuzanschliff für bessere Zentrierung",
+            "DIN 338 Norm mit 4xD Länge"
+          ]
+        },
+        {
+          "if": "Wenn universelle Bohrer für verschiedene Materialien wie Stein oder Holz fehlen",
+          "company_id": "5703470",
+          "name": "Bohrer",
+          "url": "https://www.wlw.de/de/firma/paulis-befestigungstechnik-gmbh-1764496",
+          "points": [
+            "Breites Sortiment an Spezialwerkzeugen",
+            "Vielseitige Anwendungsfälle abgedeckt"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche minimalen Durchmesser sind bei den angebotenen Kleinstbohrern verfügbar?",
+          "a": "Die Sphinx Werkzeuge AG bietet Mikrobohr- und Fräswerkzeuge ab einem Durchmesser von 0,03 mm an, wobei das Kernkompetenz-Sortiment ab 0,05 mm beginnt."
+        },
+        {
+          "q": "Für welche Materialien eignen sich die Dormer Spiralbohrer Sets?",
+          "a": "Die HSS Spiralbohrer mit TiN Beschichtung sind für Stahl mit einer Festigkeit unter 850 N/mm², Guss, Aluminium-Legierungen mit einem Siliziumanteil unter 0,5 % sowie synthetische Materialien wie thermoplastische Harze und duroplastische Kunststoffe geeignet."
+        },
+        {
+          "q": "Was ist der Vorteil von Stufenbohrern gegenüber herkömmlichen Bohrern?",
+          "a": "Stufenbohrer ermöglichen es, mehrere unterschiedliche Durchmesser in einem einzigen Arbeitsgang ohne Werkzeugwechsel zu bohren, was zu sauberen und gratfreien Bohrungen führt."
+        },
+        {
+          "q": "In welchen Hochtechnologie-Branchen werden Diamantbohrer eingesetzt?",
+          "a": "Präzisionsgefertigte Diamantbohrer kommen in der Luft- und Raumfahrt, der Medizintechnik und der Prototypenentwicklung zum Einsatz, wo feine Detailgenauigkeit und hohe Kantenqualität erforderlich sind."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Kleinstbohrer",
+          "material": "HSSE und VHM",
+          "ideal": "Mikrobohr- und Fräswerkzeuge ab 0,05 mm",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Spiralbohrer Set",
+          "material": "HSS mit TiN Kopfbeschichtung",
+          "ideal": "Stahl <850 N/mm², Guss, Aluminium-Legierungen",
+          "anbieter": "Bohrer",
+          "company_id": "5703470",
+          "pdp_url": "https://www.wlw.de/de/firma/paulis-befestigungstechnik-gmbh-1764496/produkte/bohrer-39867897"
+        },
+        {
+          "typ": "Stufenbohrer",
+          "material": "Profiqualität (nicht spezifiziert)",
+          "ideal": "Mehrere Durchmesser ohne Werkzeugwechsel",
+          "anbieter": "Bohrer",
+          "company_id": "5703470",
+          "pdp_url": "https://www.wlw.de/de/firma/paulis-befestigungstechnik-gmbh-1764496/produkte/bohrer-39867897"
+        },
+        {
+          "typ": "Bohrwerkzeuge mit Wendeplatten",
+          "material": "Hochleistungs-Werkstoffe (nicht spezifiziert)",
+          "ideal": "Stahl, Edelstahl, Guss und Aluminium auf Dreh- und Fräszentren",
+          "anbieter": "Bohrwerkzeuge mit Wendeplatten",
+          "company_id": "1983478",
+          "pdp_url": "https://www.wlw.de/de/firma/jongen-werkzeugtechnik-gmbh-484257/produkte/bohrwerkzeuge-mit-wendeplatten-35870205"
+        },
+        {
+          "typ": "Multi-step drill bit",
+          "material": "Industrielle Schneidwerkstoffe (nicht spezifiziert)",
+          "ideal": "Kundenspezifische Anforderungen gemäß DIN-Standards",
+          "anbieter": "Multi-step drill bit DIN Standard Industrial Cutting Tool",
+          "company_id": "925077",
+          "pdp_url": "https://www.wlw.de/de/firma/raimund-volz-gmbh-bohrwerkzeuge-474868/produkte/mehrfasen-stufenbohrer-7818608"
+        }
+      ],
+      "norms": {
+        "intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "items": [
+          "BS EN ISO 9001:2015",
+          "BS OHSAS 18001:2007",
+          "DIN EN ISO 14001:2015",
+          "DIN EN ISO 3834-2",
+          "DIN EN ISO 3834-2:2006",
+          "DIN EN ISO 9001:2008",
+          "DIN EN ISO 9001:2015",
+          "ISO 14001",
+          "ISO 14001:2015",
+          "ISO 9001:2015",
+          "OHSAS 18001"
+        ]
+      },
+      "portfolio": null,
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "0,5 mm Bohrer",
+        "slug": "0-5-mm-bohrer",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T08:16:00+00:00",
+        "status": "published",
+        "top10_columns": [
+          {
+            "key": "name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "image_url",
+            "label": "Bild",
+            "type": "text"
+          },
+          {
+            "key": "pdp_url",
+            "label": "Zum Produkt",
+            "type": "text"
+          },
+          {
+            "key": "owner_name",
+            "label": "Anbieter",
+            "type": "text"
+          },
+          {
+            "key": "sparse_Einsatzbereich",
+            "label": "Einsatzbereich",
+            "type": "text"
+          },
+          {
+            "key": "sparse_Besondere Funktionen",
+            "label": "Besondere Funktionen",
+            "type": "text"
+          },
+          {
+            "key": "sparse_Material",
+            "label": "Material",
+            "type": "text"
+          },
+          {
+            "key": "sparse_Maße",
+            "label": "Maße",
+            "type": "text"
+          },
+          {
+            "key": "sparse_Varianten",
+            "label": "Varianten",
+            "type": "text"
+          },
+          {
+            "key": "sparse_Leistungen",
+            "label": "Leistungen",
+            "type": "text"
+          },
+          {
+            "key": "sparse_Normen",
+            "label": "Normen & Standards",
+            "type": "text"
+          },
+          {
+            "key": "sparse_Funktionen",
+            "label": "Funktionen",
+            "type": "text"
+          },
+          {
+            "key": "sparse_Produkttyp",
+            "label": "Produkttyp",
+            "type": "text"
+          },
+          {
+            "key": "sparse_Typ",
+            "label": "Typ",
+            "type": "text"
+          }
+        ]
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestproduct/0-5-mm-bohrer",
+        "og_title": "0,5-mm-Bohrer kaufen: Präzise Mikrobohrer im B2B-Vergleich",
+        "og_description": "Vergleichen Sie Anbieter für 0,5-mm-Bohrer. Die Kategorie umfasst Spezialwerkzeuge mit Durchmessern ab 0,03 mm bis zu Standardgrößen. Jetzt Lieferanten anfragen.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestproduct/0-5-mm-bohrer",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche minimalen Durchmesser sind bei den angebotenen Kleinstbohrern verfügbar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Sphinx Werkzeuge AG bietet Mikrobohr- und Fräswerkzeuge ab einem Durchmesser von 0,03 mm an, wobei das Kernkompetenz-Sortiment ab 0,05 mm beginnt."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Für welche Materialien eignen sich die Dormer Spiralbohrer Sets?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die HSS Spiralbohrer mit TiN Beschichtung sind für Stahl mit einer Festigkeit unter 850 N/mm², Guss, Aluminium-Legierungen mit einem Siliziumanteil unter 0,5 % sowie synthetische Materialien wie thermoplastische Harze und duroplastische Kunststoffe geeignet."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Was ist der Vorteil von Stufenbohrern gegenüber herkömmlichen Bohrern?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Stufenbohrer ermöglichen es, mehrere unterschiedliche Durchmesser in einem einzigen Arbeitsgang ohne Werkzeugwechsel zu bohren, was zu sauberen und gratfreien Bohrungen führt."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "In welchen Hochtechnologie-Branchen werden Diamantbohrer eingesetzt?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Präzisionsgefertigte Diamantbohrer kommen in der Luft- und Raumfahrt, der Medizintechnik und der Prototypenentwicklung zum Einsatz, wo feine Detailgenauigkeit und hohe Kantenqualität erforderlich sind."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Kleinstbohrer",
+                "url": "https://www.wlw.de/de/firma/rabensteiner-praezisionswerkzeuge-gmbh-co-kg-139368"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Bohrer",
+                "url": "https://www.wlw.de/de/firma/paulis-befestigungstechnik-gmbh-1764496"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Stufenbohrer",
+                "url": "https://www.wlw.de/de/firma/just-handelsgesellschaft-mbh-cokg-1926822"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Bohrer und Kernbohrer für Metall",
+                "url": "https://www.wlw.de/de/firma/helo-vertrieb-gmbh-1296230"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Dormer A095 Spiralbohrer Set 1,0-10,5mm x 0,5mm + Kernlochbohrer 24 teilig DIN338",
+                "url": "https://www.wlw.de/de/firma/dormer-pramet-zn-der-sandvik-tooling-deutschland-gmbh-1236571"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Bohren",
+                "url": "https://www.wlw.de/de/firma/jenaer-feinblech-gmbh-443110"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Bohrwerkzeuge mit Wendeplatten",
+                "url": "https://www.wlw.de/de/firma/jongen-werkzeugtechnik-gmbh-484257"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Diamond orifice 0,25 mm, 2610D, 014155-10",
+                "url": "https://www.wlw.de/de/firma/aqualon-waterjet-technology-sweden-ab-22356691"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Multi-step drill bit DIN Standard Industrial Cutting Tool",
+                "url": "https://www.wlw.de/de/firma/raimund-volz-gmbh-bohrwerkzeuge-474868"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Mèche Foret à percer trous débouchants",
+                "url": "https://www.wlw.de/de/firma/aff-tages-profilages-des-pays-de-loire-appl-1987286"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "0,5 mm Bohrer",
+                "item": "https://www.wlw.de/de/bestproduct/0-5-mm-bohrer"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "0,5 mm Bohrer",
+            "url": ""
+          }
+        ],
+        "title": "0,5 mm Bohrer kaufen: Präzisionswerkzeuge für Industrie",
+        "description": "Vergleichen Sie Anbieter von 0,5 mm Bohrern. Finden Sie spezialisierte Hersteller für Mikrobohrer und präzise Fräswerkzeuge in verschiedenen Materialien.",
+        "h1": "0,5 mm Bohrer"
+      },
+      "products": [
+        {
+          "auction_id": "765152",
+          "name": "Kleinstbohrer",
+          "pdp_url": "https://www.wlw.de/de/firma/rabensteiner-praezisionswerkzeuge-gmbh-co-kg-139368/produkte/kleinstbohrer-17246497",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/e3cff510-e9cd-11ed-b9df-0a58a9feac02.png",
+          "owner_company_id": "290326",
+          "owner_name": "Rabensteiner Präzisionswerkzeuge GmbH & Co KG",
+          "owner_slug": "17246497",
+          "material_label": "HSSE, VHM",
+          "application_label": "Mikrobohren, Fräsen",
+          "digest_points": [
+            "Mikrobohrer ab 0,05 mm Durchmesser",
+            "HSSE- und VHM-Kleinstbohr-Werkzeuge",
+            "Sortiment bis 20,0 mm Durchmesser"
+          ],
+          "fit_points": [
+            "Mikrobohrer ab 0,05 mm Durchmesser",
+            "HSSE- und VHM-Kleinstbohr-Werkzeuge",
+            "Sortiment bis 20,0 mm Durchmesser"
+          ],
+          "pitch": "Mikrobohrer ab 0,05 mm Durchmesser für höchste Leistungsansprüche.",
+          "sparse_Material": "HSSE, VHM",
+          "sparse_Einsatzbereich": "Mikrobohren, Fräsen",
+          "sparse_Maße": "Ab Ø 0,05 mm bis 20,0 mm",
+          "sparse_Varianten": "Kleinstbohrer, Mikrobohrwerkzeuge",
+          "sparse_Besondere Funktionen": "Höchste Leistungsansprüche",
+          "sparse_Leistungen": "Mikrobohren, Fräsen"
+        },
+        {
+          "auction_id": "5703470",
+          "name": "Bohrer",
+          "pdp_url": "https://www.wlw.de/de/firma/paulis-befestigungstechnik-gmbh-1764496/produkte/bohrer-39867897",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2cb86946-1f52-4d88-9e81-d64f49490b59.jpeg",
+          "owner_company_id": "14595",
+          "owner_name": "Paulis Befestigungstechnik GmbH",
+          "owner_slug": "39867897",
+          "material_label": "",
+          "application_label": "Stein, Metall, Holz",
+          "digest_points": [
+            "Hammer-, Stein- und Universalbohrer",
+            "Metall- und Holzbohrer im Sortiment",
+            "Schalungsbohrer für Baustellen"
+          ],
+          "fit_points": [
+            "Hammer-, Stein- und Universalbohrer",
+            "Metall- und Holzbohrer im Sortiment",
+            "Schalungsbohrer für Baustellen"
+          ],
+          "pitch": "Breites Sortiment an Hammer-, Stein- und Metallbohrern verfügbar.",
+          "sparse_Leistungen": "Hammer-, Stein-, Universal-, Metall-, Holz-, Schalungsbohrer",
+          "sparse_Einsatzbereich": "Stein, Metall, Holz",
+          "sparse_Maße": "0,5 mm (Kategorie)",
+          "sparse_Varianten": "Hammer-, Universal-, Schalungsbohrer"
+        },
+        {
+          "auction_id": "5218822",
+          "name": "Stufenbohrer",
+          "pdp_url": "https://www.wlw.de/de/firma/just-handelsgesellschaft-mbh-co-kg-1926822/produkte/stufenbohrer-38929489",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/1e5bae3f-df4c-4d7a-b487-b37eb7f94f0e.webp",
+          "owner_company_id": "18702",
+          "owner_name": "Just Handelsgesellschaft mbH & Co.KG",
+          "owner_slug": "38929489",
+          "material_label": "HSS-TiN, TiAlN-beschichtet",
+          "application_label": "Metall, Kunststoff, Bleche",
+          "digest_points": [
+            "Mehrere Durchmesser ohne Werkzeugwechsel",
+            "Saubere, gratfreie Bohrungen",
+            "Beschichtete Stufen- und Mehrfasenbohrer"
+          ],
+          "fit_points": [
+            "Mehrere Durchmesser ohne Werkzeugwechsel",
+            "Saubere, gratfreie Bohrungen",
+            "Beschichtete Stufen- und Mehrfasenbohrer"
+          ],
+          "pitch": "Stufenbohrer erzeugen gratfreie Bohrungen ohne Werkzeugwechsel in einem Gang.",
+          "sparse_Besondere Funktionen": "Mehrere Durchmesser in einem Arbeitsgang",
+          "sparse_Varianten": "Klassisch, Mehrfasen, Beschichtet",
+          "sparse_Material": "HSS-TiN, TiAlN-beschichtet",
+          "sparse_Einsatzbereich": "Metall, Kunststoff, Bleche",
+          "sparse_Maße": "1,0 - 13,0 mm x 0,5 mm",
+          "sparse_Leistungen": "Saubere, gratfreie Bohrungen",
+          "sparse_Normen": "DIN 338 Typ N",
+          "sparse_Funktionen": "Mehrere Durchmesser ohne Werkzeugwechsel"
+        },
+        {
+          "auction_id": "1285145",
+          "name": "Bohrer und Kernbohrer für Metall",
+          "pdp_url": "https://www.wlw.de/de/firma/helo-vertrieb-gmbh-1296230/produkte/bohrer-und-kernbohrer-fuer-metall-35215735",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/966a650a-5954-11ef-9582-0a58a9feac02.webp",
+          "owner_company_id": "4313514",
+          "owner_name": "Helo Vertrieb GmbH",
+          "owner_slug": "35215735",
+          "material_label": "Hochwertiger Stahl",
+          "application_label": "Stahl, Aluminium, Edelstahl",
+          "digest_points": [
+            "Bohrer für Stahl, Aluminium, Edelstahl",
+            "Spiral-, Gewinde- und Blechschälbohrer",
+            "Präzise Kernbohrer für Metall"
+          ],
+          "fit_points": [
+            "Bohrer für Stahl, Aluminium, Edelstahl",
+            "Spiral-, Gewinde- und Blechschälbohrer",
+            "Präzise Kernbohrer für Metall"
+          ],
+          "pitch": "Präzise Bohrer für Stahl, Aluminium und Edelstahl entwickelt.",
+          "sparse_Einsatzbereich": "Stahl, Aluminium, Edelstahl",
+          "sparse_Varianten": "Spiral-, Gewinde-, Blechschälbohrer",
+          "sparse_Material": "Hochwertiger Stahl",
+          "sparse_Leistungen": "Spiral-, Gewinde-, Kernbohrer, Blechschälbohrer",
+          "sparse_Besondere Funktionen": "Präzise Bohrungen, lange Lebensdauer"
+        },
+        {
+          "auction_id": "475374",
+          "name": "Dormer A095 Spiralbohrer Set 1,0-10,5mm x 0,5mm + Kernlochbohrer 24 teilig DIN338",
+          "pdp_url": "https://www.wlw.de/de/firma/dormer-pramet-zn-der-sandvik-tooling-deutschland-gmbh-1236571/produkte/dormer-a095-spiralbohrer-set-10-105mm-x-05mm-kernlochbohrer-24-teilig-din338-26530297",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2aa85447-dea8-11ed-b96f-0a58a9feac02.jpeg",
+          "owner_company_id": "17316",
+          "owner_name": "Dormer Pramet ZN der Sandvik Tooling Deutschland GmbH",
+          "owner_slug": "26530297",
+          "material_label": "HSS",
+          "application_label": "Stahl <850 N/mm², Guss, Alu-Legierungen, Kunststoffe",
+          "digest_points": [
+            "HSS Spiralbohrer mit TiN Kopfbeschichtung",
+            "Einsatz in Stahl, Guss, Alu-Legierungen"
+          ],
+          "fit_points": [
+            "HSS Spiralbohrer mit TiN Kopfbeschichtung",
+            "Einsatz in Stahl, Guss, Alu-Legierungen"
+          ],
+          "pitch": "24-teiliges HSS-Spiralbohrerset mit TiN-Beschichtung nach DIN 338.",
+          "sparse_Material": "HSS",
+          "sparse_Normen": "DIN 338",
+          "sparse_Maße": "1,0 - 10,5 mm x 0,5 mm",
+          "sparse_Besondere Funktionen": "TiN Kopfbeschichtet, 4xD, Kreuzanschliff",
+          "sparse_Einsatzbereich": "Stahl <850 N/mm², Guss, Alu-Legierungen, Kunststoffe"
+        },
+        {
+          "auction_id": "1342470",
+          "name": "Bohren",
+          "pdp_url": "https://www.wlw.de/de/firma/jenaer-feinblech-gmbh-443110/produkte/bohren-35187460",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/60bc263b-3532-11ef-a53e-0a58a9feac02.png",
+          "owner_company_id": "15319",
+          "owner_name": "Jenaer Feinblech GmbH",
+          "owner_slug": "35187460",
+          "material_label": "",
+          "application_label": "Zerspanende Fertigung, diverse Industrien",
+          "digest_points": [
+            "Grundlegendes Verfahren der zerspanenden Fertigung",
+            "Rotierender Bohrer schneidet Material",
+            "Auswahl nach Werkstückmaterial und Anwendung"
+          ],
+          "fit_points": [
+            "Grundlegendes Verfahren der zerspanenden Fertigung",
+            "Rotierender Bohrer schneidet Material",
+            "Auswahl nach Werkstückmaterial und Anwendung"
+          ],
+          "pitch": "Grundlegendes Zerspanungsverfahren für verschiedene Materialarten und Anwendungen.",
+          "sparse_Leistungen": "Spiral-, Zentrier-, Gewindebohrer",
+          "sparse_Varianten": "Spiral-, Zentrier-, Gewindebohrer",
+          "sparse_Einsatzbereich": "Zerspanende Fertigung, diverse Industrien"
+        },
+        {
+          "auction_id": "1983478",
+          "name": "Bohrwerkzeuge mit Wendeplatten",
+          "pdp_url": "https://www.wlw.de/de/firma/jongen-werkzeugtechnik-gmbh-484257/produkte/bohrwerkzeuge-mit-wendeplatten-35870205",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/497a3859-9516-11ef-ba20-0a58a9feac02.jpeg",
+          "owner_company_id": "20669",
+          "owner_name": "Jongen Werkzeugtechnik GmbH",
+          "owner_slug": "35870205",
+          "material_label": "Wendeplatten",
+          "application_label": "Stahl, Edelstahl, Guss, Aluminium",
+          "digest_points": [
+            "Wendeplatten-Bohrer für Dreh- und Fräszentren",
+            "Nutztiefen von 3xD und 5xD verfügbar",
+            "Für schwer zerspanbare Materialien geeignet"
+          ],
+          "fit_points": [
+            "Wendeplatten-Bohrer für Dreh- und Fräszentren",
+            "Nutztiefen von 3xD und 5xD verfügbar",
+            "Für schwer zerspanbare Materialien geeignet"
+          ],
+          "pitch": "Hochleistungs-Wendeplattenbohrer bis 5xD für Prozesssicherheit und Wirtschaftlichkeit.",
+          "sparse_Einsatzbereich": "Stahl, Edelstahl, Guss, Aluminium",
+          "sparse_Material": "Wendeplatten",
+          "sparse_Besondere Funktionen": "Hochleistungszerspanung",
+          "sparse_Maße": "Nutztiefe 3xD und 5xD",
+          "sparse_Varianten": "Bohrwerkzeuge mit Wendeplatten",
+          "sparse_Leistungen": "Hochleistungszerspanung auf Dreh- und Fräszentren"
+        },
+        {
+          "auction_id": "2802847",
+          "name": "Diamond orifice 0,25 mm, 2610D, 014155-10",
+          "pdp_url": "https://www.wlw.de/de/firma/aqualon-waterjet-technology-sweden-ab-22356691/produkte/diamond-orifice-0-25-mm-2610d-014155-10-36571575",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/38ee7461-1610-11f1-a4c4-0a58a9feac02.jpeg",
+          "owner_company_id": "142574212",
+          "owner_name": "Aqualon waterjet technology Sweden AB",
+          "owner_slug": "36571575",
+          "material_label": "Diamant",
+          "application_label": "Wasserstrahlschneiden",
+          "digest_points": [
+            "Diamantbohrer für Wasserstrahlschneiden",
+            "Anwendung in Luftfahrt und Medizintechnik",
+            "Konstanter Strahlfokus durch Mikrostruktur"
+          ],
+          "fit_points": [
+            "Diamantbohrer für Wasserstrahlschneiden",
+            "Anwendung in Luftfahrt und Medizintechnik",
+            "Konstanter Strahlfokus durch Mikrostruktur"
+          ],
+          "pitch": "Diamantbohrer 0,25 mm für Wasserstrahlschneiden mit hoher Kantenqualität.",
+          "sparse_Material": "Diamant",
+          "sparse_Maße": "Ø 0,25 mm",
+          "sparse_Einsatzbereich": "Wasserstrahlschneiden"
+        },
+        {
+          "auction_id": "925077",
+          "name": "Multi-step drill bit DIN Standard Industrial Cutting Tool",
+          "pdp_url": "https://www.wlw.de/de/firma/raimund-volz-gmbh-bohrwerkzeuge-474868/produkte/mehrfasen-stufenbohrer-7818608",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/efdb4cfd-de97-11ed-b081-0a58a9feac02.jpeg",
+          "owner_company_id": "828648",
+          "owner_name": "Raimund Volz GmbH Bohrwerkzeuge",
+          "owner_slug": "7818608",
+          "material_label": "",
+          "application_label": "Industrie-Schneidwerkzeug, globale Märkte",
+          "digest_points": [
+            "Kundenspezifische Fertigung möglich",
+            "Hohe Maßgenauigkeit und Präzision"
+          ],
+          "fit_points": [
+            "Kundenspezifische Fertigung möglich",
+            "Hohe Maßgenauigkeit und Präzision"
+          ],
+          "pitch": "Kundenspezifische Mehrstufenbohrer nach DIN-Standardspezifikationen gefertigt.",
+          "sparse_Typ": "Mehrstufenbohrer",
+          "sparse_Normen": "DIN Standard",
+          "sparse_Produkttyp": "Mehrstufiger Bohrer",
+          "sparse_Leistungen": "Kundenspezifische Fertigung",
+          "sparse_Einsatzbereich": "Industrie-Schneidwerkzeug, globale Märkte"
+        },
+        {
+          "auction_id": "1951899",
+          "name": "Mèche Foret à percer trous débouchants",
+          "pdp_url": "https://www.wlw.de/de/firma/aff-tages-profilages-des-pays-de-loire-appl-20143105/produkte/m-che-foret-percer-trous-d-bouchants-35839754",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/45f06372-8fa7-11ef-8ca3-0a58a9feac02.jpeg",
+          "owner_company_id": "1987286",
+          "owner_name": "AFFÛTAGES PROFILAGES DES PAYS DE LOIRE APPL",
+          "owner_slug": "35839754",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Spezialwerkzeug für Durchgangslöcher",
+            "Französische Bezeichnung Mèche Foret"
+          ],
+          "fit_points": [
+            "Spezialwerkzeug für Durchgangslöcher",
+            "Französische Bezeichnung Mèche Foret"
+          ],
+          "pitch": "Spezielle Bohrer zur Herstellung von Durchgangslöchern im Werkstück.",
+          "sparse_Besondere Funktionen": "Für Durchgangslöcher"
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/de/suche/makita-bohrer-set",
+          "name": "makita bohrer set",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-schleifen",
+          "name": "bohrer schleifen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-50-mm",
+          "name": "Bohrer 50 mm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/bohrer-glas",
+          "name": "bohrer glas",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/bohrer-fuer-holz",
+          "name": "bohrer fuer holz",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-fuer-holz",
+          "name": "Bohrer für Holz",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-hersteller-deutschland",
+          "name": "bohrer hersteller deutschland",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/makita-bohrer",
+          "name": "Makita Bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bosch-bohrer",
+          "name": "Bosch Bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-fuer-naturstein",
+          "name": "Bohrer für Naturstein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/bohrer-fuer-naturstein",
+          "name": "bohrer fuer naturstein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/gewinde-bohrer",
+          "name": "gewinde bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/minibagger-bohrer",
+          "name": "minibagger bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-fuer-stein",
+          "name": "Bohrer für Stein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/bohrer-fuer-stein",
+          "name": "bohrer fuer stein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/box-fuer-bohrer",
+          "name": "Box für Bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-fuer-gfk",
+          "name": "Bohrer für GFK",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/drehmaschine-bohrer",
+          "name": "drehmaschine bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/hartmetall-bohrer-set",
+          "name": "hartmetall bohrer set",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/schraubendreher",
+          "name": "schraubendreher",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

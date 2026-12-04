@@ -1,0 +1,1199 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 140,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:42 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.fr",
+      "pageType": "bestproduct",
+      "slug": "deuerer-pet-care-pet-food-in-france",
+      "topic": "Deuerer Pet Care & Pet Food in France",
+      "lang": "fr",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+      "intro": {
+        "lede": "Découvrez une sélection de solutions pour les soins et l'alimentation des animaux de compagnie, couvrant les besoins nutritionnels, l'hygiène et le bien-être. Cette catégorie regroupe des produits variés allant des compléments alimentaires aux accessoires de toilettage.",
+        "summary": "L'offre comprend des ingrédients certifiés FAMI-QS, des graisses animales issues de sources comme le porc ou le bœuf, ainsi que des compléments spécifiques pour la santé articulaire des chiens et chats. Les fournisseurs proposent également des friandises naturelles, des savons doux pour les équidés et des nettoyants biologiques à base de micro-organismes pour les litières et terrariums. La gamme s'étend aux aliments secs complets pour chatons et aux options en marque blanche pour les distributeurs professionnels."
+      },
+      "entities": [
+        {
+          "company_id": "2335002",
+          "name": "Futtermittel und Futtermittelzusatzstoffe für Haustiere",
+          "cpp_url": "https://www.europages.fr/fr/company/chem2market-gmbh-1753780",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/36c339a1-dc83-45fc-9a9c-a1d3c290c7af.png",
+          "city": "Hamburg",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2012",
+          "employees_label": "5–9",
+          "roles": [
+            "Grossiste"
+          ],
+          "certificates": [
+            "Bio-Zertifikat",
+            "HACCP",
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "Poudres végétales, algues et minéraux pour additifs pet food.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2335002",
+          "description": "De nombreux produits que nous proposons sont également disponibles en tant qu'aliments pour animaux de compagnie ou en tant qu'additifs alimentaires pour animaux de compagnie. Nous vous proposons des poudres de plantes, des extraits de plantes (secs), des poudres de champignons, des extraits de champignons, des poudres d'algues, des extraits d'algues, des vitamines, des minéraux, des acides aminés et bien plus encore. Nous veillons à ce qu'ils soient adaptés en tant qu'aliments ou additifs alim",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0658acd8-5354-11f1-996b-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/chem2market-gmbh-1753780/products/futtermittel-und-futtermittelzusatzstoffe-fuer-haustiere-36142724",
+          "owner_name": "Chem2Market GmbH",
+          "owner_company_id": "14325",
+          "owner_slug": "36142724",
+          "sparse_attrs": {
+            "Standort": "Hamburg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2012",
+            "Rollen": "Grossiste"
+          },
+          "fit_points": [
+            "Poudres et extraits de plantes, champignons, algues",
+            "Vitamines, minéraux, acides aminés pour animaux"
+          ]
+        },
+        {
+          "company_id": "1483798",
+          "name": "Produzione di grasso di maiale per mangimi animali",
+          "cpp_url": "https://www.europages.fr/DIGIMA/SEAC001858817-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4f3fbbc4-46ab-48f2-92fe-8aea7812a22f.png",
+          "city": "Villanterio",
+          "country_code": "IT",
+          "country_name": "Italie",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": "1950",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Graisses animales de qualité à Pavia pour l'industrie pet food.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1483798",
+          "description": "L'utilisation de matières premières de qualité nous permet de satisfaire les industries opérant dans le secteur du pet food qui ont besoin de graisses animales pour l'alimentation à Pavia et dans sa province. Pour la production de cet élément essentiel à la fabrication d'aliments pour animaux, nous utilisons du saindoux de porc, mais en général, nous utilisons également du suif de bœuf. La présence de ces graisses animales dans les aliments permet de fournir aux animaux de compagnie un régime éq",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/65fab1ac-9da9-11ef-8740-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/di-gi-ma-20238988/products/produzione-di-grasso-di-maiale-per-mangimi-animali-35705595",
+          "owner_name": "DI.GI.MA.",
+          "owner_company_id": "2389147",
+          "owner_slug": "35705595",
+          "sparse_attrs": {
+            "Standort": "Villanterio",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1950",
+            "Rollen": "Fabricant"
+          },
+          "fit_points": [
+            "Graisses animales : saindoux porc, suif bovin",
+            "Approvisionnement industrie pet food secteur Pavia"
+          ]
+        },
+        {
+          "company_id": "2328546",
+          "name": "Tiernahrung & Futtermittel",
+          "cpp_url": "https://www.europages.fr/fr/company/prinova-germany-gmbh-1917075",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/25940f3f-c600-48cd-bf44-5868ac385dfd.png",
+          "city": "Nürnberg",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time": "> 72 h",
+          "response_time_label": "> 72 h",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1978",
+          "employees_label": "500–999",
+          "roles": [
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Ingrédients certifiés FAMI-QS soutenant la santé animale globale.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2328546",
+          "description": "Nos ingrédients certifiés FAMI-QS pour l'alimentation animale – des acides aminés aux vitamines – soutiennent la santé, la croissance et le bien-être des animaux de compagnie et des animaux de production de manière égale.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/72aff118-21e4-11f0-af9e-0a58a9feac02.webp",
+          "pdp_url": "https://www.europages.fr/fr/company/prinova-germany-gmbh-1917075/products/tiernahrung-futtermittel-36139323",
+          "owner_name": "Prinova Germany GmbH",
+          "owner_company_id": "4802725",
+          "owner_slug": "36139323",
+          "sparse_attrs": {
+            "Standort": "Nürnberg",
+            "Mitarbeiter": "500–999",
+            "Gegründet": "1978",
+            "Rollen": "Grossiste"
+          },
+          "fit_points": [
+            "Ingrédients certifiés FAMI-QS alimentation animale",
+            "Acides aminés, vitamines santé croissance bien-être"
+          ]
+        },
+        {
+          "company_id": "2281177",
+          "name": "Friandises pour chiens avec bois de cerf et racine de bruyère",
+          "cpp_url": "https://www.europages.fr/fr/company/weltcroc-evident-22294633",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/da081e11-dc7b-4751-bbab-031143ebc33a.png",
+          "city": "HALLENNES-LEZ-HAUBOURDIN",
+          "country_code": "FR",
+          "country_name": "France",
+          "response_rate_label": "",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "employees_label": "5–9",
+          "roles": [
+            "Distributeur",
+            "Grossiste",
+            "Fabricant",
+            "Fabrication sur mesure"
+          ],
+          "certificates": [],
+          "pitch": "Friandises en vrac ou marque blanche avec bois de cerf.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2281177",
+          "description": "Produits pour animaux de compagnie disponibles en vrac et sous marque blanche, incluant bois de cerf, bois de daim, bois d'olivier, racine de bruyère, fromages de yak, friandises pour chiens ou chats, herbes à chat, jouets à mâcher. Différentes tailles disponibles Plusieurs types de conditionnements proposés Livraison rapide et soignée en Europe Possibilité de marquage sous marque blanche Ces articles conviennent aux chiens et chats. Mâchouiller, c'est bien plus qu'un passe-temps pour",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/62d5c520-1071-11f0-b26b-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/weltcroc-evident-22294633/products/marque-blanche-produits-animaux-36113335",
+          "owner_name": "Weltcroc - Évident",
+          "owner_company_id": "84434977",
+          "owner_slug": "36113335",
+          "sparse_attrs": {
+            "Standort": "HALLENNES-LEZ-HAUBOURDIN",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Distributeur, Grossiste, Fabricant, Fabrication sur mesure"
+          },
+          "fit_points": [
+            "Friandises bois cerf daim olivier racine bruyère"
+          ]
+        },
+        {
+          "company_id": "854856",
+          "name": "Natural Feed Gelenke für Hunde und Katzen",
+          "cpp_url": "https://www.europages.fr/fr/company/inropharm-vet-pharm-produkte-gmbh-co-kg-370038",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c6ba67d3-3f58-4fe6-9836-96a39d6d1e71.png",
+          "city": "Fürstenzell",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1962",
+          "employees_label": "5–9",
+          "roles": [
+            "Grossiste"
+          ],
+          "certificates": [
+            "QS Futtermittelwirtschaft",
+            "DIN EN ISO 9001:2000"
+          ],
+          "pitch": "Complément articulaire avec glucosamine et chondroïtine pour chiens et chats.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "854856",
+          "description": "Complément alimentaire pour chiens et chats pour le soutien des articulations Comme huilé, votre chien ou votre chat retrouve sa mobilité – avec Natural Feed Articulations : La composition des ingrédients actifs éprouvés tels que le glucosamine, le sulfate de chondroïtine, le MSM et le collagène, en association avec des ingrédients naturels provenant de l'églantier, de la moule verte et de la griffe du diable, soutient l'appareil locomoteur de votre animal et stimule la synthèse de collagè",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/d8e50b23-deaa-11ed-b779-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.fr/fr/company/inropharm-vet-pharm-produkte-gmbh-co-kg-370038/products/natural-feed-gelenke-fuer-hunde-und-katzen-28622820",
+          "owner_name": "Inropharm vet. pharm. Produkte GmbH & Co. KG",
+          "owner_company_id": "828527",
+          "owner_slug": "28622820",
+          "sparse_attrs": {
+            "Standort": "Fürstenzell",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1962",
+            "Rollen": "Grossiste"
+          },
+          "fit_points": [
+            "Complément articulaire glucosamine chondroïtine MSM collagène",
+            "Ingrédients naturels églantier moule verte griffe diable"
+          ]
+        },
+        {
+          "company_id": "1158402",
+          "name": "PferdeFreund Tierseife – milde Pflegeseife für die hautfreundliche Ganzkörperreinigung von Pferden und Tieren",
+          "cpp_url": "https://www.europages.fr/fr/company/seifenfabrik-strohmeier-gmbh-125925",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9701d235-d4f3-40ed-a149-7faa6d143a04.png",
+          "city": "Judenburg",
+          "country_code": "AT",
+          "country_name": "Autriche",
+          "response_rate_label": "",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "1947",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricant",
+            "Service"
+          ],
+          "certificates": [],
+          "pitch": "Savon doux PferdeFreund pour nettoyage complet des chevaux.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1158402",
+          "description": "PferdeFreund est un savon doux pour animaux destiné au nettoyage et à l'entretien complet des chevaux et d'autres animaux appropriés. La formule, conçue pour être douce pour la peau, combine nettoyage et soin en un seul produit et convient particulièrement aux utilisateurs qui attachent de l'importance à un nettoyage délicat lors des soins réguliers des animaux. PferdeFreund est disponible en seaux de 1, 5 et 10 litres, couvrant ainsi différentes quantités de consommation, allant du besoin indiv",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/252dc286-d740-11f0-b70d-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.fr/fr/company/seifenfabrik-strohmeier-gmbh-125925/products/pferdefreund-hautfreundliche-tierseife-mit-pflege-und-reinigung-35040985",
+          "owner_name": "Seifenfabrik Strohmeier GmbH",
+          "owner_company_id": "2879294",
+          "owner_slug": "35040985",
+          "sparse_attrs": {
+            "Standort": "Judenburg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1947",
+            "Rollen": "Fabricant, Service"
+          },
+          "fit_points": [
+            "Savon doux nettoyage entretien chevaux autres animaux",
+            "Formats seaux 1, 5, 10 litres"
+          ]
+        },
+        {
+          "company_id": "5070199",
+          "name": "Exner Bio Geruchs- und Fleckenentferner für Katzentoiletten, Nagerkäfige und Terrarien mit Mikroorganismen",
+          "cpp_url": "https://www.europages.fr/fr/company/dr-ing-hans-mosel-gmbh-1815477",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cb963f91-531e-4d01-a598-f1848545dd0d.png",
+          "city": "Schloß Holte-Stukenbrock",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "1932",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Nettoyants microbiologiques Exner Bio éliminant odeurs et taches animalières.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5070199",
+          "description": "Exner Bio propose des désodorisants et des nettoyants spécialisés pour les zones animales telles que les litières pour chats, les cages pour rongeurs et les terrariums. La gamme de produits microbiologiques a été développée pour traiter en profondeur les odeurs désagréables et les salissures, plutôt que de simplement masquer les odeurs avec des parfums. Pour les détaillants, les fournitures pour animaux et d'autres acheteurs professionnels, cela crée un groupe de produits clairement positionné p",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b8e73ea4-a1b1-4132-bd59-04df62c252af.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/dr-ing-hans-mosel-gmbh-1815477/products/exner-bio-geruchs-und-fleckenentferner-fuer-katzentoiletten-nagerkaefige-und-terrarien-mit-mikroorganismen-38762832",
+          "owner_name": "Dr.-Ing. Hans Mosel GmbH",
+          "owner_company_id": "4131310",
+          "owner_slug": "38762832",
+          "sparse_attrs": {
+            "Standort": "Schloß Holte-Stukenbrock",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1932",
+            "Rollen": "Fabricant"
+          },
+          "fit_points": [
+            "Désodorisants nettoyants microbiologiques litières cages terrariums",
+            "Traitement profond odeurs salissures professionnels revendeurs"
+          ]
+        },
+        {
+          "company_id": "1864488",
+          "name": "oreille de porc origine France ou UE - Oreille de porc sans conduit",
+          "cpp_url": "https://www.europages.fr/MVO-DISTRIBUTION/00000003885723-178376001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/96cfd825-0d65-4eb2-b5a7-d4d909b74501.gif",
+          "city": "MIONS",
+          "country_code": "FR",
+          "country_name": "France",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 52,
+          "distribution_area": "International",
+          "distribution_area_label": "",
+          "founding_year": 2004,
+          "employees_label": "1–4",
+          "roles": [
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Oreilles de porc françaises sans conduit pour séchage ou pet food.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1864488",
+          "description": "Pour faire sécher ou peet food",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a63c1980-6cb5-11ef-834c-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/mvo-distribution-22157186/products/oreille-de-porc-origine-france-ou-ue-oreille-de-porc-sans-conduit-35427743",
+          "owner_name": "MVO DISTRIBUTION",
+          "owner_company_id": "2098539",
+          "owner_slug": "35427743",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2de9915d-bdec-4bbd-a552-4c47b67e9985.jpeg",
+              "title": "BOEUF"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9e4fbd52-f589-416f-814d-63351f07b903.jpeg",
+              "title": "Image"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "MIONS",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2004",
+            "Rollen": "Grossiste"
+          },
+          "fit_points": [
+            "Oreilles de porc origine France ou UE",
+            "Matière première séchage production pet food"
+          ]
+        },
+        {
+          "company_id": "5153626",
+          "name": "Pet Coin Plus Kitten Food with Chicken 38% – Complete Dry Kitten Food – 15 kg",
+          "cpp_url": "https://www.europages.fr/fr/company/promax-petfood-diş-ti̇caret-li̇mi̇ted-şi̇rketi̇-22396483",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c9a1fc97-5dfb-44b4-94c0-46087d5a0f95.png",
+          "city": "ADANA",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2014",
+          "employees_label": "100–199",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [
+            "ISO 9001",
+            "ISO 22000",
+            "DIN EN ISO 22716",
+            "ISO 14001",
+            "ISO 9001 / ISO 14001 / ISO 45001"
+          ],
+          "pitch": "Croquettes complètes chatons Pet Coin Plus avec 38% poulet.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5153626",
+          "description": "PET COIN PLUS KITTEN WITH CHICKEN est une nourriture sèche complète pour chatons formulée avec 38 % de protéines animales de poulet déshydratées et 9 % de protéines végétales. Disponible en format de 15 kg, la recette combine des protéines animales, des céréales, des ingrédients végétaux et des nutriments essentiels pour la nutrition des chatons. La formulation contient des graisses animales de poulet (7 %) et de saumon (1 %), ainsi que du blé, du maïs, du riz, des pois, du gluten de maïs et de",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c74dd250-77b2-40a2-847a-7a16c41043a8.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/promax-petfood-di-ticaret-limited-irketi-22396483/products/pet-coin-plus-kitten-food-with-chicken-38-complete-dry-kitten-food-15-kg-38855704",
+          "owner_name": "PROMAX PETFOOD DIŞ TİCARET LİMİTED ŞİRKETİ",
+          "owner_company_id": "152788253",
+          "owner_slug": "38855704",
+          "sparse_attrs": {
+            "Standort": "ADANA",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "2014",
+            "Rollen": "Fabricant"
+          },
+          "fit_points": [
+            "Croquettes chatons poulet déshydraté 38% protéines",
+            "Format 15 kg graisses poulet saumon céréales"
+          ]
+        },
+        {
+          "company_id": "2733205",
+          "name": "Friskies Deli Bon mit Rind | Weicher Hundesnack zur Belohnung | Ohne künstliche Farbstoffe | Purina",
+          "cpp_url": "https://www.europages.fr/fr/company/vovan-global-gmbh-22359804",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6e37b029-b0cd-4ed8-80f0-48639703e381.png",
+          "city": "Bergisch Gladbach",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2020",
+          "employees_label": "10–19",
+          "roles": [
+            "Grossiste",
+            "Fabricant",
+            "Distributeur",
+            "Fabrication sur mesure"
+          ],
+          "certificates": [],
+          "pitch": "Friandises tendres Friskies Deli Bon au bœuf sans colorants artificiels.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2733205",
+          "description": "Friskies Deli Bon au bœuf est une friandise pour chien savoureuse et tendre qui allie parfaitement plaisir et récompense. Les cubes de friandise juteux au bœuf ont été spécialement conçus pour gâter les chiens au quotidien – que ce soit comme récompense d'entraînement, petite attention entre les repas ou simplement comme signe d'affection. La texture douce rend Deli Bon particulièrement facile à mâcher et convient aux chiens de tous âges. Chaque bouchée est aromatique, riche et agréablement dou",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/79ab5cb0-f7d9-11f0-a4e2-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.fr/fr/company/vovan-global-gmbh-22359804/products/friskies-deli-bon-mit-rind-weicher-hundesnack-zur-belohnung-ohne-k-nstliche-farb-36515150",
+          "owner_name": "VOVAN Global GmbH",
+          "owner_company_id": "142675220",
+          "owner_slug": "36515150",
+          "sparse_attrs": {
+            "Standort": "Bergisch Gladbach",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2020",
+            "Rollen": "Grossiste, Fabricant, Distributeur, Fabrication sur mesure"
+          },
+          "fit_points": [
+            "Friandise tendre bœuf récompense entraînement quotidien",
+            "Texture douce adaptée tous âges chiens"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "2335002",
+            "name": "Futtermittel und Futtermittelzusatzstoffe für Haustiere",
+            "paid": true,
+            "owner_company_id": "14325",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/36c339a1-dc83-45fc-9a9c-a1d3c290c7af.png",
+            "cpp_url": "https://www.europages.fr/fr/company/chem2market-gmbh-1753780",
+            "pdp_url": "https://www.europages.fr/fr/company/chem2market-gmbh-1753780/products/futtermittel-und-futtermittelzusatzstoffe-fuer-haustiere-36142724"
+          },
+          {
+            "company_id": "1483798",
+            "name": "Produzione di grasso di maiale per mangimi animali",
+            "paid": true,
+            "owner_company_id": "2389147",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4f3fbbc4-46ab-48f2-92fe-8aea7812a22f.png",
+            "cpp_url": "https://www.europages.fr/DIGIMA/SEAC001858817-001.html",
+            "pdp_url": "https://www.europages.fr/fr/company/di-gi-ma-20238988/products/produzione-di-grasso-di-maiale-per-mangimi-animali-35705595"
+          },
+          {
+            "company_id": "2328546",
+            "name": "Tiernahrung & Futtermittel",
+            "paid": true,
+            "owner_company_id": "4802725",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/25940f3f-c600-48cd-bf44-5868ac385dfd.png",
+            "cpp_url": "https://www.europages.fr/fr/company/prinova-germany-gmbh-1917075",
+            "pdp_url": "https://www.europages.fr/fr/company/prinova-germany-gmbh-1917075/products/tiernahrung-futtermittel-36139323"
+          }
+        ],
+        "seats": [
+          "2335002",
+          "1483798",
+          "2328546"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nom",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Fournisseur",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Type de fournisseur",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Localisation (ville, pays)",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Création",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "2335002",
+            "Name": "Futtermittel und Futtermittelzusatzstoffe für Haustiere",
+            "Anbieter": "Chem2Market GmbH",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Grossiste",
+            "Standort": "Hamburg",
+            "Gegründet": "2012"
+          },
+          {
+            "company_id": "1483798",
+            "Name": "Produzione di grasso di maiale per mangimi animali",
+            "Anbieter": "DI.GI.MA.",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Fabricant",
+            "Standort": "Villanterio",
+            "Gegründet": "1950"
+          },
+          {
+            "company_id": "2328546",
+            "Name": "Tiernahrung & Futtermittel",
+            "Anbieter": "Prinova Germany GmbH",
+            "Mitarbeiter": "500–999",
+            "Rollen": "Grossiste",
+            "Standort": "Nürnberg",
+            "Gegründet": "1978"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "2335002",
+            "points": [
+              "Poudres et extraits de plantes, champignons, algues",
+              "Vitamines, minéraux, acides aminés pour animaux"
+            ]
+          },
+          {
+            "company_id": "1483798",
+            "points": [
+              "Graisses animales : saindoux porc, suif bovin",
+              "Approvisionnement industrie pet food secteur Pavia"
+            ]
+          },
+          {
+            "company_id": "2328546",
+            "points": [
+              "Ingrédients certifiés FAMI-QS alimentation animale",
+              "Acides aminés, vitamines santé croissance bien-être"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Besoin de compléments naturels pour la mobilité articulaire des animaux",
+          "company_id": "854856",
+          "name": "Natural Feed Gelenke für Hunde und Katzen",
+          "url": "https://www.europages.fr/fr/company/inropharm-vet-pharm-produkte-gmbh-co-kg-370038",
+          "points": [
+            "Stimule la synthèse de collagène",
+            "Soutient l'appareil locomoteur"
+          ]
+        },
+        {
+          "if": "Recherche d'ingrédients bruts certifiés FAMI-QS pour fabrication maison",
+          "company_id": "2328546",
+          "name": "Tiernahrung & Futtermittel",
+          "url": "https://www.europages.fr/fr/company/prinova-germany-gmbh-1917075",
+          "points": [
+            "Certification FAMI-QS stricte",
+            "Adapté production animale"
+          ]
+        },
+        {
+          "if": "Solution biologique pour éliminer les odeurs tenaces des cages",
+          "company_id": "5070199",
+          "name": "Exner Bio Geruchs- und Fleckenentferner für Katzentoiletten, Nagerkäfige und Terrarien mit Mikroorganismen",
+          "url": "https://www.europages.fr/fr/company/dr-ing-hans-mosel-gmbh-1815477",
+          "points": [
+            "Action micro-organismes en profondeur",
+            "Positionnement professionnel revendeurs"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quels types d'ingrédients sont utilisés dans les additifs alimentaires présentés ?",
+          "a": "Les additifs incluent des poudres et extraits de plantes, de champignons et d'algues, ainsi que des vitamines, minéraux et acides aminés."
+        },
+        {
+          "q": "Pour quels animaux de production ou de compagnie les ingrédients certifiés FAMI-QS sont-ils adaptés ?",
+          "a": "Ces ingrédients soutiennent la santé, la croissance et le bien-être aussi bien des animaux de compagnie que des animaux de production."
+        },
+        {
+          "q": "Quelles tailles de conditionnement sont disponibles pour le savon pour chevaux ?",
+          "a": "Le produit est disponible en seaux de 1, 5 et 10 litres pour couvrir différents volumes de consommation."
+        },
+        {
+          "q": "Comment fonctionne le désodorisant biologique pour les litières ?",
+          "a": "Il traite en profondeur les odeurs et les salissures grâce à des micro-organismes, plutôt que de simplement masquer les odeurs avec des parfums."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Complément alimentaire articulaire",
+          "material": "Glucosamine, chondroïtine, MSM, collagène",
+          "ideal": "Soutien locomoteur pour chiens et chats",
+          "anbieter": "Natural Feed Gelenke für Hunde und Katzen",
+          "company_id": "854856",
+          "pdp_url": "https://www.europages.fr/fr/company/inropharm-vet-pharm-produkte-gmbh-co-kg-370038/products/natural-feed-gelenke-fuer-hunde-und-katzen-28622820"
+        },
+        {
+          "typ": "Graisse animale pour pet food",
+          "material": "Saindoux de porc, suif de bœuf",
+          "ideal": "Fabrication d'aliments équilibrés pour animaux",
+          "anbieter": "Produzione di grasso di maiale per mangimi animali",
+          "company_id": "1483798",
+          "pdp_url": "https://www.europages.fr/fr/company/di-gi-ma-20238988/products/produzione-di-grasso-di-maiale-per-mangimi-animali-35705595"
+        },
+        {
+          "typ": "Friandise naturelle",
+          "material": "Bois de cerf, racine de bruyère, fromage de yak",
+          "ideal": "Mastication pour chiens et chats",
+          "anbieter": "Friandises pour chiens avec bois de cerf et racine de bruyère",
+          "company_id": "2281177",
+          "pdp_url": "https://www.europages.fr/fr/company/weltcroc-evident-22294633/products/marque-blanche-produits-animaux-36113335"
+        },
+        {
+          "typ": "Nettoyant biologique",
+          "material": "Micro-organismes",
+          "ideal": "Désodorisation de litières et cages",
+          "anbieter": "Exner Bio Geruchs- und Fleckenentferner für Katzentoiletten, Nagerkäfige und Terrarien mit Mikroorganismen",
+          "company_id": "5070199",
+          "pdp_url": "https://www.europages.fr/fr/company/dr-ing-hans-mosel-gmbh-1815477/products/exner-bio-geruchs-und-fleckenentferner-fuer-katzentoiletten-nagerkaefige-und-terrarien-mit-mikroorganismen-38762832"
+        },
+        {
+          "typ": "Aliment sec complet",
+          "material": "Poulet déshydraté, céréales, légumes",
+          "ideal": "Nutrition des chatons",
+          "anbieter": "Pet Coin Plus Kitten Food with Chicken 38% – Complete Dry Kitten Food – 15 kg",
+          "company_id": "5153626",
+          "pdp_url": "https://www.europages.fr/fr/company/promax-petfood-di-ticaret-limited-irketi-22396483/products/pet-coin-plus-kitten-food-with-chicken-38-complete-dry-kitten-food-15-kg-38855704"
+        },
+        {
+          "typ": "Savon d'entretien",
+          "material": "Formule douce pour la peau",
+          "ideal": "Toilettage des chevaux et autres animaux",
+          "anbieter": "PferdeFreund Tierseife – milde Pflegeseife für die hautfreundliche Ganzkörperreinigung von Pferden und Tieren",
+          "company_id": "1158402",
+          "pdp_url": "https://www.europages.fr/fr/company/seifenfabrik-strohmeier-gmbh-125925/products/pferdefreund-hautfreundliche-tierseife-mit-pflege-und-reinigung-35040985"
+        }
+      ],
+      "norms": {
+        "intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "items": [
+          "Bio-Zertifikat",
+          "DIN EN ISO 22716",
+          "DIN EN ISO 9001:2000",
+          "DIN EN ISO 9001:2015",
+          "HACCP",
+          "ISO 14001",
+          "ISO 22000",
+          "ISO 9001",
+          "ISO 9001 / ISO 14001 / ISO 45001",
+          "QS Futtermittelwirtschaft"
+        ]
+      },
+      "portfolio": [
+        {
+          "company_id": "1864488",
+          "name": "oreille de porc origine France ou UE - Oreille de porc sans conduit",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2de9915d-bdec-4bbd-a552-4c47b67e9985.jpeg",
+          "title": "BOEUF",
+          "cpp_url": "https://www.europages.fr/MVO-DISTRIBUTION/00000003885723-178376001.html"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparaison détaillée",
+        "nav_overview": "Aperçu Top 10",
+        "nav_scenario": "Fournisseurs adaptés",
+        "nav_faq": "FAQ & demande",
+        "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+        "norms_intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "no_data": "n. d.",
+        "col_fit": "Points forts"
+      },
+      "nav": [
+        "Comparaison détaillée",
+        "Aperçu Top 10",
+        "Fournisseurs adaptés",
+        "FAQ & demande"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.fr",
+        "lang": "fr",
+        "topic": "Deuerer Pet Care & Pet Food in France",
+        "slug": "deuerer-pet-care-pet-food-in-france",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.fr/fr/bestproduct/deuerer-pet-care-pet-food-in-france",
+        "og_title": "Deuerer Pet Care & Pet Food en France : fournisseurs B2B",
+        "og_description": "Comparez les offres de Deuerer Pet Care & Pet Food. Trouvez des produits de soin naturels et ingrédients d'origine UE pour vos besoins professionnels.",
+        "og_type": "website",
+        "og_url": "https://www.europages.fr/fr/bestproduct/deuerer-pet-care-pet-food-in-france",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quels types d'ingrédients sont utilisés dans les additifs alimentaires présentés ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les additifs incluent des poudres et extraits de plantes, de champignons et d'algues, ainsi que des vitamines, minéraux et acides aminés."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Pour quels animaux de production ou de compagnie les ingrédients certifiés FAMI-QS sont-ils adaptés ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ces ingrédients soutiennent la santé, la croissance et le bien-être aussi bien des animaux de compagnie que des animaux de production."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quelles tailles de conditionnement sont disponibles pour le savon pour chevaux ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Le produit est disponible en seaux de 1, 5 et 10 litres pour couvrir différents volumes de consommation."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment fonctionne le désodorisant biologique pour les litières ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Il traite en profondeur les odeurs et les salissures grâce à des micro-organismes, plutôt que de simplement masquer les odeurs avec des parfums."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Futtermittel und Futtermittelzusatzstoffe für Haustiere",
+                "url": "https://www.europages.fr/fr/company/chem2market-gmbh-1753780"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Produzione di grasso di maiale per mangimi animali",
+                "url": "https://www.europages.fr/DIGIMA/SEAC001858817-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Tiernahrung & Futtermittel",
+                "url": "https://www.europages.fr/fr/company/prinova-germany-gmbh-1917075"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Friandises pour chiens avec bois de cerf et racine de bruyère",
+                "url": "https://www.europages.fr/fr/company/weltcroc-evident-22294633"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Natural Feed Gelenke für Hunde und Katzen",
+                "url": "https://www.europages.fr/fr/company/inropharm-vet-pharm-produkte-gmbh-co-kg-370038"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "PferdeFreund Tierseife – milde Pflegeseife für die hautfreundliche Ganzkörperreinigung von Pferden und Tieren",
+                "url": "https://www.europages.fr/fr/company/seifenfabrik-strohmeier-gmbh-125925"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Exner Bio Geruchs- und Fleckenentferner für Katzentoiletten, Nagerkäfige und Terrarien mit Mikroorganismen",
+                "url": "https://www.europages.fr/fr/company/dr-ing-hans-mosel-gmbh-1815477"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "oreille de porc origine France ou UE - Oreille de porc sans conduit",
+                "url": "https://www.europages.fr/MVO-DISTRIBUTION/00000003885723-178376001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Pet Coin Plus Kitten Food with Chicken 38% – Complete Dry Kitten Food – 15 kg",
+                "url": "https://www.europages.fr/fr/company/promax-petfood-diş-ti̇caret-li̇mi̇ted-şi̇rketi̇-22396483"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Friskies Deli Bon mit Rind | Weicher Hundesnack zur Belohnung | Ohne künstliche Farbstoffe | Purina",
+                "url": "https://www.europages.fr/fr/company/vovan-global-gmbh-22359804"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.europages.fr"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Deuerer Pet Care & Pet Food in France",
+                "item": "https://www.europages.fr/fr/bestproduct/deuerer-pet-care-pet-food-in-france"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Accueil",
+            "url": "https://www.europages.fr"
+          },
+          {
+            "name": "Deuerer Pet Care & Pet Food in France",
+            "url": ""
+          }
+        ],
+        "title": "Deuerer Pet Care & Pet Food en France : Fournisseurs B2B",
+        "description": "Comparez les fournisseurs de Deuerer Pet Care & Pet Food en France. Trouvez des produits de soin naturels et des ingrédients comme l'oreille de porc.",
+        "h1": "Deuerer Pet Care & Pet Food en France"
+      },
+      "products": [
+        {
+          "auction_id": "2335002",
+          "name": "Futtermittel und Futtermittelzusatzstoffe für Haustiere",
+          "pdp_url": "https://www.europages.fr/fr/company/chem2market-gmbh-1753780/products/futtermittel-und-futtermittelzusatzstoffe-fuer-haustiere-36142724",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0658acd8-5354-11f1-996b-0a58a9feac02.jpeg",
+          "owner_company_id": "14325",
+          "owner_name": "Chem2Market GmbH",
+          "owner_slug": "36142724",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Poudres et extraits de plantes, champignons, algues",
+            "Vitamines, minéraux, acides aminés pour animaux"
+          ],
+          "pitch": "Poudres végétales, algues et minéraux pour additifs pet food.",
+          "sparse_attrs": {
+            "Standort": "Hamburg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2012",
+            "Rollen": "Grossiste"
+          }
+        },
+        {
+          "auction_id": "1483798",
+          "name": "Produzione di grasso di maiale per mangimi animali",
+          "pdp_url": "https://www.europages.fr/fr/company/di-gi-ma-20238988/products/produzione-di-grasso-di-maiale-per-mangimi-animali-35705595",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/65fab1ac-9da9-11ef-8740-0a58a9feac02.jpeg",
+          "owner_company_id": "2389147",
+          "owner_name": "DI.GI.MA.",
+          "owner_slug": "35705595",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Graisses animales : saindoux porc, suif bovin",
+            "Approvisionnement industrie pet food secteur Pavia"
+          ],
+          "pitch": "Graisses animales de qualité à Pavia pour l'industrie pet food.",
+          "sparse_attrs": {
+            "Standort": "Villanterio",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1950",
+            "Rollen": "Fabricant"
+          }
+        },
+        {
+          "auction_id": "2328546",
+          "name": "Tiernahrung & Futtermittel",
+          "pdp_url": "https://www.europages.fr/fr/company/prinova-germany-gmbh-1917075/products/tiernahrung-futtermittel-36139323",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/72aff118-21e4-11f0-af9e-0a58a9feac02.webp",
+          "owner_company_id": "4802725",
+          "owner_name": "Prinova Germany GmbH",
+          "owner_slug": "36139323",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Ingrédients certifiés FAMI-QS alimentation animale",
+            "Acides aminés, vitamines santé croissance bien-être"
+          ],
+          "pitch": "Ingrédients certifiés FAMI-QS soutenant la santé animale globale.",
+          "sparse_attrs": {
+            "Standort": "Nürnberg",
+            "Mitarbeiter": "500–999",
+            "Gegründet": "1978",
+            "Rollen": "Grossiste"
+          }
+        },
+        {
+          "auction_id": "2281177",
+          "name": "Friandises pour chiens avec bois de cerf et racine de bruyère",
+          "pdp_url": "https://www.europages.fr/fr/company/weltcroc-evident-22294633/products/marque-blanche-produits-animaux-36113335",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/62d5c520-1071-11f0-b26b-0a58a9feac02.jpeg",
+          "owner_company_id": "84434977",
+          "owner_name": "Weltcroc - Évident",
+          "owner_slug": "36113335",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Friandises bois cerf daim olivier racine bruyère"
+          ],
+          "pitch": "Friandises en vrac ou marque blanche avec bois de cerf.",
+          "sparse_attrs": {
+            "Standort": "HALLENNES-LEZ-HAUBOURDIN",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Distributeur, Grossiste, Fabricant, Fabrication sur mesure"
+          }
+        },
+        {
+          "auction_id": "854856",
+          "name": "Natural Feed Gelenke für Hunde und Katzen",
+          "pdp_url": "https://www.europages.fr/fr/company/inropharm-vet-pharm-produkte-gmbh-co-kg-370038/products/natural-feed-gelenke-fuer-hunde-und-katzen-28622820",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/d8e50b23-deaa-11ed-b779-0a58a9feac02.png",
+          "owner_company_id": "828527",
+          "owner_name": "Inropharm vet. pharm. Produkte GmbH & Co. KG",
+          "owner_slug": "28622820",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Complément articulaire glucosamine chondroïtine MSM collagène",
+            "Ingrédients naturels églantier moule verte griffe diable"
+          ],
+          "pitch": "Complément articulaire avec glucosamine et chondroïtine pour chiens et chats.",
+          "sparse_attrs": {
+            "Standort": "Fürstenzell",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1962",
+            "Rollen": "Grossiste"
+          }
+        },
+        {
+          "auction_id": "1158402",
+          "name": "PferdeFreund Tierseife – milde Pflegeseife für die hautfreundliche Ganzkörperreinigung von Pferden und Tieren",
+          "pdp_url": "https://www.europages.fr/fr/company/seifenfabrik-strohmeier-gmbh-125925/products/pferdefreund-hautfreundliche-tierseife-mit-pflege-und-reinigung-35040985",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/252dc286-d740-11f0-b70d-0a58a9feac02.png",
+          "owner_company_id": "2879294",
+          "owner_name": "Seifenfabrik Strohmeier GmbH",
+          "owner_slug": "35040985",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Savon doux nettoyage entretien chevaux autres animaux",
+            "Formats seaux 1, 5, 10 litres"
+          ],
+          "pitch": "Savon doux PferdeFreund pour nettoyage complet des chevaux.",
+          "sparse_attrs": {
+            "Standort": "Judenburg",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1947",
+            "Rollen": "Fabricant, Service"
+          }
+        },
+        {
+          "auction_id": "5070199",
+          "name": "Exner Bio Geruchs- und Fleckenentferner für Katzentoiletten, Nagerkäfige und Terrarien mit Mikroorganismen",
+          "pdp_url": "https://www.europages.fr/fr/company/dr-ing-hans-mosel-gmbh-1815477/products/exner-bio-geruchs-und-fleckenentferner-fuer-katzentoiletten-nagerkaefige-und-terrarien-mit-mikroorganismen-38762832",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b8e73ea4-a1b1-4132-bd59-04df62c252af.jpeg",
+          "owner_company_id": "4131310",
+          "owner_name": "Dr.-Ing. Hans Mosel GmbH",
+          "owner_slug": "38762832",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Désodorisants nettoyants microbiologiques litières cages terrariums",
+            "Traitement profond odeurs salissures professionnels revendeurs"
+          ],
+          "pitch": "Nettoyants microbiologiques Exner Bio éliminant odeurs et taches animalières.",
+          "sparse_attrs": {
+            "Standort": "Schloß Holte-Stukenbrock",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1932",
+            "Rollen": "Fabricant"
+          }
+        },
+        {
+          "auction_id": "1864488",
+          "name": "oreille de porc origine France ou UE - Oreille de porc sans conduit",
+          "pdp_url": "https://www.europages.fr/fr/company/mvo-distribution-22157186/products/oreille-de-porc-origine-france-ou-ue-oreille-de-porc-sans-conduit-35427743",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a63c1980-6cb5-11ef-834c-0a58a9feac02.jpeg",
+          "owner_company_id": "2098539",
+          "owner_name": "MVO DISTRIBUTION",
+          "owner_slug": "35427743",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Oreilles de porc origine France ou UE",
+            "Matière première séchage production pet food"
+          ],
+          "pitch": "Oreilles de porc françaises sans conduit pour séchage ou pet food.",
+          "sparse_attrs": {
+            "Standort": "MIONS",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2004",
+            "Rollen": "Grossiste"
+          }
+        },
+        {
+          "auction_id": "5153626",
+          "name": "Pet Coin Plus Kitten Food with Chicken 38% – Complete Dry Kitten Food – 15 kg",
+          "pdp_url": "https://www.europages.fr/fr/company/promax-petfood-di-ticaret-limited-irketi-22396483/products/pet-coin-plus-kitten-food-with-chicken-38-complete-dry-kitten-food-15-kg-38855704",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/c74dd250-77b2-40a2-847a-7a16c41043a8.jpeg",
+          "owner_company_id": "152788253",
+          "owner_name": "PROMAX PETFOOD DIŞ TİCARET LİMİTED ŞİRKETİ",
+          "owner_slug": "38855704",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Croquettes chatons poulet déshydraté 38% protéines",
+            "Format 15 kg graisses poulet saumon céréales"
+          ],
+          "pitch": "Croquettes complètes chatons Pet Coin Plus avec 38% poulet.",
+          "sparse_attrs": {
+            "Standort": "ADANA",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "2014",
+            "Rollen": "Fabricant"
+          }
+        },
+        {
+          "auction_id": "2733205",
+          "name": "Friskies Deli Bon mit Rind | Weicher Hundesnack zur Belohnung | Ohne künstliche Farbstoffe | Purina",
+          "pdp_url": "https://www.europages.fr/fr/company/vovan-global-gmbh-22359804/products/friskies-deli-bon-mit-rind-weicher-hundesnack-zur-belohnung-ohne-k-nstliche-farb-36515150",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/79ab5cb0-f7d9-11f0-a4e2-0a58a9feac02.jpeg",
+          "owner_company_id": "142675220",
+          "owner_name": "VOVAN Global GmbH",
+          "owner_slug": "36515150",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Friandise tendre bœuf récompense entraînement quotidien",
+            "Texture douce adaptée tous âges chiens"
+          ],
+          "pitch": "Friandises tendres Friskies Deli Bon au bœuf sans colorants artificiels.",
+          "sparse_attrs": {
+            "Standort": "Bergisch Gladbach",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2020",
+            "Rollen": "Grossiste, Fabricant, Distributeur, Fabrication sur mesure"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/fr/bestsupplier/deuerer-pet-care-pet-food-in-france",
+          "name": "Deuerer Pet Care & Pet Food in France",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/tequila-jose-cuervo-reposado",
+          "name": "Tequila Jose Cuervo Reposado",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/eponges-a-recurer.html",
+          "name": "eponges a recurer",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/eponge-a-recurer.html",
+          "name": "eponge a recurer",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/ciseaux-pour-desepaissir.html",
+          "name": "ciseaux pour desepaissir",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/sangles-industrielles-tissees.html",
+          "name": "sangles industrielles tissees",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/graisses-industrielles-raffinees.html",
+          "name": "graisses industrielles raffinees",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/tariere-de-forage.html",
+          "name": "tariere de forage",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/pieces-forgees.html",
+          "name": "pieces forgees",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/machine-a-enveloppes-winkler-dunnebier",
+          "name": "Machine à Enveloppes Winkler & Dunnebier",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/champagne-dom-perignon-prix",
+          "name": "champagne dom perignon prix",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/desinfectant-non-medicinaux.html",
+          "name": "desinfectant non medicinaux",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/ou-faire-reparer-un-sac-en-cuir",
+          "name": "ou faire réparer un sac en cuir",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/verres-depolis.html",
+          "name": "verres depolis",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/cerave-skin-renewing-retinol-serum",
+          "name": "cerave skin renewing retinol serum",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/machines-a-etiqueter-les-bouteilles.html",
+          "name": "machines a etiqueter les bouteilles",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/ebavurer.html",
+          "name": "ebavurer",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/taittinger-brut-reserve",
+          "name": "Taittinger Brut Reserve",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/toles-perforees-decoratives.html",
+          "name": "toles perforees decoratives",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/maison-de-retraite-medicalisee.html",
+          "name": "maison de retraite medicalisee",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/barres-chromees-rectifiees.html",
+          "name": "barres chromees rectifiees",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

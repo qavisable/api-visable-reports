@@ -1,0 +1,890 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 432,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:40 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestsupplier",
+      "slug": "hochtragf-hige-rollst-hle",
+      "topic": "Hochtragfähige Rollstühle",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Hochtragfähige Rollstühle und Mobilitätshilfen für Menschen mit eingeschränkter Bewegungsfähigkeit. Anbieter in Deutschland, Italien, Spanien und der Türkei liefern spezialisierte Lösungen für Alltag, Transport und Therapie.",
+        "summary": "Der Markt für hochtragfähige Rollstühle umfasst Hersteller und Dienstleister aus vier Ländern, die von klassischen Rollstuhlkomponenten bis hin zu komplexen Transfer- und Zugänglichkeitslösungen reichen. Die angebotenen Produkte decken verschiedene Anwendungsbereiche ab, darunter Rollstuhlräder, Strandrollstühle und spezielle Hebesysteme für Pools oder Fahrzeuge. Zertifikate wie DIN EN ISO 13485 und EC-Konformitätserklärungen unterstreichen den Fokus auf medizinische Sicherheit und Qualitätssicherung. Einige Anbieter sind international tätig, während andere regionale Schwerpunkte im Sanitätsbereich setzen."
+      },
+      "entities": [
+        {
+          "company_id": "20022927",
+          "name": "Nova Mobila - eine Marke der V&V Online GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/nova-mobila-eine-marke-der-v-v-online-gmbh-20022927",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e7ff8832-ec93-40dc-8184-2be6b4007bc1.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Webshop für Rollstühle, Rollatoren und weitere Reha-Hilfsmittel.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Nova Mobila – Ihr Spezialist für Reha und Mobilität mit Rollatoren, Rollstühlen uvm. Nova Mobila - Mobilität neu erleben Ihr Webshop für hochwertige Reha- und Sanitätsprodukte. Unser Online-Sortiment umfasst vielseitige Produkte und Hilfsmittel für Mobilität im Alltag. Hierfür bieten wir Rollatoren, Rollstühle, Hilfsmittel für Körperpflege und Hygiene, Aufstehsessel und mehr. Wir setzen dabei auf namhafte Hersteller wie Besco Medical, Mobility Plus oder MPB Pieper, um Ihnen optimale Qualität und passendes Zubehör anbieten zu können. Bei Nova Mobila steht der Kunde im Fokus. Wir beraten Sie",
+          "homepage": "",
+          "fit_points": [
+            "Reha- und Sanitätsprodukte für Mobilität",
+            "Namhafte Hersteller wie Besco Medical",
+            "Beratung im Webshop Fokus"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/28bf62fb-89f3-40c2-b030-b90ed7dcc560.jpeg",
+              "title": "Rollstühle"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bcaca650-44cc-4113-97f0-a1749023ecf8.jpeg",
+              "title": "Rollatoren"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8963675e-7d2a-4593-b5fc-dbb74afb9047.jpeg",
+              "title": "Webshop"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/nova-mobila-eine-marke-der-v-v-online-gmbh-20022927"
+        },
+        {
+          "company_id": "547294",
+          "name": "ASCO Adolf Suermann KG",
+          "cpp_url": "https://www.wlw.de/de/firma/asco-adolf-suermann-kg-547294",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2f8dff28-f650-49f2-aef1-60553f22c1fc.jpeg",
+          "city": "Freigericht",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.14,
+          "response_rate_label": "14 %",
+          "response_time": "48–72 Stunden",
+          "response_time_label": "48–72 Stunden",
+          "product_count": 137,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1930,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "REACH"
+          ],
+          "pitch": "Spezialist für Räder, Rollen und Rollstuhlreifen in Edelstahl.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Räder und Rollen, Lenkrollen, Bockrollen, Rollen aus Edelstahl, Apparaterollen, Schwerlastrollen, Möbelrollen, Torrollen, Seilrollen, Krankenbettrollen, Rollstuhlreifen, Rollstuhlräder, Tragrollen.. Das ASCO Apparaterollen Programm umfasst mehrere Serien, die in den gängigen Radgrößen, Radausführungen und Befestigungen zur Verfügung stehen. Edelstahlrollen, Lenkrollen und Bockrollen in verchromtem und vergoldetem Finish sind ebenso lieferbar wie Doppelrollen und elektrisch-leitfähige Versionen. Darüber hinaus bieten wir Krankenbettenrollen mit integrierter Schaltmechanik auf dem aktuellen Stand der Technik in innovativem und funktionalem Design. Noch designbetonter als die Kunststoff – Apparaterollen ist die bunte Vielfalt an Formen, Farben und verwendeten Materialien des ASCO Möbelrollen Programms. Die meisten ASCO Möbelrollen sind mit den in diesem Segment üblichen Befestigungen lieferbar.",
+          "homepage": "http://www.asco-rollen.de/",
+          "fit_points": [
+            "Edelstahlrollen in verchromtem Finish",
+            "Elektrisch-leitfähige Rollen-Versionen verfügbar",
+            "Krankenbettrollen mit integrierter Schaltmechanik"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f4735d14-2d8a-43b5-ade7-02175a92b57d.jpeg",
+              "title": "Edelstahl-Lenkrolle"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8d5cb3e1-ce4f-4c9c-9361-7000cf4e0d53.jpeg",
+              "title": "Apparate-Lenkrolle"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/74f2bd49-cad2-416f-8c66-c6ee399c17a9.jpeg",
+              "title": "Schwerlast-Doppelrolle"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1bfae256-ed8d-4e4b-9fee-7081c8fa09a4.jpeg",
+              "title": "Hubwagenrolle"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/asco-adolf-suermann-kg-547294"
+        },
+        {
+          "company_id": "1050913",
+          "name": "TAXI Werner",
+          "cpp_url": "https://www.wlw.de/de/firma/taxi-werner-1050913",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ce55d442-6780-42eb-a5fb-294161cc5c7e.jpeg",
+          "city": "Calbe",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 3,
+          "distribution_area": "Regional",
+          "distribution_area_label": "Regional",
+          "employees_label": "1–4",
+          "roles": [
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "Rollstuhltaxen mit Fahrzeugen für einen Rollstuhl plus Passagiere.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Taxenfahrten. Flughafentransfer, Einkaufsfahrten, Gruppenfahrten, Boten- und Kurierfahrten, Krankenfahrten. Rollstuhltaxen. Wir sind ein erfolgreiches Unternehmen in dritter Generation. Das Unternehmen unterhält folgenden Fuhrpark: - 1 PKW Citroen Kombi - 1 PKW Mercedes - 1 VW Caddy bis 4 Pers oder 1 Rollstuhl +1 Pers. - 1 VW Caddy bis 6 Pers. - 1 Citroen bis 7 Personen oder 1 Rollstuhl +4 Pers - 1 Kleinbus Caravelle bis 8 Pers Wir bieten unseren Kunden eine umfassende Beratung bei allen Transportleistungen, unterstützen bei Einholung der Genehmigung für alle Krankentransporte, übernehmen die Abrechnung bei allen Krankenkassen. Haben Sie weitere Fragen, dann rufen Sie uns an. Wir beraten Sie gern. Wir würden uns freuen mit Ihnen zusammenarbeiten zu dürfen. Unser Unternehmen ist Vertragspartner aller Krankenkassen. - Durchführung von Krankentransportfahrten sitzend - Fahrten zur Dialyse, Strahlentherapie, Chemotherapie - Serienfahrten zu allen Tageskliniken - Einweisungs- und Entlassungsfahrten - Ambulante Krankentransportfahrten - Rollstuhlfahrten - Disco-Fahrten - Fifty-Fifty - Transferfahrten zu allen Flughäfen - Vertragspartner aller Reisebüros der Stadt Calbe - Stadtfahrten, Ausflugfahrten - Familienfahrten bis 8 Personen - Schülerverkehr - Kurierfahrten",
+          "homepage": "http://www.taxi-werner-calbe.de/",
+          "fit_points": [
+            "Rollstuhltaxen für Transportleistungen",
+            "Unterstützung bei Krankentransport-Genehmigungen",
+            "Flughafen- und Einkaufsfahrten möglich"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/60a99317-e585-4396-adc0-4611cfc88e85.jpeg",
+              "title": "Büro"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cb7ad64c-8443-4f94-9de9-da63e9720c72.jpeg",
+              "title": "Fuhrpark"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5d62d74a-0b22-4748-b297-49f04b61ecd4.jpeg",
+              "title": "Fuhrpark"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5fad9bb1-520c-4bce-8410-3b1145760126.jpeg",
+              "title": "Fuhrpark"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/taxi-werner-1050913"
+        },
+        {
+          "company_id": "1555392",
+          "name": "ATS ALLESTIMENTI TECNOLOGICI SPECIALI",
+          "cpp_url": "https://www.wlw.de/de/firma/ats-allestimenti-tecnologici-speciali-1555392",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cd5cb110-3bd4-42c0-b7de-d886a54a6d6e.jpeg",
+          "city": "Latina",
+          "country_code": "IT",
+          "country_name": "Italien",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "employees_label": "",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Handwerklich hergestellte Sonderfahrzeuge für Mobilitätsanforderungen.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "ATS Allestimenti Tecnologici Speciali ist ein ständig wachsendes Unternehmen, das seit mehreren Jahren im Bereich der Fahrzeugausstattungen tätig ist, um jede Mobilitätsanforderung zu erfüllen. In seinen Ausstattungen vereint es technologische Innovation mit der Meisterschaft traditioneller handwerklicher Produktion. ATS stellt Fahrzeuge für die Arbeit her, insbesondere spezielle Fahrzeuge unterschiedlicher Art wie: Sanitätsfahrzeuge, Tiertransporter, mobile Büros, Fahrzeuge für den Straßenrettungsdienst, Fahrzeuge für den Zivilschutz usw. Wir liefern und installieren Anhängerkupplungen und Anhänger verschiedener Typen und Modelle. Was den Transport von Menschen mit Behinderungen betrifft, bieten wir Lösungen für Fahrzeuge mit Hebebühnen und individuell angepassten Niederflurplattformen an, basierend auf den Bedürfnissen des Kunden, um maximalen Komfort zu gewährleisten. ATS bietet außerdem eine Reihe von Steuergeräten für Personen mit eingeschränkter motorischer Fähigkeit an, die mit jedem Fahrzeugmodell kompatibel sind.",
+          "homepage": "http://www.atsallestimentiveicoli.com/",
+          "fit_points": [
+            "Handwerkliche Fahrzeugausstattungen mit Innovation",
+            "Sanitätsfahrzeuge und mobile Büros",
+            "Installation von Anhängerkupplungen"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/ats-allestimenti-tecnologici-speciali-1555392"
+        },
+        {
+          "company_id": "673185",
+          "name": "TGR SRL",
+          "cpp_url": "https://www.wlw.de/de/firma/tgr-srl-673185",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/db5e4c7e-9791-4b55-b30c-db34ba33f9c9.gif",
+          "city": "Ozzano Emilia",
+          "country_code": "IT",
+          "country_name": "Italien",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1978,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Italienischer Hersteller mobiler Treppenlifte seit über vierzig Jahren.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "TGR ist ein italienisches Unternehmen, das seit über vierzig Jahren mobile Treppenlifte entwirft und produziert, um das Leben von Menschen mit Mobilitätsproblemen zu verbessern und ihnen Unabhängigkeit und Sicherheit überall, auch auf Reisen, zu garantieren. Wir waren das erste Unternehmen, das an der Überwindung von architektonischen Barrieren gearbeitet hat, wobei wir stets besonderes Augenmerk auf die spezifischen Bedürfnisse unserer Kunden gelegt haben, uns verpflichtet haben, die Kosten zu senken und das Leben von Menschen mit Behinderungen und ihren Familien zu erleichtern. Ein besonderes Merkmal von TGR ist der Service für technische Besichtigungen und individuelles Training zur Nutzung. Wir sind außerdem stolz darauf, die Erfinder des ersten Dreirad-Treppenliftes, des originalen Scoiattolo, zu sein, der bekanntesten auf dem Markt, der heute auch mit Joystick am Armlehne und verschiedenen Zubehörteilen erhältlich ist. Dank unseres Vertriebsnetzes stellen wir qualifiziertes Personal zur Verfügung, das die Bedürfnisse jedes Kunden anhört und bewertet und die geeignetste Lösung vorschlägt. Wer für TGR arbeitet, weiß, dass jeder Kunde vor allem eine Person mit spezifischen Bedürfnissen ist, und deshalb entwickelt unser Team neue Lösungen. Genauigkeit, Funktionalität und Sicherheit sind die Werte, die TGR leiten, verfolgt durch den Einsatz modernster Technologien und widerstandsfähiger, raffinierter Materialien. Dieses Engagement hat uns dazu gebracht, der Hersteller von mobilen Treppenliften mit der umfangreichsten Produktpalette auf dem Markt zu werden. Wir sind stolz darauf, über 150.000 Menschen zu danken, die uns ihr Vertrauen geschenkt haben.",
+          "homepage": "https://tgr.it/",
+          "fit_points": [
+            "Mobile Treppenlifte seit über vierzig Jahren",
+            "Überwindung architektonischer Barrieren",
+            "Fokus auf Unabhängigkeit und Sicherheit"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR"
+          },
+          "pdp_url": "https://www.wlw.de/de/firma/tgr-srl-673185"
+        },
+        {
+          "company_id": "99664399",
+          "name": "NARTLIFT DISABLED PERSON AND ELDERLY ELEVATORS INC.",
+          "cpp_url": "https://www.wlw.de/de/firma/nartlift-disabled-person-and-elderly-elevators-inc-99664399",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ff11c997-7069-4656-a21a-b1bc4df860c0.png",
+          "city": "MANISA",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2013,
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller",
+            "Großhändler",
+            "kundenindividuelle Fertigung"
+          ],
+          "certificates": [
+            "EC-Declaration of Conformity",
+            "BS EN ISO 9001:2015",
+            "DIN EN ISO 13485",
+            "EAC",
+            "2006/42/CE"
+          ],
+          "pitch": "Maßgeschneiderte Zugänglichkeitslösungen für Gebäude und Pools seit 2013.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Nart Access wurde 2013 in Manisa gegründet und hat sich auf die Bereitstellung von Mobilitäts- und Zugänglichkeitslösungen für Menschen mit körperlichen Einschränkungen spezialisiert. Unsere Mission ist es, die Unabhängigkeit und Lebensqualität zu verbessern, indem wir maßgeschneiderte Lösungen für Herausforderungen wie Treppensteigen, Zugang zu Gebäuden oder Räumen und Zugänglichkeit zu Pools und Meeren anbieten, sowohl für Einzelpersonen als auch für deren Betreuer. Seit 2016 ist Nart Access ein Pionier auf diesem Gebiet und kombiniert Innovation mit Forschung und Entwicklung, um hochmoderne Mobilitätslösungen anzubieten. Als der erste und einzige Hersteller von kabellosen Poolliften in der Türkei führen wir weiterhin die Branche mit Produkten an, die den unabhängigen Zugang in privaten und öffentlichen Räumen erleichtern. Unser Produktangebot umfasst: • Nart Shark Pool Lift (Portable): Eine wiederaufladbare Maschine, die entwickelt wurde, um Personen sicher von ihrem Rollstuhl in den Pool zu transferieren. • Nart Elevated Pool Lift (Fixed): Das sicherste und zuverlässigste Transfergerät für Menschen mit Mobilitätsproblemen, um Zugang zu Pools zu erhalten. • Nart Pool Lift (Fixed): Bietet behinderten und älteren Menschen sicheren Zugang zu Hydrotherapie-Pools. • Beach Star Wheelchair (Portable): Der ideale Strandrollstuhl für Menschen mit eingeschränkter Mobilität, um sich leicht am Strand zu bewegen. Nart Access bleibt verpflichtet, hochwertige, lokale Fertigung von zugänglichen Geräten für Pools, Strände und mehr zu liefern. Kontaktieren Sie uns für weitere Informationen, wie wir die Zugänglichkeit und Mobilitätslösungen für Ihr Unternehmen oder Ihre Einrichtung verbessern können.",
+          "homepage": "https://www.nartaccess.com/",
+          "fit_points": [
+            "Maßgeschneiderte Zugänglichkeitslösungen",
+            "Treppensteigen und Pool-Zugang",
+            "Innovation durch Forschung und Entwicklung"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, CPT, FOB, CFR, CIF"
+          },
+          "pdp_url": "https://www.wlw.de/de/firma/nartlift-disabled-person-and-elderly-elevators-inc-99664399"
+        },
+        {
+          "company_id": "84545994",
+          "name": "Rampas Portatiles",
+          "cpp_url": "https://www.wlw.de/de/firma/rampas-portatiles-84545994",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f81a608f-a001-46b1-a0e8-62d4e8e5c898.png",
+          "city": "Barcelona",
+          "country_code": "ES",
+          "country_name": "Spanien",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2004,
+          "employees_label": "1–4",
+          "roles": [
+            "Dienstleister",
+            "kundenindividuelle Fertigung",
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Vertrieb von Zugangsrampen führender Marken mit über 20 Jahren Erfahrung.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Bei Rampas Portátiles verfügen wir über mehr als 20 Jahre Erfahrung in der Distribution von Zugangsrampe der führenden Marken und Hersteller weltweit. Wir sind darauf spezialisiert, Produkte anzubieten, die den höchsten Standards in Bezug auf Qualität, Zuverlässigkeit und Sicherheit entsprechen und effektive Lösungen für unsere Kunden garantieren. Engagement für Qualität und Zertifizierung Bei Rampas Portátiles sind wir die Einzigen auf dem Markt, die eine 10-jährige Garantie für das innovative Produkt Roll@Ramp anbieten, was unser Vertrauen in seine Haltbarkeit und Leistung unter Beweis stellt. Darüber hinaus verfügen alle unsere Produkte über eine Mindestgarantie von 2 Jahren für die Qualität des verwendeten Aluminiums. Unsere Produkte sind nach den strengen europäischen und amerikanischen Normen zertifiziert, tragen das CE-Zeichen und wurden in den besten europäischen Laboren getestet, um ihre Wirksamkeit und Sicherheit zu gewährleisten. Fertigung und Design ohne Kompromisse Wir garantieren, dass kein Produkt, das wir vertreiben, in China montiert oder hergestellt wurde. Dies ermöglicht es uns, die strengsten Normen sowohl in Europa als auch in Amerika einzuhalten und die höchste Qualität, Sicherheit und Haltbarkeit unserer Rampen zu gewährleisten. Außergewöhnlicher Service für unsere Kunden Bei Rampas Portátiles überprüfen und bereiten wir jedes Produkt in unseren Einrichtungen vor dem Versand vor, um sicherzustellen, dass alles in einwandfreiem Zustand ankommt. Wir arbeiten mit zuverlässigen Transportagenturen zusammen, um schnelle Lieferungen zu garantieren.",
+          "homepage": "https://www.rampastelescopicas.es/",
+          "fit_points": [
+            "Distribution internationaler Zugangsrampen-Marken",
+            "Zehnjährige Garantie auf Roll@Ramp",
+            "Spezialisierung auf Qualität und Zuverlässigkeit"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/rampas-portatiles-84545994"
+        },
+        {
+          "company_id": "1192515",
+          "name": "TheraMedical GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/theramedical-gmbh-1192515",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/052cb68b-cb08-436b-b318-1f8c0aea85ce.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Anbieter von Rampen, Sitzkissen und speziellem Rollstuhlzubehör.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Therapietische, Aluminiumrampen, Kunststofframpen, Speichenschutz, Sitzkissen, Schlupfsäcke, Rollstuhlzubehör und Badelifter.",
+          "homepage": "",
+          "fit_points": [
+            "Aluminium- und Kunststofframpen",
+            "Badelifter und Sitzkissen",
+            "Umfassendes Rollstuhlzubehör"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/theramedical-gmbh-1192515"
+        },
+        {
+          "company_id": "22305693",
+          "name": "careplus Fenkart & Grabher GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/careplus-fenkart-grabher-gmbh-22305693",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8d576211-8a35-4799-8d0d-15d8e3ba42f8.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Vermietung und Verkauf von Hilfsmitteln mit 24-Stunden-Lieferung im Ländle.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Alles für ein langes und selbst bestimmtes Leben zuhause. Unser Know-How bringt Freude und Lebensqualität ins Alter in den eigenen vier Wänden. Gerne liefern wie ihnen die Artikel zum probieren im Ländle nach Hause. Vermietung oder Verkauf sowie Rückkauf oder auch Förderungen über die Kassen. Wir informieren Sie gerne Wir liefern Mietprodukte innerhalb von 24 Stunden! Wohnen: Vom Komfortbett bis zum Pflegebett über bequeme Aufstehsessel auch komplette altersgerechte Umbauten Mobilität: Alles für Ihre Mobilität. Damit Sie in Ihrem Ort mobil bleiben. Testen sie Gratis die Fahrzeuge bei ihnen",
+          "homepage": "",
+          "fit_points": [
+            "Vermietung und Verkauf von Hilfsmitteln",
+            "Kostenlose Testfahrten vor Ort",
+            "Komplette altersgerechte Umbauten"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/careplus-fenkart-grabher-gmbh-22305693"
+        },
+        {
+          "company_id": "1108835",
+          "name": "Mayer & Rexing Sanitätshaus Ludwigshafen am Rhein",
+          "cpp_url": "https://www.wlw.de/de/firma/mayer-rexing-sanit-tshaus-ludwigshafen-am-rhein-1108835",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c881968d-bf76-483f-a53a-66cad882a2cc.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Sanitätshaus mit Orthopädietechnik und Rehabilitationstherapien in Ludwigshafen.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Wir bieten Orthopädietechnik, Kompressionsstrümpfe, Brustprothetik, Bandagen und Fußeinlagen an. Des Weiteren übernehmen wir die Sportversorgung und führen verschiedene Rehabilitationstherapien durch.",
+          "homepage": "",
+          "fit_points": [
+            "Orthopädietechnik und Rehabilitationstherapien",
+            "Sportversorgung und Bandagen",
+            "Fußeinlagen und Kompressionsstrümpfe"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/mayer-rexing-sanit-tshaus-ludwigshafen-am-rhein-1108835"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "547294",
+            "name": "ASCO Adolf Suermann KG",
+            "paid": true,
+            "owner_company_id": "547294",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2f8dff28-f650-49f2-aef1-60553f22c1fc.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/asco-adolf-suermann-kg-547294"
+          },
+          {
+            "company_id": "1050913",
+            "name": "TAXI Werner",
+            "paid": true,
+            "owner_company_id": "4606107",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ce55d442-6780-42eb-a5fb-294161cc5c7e.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/taxi-werner-1050913"
+          },
+          {
+            "company_id": "1555392",
+            "name": "ATS ALLESTIMENTI TECNOLOGICI SPECIALI",
+            "paid": true,
+            "owner_company_id": "2908036",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cd5cb110-3bd4-42c0-b7de-d886a54a6d6e.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/ats-allestimenti-tecnologici-speciali-1555392"
+          }
+        ],
+        "seats": [
+          "547294",
+          "1050913",
+          "1555392"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Zertifikate",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Antwortquote (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Antwortzeit (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produkte",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Liefergebiet",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "547294",
+            "Name": "ASCO Adolf Suermann KG",
+            "Standort (Ort, Land)": "Freigericht, Deutschland",
+            "Zertifikate": [
+              "REACH"
+            ],
+            "Antwortquote": "14 %",
+            "Antwortzeit": "48–72 Stunden",
+            "Produkte": 137,
+            "Liefergebiet": "International",
+            "Gegründet": 1930,
+            "Rollen": [
+              "Hersteller"
+            ]
+          },
+          {
+            "company_id": "1050913",
+            "Name": "TAXI Werner",
+            "Standort (Ort, Land)": "Calbe, Deutschland",
+            "Zertifikate": [],
+            "Produkte": 3,
+            "Liefergebiet": "Regional",
+            "Rollen": [
+              "Dienstleister"
+            ]
+          },
+          {
+            "company_id": "1555392",
+            "Name": "ATS ALLESTIMENTI TECNOLOGICI SPECIALI",
+            "Standort (Ort, Land)": "Latina, Italien",
+            "Zertifikate": [],
+            "Liefergebiet": "National",
+            "Rollen": [
+              "Hersteller"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "547294",
+            "points": [
+              "Edelstahlrollen in verchromtem Finish",
+              "Elektrisch-leitfähige Rollen-Versionen verfügbar",
+              "Krankenbettrollen mit integrierter Schaltmechanik"
+            ]
+          },
+          {
+            "company_id": "1050913",
+            "points": [
+              "Rollstuhltaxen für Transportleistungen",
+              "Unterstützung bei Krankentransport-Genehmigungen",
+              "Flughafen- und Einkaufsfahrten möglich"
+            ]
+          },
+          {
+            "company_id": "1555392",
+            "points": [
+              "Handwerkliche Fahrzeugausstattungen mit Innovation",
+              "Sanitätsfahrzeuge und mobile Büros",
+              "Installation von Anhängerkupplungen"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Hochtragfähige Rollstühle für den täglichen Transport",
+          "company_id": "1050913",
+          "name": "TAXI Werner",
+          "url": "https://www.wlw.de/de/firma/taxi-werner-1050913",
+          "points": [
+            "VW Caddy für einen Rollstuhl plus vier Personen",
+            "Citroen Platz für Rollstuhl und vier Passagiere"
+          ]
+        },
+        {
+          "if": "Robuste Rollen für schwere Lasten im Alltag",
+          "company_id": "547294",
+          "name": "ASCO Adolf Suermann KG",
+          "url": "https://www.wlw.de/de/firma/asco-adolf-suermann-kg-547294",
+          "points": [
+            "Schwerlastrollen in verschiedenen Radgrößen verfügbar",
+            "Apparaterollen mit verchromtem Finish lieferbar"
+          ]
+        },
+        {
+          "if": "Mobilitätshilfen für Körperpflege und Hygiene",
+          "company_id": "20022927",
+          "name": "Nova Mobila - eine Marke der V&V Online GmbH",
+          "url": "https://www.wlw.de/de/firma/nova-mobila-eine-marke-der-v-v-online-gmbh-20022927",
+          "points": [
+            "Hilfsmittel für Körperpflege im Sortiment",
+            "Aufstehsessel zur Unterstützung im Alltag"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Zertifikate haben die Anbieter?",
+          "a": "vitafill GmbH weist 7 Zertifikate auf, darunter HACCP, Bio-Zertifizierung, Bio-Siegel."
+        },
+        {
+          "q": "Welche Anbieter haben die höchste Antwortquote?",
+          "a": "Bergner-Kunststoffprofile GmbH hat eine Antwortquote von 33 %."
+        },
+        {
+          "q": "Woher kommen die Anbieter?",
+          "a": "Die Anbieter kommen aus Deutschland (10), Italien (2), TR (1), Spanien (1)."
+        },
+        {
+          "q": "Wie werden die Anbieter ausgewählt?",
+          "a": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "20022927",
+          "name": "Nova Mobila - eine Marke der V&V Online GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/28bf62fb-89f3-40c2-b030-b90ed7dcc560.jpeg",
+          "title": "Rollstühle",
+          "cpp_url": "https://www.wlw.de/de/firma/nova-mobila-eine-marke-der-v-v-online-gmbh-20022927"
+        },
+        {
+          "company_id": "547294",
+          "name": "ASCO Adolf Suermann KG",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f4735d14-2d8a-43b5-ade7-02175a92b57d.jpeg",
+          "title": "Edelstahl-Lenkrolle",
+          "cpp_url": "https://www.wlw.de/de/firma/asco-adolf-suermann-kg-547294"
+        },
+        {
+          "company_id": "1050913",
+          "name": "TAXI Werner",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/60a99317-e585-4396-adc0-4611cfc88e85.jpeg",
+          "title": "Büro",
+          "cpp_url": "https://www.wlw.de/de/firma/taxi-werner-1050913"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "Hochtragfähige Rollstühle",
+        "slug": "hochtragf-hige-rollst-hle",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestsupplier/hochtragf-hige-rollst-hle",
+        "og_title": "Hochtragfähige Rollstühle: B2B-Anbieter im Vergleich",
+        "og_description": "Vergleichen Sie Hersteller hochtragfähiger Rollstühle. Anbieter mit ISO- und CE-Zertifizierungen aus DE, ES, IT und TR für sichere Mobilitätslösungen.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestsupplier/hochtragf-hige-rollst-hle",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Zertifikate haben die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "vitafill GmbH weist 7 Zertifikate auf, darunter HACCP, Bio-Zertifizierung, Bio-Siegel."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Anbieter haben die höchste Antwortquote?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Bergner-Kunststoffprofile GmbH hat eine Antwortquote von 33 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Woher kommen die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Anbieter kommen aus Deutschland (10), Italien (2), TR (1), Spanien (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie werden die Anbieter ausgewählt?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Nova Mobila - eine Marke der V&V Online GmbH",
+                "url": "https://www.wlw.de/de/firma/nova-mobila-eine-marke-der-v-v-online-gmbh-20022927"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "ASCO Adolf Suermann KG",
+                "url": "https://www.wlw.de/de/firma/asco-adolf-suermann-kg-547294"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "TAXI Werner",
+                "url": "https://www.wlw.de/de/firma/taxi-werner-1050913"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "ATS ALLESTIMENTI TECNOLOGICI SPECIALI",
+                "url": "https://www.wlw.de/de/firma/ats-allestimenti-tecnologici-speciali-1555392"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "TGR SRL",
+                "url": "https://www.wlw.de/de/firma/tgr-srl-673185"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "NARTLIFT DISABLED PERSON AND ELDERLY ELEVATORS INC.",
+                "url": "https://www.wlw.de/de/firma/nartlift-disabled-person-and-elderly-elevators-inc-99664399"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Rampas Portatiles",
+                "url": "https://www.wlw.de/de/firma/rampas-portatiles-84545994"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "TheraMedical GmbH",
+                "url": "https://www.wlw.de/de/firma/theramedical-gmbh-1192515"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "careplus Fenkart & Grabher GmbH",
+                "url": "https://www.wlw.de/de/firma/careplus-fenkart-grabher-gmbh-22305693"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Mayer & Rexing Sanitätshaus Ludwigshafen am Rhein",
+                "url": "https://www.wlw.de/de/firma/mayer-rexing-sanit-tshaus-ludwigshafen-am-rhein-1108835"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Hochtragfähige Rollstühle",
+                "item": "https://www.wlw.de/de/bestsupplier/hochtragf-hige-rollst-hle"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "Hochtragfähige Rollstühle",
+            "url": ""
+          }
+        ],
+        "title": "Hochtragfähige Rollstühle: B2B-Anbieter im Vergleich",
+        "description": "Vergleichen Sie Anbieter hochtragfähiger Rollstühle. Mit ISO-zertifizierten Herstellern aus DE/CH für sichere Mobilität. Jetzt Lieferanten anfragen.",
+        "h1": "Hochtragfähige Rollstühle"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/de/suche/kaltgezogene-profile",
+          "name": "kaltgezogene profile",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/stative",
+          "name": "stative",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaltgezogene-spezialprofile",
+          "name": "kaltgezogene spezialprofile",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/nicht-metallische-bewehrung",
+          "name": "Nicht-metallische Bewehrung",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/dimensionelle-messmaschinen",
+          "name": "dimensionelle messmaschinen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/oelfreie-feuchtigkeitscreme",
+          "name": "oelfreie feuchtigkeitscreme",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/einbaufaehige-spuelmaschine",
+          "name": "einbaufähige spülmaschine",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/siloanlagen-fuer-koernige-und-staubfoermige-schuettgueter",
+          "name": "siloanlagen fuer koernige und staubfoermige schuettgueter",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/spitzenlose-schleifmaschinen",
+          "name": "spitzenlose schleifmaschinen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/nagelschere-testsieger",
+          "name": "nagelschere testsieger",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/schaelbare-passelemente",
+          "name": "schaelbare passelemente",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/verschleissfeste-gussteile",
+          "name": "verschleissfeste gussteile",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kranbare-schuttmulden",
+          "name": "kranbare schuttmulden",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/backstabile-schokotropfen",
+          "name": "backstabile Schokotropfen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/oelfreie-gesichtscreme",
+          "name": "oelfreie gesichtscreme",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/isolierteile-fuer-die-elektroindustrie",
+          "name": "isolierteile fuer die elektroindustrie",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/spitzenlose-rundschleifmaschinen",
+          "name": "spitzenlose rundschleifmaschinen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/flurgebundene-stetigfoerderer-beispiele",
+          "name": "flurgebundene stetigförderer beispiele",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/verschleissfeste-auskleidungen",
+          "name": "verschleissfeste auskleidungen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/gesunde-zuckeralternative",
+          "name": "gesunde Zuckeralternative",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

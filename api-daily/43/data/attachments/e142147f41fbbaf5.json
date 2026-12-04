@@ -1,0 +1,1205 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 147,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:41 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestproduct",
+      "slug": "wotan-eiche-regale",
+      "topic": "Wotan-Eiche Regale",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Eichenholz-Regale vereinen natürliche Ästhetik mit hoher Belastbarkeit und individueller Anpassungsfähigkeit. Diese Produktgruppe umfasst maßgefertigte Einbaumöbel, industrielle Wandregalsysteme sowie nachhaltige Lösungen aus recyceltem Altholz für Wohn- und Geschäftsräume.",
+        "summary": "Das Angebot reicht von klassischen Massivholz-Regalen über konfigurierbare Stahl-Eiche-Kombinationen im Industrial-Look bis hin zu spezialisierten Eckregalen für Bildungseinrichtungen. Viele Hersteller setzen auf zertifizierte Hölzer wie PEFC-zertifizierte Wildeiche oder FSC-zertifizierte Bestände, um Nachhaltigkeit zu gewährleisten. Neben der funktionalen Aufbewahrung dienen die Regale auch als Raumteiler oder dekorative Elemente in Dachschrägen und Nischen. Die Fertigung erfolgt häufig handwerklich nach Maß, was eine präzise Integration in bestehende Raumkonzepte ermöglicht."
+      },
+      "entities": [
+        {
+          "company_id": "2979275",
+          "name": "Einbaumöbel Massivholz Riedinger nach Maß Einbauschrank Wohnwand Regal Eiche Buche individuell langlebig hochwertig",
+          "cpp_url": "https://www.wlw.de/de/firma/riedinger-massivholz-moebel-gmbh-488116",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b3eec0ca-a10e-4df7-9f8e-f498a7842f84.png",
+          "city": "Bühl",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 12,
+          "distribution_area": "National",
+          "distribution_area_label": "",
+          "founding_year": 2000,
+          "employees_label": "10–19",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "Massivholz-Einbaumöbel nach Maß für Nischen und Dachschrägen.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2979275",
+          "description": "Einbaumöbel aus Massivholz nach Maß – passgenaue Lösungen für Nischen, Dachschrägen und Wohnräume. Langlebig, funktional und individuell gefertigt. Unsere Einbaumöbel aus Massivholz werden exakt an Ihre räumlichen Gegebenheiten angepasst. Ob Einbauschränke, Regale oder komplette Wohnwände – jedes Möbelstück wird individuell geplant, gefertigt und montiert. Ziel ist eine optimale Nutzung vorhandener Flächen sowie eine klare und harmonische Integration in Ihr Raumkonzept. Massivholz bedeutet, da",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/9e045495-43a1-11f1-8993-0a58a9feac02.png",
+          "pdp_url": "https://www.wlw.de/de/firma/riedinger-massivholz-moebel-gmbh-488116/produkte/einbaumoebel-massivholz-riedinger-nach-mass-einbauschrank-wohnwand-regal-eiche-buche-individuell-langlebig-hochwertig-36739730",
+          "owner_name": "Riedinger Massivholz-Möbel GmbH",
+          "owner_company_id": "1248641",
+          "owner_slug": "36739730",
+          "sparse_attrs": {
+            "Standort": "Bühl",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2000",
+            "Rollen": "Vertrieb/Händler, Hersteller, Dienstleister"
+          },
+          "fit_points": [
+            "Einbaumöbel aus Massivholz nach Maß",
+            "Passgenau für Nischen und Dachschrägen",
+            "Individuelle Planung Fertigung Montage"
+          ]
+        },
+        {
+          "company_id": "d2589ff2-5385-5511-bcc0-03f4b1c8ce0d",
+          "name": "Massivholz-Regalsystem Wildeiche PEFC-zertifiziert",
+          "cpp_url": "https://www.wlw.de/de/firma/einrichtungswerk-gmbh-20000823",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/06cc8fbd-4517-486b-be05-77af77ad3000.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "PEFC-zertifiziertes Wildeiche-Regalsystem, sägefallend massiv geölt.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "d2589ff2-5385-5511-bcc0-03f4b1c8ce0d",
+          "description": "Regalsystem Wildeiche sägefallend massiv, naturbelassen geölt Zum Verstauen und Dekorieren, als Raumteiler oder an der Wand sind Regale als moderne M...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/27971f70-deac-11ed-b3b6-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/einrichtungswerk-gmbh-20000823/produkte/massivholz-regalsystem-wildeiche-pefc-zertifiziert-30236856",
+          "owner_name": "Einrichtungswerk GmbH",
+          "owner_company_id": "168580",
+          "owner_slug": "einrichtungswerk-gmbh-20000823",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Regalsystem aus sägefallender Wildeiche",
+            "Naturbelassen geöltes massives Holz"
+          ]
+        },
+        {
+          "company_id": "617568f0-26a1-5998-bd93-772d1904fcfe",
+          "name": "Regal Wandboard Tisch Stahl Eiche Industrial FREI konfigurierbar",
+          "cpp_url": "https://www.wlw.de/de/firma/dein-moebel-20022717",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6e6456d0-0ecf-4bca-bf7e-3ad16c533de8.png",
+          "city": "Eisenärzt",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "",
+          "founding_year": 2019,
+          "employees_label": "1-4",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Frei konfigurierbare Industrial-Möbel aus Stahl und Eiche.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "617568f0-26a1-5998-bd93-772d1904fcfe",
+          "description": "Regal Wandboard Stahl Eiche Industrial FREI konfigurierbar Ich plane und fertige hochwertige Möbel (Regale / Wandboards / Tische usw. aus massiven Ei...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/051949f3-7330-11ee-bbf6-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/dein-moebel-20022717/produkte/regal-wandboard-tisch-stahl-eiche-industrial-frei-konfigurierbar-33405715",
+          "owner_name": "Dein Möbel",
+          "owner_company_id": "159825",
+          "owner_slug": "dein-moebel-20022717",
+          "sparse_attrs": {
+            "Standort": "Eisenärzt, DE",
+            "Gegründet": "2019",
+            "Mitarbeiter": "1-4",
+            "Liefergebiet": "International"
+          },
+          "fit_points": [
+            "Kombination aus Stahl und Eiche",
+            "Industrial Look Design",
+            "Frei konfigurierbare Möbelplanung"
+          ]
+        },
+        {
+          "company_id": "2508491",
+          "name": "SHELFMATE Typ C Wandregal Eiche geölt Industrial Möbel Metall Hängeregal Regal Look Holz",
+          "cpp_url": "https://www.wlw.de/de/firma/megatische-david-scholz-22295838",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e43c6019-926a-414f-8238-96adc0da9db3.png",
+          "city": "Wermelskirchen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time": "24–48 Stunden",
+          "response_time_label": "24–48 Stunden",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "employees_label": "1–4",
+          "roles": [
+            "Großhändler",
+            "Hersteller",
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Modulares Wandregal aus geölter Eiche mit Blankstahl-Fassung.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2508491",
+          "description": "Wandregal Gr. TYP C der Marke d-BODHI im industrial look aus massiven Eichenholz geölt und mit einer Metallfassung. Die Metallfassung ist im Blankstahl Look produziert (d.h. dass eventuelle Kratzer, Lackschäden, Farbabweichungen etc. im Used-Look gehalten sind). Shelfmate ist ein einzigartiges Regalsystem, das aus unterschiedlich großen Regaleinheiten besteht, um Ihre Wand auf praktische und dennoch stilvolle Weise zu verschönern. Die Regale sind handgefertigt aus Eisen und aus recyceltem Teakho",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f7f627e6-7c3c-11f0-a98d-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/megatische-david-scholz-22295838/produkte/shelfmate-typ-c-wandregal-eiche-geoelt-industrial-moebel-metall-haengeregal-regal-look-holz-36342259",
+          "owner_name": "MEGATISCHE David Scholz",
+          "owner_company_id": "84525682",
+          "owner_slug": "36342259",
+          "sparse_attrs": {
+            "Standort": "Wermelskirchen",
+            "Mitarbeiter": "1–4",
+            "Rollen": "Großhändler, Hersteller, Vertrieb/Händler"
+          },
+          "fit_points": [
+            "Handgefertigt aus Eisen und Teakholz",
+            "Metallfassung im Blankstahl Used-Look",
+            "Modulares System unterschiedlicher Einheiten"
+          ]
+        },
+        {
+          "company_id": "2059237",
+          "name": "Collection de meubles en bois massif - FSC - Personnalisable",
+          "cpp_url": "https://www.wlw.de/de/firma/drewco-sp-z-oo-ska-22219183",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9075a5ce-e801-45db-83e6-cdfe3785a62e.gif",
+          "city": "Chojna",
+          "country_code": "PL",
+          "country_name": "Polen",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": "2006",
+          "employees_label": "50–99",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "FSC"
+          ],
+          "pitch": "FSC-zertifizierte Massivholzmöbel in Kiefer, Buche oder Eiche.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2059237",
+          "description": "Unsere Kollektion von Massivholzmöbeln wird mit Präzision und Sorgfalt aus hochwertigen Materialien wie Kiefer, Buche, Eiche und optional Erle oder MDF-Platte gefertigt. Wir bieten eine Vielzahl von Möbeln an, darunter Tische, Bänke, Regale, Betten und andere kleine Möbelstücke. Jedes Stück ist so gestaltet, dass es Funktionalität und zeitlose Eleganz vereint, was es ideal für Wohn- und Geschäftsräume macht. Unsere Expertise in der Tischlerei, kombiniert mit modernsten Produktionswerkzeugen, erm",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/d203ba4b-70db-474a-ad9c-013184a5bc2e.png",
+          "pdp_url": "https://www.wlw.de/de/firma/drewco-sp-z-o-o-s-k-a-22219183/produkte/collection-de-meubles-en-bois-massif-fsc-personnalisable-35936682",
+          "owner_name": "DREWCO Sp. z o.o. S.K.A.",
+          "owner_company_id": "1109128",
+          "owner_slug": "35936682",
+          "sparse_attrs": {
+            "Standort": "Chojna",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "2006",
+            "Rollen": "Hersteller"
+          },
+          "fit_points": [
+            "Materialien wie Kiefer Buche Eiche",
+            "Tischlereiexpertise mit modernen Werkzeugen"
+          ]
+        },
+        {
+          "company_id": "1647875",
+          "name": "Reclaimed wood table - Reclaimed wood dining table in old oak for sale Europe",
+          "cpp_url": "https://www.wlw.de/de/firma/bois-antique-srl-1429596",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/03421c24-c61b-4687-9d30-5a6c7954c7dc.gif",
+          "city": "Zaventem",
+          "country_code": "BE",
+          "country_name": "Belgien",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2014",
+          "employees_label": "5–9",
+          "roles": [
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Handgefertigte Möbel aus mindestens 150 Jahre altem Eichenholz.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1647875",
+          "description": "Wir stellen Tische, Tischplatten oder Regale aus recyceltem Holz, insbesondere aus altem Eichenholz, das mindestens 150 Jahre alt ist, her. Die von uns angebotenen Tische aus Scheunenholz sind handgefertigt und individuell in jeder Größe und Dicke anpassbar. Alter Eichen-Esstisch für den privaten Gebrauch oder für Unternehmen mit Lieferung in ganz Europa.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b17baeb7-0eb4-41b4-8bb8-0237f818e017.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/bois-antique-srl-20046980/produkte/reclaimed-wood-table-reclaimed-wood-dining-table-in-old-oak-for-sale-europe-35321333",
+          "owner_name": "BOIS ANTIQUE SRL",
+          "owner_company_id": "1429596",
+          "owner_slug": "35321333",
+          "sparse_attrs": {
+            "Standort": "Zaventem",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2014",
+            "Rollen": "Großhändler"
+          },
+          "fit_points": [
+            "Recyceltes altes Eichenholz über 150 Jahre",
+            "Handgefertigte individuelle Größenanpassung",
+            "Lieferung in ganz Europa möglich"
+          ]
+        },
+        {
+          "company_id": "5221835",
+          "name": "MALTA 830 High Sideboard with Doors and Open Shelves",
+          "cpp_url": "https://www.wlw.de/de/firma/the-lavish-designs-153251839",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/72a332b7-5b5d-4311-a1d3-ef637a4087a5.jpeg",
+          "city": "Namysłów",
+          "country_code": "PL",
+          "country_name": "Polen",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": "2024",
+          "employees_label": "20–49",
+          "roles": [
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Bürosideboard MALTA 830 kombiniert Türen mit offenen Regalen.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5221835",
+          "description": "MALTA 830 Hoher Sideboard mit Türen und offenen Regalen für Möbelhändler, Online-Shops und Innenausstattungsprojekte. Wird als einzelnes Möbelstück angeboten. PRODUKTDETAILS MALTA 830 Hoher Sideboard mit Türen und offenen Regalen. Ein breites Bürosideboard, das einen Schrank mit zwei Türen und offene Regale kombiniert. Dieses Modell hat eine Breite von 158 cm und eine Höhe von 118 cm. Abmessungen: B 158 × T 43,8 × H 118 cm. Oberflächen: Hellgrau oder Artisan Eiche. Gemischte Oberflächen sind eb",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/24363898-f620-4fb2-a7f6-155ea531d10d.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/the-lavish-designs-22409474/produkte/malta-830-high-sideboard-with-doors-and-open-shelves-38931583",
+          "owner_name": "THE LAVISH DESIGNS",
+          "owner_company_id": "153251839",
+          "owner_slug": "38931583",
+          "sparse_attrs": {
+            "Standort": "Namysłów",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2024",
+            "Rollen": "Vertrieb/Händler"
+          },
+          "fit_points": [
+            "Sideboard kombiniert Türen und Regale",
+            "Oberflächen Hellgrau oder Artisan Eiche",
+            "Für Händler Online-Shops Innenausbau"
+          ]
+        },
+        {
+          "company_id": "2553788",
+          "name": "Bücherregal Evo Teak natur H 220cm",
+          "cpp_url": "https://www.wlw.de/de/firma/palm-lagerhaus-gmbh-1085905",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5501990d-8277-43da-8fb2-deebffee92fa.jpeg",
+          "city": "Hamburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 49,
+          "distribution_area": "Regional",
+          "distribution_area_label": "",
+          "employees_label": "20–49",
+          "roles": [
+            "Dienstleister"
+          ],
+          "certificates": [
+            "IFS"
+          ],
+          "pitch": "Bücherregal Evo aus recyceltem Teakholz mit Metallfüßen.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2553788",
+          "description": "Bücherregal Evo Teak natur H 220 cm Erleben Sie die harmonische Verbindung von Nachhaltigkeit und Eleganz mit unserem Bücherregal aus recyceltem Teakholz und filigranen schwarzen Metallfüßen. Ein Statement für umweltbewusstes Design und zeitlose Ästhetik. Mit seinen zwei Schranktüren unten und fünf Einlegeböden oben bietet dieses Bücherregal nicht nur reichlich Platz für Ihre Büchersammlung, sondern auch für persönliche Schätze und Dekorationen. Die natürliche Farbe des recycelten Teakholzes ver",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0022b7d8-9880-11f0-b356-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/palm-lagerhaus-gmbh-1085905/produkte/buecherregal-evo-teak-natur-h-220cm-36379763",
+          "owner_name": "PALM Lagerhaus GmbH",
+          "owner_company_id": "4587904",
+          "owner_slug": "36379763",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9c8994a7-9b6f-4332-9b56-671ce2671eb5.jpeg",
+              "title": "PALM Lagerhaus GmbH"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9e307ae6-4481-469a-9f7c-1c0f25f5014b.jpeg",
+              "title": "PALM Lagerhaus GmbH"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f1e02f0d-a272-4e1e-b9c8-92f457db20be.jpeg",
+              "title": "Nüssen, Trockenfrüchten und Saaten"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9d5e35c1-5b13-4117-8d5c-13d60bb09ab4.jpeg",
+              "title": "Logistiklösungen"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Hamburg",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Dienstleister"
+          },
+          "fit_points": [
+            "Recyceltes Teakholz mit Metallfüßen",
+            "Zwei Schranktüren fünf Einlegeböden",
+            "Nachhaltiges Design Statement"
+          ]
+        },
+        {
+          "company_id": "2665217",
+          "name": "Eckregal „Essen“",
+          "cpp_url": "https://www.wlw.de/de/firma/hoeller-massivholzmoebel-gmbh-1698929",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a92580e5-abd4-43e8-869f-ebc035865330.jpeg",
+          "city": "Horhausen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Eckregal „Essen“ aus massiver Buche für Bildungseinrichtungen.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2665217",
+          "description": "Das Eckregal „Essen“ ist die perfekte Lösung für die effiziente Nutzung von Raumecken in Schulen und Kindergärten. Hergestellt aus massivem Buchenholz, bietet es eine stabile und langlebige Konstruktion, die den täglichen Anforderungen in Bildungseinrichtungen gerecht wird. Mit fünf festen, abgeschrägten Böden ausgestattet, maximiert dieses Regal den Stauraum und bietet gleichzeitig eine stilvolle Präsentationsfläche für Bücher, Spielzeug und andere Materialien. Die geölte Oberfläche schützt das",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f959e235-d75f-11f0-b70d-0a58a9feac02.png",
+          "pdp_url": "https://www.wlw.de/de/firma/hoeller-massivholzmoebel-gmbh-1698929/produkte/eckregal-essen-36474443",
+          "owner_name": "Höller Massivholzmöbel GmbH",
+          "owner_company_id": "4876277",
+          "owner_slug": "36474443",
+          "sparse_attrs": {
+            "Standort": "Horhausen",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Hersteller"
+          },
+          "fit_points": [
+            "Massives Buchenholz geölt",
+            "Fünf feste abgeschrägte Böden",
+            "Für Schulen Kindergärten Raumecken"
+          ]
+        },
+        {
+          "company_id": "3593612",
+          "name": "Wooden Rainbow Shelf",
+          "cpp_url": "https://www.wlw.de/de/firma/something-different-wholesale-22308445",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ad229811-2864-4bc4-b8a5-0d17cd39930e.jpeg",
+          "city": "Rotterdam",
+          "country_code": "GB",
+          "country_name": "GB",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 3651,
+          "distribution_area": "International",
+          "distribution_area_label": "",
+          "founding_year": 1999,
+          "employees_label": "50–99",
+          "roles": [
+            "Großhändler",
+            "Vertrieb/Händler",
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Wandmontierbares Holzregal in Regenbogenform für Kinderzimmer.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3593612",
+          "description": "Bringen Sie Farbe ins Kinderzimmer mit diesem Holzregal in Regenbogenform. Es ist in sanften Weiß- und Pastellfarben gestaltet und mit einem funkelnden Glitzerstern für einen besonderen Akzent versehen. Perfekt zum Präsentieren von Lieblingsbüchern, kleinen Spielzeugen oder Erinnerungsstücken, fügt es sowohl Stauraum als auch Farbe in Schlafzimmer oder Spielzimmer hinzu. Einfach an der Wand zu befestigen, ist dieses fröhliche Kinderregal ein schönes Geschenk und ein charmantes Element für die Rä",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cc836d9f-cd14-4b38-b6da-e7289fe925ed.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/something-different-wholesale-22308445/produkte/wooden-rainbow-shelf-37348956",
+          "owner_name": "Something Different Wholesale",
+          "owner_company_id": "110472593",
+          "owner_slug": "37348956",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f5ebb8bb-6140-48f6-9b15-ccab90603fd1.png",
+              "title": "Das Something Different Team"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/64bfc917-8414-430e-8c84-a9e2978c1cfb.jpeg",
+              "title": "Black Cat Magick Kollektion"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8411cda3-bd5a-49ba-bd63-ede14b550cf5.jpeg",
+              "title": "Ruby Rentier Kollektion"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cd308c7b-efee-4f51-9dce-e2a168e03468.jpeg",
+              "title": "Candy Cauldron Collection"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Rotterdam",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1999",
+            "Rollen": "Großhändler, Vertrieb/Händler, Hersteller"
+          },
+          "fit_points": [
+            "Regal in Regenbogenform",
+            "Sanfte Weiß Pastellfarben Glitzerstern",
+            "Wandmontage für Kinderzimmer"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "2979275",
+            "name": "Einbaumöbel Massivholz Riedinger nach Maß Einbauschrank Wohnwand Regal Eiche Buche individuell langlebig hochwertig",
+            "paid": true,
+            "owner_company_id": "1248641",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b3eec0ca-a10e-4df7-9f8e-f498a7842f84.png",
+            "cpp_url": "https://www.wlw.de/de/firma/riedinger-massivholz-moebel-gmbh-488116",
+            "pdp_url": "https://www.wlw.de/de/firma/riedinger-massivholz-moebel-gmbh-488116/produkte/einbaumoebel-massivholz-riedinger-nach-mass-einbauschrank-wohnwand-regal-eiche-buche-individuell-langlebig-hochwertig-36739730"
+          },
+          {
+            "company_id": "2508491",
+            "name": "SHELFMATE Typ C Wandregal Eiche geölt Industrial Möbel Metall Hängeregal Regal Look Holz",
+            "paid": true,
+            "owner_company_id": "84525682",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e43c6019-926a-414f-8238-96adc0da9db3.png",
+            "cpp_url": "https://www.wlw.de/de/firma/megatische-david-scholz-22295838",
+            "pdp_url": "https://www.wlw.de/de/firma/megatische-david-scholz-22295838/produkte/shelfmate-typ-c-wandregal-eiche-geoelt-industrial-moebel-metall-haengeregal-regal-look-holz-36342259"
+          },
+          {
+            "company_id": "2059237",
+            "name": "Collection de meubles en bois massif - FSC - Personnalisable",
+            "paid": true,
+            "owner_company_id": "1109128",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9075a5ce-e801-45db-83e6-cdfe3785a62e.gif",
+            "cpp_url": "https://www.wlw.de/de/firma/drewco-sp-z-oo-ska-22219183",
+            "pdp_url": "https://www.wlw.de/de/firma/drewco-sp-z-o-o-s-k-a-22219183/produkte/collection-de-meubles-en-bois-massif-fsc-personnalisable-35936682"
+          }
+        ],
+        "seats": [
+          "2979275",
+          "2508491",
+          "2059237"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Anbieter",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "2979275",
+            "Name": "Einbaumöbel Massivholz Riedinger nach Maß Einbauschrank Wohnwand Regal Eiche Buche individuell langlebig hochwertig",
+            "Anbieter": "Riedinger Massivholz-Möbel GmbH",
+            "Mitarbeiter": "10–19",
+            "Standort": "Bühl",
+            "Rollen": "Vertrieb/Händler, Hersteller, Dienstleister",
+            "Gegründet": "2000"
+          },
+          {
+            "company_id": "2508491",
+            "Name": "SHELFMATE Typ C Wandregal Eiche geölt Industrial Möbel Metall Hängeregal Regal Look Holz",
+            "Anbieter": "MEGATISCHE David Scholz",
+            "Mitarbeiter": "1–4",
+            "Standort": "Wermelskirchen",
+            "Rollen": "Großhändler, Hersteller, Vertrieb/Händler"
+          },
+          {
+            "company_id": "2059237",
+            "Name": "Collection de meubles en bois massif - FSC - Personnalisable",
+            "Anbieter": "DREWCO Sp. z o.o. S.K.A.",
+            "Mitarbeiter": "50–99",
+            "Standort": "Chojna",
+            "Rollen": "Hersteller",
+            "Gegründet": "2006"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "2979275",
+            "points": [
+              "Einbaumöbel aus Massivholz nach Maß",
+              "Passgenau für Nischen und Dachschrägen",
+              "Individuelle Planung Fertigung Montage"
+            ]
+          },
+          {
+            "company_id": "2508491",
+            "points": [
+              "Handgefertigt aus Eisen und Teakholz",
+              "Metallfassung im Blankstahl Used-Look",
+              "Modulares System unterschiedlicher Einheiten"
+            ]
+          },
+          {
+            "company_id": "2059237",
+            "points": [
+              "Materialien wie Kiefer Buche Eiche",
+              "Tischlereiexpertise mit modernen Werkzeugen"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Raumecken in Schulen und Kindergärten effizient nutzen",
+          "company_id": "2665217",
+          "name": "Eckregal „Essen“",
+          "url": "https://www.wlw.de/de/firma/hoeller-massivholzmoebel-gmbh-1698929",
+          "points": [
+            "Stabile Konstruktion für tägliche Anforderungen",
+            "Maximiert Stauraum durch abgeschrägte Böden"
+          ]
+        },
+        {
+          "if": "Farbige Akzente im Kinderzimmer setzen",
+          "company_id": "3593612",
+          "name": "Wooden Rainbow Shelf",
+          "url": "https://www.wlw.de/de/firma/something-different-wholesale-22308445",
+          "points": [
+            "Präsentation von Büchern Spielzeug Erinnerungsstücken",
+            "Charmantes Element für Schlafzimmer Spielzimmer"
+          ]
+        },
+        {
+          "if": "Möbelhändler mit Einzelstück für Innenausbau suchen",
+          "company_id": "5221835",
+          "name": "MALTA 830 High Sideboard with Doors and Open Shelves",
+          "url": "https://www.wlw.de/de/firma/the-lavish-designs-153251839",
+          "points": [
+            "Breites Bürosideboard 158 cm",
+            "Gemischte Oberflächen verfügbar"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Materialien werden für diese Eichen-Regale verwendet?",
+          "a": "Die angebotenen Regale bestehen aus verschiedenen Holzarten, darunter massive Wildeiche, altes Scheunenholz aus Eiche, Kiefer, Buche sowie recyceltes Teakholz. Bei einigen Modellen wird das Holz mit Metallfassungen aus Blankstahl oder Eisen kombiniert."
+        },
+        {
+          "q": "Sind die Regale nachhaltig produziert?",
+          "a": "Ja, mehrere Anbieter legen Wert auf Nachhaltigkeit. Es werden PEFC-zertifizierte Wildeiche, FSC-zertifizierte Massivholzmöbel sowie recyceltes Teakholz und mindestens 150 Jahre altes Eichenholz aus Scheunen verwendet."
+        },
+        {
+          "q": "Für welche Einsatzbereiche eignen sich die Regale?",
+          "a": "Die Regale sind vielseitig einsetzbar: als passgenaue Einbaumöbel für Dachschrägen und Nischen, als moderne Raumteiler, als Bücherregale im Wohnbereich, als Eckregale in Schulen und Kindergärten sowie als dekorative Wandboards im Industrial-Stil."
+        },
+        {
+          "q": "Kann ich die Regale nach individuellen Maßen bestellen?",
+          "a": "Viele der gelisteten Produkte werden nach Maß gefertigt. Dies gilt insbesondere für Einbaumöbel, die exakt an räumliche Gegebenheiten angepasst werden, sowie für Tische und Regale aus recyceltem Holz, die in jeder Größe und Dicke individualisiert werden können."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Einbauschrank / Wohnwand",
+          "material": "Massivholz (Eiche/Buche)",
+          "ideal": "Nischen, Dachschrägen, Wohnräume",
+          "anbieter": "Einbaumöbel Massivholz Riedinger nach Maß Einbauschrank Wohnwand Regal Eiche Buche individuell langlebig hochwertig",
+          "company_id": "2979275",
+          "pdp_url": "https://www.wlw.de/de/firma/riedinger-massivholz-moebel-gmbh-488116/produkte/einbaumoebel-massivholz-riedinger-nach-mass-einbauschrank-wohnwand-regal-eiche-buche-individuell-langlebig-hochwertig-36739730"
+        },
+        {
+          "typ": "Regalsystem",
+          "material": "Wildeiche sägefallend massiv",
+          "ideal": "Verstauen, Dekorieren, Raumteiler",
+          "anbieter": "Massivholz-Regalsystem Wildeiche PEFC-zertifiziert",
+          "company_id": "d2589ff2-5385-5511-bcc0-03f4b1c8ce0d",
+          "pdp_url": "https://www.wlw.de/de/firma/einrichtungswerk-gmbh-20000823/produkte/massivholz-regalsystem-wildeiche-pefc-zertifiziert-30236856"
+        },
+        {
+          "typ": "Wandboard / Regal",
+          "material": "Stahl und massives Eichenholz",
+          "ideal": "Industrielle Einrichtung, frei konfigurierbar",
+          "anbieter": "Regal Wandboard Tisch Stahl Eiche Industrial FREI konfigurierbar",
+          "company_id": "617568f0-26a1-5998-bd93-772d1904fcfe",
+          "pdp_url": "https://www.wlw.de/de/firma/dein-moebel-20022717/produkte/regal-wandboard-tisch-stahl-eiche-industrial-frei-konfigurierbar-33405715"
+        },
+        {
+          "typ": "Hängeregal",
+          "material": "Recyceltes Teakholz, Eisen",
+          "ideal": "Industrial Look, Wandverschönerung",
+          "anbieter": "SHELFMATE Typ C Wandregal Eiche geölt Industrial Möbel Metall Hängeregal Regal Look Holz",
+          "company_id": "2508491",
+          "pdp_url": "https://www.wlw.de/de/firma/megatische-david-scholz-22295838/produkte/shelfmate-typ-c-wandregal-eiche-geoelt-industrial-moebel-metall-haengeregal-regal-look-holz-36342259"
+        },
+        {
+          "typ": "Esstisch / Regal",
+          "material": "Altes Eichenholz (Scheunenholz)",
+          "ideal": "Privater Gebrauch, Unternehmen",
+          "anbieter": "Reclaimed wood table - Reclaimed wood dining table in old oak for sale Europe",
+          "company_id": "1647875",
+          "pdp_url": "https://www.wlw.de/de/firma/bois-antique-srl-20046980/produkte/reclaimed-wood-table-reclaimed-wood-dining-table-in-old-oak-for-sale-europe-35321333"
+        },
+        {
+          "typ": "Eckregal",
+          "material": "Massives Buchenholz",
+          "ideal": "Schulen, Kindergärten",
+          "anbieter": "Eckregal „Essen“",
+          "company_id": "2665217",
+          "pdp_url": "https://www.wlw.de/de/firma/hoeller-massivholzmoebel-gmbh-1698929/produkte/eckregal-essen-36474443"
+        }
+      ],
+      "norms": {
+        "intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "items": [
+          "FSC",
+          "IFS"
+        ]
+      },
+      "portfolio": [
+        {
+          "company_id": "2553788",
+          "name": "Bücherregal Evo Teak natur H 220cm",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9c8994a7-9b6f-4332-9b56-671ce2671eb5.jpeg",
+          "title": "PALM Lagerhaus GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/palm-lagerhaus-gmbh-1085905"
+        },
+        {
+          "company_id": "3593612",
+          "name": "Wooden Rainbow Shelf",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f5ebb8bb-6140-48f6-9b15-ccab90603fd1.png",
+          "title": "Das Something Different Team",
+          "cpp_url": "https://www.wlw.de/de/firma/something-different-wholesale-22308445"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "Wotan-Eiche Regale",
+        "slug": "wotan-eiche-regale",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestproduct/wotan-eiche-regale",
+        "og_title": "Wotan-Eiche-Regale kaufen: Anbieter & Preise im Vergleich",
+        "og_description": "Vergleichen Sie Wotan-Eiche-Regale. Das Sortiment reicht von Massivholz bis Industrial-Look mit konfigurierbaren Maßen. Jetzt B2B-Anbieter kontaktieren.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestproduct/wotan-eiche-regale",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Materialien werden für diese Eichen-Regale verwendet?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die angebotenen Regale bestehen aus verschiedenen Holzarten, darunter massive Wildeiche, altes Scheunenholz aus Eiche, Kiefer, Buche sowie recyceltes Teakholz. Bei einigen Modellen wird das Holz mit Metallfassungen aus Blankstahl oder Eisen kombiniert."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Sind die Regale nachhaltig produziert?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ja, mehrere Anbieter legen Wert auf Nachhaltigkeit. Es werden PEFC-zertifizierte Wildeiche, FSC-zertifizierte Massivholzmöbel sowie recyceltes Teakholz und mindestens 150 Jahre altes Eichenholz aus Scheunen verwendet."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Für welche Einsatzbereiche eignen sich die Regale?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Regale sind vielseitig einsetzbar: als passgenaue Einbaumöbel für Dachschrägen und Nischen, als moderne Raumteiler, als Bücherregale im Wohnbereich, als Eckregale in Schulen und Kindergärten sowie als dekorative Wandboards im Industrial-Stil."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Kann ich die Regale nach individuellen Maßen bestellen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Viele der gelisteten Produkte werden nach Maß gefertigt. Dies gilt insbesondere für Einbaumöbel, die exakt an räumliche Gegebenheiten angepasst werden, sowie für Tische und Regale aus recyceltem Holz, die in jeder Größe und Dicke individualisiert werden können."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Einbaumöbel Massivholz Riedinger nach Maß Einbauschrank Wohnwand Regal Eiche Buche individuell langlebig hochwertig",
+                "url": "https://www.wlw.de/de/firma/riedinger-massivholz-moebel-gmbh-488116"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Massivholz-Regalsystem Wildeiche PEFC-zertifiziert",
+                "url": "https://www.wlw.de/de/firma/einrichtungswerk-gmbh-20000823"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Regal Wandboard Tisch Stahl Eiche Industrial FREI konfigurierbar",
+                "url": "https://www.wlw.de/de/firma/dein-moebel-20022717"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "SHELFMATE Typ C Wandregal Eiche geölt Industrial Möbel Metall Hängeregal Regal Look Holz",
+                "url": "https://www.wlw.de/de/firma/megatische-david-scholz-22295838"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Collection de meubles en bois massif - FSC - Personnalisable",
+                "url": "https://www.wlw.de/de/firma/drewco-sp-z-oo-ska-22219183"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Reclaimed wood table - Reclaimed wood dining table in old oak for sale Europe",
+                "url": "https://www.wlw.de/de/firma/bois-antique-srl-1429596"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "MALTA 830 High Sideboard with Doors and Open Shelves",
+                "url": "https://www.wlw.de/de/firma/the-lavish-designs-153251839"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Bücherregal Evo Teak natur H 220cm",
+                "url": "https://www.wlw.de/de/firma/palm-lagerhaus-gmbh-1085905"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Eckregal „Essen“",
+                "url": "https://www.wlw.de/de/firma/hoeller-massivholzmoebel-gmbh-1698929"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Wooden Rainbow Shelf",
+                "url": "https://www.wlw.de/de/firma/something-different-wholesale-22308445"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Wotan-Eiche Regale",
+                "item": "https://www.wlw.de/de/bestproduct/wotan-eiche-regale"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "Wotan-Eiche Regale",
+            "url": ""
+          }
+        ],
+        "title": "Wotan-Eiche Regale: B2B-Anbieter & Preise vergleichen",
+        "description": "Finden Sie Wotan-Eiche Regale im B2B-Vergleich. Die Kategorie umfasst diverse Holz- und Metallkonstruktionen für den Innenausbau. Jetzt Lieferanten anfragen.",
+        "h1": "Wotan-Eiche Regale"
+      },
+      "products": [
+        {
+          "auction_id": "2979275",
+          "name": "Einbaumöbel Massivholz Riedinger nach Maß Einbauschrank Wohnwand Regal Eiche Buche individuell langlebig hochwertig",
+          "pdp_url": "https://www.wlw.de/de/firma/riedinger-massivholz-moebel-gmbh-488116/produkte/einbaumoebel-massivholz-riedinger-nach-mass-einbauschrank-wohnwand-regal-eiche-buche-individuell-langlebig-hochwertig-36739730",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/9e045495-43a1-11f1-8993-0a58a9feac02.png",
+          "owner_company_id": "1248641",
+          "owner_name": "Riedinger Massivholz-Möbel GmbH",
+          "owner_slug": "36739730",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Einbaumöbel aus Massivholz nach Maß",
+            "Passgenau für Nischen und Dachschrägen",
+            "Individuelle Planung Fertigung Montage"
+          ],
+          "pitch": "Massivholz-Einbaumöbel nach Maß für Nischen und Dachschrägen.",
+          "sparse_attrs": {
+            "Standort": "Bühl",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2000",
+            "Rollen": "Vertrieb/Händler, Hersteller, Dienstleister"
+          }
+        },
+        {
+          "auction_id": "d2589ff2-5385-5511-bcc0-03f4b1c8ce0d",
+          "name": "Massivholz-Regalsystem Wildeiche PEFC-zertifiziert",
+          "pdp_url": "https://www.wlw.de/de/firma/einrichtungswerk-gmbh-20000823/produkte/massivholz-regalsystem-wildeiche-pefc-zertifiziert-30236856",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/27971f70-deac-11ed-b3b6-0a58a9feac02.jpeg",
+          "owner_company_id": "168580",
+          "owner_name": "Einrichtungswerk GmbH",
+          "owner_slug": "einrichtungswerk-gmbh-20000823",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Regalsystem aus sägefallender Wildeiche",
+            "Naturbelassen geöltes massives Holz"
+          ],
+          "pitch": "PEFC-zertifiziertes Wildeiche-Regalsystem, sägefallend massiv geölt.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "617568f0-26a1-5998-bd93-772d1904fcfe",
+          "name": "Regal Wandboard Tisch Stahl Eiche Industrial FREI konfigurierbar",
+          "pdp_url": "https://www.wlw.de/de/firma/dein-moebel-20022717/produkte/regal-wandboard-tisch-stahl-eiche-industrial-frei-konfigurierbar-33405715",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/051949f3-7330-11ee-bbf6-0a58a9feac02.jpeg",
+          "owner_company_id": "159825",
+          "owner_name": "Dein Möbel",
+          "owner_slug": "dein-moebel-20022717",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Kombination aus Stahl und Eiche",
+            "Industrial Look Design",
+            "Frei konfigurierbare Möbelplanung"
+          ],
+          "pitch": "Frei konfigurierbare Industrial-Möbel aus Stahl und Eiche.",
+          "sparse_attrs": {
+            "Standort": "Eisenärzt, DE",
+            "Gegründet": "2019",
+            "Mitarbeiter": "1-4",
+            "Liefergebiet": "International"
+          }
+        },
+        {
+          "auction_id": "2508491",
+          "name": "SHELFMATE Typ C Wandregal Eiche geölt Industrial Möbel Metall Hängeregal Regal Look Holz",
+          "pdp_url": "https://www.wlw.de/de/firma/megatische-david-scholz-22295838/produkte/shelfmate-typ-c-wandregal-eiche-geoelt-industrial-moebel-metall-haengeregal-regal-look-holz-36342259",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f7f627e6-7c3c-11f0-a98d-0a58a9feac02.jpeg",
+          "owner_company_id": "84525682",
+          "owner_name": "MEGATISCHE David Scholz",
+          "owner_slug": "36342259",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Handgefertigt aus Eisen und Teakholz",
+            "Metallfassung im Blankstahl Used-Look",
+            "Modulares System unterschiedlicher Einheiten"
+          ],
+          "pitch": "Modulares Wandregal aus geölter Eiche mit Blankstahl-Fassung.",
+          "sparse_attrs": {
+            "Standort": "Wermelskirchen",
+            "Mitarbeiter": "1–4",
+            "Rollen": "Großhändler, Hersteller, Vertrieb/Händler"
+          }
+        },
+        {
+          "auction_id": "2059237",
+          "name": "Collection de meubles en bois massif - FSC - Personnalisable",
+          "pdp_url": "https://www.wlw.de/de/firma/drewco-sp-z-o-o-s-k-a-22219183/produkte/collection-de-meubles-en-bois-massif-fsc-personnalisable-35936682",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/d203ba4b-70db-474a-ad9c-013184a5bc2e.png",
+          "owner_company_id": "1109128",
+          "owner_name": "DREWCO Sp. z o.o. S.K.A.",
+          "owner_slug": "35936682",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Materialien wie Kiefer Buche Eiche",
+            "Tischlereiexpertise mit modernen Werkzeugen"
+          ],
+          "pitch": "FSC-zertifizierte Massivholzmöbel in Kiefer, Buche oder Eiche.",
+          "sparse_attrs": {
+            "Standort": "Chojna",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "2006",
+            "Rollen": "Hersteller"
+          }
+        },
+        {
+          "auction_id": "1647875",
+          "name": "Reclaimed wood table - Reclaimed wood dining table in old oak for sale Europe",
+          "pdp_url": "https://www.wlw.de/de/firma/bois-antique-srl-20046980/produkte/reclaimed-wood-table-reclaimed-wood-dining-table-in-old-oak-for-sale-europe-35321333",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b17baeb7-0eb4-41b4-8bb8-0237f818e017.jpeg",
+          "owner_company_id": "1429596",
+          "owner_name": "BOIS ANTIQUE SRL",
+          "owner_slug": "35321333",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Recyceltes altes Eichenholz über 150 Jahre",
+            "Handgefertigte individuelle Größenanpassung",
+            "Lieferung in ganz Europa möglich"
+          ],
+          "pitch": "Handgefertigte Möbel aus mindestens 150 Jahre altem Eichenholz.",
+          "sparse_attrs": {
+            "Standort": "Zaventem",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2014",
+            "Rollen": "Großhändler"
+          }
+        },
+        {
+          "auction_id": "5221835",
+          "name": "MALTA 830 High Sideboard with Doors and Open Shelves",
+          "pdp_url": "https://www.wlw.de/de/firma/the-lavish-designs-22409474/produkte/malta-830-high-sideboard-with-doors-and-open-shelves-38931583",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/24363898-f620-4fb2-a7f6-155ea531d10d.jpeg",
+          "owner_company_id": "153251839",
+          "owner_name": "THE LAVISH DESIGNS",
+          "owner_slug": "38931583",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Sideboard kombiniert Türen und Regale",
+            "Oberflächen Hellgrau oder Artisan Eiche",
+            "Für Händler Online-Shops Innenausbau"
+          ],
+          "pitch": "Bürosideboard MALTA 830 kombiniert Türen mit offenen Regalen.",
+          "sparse_attrs": {
+            "Standort": "Namysłów",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2024",
+            "Rollen": "Vertrieb/Händler"
+          }
+        },
+        {
+          "auction_id": "2553788",
+          "name": "Bücherregal Evo Teak natur H 220cm",
+          "pdp_url": "https://www.wlw.de/de/firma/palm-lagerhaus-gmbh-1085905/produkte/buecherregal-evo-teak-natur-h-220cm-36379763",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0022b7d8-9880-11f0-b356-0a58a9feac02.jpeg",
+          "owner_company_id": "4587904",
+          "owner_name": "PALM Lagerhaus GmbH",
+          "owner_slug": "36379763",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Recyceltes Teakholz mit Metallfüßen",
+            "Zwei Schranktüren fünf Einlegeböden",
+            "Nachhaltiges Design Statement"
+          ],
+          "pitch": "Bücherregal Evo aus recyceltem Teakholz mit Metallfüßen.",
+          "sparse_attrs": {
+            "Standort": "Hamburg",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Dienstleister"
+          }
+        },
+        {
+          "auction_id": "2665217",
+          "name": "Eckregal „Essen“",
+          "pdp_url": "https://www.wlw.de/de/firma/hoeller-massivholzmoebel-gmbh-1698929/produkte/eckregal-essen-36474443",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f959e235-d75f-11f0-b70d-0a58a9feac02.png",
+          "owner_company_id": "4876277",
+          "owner_name": "Höller Massivholzmöbel GmbH",
+          "owner_slug": "36474443",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Massives Buchenholz geölt",
+            "Fünf feste abgeschrägte Böden",
+            "Für Schulen Kindergärten Raumecken"
+          ],
+          "pitch": "Eckregal „Essen“ aus massiver Buche für Bildungseinrichtungen.",
+          "sparse_attrs": {
+            "Standort": "Horhausen",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Hersteller"
+          }
+        },
+        {
+          "auction_id": "3593612",
+          "name": "Wooden Rainbow Shelf",
+          "pdp_url": "https://www.wlw.de/de/firma/something-different-wholesale-22308445/produkte/wooden-rainbow-shelf-37348956",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cc836d9f-cd14-4b38-b6da-e7289fe925ed.jpeg",
+          "owner_company_id": "110472593",
+          "owner_name": "Something Different Wholesale",
+          "owner_slug": "37348956",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Regal in Regenbogenform",
+            "Sanfte Weiß Pastellfarben Glitzerstern",
+            "Wandmontage für Kinderzimmer"
+          ],
+          "pitch": "Wandmontierbares Holzregal in Regenbogenform für Kinderzimmer.",
+          "sparse_attrs": {
+            "Standort": "Rotterdam",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1999",
+            "Rollen": "Großhändler, Vertrieb/Händler, Hersteller"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/de/showroom/qualitative-und-quantitative-forschungsmethoden-heinke-roebken-kathrin-wetzel",
+          "name": "qualitative und quantitative forschungsmethoden heinke röbken kathrin wetzel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kleinsche-felder-einlegesohlen",
+          "name": "kleinsche felder einlegesohlen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/aepfel-geschaelte-und-geschnittene",
+          "name": "aepfel geschaelte und geschnittene",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/blaue-glasflasche-1-liter",
+          "name": "blaue glasflasche 1 liter",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/factory-outlet-schmuck-edelsteine-mineralien-idar-oberstein",
+          "name": "factory outlet schmuck edelsteine mineralien idar oberstein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/gruene-glasflasche",
+          "name": "grüne Glasflasche",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kropp-selbstklebende-farbfolien-fuer-led-lampen",
+          "name": "kropp selbstklebende farbfolien für led lampen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/markus-kroesche-design",
+          "name": "markus krösche design",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/knackige-aepfel",
+          "name": "knackige aepfel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/koelsche-spezialitaeten",
+          "name": "koelsche spezialitaeten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/wasserloesliche-stifte",
+          "name": "wasserloesliche stifte",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/nachruestbare-sitzheizung",
+          "name": "nachruestbare sitzheizung",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/haengende-blumentoepfe",
+          "name": "hängende blumentöpfe",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/knoechelhohe-arbeitsschuhe",
+          "name": "knoechelhohe arbeitsschuhe",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/tiefdruck-schwann-bagel-moenchengladbach",
+          "name": "tiefdruck schwann bagel mönchengladbach",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/seitz-dometic-fenster-ersatzteile",
+          "name": "seitz dometic fenster ersatzteile",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/siloanlagen-fuer-koernige-und-staubfoermige-schuettgueter",
+          "name": "siloanlagen fuer koernige und staubfoermige schuettgueter",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/mineralwasser-blaue-glasflasche",
+          "name": "mineralwasser blaue glasflasche",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/rebschere",
+          "name": "rebschere",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/dietzel-wurstwaren",
+          "name": "dietzel wurstwaren",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

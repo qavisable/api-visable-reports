@@ -1,0 +1,1029 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 135,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:42 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestsupplier",
+      "slug": "12v-2a-power-adapters",
+      "topic": "12V 2A Power Adapters",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "Questa categoria riunisce fornitori specializzati in adattatori di alimentazione 12V 2A, offrendo soluzioni per applicazioni industriali, mediche e commerciali. I partner presenti garantiscono competenze nella produzione su misura, distribuzione internazionale e conformità agli standard di qualità europei.",
+        "summary": "Il mercato degli adattatori da 12V 2A è supportato da aziende con sedi principali in Germania, Austria, Italia e Francia, che coprono l'intera catena del valore dalla progettazione alla logistica. Le certificazioni disponibili includono norme rigorose come DIN EN ISO 9001, IATF 16949 e UL-Certification, assicurando affidabilità tecnica e sicurezza dei prodotti. I tempi di risposta variano significativamente, con alcuni distributori che garantiscono un tasso di reattività del 100% o una consegna rapida entro 24 ore per ordini standard. La presenza di produttori storici, fondati a partire dal 1919, evidenzia una consolidata esperienza nel settore dell'elettronica di potenza."
+      },
+      "entities": [
+        {
+          "company_id": "22150555",
+          "name": "POWER-SUPPLY.IT SRL",
+          "cpp_url": "https://www.europages.it/it/company/power-supplyit-srl-22150555",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b1ad5407-82aa-4f08-b63b-1a5efb387518.gif",
+          "city": "Muggiò",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate": 0.12,
+          "response_rate_label": "12 %",
+          "response_time": "48–72 ore",
+          "response_time_label": "48–72 ore",
+          "product_count": 249,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2011,
+          "employees_label": "5–9",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Primo eCommerce italiano, attivo dal 2011 con oltre 20.000 clienti.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Alimentatorishop.com è stato il primo eCommerce italiano specializzato nella vendita online di alimentatori AC/DC e prodotti correlati. Attivo dal 2011, è oggi un punto di riferimento per oltre 20.000 clienti tra aziende e professionisti. Il sito ha semplificato anche l’acquisto di singole campionature, diventando una realtà leader nella distribuzione online per applicazioni industriali, IT, illuminazione a LED e sicurezza. L’azienda si distingue per un servizio clienti competente e personalizzato: ogni cliente ha un referente dedicato per un’assistenza costante e qualificata, anche in loco nei progetti più complessi. Il reparto logistico permette di evadere rapidamente ordini di centinaia di articoli in 24 ore e migliaia in pochi giorni. Il team di Power-Supply.it Srl è formato da professionisti affidabili, guidati da valori etici e trasparenza. L’obiettivo è costruire relazioni durature basate sulla fiducia, offrendo soluzioni di alimentazione su misura e supportando con entusiasmo il successo dei clienti.",
+          "homepage": "https://www.alimentatorishop.com/",
+          "fit_points": [
+            "Distribuzione online alimentatori AC/DC e correlati",
+            "Applicazioni industriali IT LED sicurezza",
+            "Assistenza clienti personalizzata con referente dedicato"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/85624848-edef-4c27-9be2-07c114d0a850.jpeg",
+              "title": "Caricabatterie"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/65c4a96c-6008-4833-bd23-98230360a1a3.jpeg",
+              "title": "Caricabatterie"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/09b47644-60f3-435c-9131-cb7261280089.jpeg",
+              "title": "UPS"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1f432097-1ff0-44c1-8d75-6e0c53854074.jpeg",
+              "title": "Caricabatterie"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/power-supplyit-srl-22150555"
+        },
+        {
+          "company_id": "1698855",
+          "name": "TPS Elektronik GmbH",
+          "cpp_url": "https://www.europages.it/it/company/tps-elektronik-gmbh-1698855",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e1dfbb31-06d2-4675-a458-1d07b5191ccc.png",
+          "city": "Mönchengladbach",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "24–48 ore",
+          "response_time_label": "24–48 ore",
+          "product_count": 713,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2000,
+          "employees_label": "10–19",
+          "roles": [
+            "Produttore",
+            "Servizio",
+            "Distributore",
+            "Grossista",
+            "Produzione su misura"
+          ],
+          "certificates": [
+            "IATF 16949",
+            "DIN EN ISO 9001",
+            "DIN EN ISO 13485",
+            "DIN EN ISO 14001",
+            "DIN EN ISO 45001"
+          ],
+          "pitch": "Partner tedesco per elettronica di potenza e soluzioni OEM/ODM industriali.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "TPS Elektronik GmbH è un partner con sede in Germania per l'elettronica di potenza e la produzione elettronica (EMS) con competenze OEM e ODM. Sviluppiamo e forniamo, tra l'altro, alimentatori per guide DIN e soluzioni di alimentazione e conversione personalizzate per applicazioni industriali. Inoltre, accompagniamo le aziende lungo l'intero processo di sviluppo del prodotto – dall'ingegneria PCB e documentazione tecnica, al prototipaggio fino alla produzione in serie, inclusa l'assemblaggio SMT e THT, montaggio e collaudo. La nostra gestione dei processi strutturata garantisce alta qualità, trasparenza e realizzazione puntuale. L'attenzione è rivolta a processi affidabili, comunicazione chiara e realizzazione pratica di soluzioni tecniche. Supportiamo clienti nei settori industriale, automazione, sistemi di prova e collaudo, nonché applicazioni energetiche con concetti su misura e soluzioni di sistema durevoli.",
+          "homepage": "https://tps-elektronik.com/",
+          "fit_points": [
+            "Competenze OEM ODM elettronica di potenza",
+            "Servizio EMS sviluppo PCB assemblaggio SMT THT"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CIF, CIP, CPT, DPU, EXW, FOB, CFR, FCA, DAP, DDP, FAS"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/629451b6-b32f-4c43-93a8-000f9a9fe8ad.jpeg",
+              "title": "Servizi EMS"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/839610bb-39aa-4236-b7bb-90289bea1ef3.jpeg",
+              "title": "Prodotti"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/133cdeb8-397a-4851-ba56-05be0368e6cf.jpeg",
+              "title": "Assemblaggio di PCB"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/41adbef8-f86b-4012-8021-ba6c16cbe97c.png",
+              "title": "Lavorazione della lamiera"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/tps-elektronik-gmbh-1698855"
+        },
+        {
+          "company_id": "19572",
+          "name": "TDK-Lambda Europe GmbH",
+          "cpp_url": "https://www.europages.it/it/company/tdk-lambda-europe-gmbh-972687",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b62f448d-e39b-4e73-9663-6f9ada1b57bb.jpeg",
+          "city": "Achern",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1971,
+          "employees_label": "MoreThan1000",
+          "roles": [
+            "Produttore",
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [
+            "DIN ISO 45001:2018",
+            "DIN EN ISO 9001:2015",
+            "DIN EN ISO 14001:2015",
+            "AEO-F",
+            "ISO 45001"
+          ],
+          "pitch": "Produttore mondiale di alimentatori AC-DC, DC-DC e filtri EMV.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "TDK-Lambda è uno dei principali produttori di alimentatori a livello mondiale. Gamma di prodotti: alimentatori AC-DC, convertitori DC-DC, alimentatori programmabili, filtri EMV, soluzioni personalizzate. Per TDK-Lambda, un \"alimentatore\" è più di un semplice dispositivo elettronico. È il cuore dell'applicazione del cliente e l'elemento chiave per la sicurezza e l'affidabilità. TDK-Lambda, parte del gruppo giapponese TDK, sviluppa e produce un ampio spettro di prodotti di alimentatori AC-DC, convertitori DC-DC e alimentatori da laboratorio con potenze che vanno da 1,5W a 60kW, comprendendo sia prodotti standard che soluzioni personalizzate. TDK-Lambda si rivolge principalmente ai mercati dell'industria e dell'automazione, della medicina, della tecnologia di test e misura, delle telecomunicazioni, della trasmissione e della comunicazione dati. Con oltre 3.600 dipendenti in tutto il mondo, l'azienda offre un servizio globale attraverso un ampio supporto applicativo e assistenza nelle prove EMV e di sicurezza.",
+          "homepage": "http://www.emea.lambda.tdk.com/de",
+          "fit_points": [
+            "Produttore globale alimentatori AC-DC DC-DC",
+            "Potenze da 1,5W a 60kW",
+            "Soluzioni personalizzate filtri EMV laboratorio"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/tdk-lambda-europe-gmbh-972687"
+        },
+        {
+          "company_id": "230621",
+          "name": "QUEL Produktions- und Vertriebs-GmbH für Stromversorgungsanlagen",
+          "cpp_url": "https://www.europages.it/it/company/quel-produktions-und-vertriebs-gmbh-fuer-stromversorgungsanlagen-364831",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c5477d09-aa63-4792-9483-1bad742d35b6.png",
+          "city": "Alzenau",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1984,
+          "employees_label": "20–49",
+          "roles": [
+            "Produttore",
+            "Servizio"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2008",
+            "ISO 14001",
+            "ISO 9001"
+          ],
+          "pitch": "Soluzioni personalizzate di alimentazione con qualifica ISO dal 2012.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "AC/DC-, DC/DC dispositivi, fonti di alimentazione, caricabatterie, UPS, sistemi di ricarica delle batterie con gestione delle batterie, dispositivi speciali, alimentatori compact PCI. Soluzioni personalizzate per la vostra alimentazione 2013 Introduzione di una nuova onda di saldatura (epm) per risultati di saldatura ancora migliori in assemblaggi misti ad alta richiesta energetica 2012 Qualificazione di un dispositivo sviluppato e prodotto da noi secondo lo standard Mil. Commercializzazione di carichi di feedback utilizzati finora solo internamente. Primo prodotto a regolazione digitale \"Modulo di carica e scarica\". 2011 Qualificazione di un dispositivo sviluppato e prodotto da noi secondo lo standard Mil. Conclusione di un progetto ZIM-Solo richiesto dal BMWI per l'uso di un processore digitale nel controllo digitale 2009 Anniversario 25 anni QUEL Ristrutturazione della produzione per l'espansione della capacità 2008 Introduzione di tester automatici per trasformatori e induttanze Aggiornamento del fresatore CNC a 1,4 kW, triplicazione del throughput Lancio sul mercato di un nuovo modello di punta con 4,5 kW 2007 Ottimizzazione della linea di produzione SMT tramite l'acquisto di un sistema di assemblaggio MY12 HYDRA di MYDATA 2006 Nuovo sistema server SBS2003 2005 Introduzione del forno di saldatura a fase di vapore IBL 2004 Anniversario 20 anni QUEL 2003 Introduzione di un fresatore CNC con mandrino ad alta frequenza 2002 Certificato secondo la nuova DIN ISO 9001:2000 (Strutture orientate ai processi) Primo prodotto con controllo µC PIC18F452 2001 Partecipazione interna orientata ai risultati di tutti i dipendenti alla crescita dell'azienda. 1999 Introduzione del server MS-Exchange 1998 Test di Burn-In con recupero energetico rigenerativo tramite impianto solare supportato da batterie. Introduzione della comunicazione intranet. 1996 Test completamente automatizzati in produzione. Espansione della linea di produzione SMT per serie più grandi. Raddoppio della superficie produttiva. 1994 Certificazione della nostra azienda secondo la DIN EN ISO 9001 con miglioramenti continui nell'organizzazione e nei processi. Con il successo nel mercato domestico, aumentano anche le richieste e gli ordini dalla Svizzera, Austria, Inghilterra e dai paesi limitrofi. 1991 Espansione della produzione a piccole e medie serie, attraverso l'introduzione della tecnologia di saldatura SMT con reflow. Con la crescita organica dell'azienda, anche le strutture dovevano essere continuamente adattate alle esigenze del mercato. 1989 Trasformazione della società di persone nella forma giuridica della GmbH e trasferimento in un nuovo edificio aziendale. 1986 Inizio con una propria produzione di prototipi e serie zero delle nostre sviluppi. 1984 Il Dipl.-Ing. Josef Vorpeil fonda l'azienda QUEL ad Alzenau come società di persone. Nella fase iniziale, noti produttori di alimentatori e batterie beneficiano della creatività dei fondatori attraverso sviluppi speciali nel campo dell'elettronica di potenza e dei sistemi di gestione delle batterie.",
+          "homepage": "http://www.quel.de/",
+          "fit_points": [
+            "Dispositivi AC/DC DC/DC UPS caricabatterie",
+            "Sistemi ricarica batterie gestione speciale",
+            "Produzione interna saldatura mista ad alta richiesta"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/quel-produktions-und-vertriebs-gmbh-fuer-stromversorgungsanlagen-364831"
+        },
+        {
+          "company_id": "292373",
+          "name": "PEAK electronics GmbH",
+          "cpp_url": "https://www.europages.it/it/company/peak-electronics-gmbh-1782124",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3890a3fc-8384-4007-b37a-189b3c7bed35.png",
+          "city": "Nackenheim",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1998,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore",
+            "Servizio",
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [
+            "UL-Certification",
+            "ISO EN 9001:2015"
+          ],
+          "pitch": "Fornitore di convertitori DC/DC attivo sul mercato da 25 anni.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "PEAK electronics fornisce prodotti nel settore dell'alimentazione elettrica secondo requisiti individuali: convertitori DC/DC, convertitori AC/DC, alimentatori da guida DIN, componenti inverter, regolatori di commutazione, driver LED. PEAK electronics è stata fondata nel 1998 ed è ora attiva da 25 anni come fornitore di convertitori DC/DC con successo sul mercato. La sede dell'azienda si trova a Nackenheim, vicino a Magonza. PEAK electronics è certificata secondo la norma DIN EN ISO 9001:2015. Oltre a un ampio assortimento standard PEAK, vengono offerte soluzioni di alimentazione personalizzate. L'assortimento di prodotti è completato da potenti convertitori AC/DC, alimentatori da guida DIN per DC e AC, componenti inverter, regolatori di commutazione e driver LED. Al centro dell'attenzione ci sono le massime esigenze di qualità dei prodotti, flessibilità, azioni orientate alla risoluzione dei problemi e soluzioni personalizzate per i clienti. Il nostro team di assistenza sul posto e la qualità costante dei nostri prodotti sono i principali fattori per lo sviluppo continuo della nostra azienda.",
+          "homepage": "http://www.peak-electronics.de/",
+          "fit_points": [
+            "Driver LED regolatori commutazione inverter",
+            "Soluzioni alimentazione personalizzate requisiti individuali"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/peak-electronics-gmbh-1782124"
+        },
+        {
+          "company_id": "171627",
+          "name": "Schiederwerk GmbH",
+          "cpp_url": "https://www.europages.it/it/company/schiederwerk-gmbh-481389",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/01e19b2d-1ad2-4a9c-949e-78b81612b779.png",
+          "city": "Nürnberg",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1919,
+          "employees_label": "200–499",
+          "roles": [
+            "Produttore",
+            "Produzione su misura"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015",
+            "CrefoZert",
+            "DIN EN ISO 14001:2015"
+          ],
+          "pitch": "Elettronica di potenza personalizzata Made in Germany per applicazioni industriali.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "SCHIEDERWERK sviluppa e produce elettronica di potenza personalizzata con la massima precisione e qualità – Made in Germany. Che si tratti di alimentatori per la tecnologia medica, forniture di energia affidabili per applicazioni industriali o driver LED innovativi per la tecnologia dell'illuminazione: come partner esperto, accompagniamo i nostri clienti dall'idea fino alla realizzazione di successo. Con circa 200 collaboratori impegnati nella sede di Norimberga, SCHIEDERWERK rappresenta l'eccellenza tecnica, soluzioni personalizzate e commercializzazione globale ai massimi livelli. Numerosi gruppi internazionali, così come leader di mercato e innovazione, si affidano ai nostri convertitori di tensione e raddrizzatori – e lo fanno da molti decenni. Con il nostro team di sviluppo altamente competente e la nostra produzione parzialmente automatizzata nella sede di Norimberga, siamo ben preparati per le sfide del futuro. Con l'alta qualità e l'affidabilità delle nostre forniture di energia, garantiamo ai nostri clienti la massima sicurezza operativa, costi di manutenzione ridotti e durate superiori alla media. I nostri prodotti: • Convertitori AC/DC • Alimentatori AC/DC • Convertitori DC/DC • Convertitori AC/AC • Costruzione di quadri elettrici • Dispositivi di rete ad alta tensione • Dispositivi elettronici di accensione Perché scegliere SCHIEDERWERK: • 100 % Made in Germany • Efficienze superiori al 96 % • Elevati parametri di potenza realizzabili • Massima qualità e affidabilità • Formati compatti e personalizzati • Concetti di raffreddamento innovativi",
+          "homepage": "http://www.schiederwerk.de/",
+          "fit_points": [
+            "Elettronica potenza personalizzata Made in Germany",
+            "Alimentatori tecnologia medica applicazioni industriali",
+            "Driver LED illuminazione partner sviluppo completo"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/schiederwerk-gmbh-481389"
+        },
+        {
+          "company_id": "1290990",
+          "name": "FEAS GmbH",
+          "cpp_url": "https://www.europages.it/it/company/feas-gmbh-535291",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/98239466-4e83-4e8e-af92-3fcaf28d0ec2.jpeg",
+          "city": "Ahrensburg",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "employees_label": "50–99",
+          "roles": [
+            "Distributore",
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Ampia gamma di componenti elettronici robusti per uso industriale affidabile.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Componenti elettronici potenti e robusti per uso industriale Alimentatori per guida DIN o montaggio a parete, SNT, UPS, filtri EMV, accoppiatori, moduli di ridondanza.... La FEAS GmbH offre una vasta gamma di componenti elettronici potenti per un'alimentazione affidabile ed efficiente delle vostre apparecchiature e sistemi. Da noi troverete alimentatori di alta qualità, alimentatori switching (SNT), alimentatori per guida DIN, convertitori DC-DC, UPS DC, filtri EMV, accoppiatori, moduli di ridondanza e vari moduli funzionali. Robusti contro polvere, umidità, temperature estreme, vibrazioni La FEAS GmbH è specializzata in componenti elettrici per l'uso industriale esigente. Completamente incapsulati in custodie di alta qualità in alluminio o policarbonato, i componenti robusti sono adatti per ambienti tropicali e ottimamente protetti, anche in condizioni avverse. Né l'alta umidità, né la polvere estrema o forti vibrazioni possono danneggiare l'elettronica di potenza. Ampia gamma di prodotti - Made in Germany Con sede vicino ad Amburgo, sviluppiamo e produciamo i nostri oltre 800 diversi prodotti completamente in Germania. Attentamente testati, soddisfano i più elevati standard di qualità e le più recenti norme di sicurezza.",
+          "homepage": "http://www.feas.de/",
+          "fit_points": [
+            "Componenti robusti uso industriale affidabile",
+            "Resistenti polvere umidità temperature vibrazioni"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/feas-gmbh-535291"
+        },
+        {
+          "company_id": "22341509",
+          "name": "Mascot AS",
+          "cpp_url": "https://www.europages.it/it/company/mascot-as-22341509",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f417dddc-4459-4aee-9736-429da7e27911.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Produttore europeo leader dal 1938 per settore medico e sanitario.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Mascot, fondata nel 1938, è un produttore europeo leader di alimentatori e caricabatterie per applicazioni professionali. Progettiamo e produciamo un ampio portafoglio di caricabatterie, alimentatori, convertitori DC/DC, inverter DC/AC e componenti induttivi, servendo clienti OEM in tutto il mondo. Con un forte focus sul settore medico e sanitario, Mascot offre soluzioni energetiche di alta qualità che rispettano i principali standard medici e le normative del settore. I nostri prodotti standard e configurabili sono adattati a dispositivi medici, industriali, di mobilità, telecomunicazioni e s",
+          "homepage": "",
+          "fit_points": [
+            "Produttore europeo alimentatori caricabatterie professionali",
+            "Focus settore medico sanitario standard rigorosi",
+            "Convertitori inverter componenti induttivi clienti OEM"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/mascot-as-22341509"
+        },
+        {
+          "company_id": "173267",
+          "name": "Vitec Power GmbH",
+          "cpp_url": "https://www.europages.it/it/company/vitec-power-gmbh-173267",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/89431658-6743-4e7e-bb71-183ffb8daa3d.jpeg",
+          "city": "Gänserndorf",
+          "country_code": "AT",
+          "country_name": "Austria",
+          "response_rate": 0.87,
+          "response_rate_label": "87 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 2637,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1997,
+          "employees_label": "10–19",
+          "roles": [
+            "Produzione su misura",
+            "Produttore",
+            "Servizio"
+          ],
+          "certificates": [],
+          "pitch": "Inverter ferroviario da 600 W e soluzioni per stazioni 5G.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Vitec Power GmbH è un fornitore internazionale di soluzioni di alimentazione di alta qualità, componenti elettronici, sistemi a celle a combustibile e illuminazione per veicoli. Con sede in Austria, supportiamo i clienti in tutta l'Europa centrale e orientale con prodotti affidabili, consulenza tecnica personalizzata e assistenza a lungo termine per progetti. Attraverso partnership selezionate con produttori leader, forniamo soluzioni innovative, efficienti e affidabili per applicazioni professionali esigenti. Il nostro ampio portafoglio include alimentatori standard e personalizzati, apparecchiature di alimentazione da laboratorio programmabili, componenti elettronici passivi, sistemi a celle a combustibile e di energia, e soluzioni avanzate di illuminazione per veicoli. I nostri prodotti sono utilizzati in una vasta gamma di settori, tra cui automazione industriale, tecnologia medica, telecomunicazioni, elaborazione dati, ingegneria automobilistica, illuminazione a LED, militare e aerospaziale, oltre a sistemi di test e misurazione. Dalla fase iniziale di concetto e selezione del prodotto fino al design-in, produzione in serie e supporto continuo, Vitec Power aiuta i clienti a identificare e implementare la giusta soluzione di alimentazione o componente elettronico per ogni applicazione. La nostra lunga esperienza nel settore, forti partnership con i produttori e competenze tecniche approfondite ci rendono un partner affidabile per progetti elettronici e di alimentazione esigenti.",
+          "homepage": "http://www.vitecpower.com/",
+          "fit_points": [
+            "Fornitore internazionale soluzioni alimentazione alta qualità",
+            "Sistemi celle combustibile illuminazione veicoli",
+            "Consulenza tecnica assistenza progetti Europa orientale"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/880854d8-c1ee-45c2-97a7-5615a1cd156b.png",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a748494c-9056-4b07-bd19-84ce5273296c.png",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/86f3e19c-7433-4083-9f21-a16e24cc2a89.png",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/55b3c5a8-2406-4594-aa44-1b650d2713b6.jpeg",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/vitec-power-gmbh-173267"
+        },
+        {
+          "company_id": "20762145",
+          "name": "DYNASOURCE",
+          "cpp_url": "https://www.europages.it/it/company/dynasource-20762145",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e2607534-faa4-4a85-9e3e-7fb8e507c2f1.gif",
+          "city": "Saintes",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 83,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 2011,
+          "employees_label": "5–9",
+          "roles": [
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Rete di produttori asiatici ed europei attiva da oltre 15 anni.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Dynasource accompagna le aziende nei loro progetti di importazione attraverso una vasta rete di produttori in Asia e in Europa. Operiamo da oltre 15 anni in numerosi settori: elettronica, piccoli elettrodomestici, decorazione, tessile, calzature, oggetti promozionali, arredamento, ecc. Ci occupiamo dell'intera importazione: 1. Sourcing prodotto: identificazione dei prodotti e dei produttori conformi alle vostre specifiche e alle normative europee. 2. Produzione: monitoraggio completo dalla prototipazione fino alla fine della produzione, rispettando gli standard europei. 3. Controllo qualità: verifica delle merci prima della spedizione, con possibilità di interventi da parte di fornitori esterni o test per certificazioni. 4. Logistica: trasporto su strada, marittimo o aereo, e sdoganamento fino al vostro indirizzo di consegna. Dynasource si impegna a fornire un servizio affidabile, reattivo e su misura. Contattateci per discutere del vostro progetto.",
+          "homepage": "http://dynasource.net/",
+          "fit_points": [
+            "Accompagnamento importazione produttori Asia Europa",
+            "Settori elettronica elettrodomestici tessile arredamento",
+            "Sourcing produzione controllo qualità normative UE"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, CIF, CIP, CPT, DAP, DDP, DPU, EXW, FAS, FCA, FOB"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0352eaf5-9eec-4375-a74e-fd27ab33f969.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2864b69b-0eb2-40f2-8ffd-8f87cc03330b.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5c4f9065-21a8-4240-b227-629c0127542c.jpeg",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/dynasource-20762145"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22150555",
+            "name": "POWER-SUPPLY.IT SRL",
+            "paid": true,
+            "owner_company_id": "22150555",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b1ad5407-82aa-4f08-b63b-1a5efb387518.gif",
+            "cpp_url": "https://www.europages.it/it/company/power-supplyit-srl-22150555"
+          },
+          {
+            "company_id": "1698855",
+            "name": "TPS Elektronik GmbH",
+            "paid": true,
+            "owner_company_id": "1698855",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e1dfbb31-06d2-4675-a458-1d07b5191ccc.png",
+            "cpp_url": "https://www.europages.it/it/company/tps-elektronik-gmbh-1698855"
+          },
+          {
+            "company_id": "19572",
+            "name": "TDK-Lambda Europe GmbH",
+            "paid": true,
+            "owner_company_id": "19572",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b62f448d-e39b-4e73-9663-6f9ada1b57bb.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/tdk-lambda-europe-gmbh-972687"
+          }
+        ],
+        "seats": [
+          "22150555",
+          "1698855",
+          "19572"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certificazioni",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasso di risposta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tempo di risposta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Prodotti",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona di consegna",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22150555",
+            "Name": "POWER-SUPPLY.IT SRL",
+            "Standort (Ort, Land)": "Muggiò, Italia",
+            "Zertifikate": [],
+            "Antwortquote": "12 %",
+            "Antwortzeit": "48–72 ore",
+            "Produkte": 249,
+            "Liefergebiet": "Internazionale",
+            "Gegründet": 2011,
+            "Rollen": [
+              "Distributore",
+              "Grossista"
+            ]
+          },
+          {
+            "company_id": "1698855",
+            "Name": "TPS Elektronik GmbH",
+            "Standort (Ort, Land)": "Mönchengladbach, Germania",
+            "Zertifikate": [
+              "IATF 16949",
+              "DIN EN ISO 9001",
+              "DIN EN ISO 13485",
+              "DIN EN ISO 14001",
+              "DIN EN ISO 45001"
+            ],
+            "Antwortquote": "100 %",
+            "Antwortzeit": "24–48 ore",
+            "Produkte": 713,
+            "Liefergebiet": "Internazionale",
+            "Gegründet": 2000,
+            "Rollen": [
+              "Produttore",
+              "Servizio",
+              "Distributore",
+              "Grossista",
+              "Produzione su misura"
+            ]
+          },
+          {
+            "company_id": "19572",
+            "Name": "TDK-Lambda Europe GmbH",
+            "Standort (Ort, Land)": "Achern, Germania",
+            "Zertifikate": [
+              "DIN ISO 45001:2018",
+              "DIN EN ISO 9001:2015",
+              "DIN EN ISO 14001:2015",
+              "AEO-F",
+              "ISO 45001"
+            ],
+            "Liefergebiet": "Internazionale",
+            "Gegründet": 1971,
+            "Rollen": [
+              "Produttore",
+              "Distributore",
+              "Grossista"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22150555",
+            "points": [
+              "Distribuzione online alimentatori AC/DC e correlati",
+              "Applicazioni industriali IT LED sicurezza",
+              "Assistenza clienti personalizzata con referente dedicato"
+            ]
+          },
+          {
+            "company_id": "1698855",
+            "points": [
+              "Competenze OEM ODM elettronica di potenza",
+              "Servizio EMS sviluppo PCB assemblaggio SMT THT"
+            ]
+          },
+          {
+            "company_id": "19572",
+            "points": [
+              "Produttore globale alimentatori AC-DC DC-DC",
+              "Potenze da 1,5W a 60kW",
+              "Soluzioni personalizzate filtri EMV laboratorio"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Acquisto singolo campionatura per prototipazione rapida",
+          "company_id": "22150555",
+          "name": "POWER-SUPPLY.IT SRL",
+          "url": "https://www.europages.it/it/company/power-supplyit-srl-22150555",
+          "points": [
+            "Semplificazione acquisto singole campionature",
+            "Riferimento oltre 20.000 clienti"
+          ]
+        },
+        {
+          "if": "Integrazione in sistemi ferroviari o stazioni base 5G",
+          "company_id": "173267",
+          "name": "Vitec Power GmbH",
+          "url": "https://www.europages.it/it/company/vitec-power-gmbh-173267",
+          "points": [
+            "Inverter 600W rotabili ferroviari",
+            "Alimentatori stazioni base 5G"
+          ]
+        },
+        {
+          "if": "Produzione serie con qualifica standard militare Mil",
+          "company_id": "230621",
+          "name": "QUEL Produktions- und Vertriebs-GmbH für Stromversorgungsanlagen",
+          "url": "https://www.europages.it/it/company/quel-produktions-und-vertriebs-gmbh-fuer-stromversorgungsanlagen-364831",
+          "points": [
+            "Qualificazione dispositivo standard Mil",
+            "Commercializzazione dispositivi speciali"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali certificati hanno i fornitori?",
+          "a": "TPS Elektronik GmbH dispone di 5 certificati, tra cui IATF 16949, DIN EN ISO 9001, DIN EN ISO 13485."
+        },
+        {
+          "q": "Quali fornitori hanno la quota di risposta più alta?",
+          "a": "TPS Elektronik GmbH ha una quota di risposta del 100 %."
+        },
+        {
+          "q": "Da dove vengono i fornitori?",
+          "a": "I fornitori provengono da Germania (10), Italia (2), Austria (2), Francia (1), TR (1), BG (1)."
+        },
+        {
+          "q": "Come vengono selezionati i fornitori?",
+          "a": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22150555",
+          "name": "POWER-SUPPLY.IT SRL",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/85624848-edef-4c27-9be2-07c114d0a850.jpeg",
+          "title": "Caricabatterie",
+          "cpp_url": "https://www.europages.it/it/company/power-supplyit-srl-22150555"
+        },
+        {
+          "company_id": "1698855",
+          "name": "TPS Elektronik GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/629451b6-b32f-4c43-93a8-000f9a9fe8ad.jpeg",
+          "title": "Servizi EMS",
+          "cpp_url": "https://www.europages.it/it/company/tps-elektronik-gmbh-1698855"
+        },
+        {
+          "company_id": "173267",
+          "name": "Vitec Power GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/880854d8-c1ee-45c2-97a7-5615a1cd156b.png",
+          "title": "",
+          "cpp_url": "https://www.europages.it/it/company/vitec-power-gmbh-173267"
+        },
+        {
+          "company_id": "20762145",
+          "name": "DYNASOURCE",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0352eaf5-9eec-4375-a74e-fd27ab33f969.jpeg",
+          "title": "",
+          "cpp_url": "https://www.europages.it/it/company/dynasource-20762145"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "12V 2A Power Adapters",
+        "slug": "12v-2a-power-adapters",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestsupplier/12v-2a-power-adapters",
+        "og_title": "Adattatori di alimentazione 12V 2A: fornitori B2B 2026",
+        "og_description": "Confronta i migliori fornitori di adattatori 12V 2A. Trova partner certificati ISO in DE, AT, FR e IT per soluzioni di alimentazione affidabili.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestsupplier/12v-2a-power-adapters",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali certificati hanno i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "TPS Elektronik GmbH dispone di 5 certificati, tra cui IATF 16949, DIN EN ISO 9001, DIN EN ISO 13485."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quali fornitori hanno la quota di risposta più alta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "TPS Elektronik GmbH ha una quota di risposta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Da dove vengono i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori provengono da Germania (10), Italia (2), Austria (2), Francia (1), TR (1), BG (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come vengono selezionati i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "POWER-SUPPLY.IT SRL",
+                "url": "https://www.europages.it/it/company/power-supplyit-srl-22150555"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "TPS Elektronik GmbH",
+                "url": "https://www.europages.it/it/company/tps-elektronik-gmbh-1698855"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "TDK-Lambda Europe GmbH",
+                "url": "https://www.europages.it/it/company/tdk-lambda-europe-gmbh-972687"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "QUEL Produktions- und Vertriebs-GmbH für Stromversorgungsanlagen",
+                "url": "https://www.europages.it/it/company/quel-produktions-und-vertriebs-gmbh-fuer-stromversorgungsanlagen-364831"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "PEAK electronics GmbH",
+                "url": "https://www.europages.it/it/company/peak-electronics-gmbh-1782124"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Schiederwerk GmbH",
+                "url": "https://www.europages.it/it/company/schiederwerk-gmbh-481389"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "FEAS GmbH",
+                "url": "https://www.europages.it/it/company/feas-gmbh-535291"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Mascot AS",
+                "url": "https://www.europages.it/it/company/mascot-as-22341509"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Vitec Power GmbH",
+                "url": "https://www.europages.it/it/company/vitec-power-gmbh-173267"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "DYNASOURCE",
+                "url": "https://www.europages.it/it/company/dynasource-20762145"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "12V 2A Power Adapters",
+                "item": "https://www.europages.it/it/bestsupplier/12v-2a-power-adapters"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "12V 2A Power Adapters",
+            "url": ""
+          }
+        ],
+        "title": "Adattatori di corrente 12V 2A: fornitori B2B verificati",
+        "description": "Confronta produttori di adattatori 12V 2A. Certificazioni ISO e presenza in 6 paesi UE garantiscono qualità. Trova ora il partner affidabile.",
+        "h1": "Adattatori di corrente 12V 2A"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/it/bestproduct/12v-2a-power-adapters",
+          "name": "12V 2A Power Adapters",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/usb-to-firewire-adapter",
+          "name": "usb to firewire adapter",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/iec-electrical-connectors",
+          "name": "IEC Electrical Connectors",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/multifunction-office-printers.html",
+          "name": "multifunction office printers",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/bnc-plug-and-connector",
+          "name": "BNC Plug and Connector",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/electronic-switches",
+          "name": "Electronic Switches",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/electric-buttons-and-switches",
+          "name": "Electric Buttons and Switches",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/voltage-sensing-relays",
+          "name": "Voltage sensing relays",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/custom-sensors.html",
+          "name": "custom sensors",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/cable-ducts",
+          "name": "Cable Ducts",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/huawei-network-switches",
+          "name": "Huawei network switches",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/d-size-batteries.html",
+          "name": "d size batteries",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/brother-printers",
+          "name": "Brother Printers",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/push-buttons-and-switches",
+          "name": "Push Buttons and Switches",
+          "type": "auto"
+        },
+        {
+          "path": "/it/bestproduct/electronic-component-suppliers",
+          "name": "Electronic Component Suppliers",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/ev-chargers",
+          "name": "ev chargers",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/power-relays.html",
+          "name": "power relays",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/smd-components.html",
+          "name": "smd components",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/process-transmitter",
+          "name": "process transmitter",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/multi-device-charging-station",
+          "name": "multi device charging station",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/rs-components-italia",
+          "name": "RS Components Italia",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/unmanaged-ethernet-switches",
+          "name": "Unmanaged Ethernet Switches",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/cables-and-harnesses.html",
+          "name": "cables and harnesses",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/pp-closures",
+          "name": "pp closures",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/vacuum-measurement-device",
+          "name": "vacuum measurement device",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/robotic-cables.html",
+          "name": "robotic cables",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/industrial-ethernet",
+          "name": "Industrial Ethernet",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/activated-carbon-filters.html",
+          "name": "activated carbon filters",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/clothing-manufacturers",
+          "name": "Clothing manufacturers",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/controller-xbox-series-x",
+          "name": "controller xbox series x",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

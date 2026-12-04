@@ -1,0 +1,910 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 407,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:40 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestsupplier",
+      "slug": "0-5-mm-bohrer",
+      "topic": "0,5 mm Bohrer",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Diese Kategorie bietet einen Überblick über Anbieter von Bohrern mit einem Durchmesser von 0,5 mm. Die gelisteten Unternehmen sind spezialisiert auf hochpräzise Zerspanungswerkzeuge und Sonderanfertigungen für die Mikrozerspanung.",
+        "summary": "Die verfügbaren Anbieter decken ein breites Spektrum an Präzisionswerkzeugen ab, wobei der Fokus auf Bohren, Reiben und Fräsen in Materialien wie Stahl, Kunststoff und Leichtlegierungen liegt. Mehrere Hersteller verfügen über langjährige Erfahrung seit den 1960er oder 1970er Jahren und bieten sowohl Standardprodukte als auch individuelle Sonderlösungen an. Zertifizierungen nach ISO 9001 Standards unterstreichen das Qualitätsbewusstsein der geprüften Lieferanten, die national sowie international liefern."
+      },
+      "entities": [
+        {
+          "company_id": "605223",
+          "name": "Tiemann Schleif & Werkzeugtechnik GmbH & Co. KG",
+          "cpp_url": "https://www.wlw.de/de/firma/tiemann-schleif-werkzeugtechnik-gmbh-co-kg-617440",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/403c93ed-e907-409d-9cd3-3e9d02639c71.gif",
+          "city": "Osnabrück",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 1970,
+          "employees_label": "50–99",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [
+            "ISO 9001:2015 DE"
+          ],
+          "pitch": "Verlässlicher Zulieferer seit 1970 mit Fokus auf Trenn- und Sägetechnik.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Produktentwicklung. Sägebänder, Kreissägeblätter, Maschinenwerkzeuge, Bohrer, Fräser, Senker, Reibahlen, Stempel, Matritzen, Schneidbacken, Wendeplattenwerkzeuge, Vollstahlkreissägeblätter. Seit 1970 steht TIEMANN für Trenn- und Sägetechnik auf höchstem Niveau. An unseren Standorten Osnabrück und Düsseldorf haben wir uns zu einem verlässlichen Dienstleister und Zulieferer der stahl-, metall-, holz- und kunststoffverarbeitenden Industrie entwickelt. Führende Hersteller der Automobil-, Luftfahrt- und Maschinenbaubranche verlassen sich auf unsere Produkte genauso wie klein- und mittelständische Familienunternehmen. Von der Kranfertigung bis zur Umwelt- und Untertagetechnik sind unsere Leistungen auf allen Ebenen der industriellen und handwerklichen Produktion begehrt. Mit über 60 Mitarbeitern unterstützen wir unsere Kunden beim reibungslosen Einsatz von Kreissägeblättern und anderen Maschinenwerkzeugen – in Deutschland und darüber hinaus. Unsere Kundenphilosophie: Komplettservice rund ums Sägen, Fräsen, Bohren und Schneiden, bis hin zum regelmäßigen Werkzeugaustausch vor Ort. Informieren Sie sich über unser vielseitiges Angebot. Gern entwickeln wir zusammen mit Ihnen individuelle Lösungen, die genau auf Ihre Aufgaben und Qualitätsanforderungen zugeschnitten sind.",
+          "homepage": "http://www.tiemann-schleiftechnik.de/",
+          "fit_points": [
+            "Trenn- und Sägetechnik für Stahl, Holz, Kunststoffe",
+            "Automobil-, Luftfahrt- und Maschinenbauzulieferer",
+            "Vollstahlkreissägeblätter und Wendeplattenwerkzeuge"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/tiemann-schleif-werkzeugtechnik-gmbh-co-kg-617440"
+        },
+        {
+          "company_id": "1163322",
+          "name": "SWK Sonderwerkzeuge Kuttler GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/swk-sonderwerkzeuge-kuttler-gmbh-1674882",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a908bb10-847c-44cd-b9a2-6aa327bf8938.gif",
+          "city": "Waldböckelheim",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 2000,
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "CNC-gesteuerte Fertigung von Sonderwerkzeugen mit PKD- und CBN-Schneiden.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Herstellung von Sonderwerkzeugen mit gelaserten PKD- und CBN-Schneiden (Fräser, Bohrer, Stufenbohrer und Reibahlen) Die Firma SWK fertigt als lokal verankertes Unternehmen technologisch und qualitativ hochwertige Sonderwerkzeuge. Die Herstellung dieser Präzisionswerkzeuge erfolgt ausnahmslos auf CNC-gesteuerten Werkzeugmaschinen. Durch den Einsatz modernster Spannmittel sind wir in der Lage, Einzelanfertigungen, sowie Kleinserien kostengünstig und ohne Qualitätsverlust in Durchlaufzeiten von in der Regel unter vier Wochen herzustellen. Höchste Präzision und wirtschaftliche Fertigung sind heute unerlässlich, um auf dem Markt bestehen zu können. \"Just in Time\" nimmt darum nicht nur bei unseren Kunden, sondern vor allem in unserer Fertigung den größten Stellenwert ein. Hier erhalten Sie einen kleinen Überblick über das, was wir können und das, was wir leisten. Informieren Sie sich über unsere speziellen Fertigkeiten und unsere Produkte. Denn die richtige Wahl der Werkzeuge und Schneidstoffe entscheidet über Prozess-Sicherheit und Durchlaufzei",
+          "homepage": "http://www.swk-tools.de/",
+          "fit_points": [
+            "Sonderwerkzeuge mit PKD- und CBN-Schneiden",
+            "CNC-gesteuerte Fertigung von Einzelanfertigungen",
+            "Kurze Durchlaufzeiten unter vier Wochen"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/swk-sonderwerkzeuge-kuttler-gmbh-1674882"
+        },
+        {
+          "company_id": "870344",
+          "name": "GEM Müllerleile GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/gem-muellerleile-gmbh-870344",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/03a422e5-041f-4476-a84e-9ad8076bee8b.jpeg",
+          "city": "Zell",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 24,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1994,
+          "employees_label": "10–19",
+          "roles": [
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "Spezialisiert auf Spiralbohrer und Formfräser für Metall- und Kunststoffindustrie.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Herstellung von Spiralbohrer, Stufenspiralbohrer, Steilnutbohrer, Stufensteilnutbohrer, Vierfasenbohrer, Stufenvierfasenbohrer, Fräser, Formfräser, Reibahlen, Stufenreibahlen, Ausdrehwerkzeuge. Wir sind spezialisiert auf Konstruktion und Fertigung von Bearbeitungswerkzeugen für die metall- und kunststoffverarbeitende Industrie. Unsere Sonderwerkzeuge werden bei namhaften Unternehmen unterschiedlicher Branchen und Industriezweige eingesetzt. Rufen Sie uns gerne an!!!",
+          "homepage": "http://www.gem-sonderwerkzeuge.de/",
+          "fit_points": [
+            "Konstruktion von Spiral- und Stufenbohrern",
+            "Bearbeitungswerkzeuge für Metall und Kunststoff",
+            "Spezialisiert auf Sonderwerkzeuge und Reibahlen"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b32c5cc9-010d-4f5e-ab56-b0d733922f5b.jpeg",
+              "title": "Einstechwerkzeug"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/24dc6ec9-b5b5-441f-91b4-784df872a2a5.jpeg",
+              "title": "VHM-Formfräser"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8f842a25-6ba5-4031-a473-80752963a952.jpeg",
+              "title": "VHM-Stufenreibahle"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6dd035a9-52a4-4649-b50c-eaea7aee11f2.jpeg",
+              "title": "Verschiedene Werkzeuge"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/gem-muellerleile-gmbh-870344"
+        },
+        {
+          "company_id": "20669",
+          "name": "Jongen Werkzeugtechnik GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/jongen-werkzeugtechnik-gmbh-484257",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ccd8e5e1-b18c-4613-a92a-06687cc01701.jpeg",
+          "city": "Willich",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 1974,
+          "employees_label": "200–499",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Hochpräzise Vollhartmetallwerkzeuge zur Zerspanung, vollständig made in Germany.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Hersteller von hochpräzisen Bohr- und Fräswerkzeugen zur Metall- und Kunststoffzerspanung, in Form von Vollhartmetallwerkzeugen und Trägerwerkzeugen mit Wendeschneidplatten - 100% „made in Germany“ Unser Produktspektrum umfasst Trägerwerkzeuge mit Wendeplatten, sowie Vollhartmetallwerkzeuge höchster Präzision für fast alle Materialien und Fräsanwendungen. Da Sie neben neben Werkzeugen, auch dazugehörende Wendeschneidplatten, passende Werkzeugaufnahmen und Ersatzteile wie Spannschrauben etc. direkt bei uns erhalten, bieten wir Ihnen „Qualität aus einer Hand“ und sichern wir Ihnen höchste Qualitätsstandards zu. Die Firma Jongen betrachtet auch die Herstellung von Sonderwerkzeugen, ganz speziell nach Kundenwunsch und -vorgabe, als eine unserer Kernkompetenzen. Oft ist ein Sonderwerkzeug auch die wirtschaftlichste Lösung für besonders komplexe Werkstücke. Denn durch die Entwicklung einer maßgeschneiderten Sonderlösung, kombiniert mit einer passenden Bearbeitungsstrategie, können die Effizienz Ihrer Zerspanungsabläufe gesteigert und Ihre Prozesse optimiert und stabilisiert werden – und Werkzeuge, die perfekt den speziellen Anforderungen Ihrer Produktion entsprechen, ermöglichen oft eine deutliche Kosteneinsparung.",
+          "homepage": "http://www.jongen.de/",
+          "fit_points": [
+            "Vollhartmetallwerkzeuge für Metallzerspanung",
+            "Trägerwerkzeuge mit Wendeschneidplatten",
+            "Komplettes Zubehör aus einer Hand"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/jongen-werkzeugtechnik-gmbh-484257"
+        },
+        {
+          "company_id": "20359",
+          "name": "Spanabhebende Präzisionswerkzeuge SPPW GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/spanabhebende-praezisionswerkzeuge-sppw-gmbh-499688",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/79a4ab28-375a-4f0c-8820-91ca6949d186.jpeg",
+          "city": "Lich",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1963,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Seit 1963 Hochleistungswerkzeuge für Bohren, Reiben und Gewinden entwickelt.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Seit 1963 Hochleistungswerkzeuge zum Bohren, Reiben, Senken, Micro-, Fräsen und Gewinden in Stählen, Leicht-, Sonderlegierungen, Kunststoffen und modernen Werkstoffen. Seit 50 Jahren haben wir uns auf die Vermarktung und Entwicklung von Hochleistungswerkzeugen für die Zerspanung von Stählen, Leichtlegierungen, Sonderlegierungen und Kunststoffen spezialisiert. Unsere Werkzeuge sind für die unterschiedlichsten Bearbeitungen geeignet. Neben den gängigen Werkzeugen zum Zentrieren, Bohren, Reiben, Senken, Fräsen und Gewindeschneiden finden Sie hier viele Spezial-und Sonderlösungen. Überzeugen Sie sich selbst. Die Wahl des richtigen Partners hängt von vielen Faktoren ab und ist entscheidend für den Erfolg. In dauerhaften Geschäftsbeziehungen geht es nicht mehr nur um gute Produkte zu einem fairen Preis. Partnerschaft bedeutet für uns miteinander zum beiderseitigen Nutzen Rationalisierungs- und Innovationspotentiale auszuschöpfen. Dazu gehen wir über Standardabläufe hinaus und begleiten Sie entlang Ihrer Wertschöpfungskette. Wir vergleichen permanent Ihre Anforderungen mit den Entwicklungen auf verschiedenen Märkten und den Erfahrungen unserer Partner. Aus diesem Know-How-Netzwerk mit Partnern, Forschungseinrichtungen und Kunden beziehen wir unsere Innovationskraft. Unser Qualitätsanspruch, gepaart mit dem gesamten Know-How in Entwicklung, Fertigung und Service unterstreicht die Führungsrolle unserer Partner in verschiedensten Bereichen. Unsere Präzsisionswerkzeuge zeichnen sich durch höchste Leistungsfähigkeit auch unter härtesten Bedingungen aus. Alle Werkzeuge unterliegen einer duchgängigen Qualitätssicherung. Dadurch gewährleisten wir eine gleich bleibend hohe Qualität auf dem jeweils aktuellen Stand der Technik. Neben dem klassischen Werkzeugprogramm haben wir uns auf technologieintensive Nischenbereiche mit hohem Innovations- und Wachstumspotential spezialisiert. Dazu zählen unsere Tätigkeitsfelder MicroTool, SubMicro, MultiFunktion, CoProzess und PreMachine. Besonders Augenmerk haben wir auf die Microzerspanung gelegt. Für dieses hochdynamische Umfeld haben wir das Konzept „Multiform-Microtools“ entwickelt. Hierin sind verschiedene Werkzeuge für ein breites Bearbeitungsspektrum der Microzerspanung aus den Bereichen Fräsen, Bohren und Reiben zusammengefasst. Die Basis für individuelle Zerspanungslösungen sind unser breites Produktprogramm und unsere einzigartige Betreuungs- und Problemlösungskompetenz. Immer neue Kundenanforderungen aus unterschiedlichsten Answendungsbereichen stellen für uns kein Problem, sondern vielmehr eine Herausforderung dar. Hohe Reaktionsgeschwindigkeit, schnelle Bemusterung, hervorragende Qualität und unsere langjährige Erfahrung wissen unsere Kunden zu schätzen. Unser Produktsortiment mit mehr als 25.000 Qualitätswerkzeugen ist im Internet jederzeit verfügbar, als Katalog und CD-Rom erhältlich. Neben der klassischen Anwendungsberatung entwickeln wir mit Ihnen im Rahmen des Designs, der Konstruktion und der Prozessauslegung Lösungen und Verfahrensweisen für Ihre Fertigung.",
+          "homepage": "http://www.sppw.de/",
+          "fit_points": [
+            "Hochleistungswerkzeuge für Stähle und Legierungen",
+            "Micro-Fräsen und Gewinden spezialisiert"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/spanabhebende-praezisionswerkzeuge-sppw-gmbh-499688"
+        },
+        {
+          "company_id": "270307",
+          "name": "Ernst Rehfuss Werkzeugbau GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/ernst-rehfuss-werkzeugbau-gmbh-270307",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9a747cd3-2798-41c3-a0cc-86faf9079dd7.png",
+          "city": "Balingen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.33,
+          "response_rate_label": "33 %",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 25,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1903,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2000"
+          ],
+          "pitch": "Traditionsunternehmen seit 1903 mit neuem Standort im Gewerbegebiet Steinenbühl.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Herstellung von Press- und Kalibrierwerkzeugen, Schnitt- und Stanzwerkzeugen für die Metall- und Elektroindustrie, E.R.B.-Papierbohrer und E.R.B.-Gummibohrer, Werkzeuge- und Zubehör f. d. Maschinenbau Gegründet im Jahre 1903 durch Mechanikermeister Karl Rehfuss Nach dem ersten Weltkrieg, Ausbau des Betriebes als Werkzeuglieferant der Dichtungs- und Kunststoffindustrie durch seinen Sohn Ernst Rehfuss Während des zweiten Weltkrieges wurden zusätzlich hochpräzise Flugzeugteile angefertigt. Produktionserweiterung durch die Herstellung von Schnitt- und Stanzwerkzeugen für die Metall- und Elektroindustrie Nach dem Tod von Ernst Rehfuss im Jahre 1967 übernahm dessen Sohn Kurt Rehfuss in der dritten Rehfuss-Generation die Firma 1970 begann man zielbewusst mit der Herstellung von Press- und Kalibrierwerkzeugen für die Sintermetallurgie Ebenso wurden die weltweit eingeführten ERB Papierbohrer hergestellt Im Jahr 2007 wurde die Firma an den langjährigen Betriebsleiter und Geschäftsführer Edgar Zimmermann und dessen Söhne Gunnar und Torsten Zimmermann verkauft Heute stellt die Firma Ernst Rehfuss mit ihren hochmotivierten 50 Mitarbeitern einen leistungsfähigen Spezialbetrieb dar, der seine Erzeugnisse rund um den Globus erfolgreich absetzt",
+          "homepage": "http://www.rehfuss.de/",
+          "fit_points": [
+            "Press- und Kalibrierwerkzeuge für Elektroindustrie",
+            "Spezielle Papier- und Gummibohrer"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/90fc3c2e-5e02-42ae-9c68-e6ce7fe8b696.jpeg",
+              "title": "Sinterwerkzeuge"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1d553639-a494-4879-a4eb-7d81fa31fe06.jpeg",
+              "title": "Spezialwerkzeuge f. d. Sintermetallurgie"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/af2e55d6-d841-47dc-8741-12cbec5c0872.jpeg",
+              "title": "Gummibohrer"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bdcd726c-1e52-4fa9-b02f-9dfa20efb6d3.jpeg",
+              "title": "Euro-Bohrer"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/ernst-rehfuss-werkzeugbau-gmbh-270307"
+        },
+        {
+          "company_id": "22366347",
+          "name": "Werkzeugschmiede24",
+          "cpp_url": "https://www.wlw.de/de/firma/werkzeugschmiede24-22366347",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2008cf55-8dd8-4cca-99ad-6fc2942ce400.jpeg",
+          "city": "Delbrück",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.98,
+          "response_rate_label": "98 %",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 4999,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2025,
+          "employees_label": "1–4",
+          "roles": [
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Große Werkzeugauswahl für Heimwerker und Profis mit schneller Lieferung.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Ihre Vorteile auf einen Blick Große Auswahl an Werkzeugen für jede Anwendung – ob Heimwerken, Bau oder Handwerk Markenqualität zu günstigen Preisen – langlebig, robust und zuverlässig Werkzeug online kaufen & schnell geliefert bekommen – direkt bis an die Haustür Kompetenter Kundenservice – wir beraten Sie gerne bei Fragen oder Produktauswahl Werkzeuge für Heimwerker & Profis Ob Sie ein kleines Projekt im Haushalt umsetzen oder als Profi auf der Baustelle arbeiten – bei uns kaufen Sie Werkzeuge, die halten, was sie versprechen. Wir setzen auf bekannte Hersteller, geprüfte Qualität und faire Preise. Schnell. Einfach. Zuverlässig. In unserem Werkzeugshop online bestellen Sie unkompliziert und sicher. Dank schneller Lieferung haben Sie Ihr neues Werkzeug schon in kurzer Zeit in den Händen und können sofort loslegen.",
+          "homepage": "https://www.werkzeugschmiede24.de/",
+          "fit_points": [
+            "Markenwerkzeuge für Heimwerker und Profis",
+            "Onlinehandel mit schneller Lieferung",
+            "Günstige Preise bei geprüfter Qualität"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/werkzeugschmiede24-22366347"
+        },
+        {
+          "company_id": "22375202",
+          "name": "Werkstattschmiede24",
+          "cpp_url": "https://www.wlw.de/de/firma/werkstattschmiede24-22375202",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/24e0a776-5708-44f0-9013-6c6fd31ff033.png",
+          "city": "Delbrück",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.98,
+          "response_rate_label": "98 %",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 5000,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2026,
+          "employees_label": "1–4",
+          "roles": [
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Zentrale Plattform für Handwerk und Industrie mit breitem Produktsortiment.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Werkstattschmiede24 – Ihre zentrale Plattform für Handwerk, Industrie und Gewerbe Werkstattschmiede24 ist der Onlineshop für professionelle Anwender, die Qualität, Effizienz und einfache Beschaffung schätzen. Unser Sortiment umfasst hochwertige Werkzeuge, Betriebsausstattung, technische Produkte und Speziallösungen für alle Handwerks- und Industriebereiche. Ob für laufende Projekte, geplante Instandsetzungen oder umfangreiche Vorhaben – wir bieten alles, was Profis benötigen, an einem Ort. Unsere Plattform verbindet eine große Produktauswahl mit transparenter Preisgestaltung, schnellen Bestell- und Lieferprozessen sowie praxisnahen Produktinformationen. Kunden profitieren von einer intuitiven Bedienung, die Einkauf und Lieferung reibungslos miteinander verknüpft. Werkstattschmiede24 verfolgt das Ziel, den Einkauf für Unternehmen effizienter und wirtschaftlicher zu gestalten. Mit Fokus auf Verfügbarkeit, schnelle Lieferung und digitale Infrastruktur schaffen wir nachhaltigen Mehrwert für Handwerksbetriebe, Industrieunternehmen und Dienstleister. Unsere Philosophie basiert auf Zuverlässigkeit, Kundenorientierung und praxisnahen Lösungen. Wir erleichtern Arbeitsprozesse, optimieren Ressourcen und unterstützen Projekte effizient. Werkstattschmiede24 ist mehr als ein Shop – wir sind Partner für professionelle Beschaffung, verlässliche Produkte und wirtschaftliche Arbeitsabläufe.",
+          "homepage": "http://werkstattschmiede24.de/",
+          "fit_points": [
+            "Plattform für Handwerk und Industriebedarf",
+            "Betriebsausstattung und technische Produkte",
+            "Transparente Preisgestaltung für Profis"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6b047fa0-716b-492a-8f78-9f55beb97b26.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/81c80929-1332-4210-9598-d4bde8dad713.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9484dbd5-5496-4acd-8275-6f774d08d12b.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fc742922-5382-4ea2-9385-d4f6cfb7fe15.webp",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/werkstattschmiede24-22375202"
+        },
+        {
+          "company_id": "22869",
+          "name": "BERGER technologie GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/berger-technologie-gmbh-1710798",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8616c5ec-21cf-47ee-8c37-e9c59783f69f.jpeg",
+          "city": "Gwatt",
+          "country_code": "CH",
+          "country_name": "Schweiz",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1970,
+          "employees_label": "5–9",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "International tätiger Hersteller von Bohrerschleifmaschinen und Werkzeugschleifmaschinen.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Wir sind ein international tätiges Kleinunternehmen und produzieren und verkaufen weltweit Bohrerschleifmaschinen, Mehrspindelbohrköpfe sowie Stechbeutel/Stechbeitel/Hobelmesser Schleifmaschinen. Die BERGER technologie GmbH ist eine international tätige Kleinunternehmung mit Sitz in Gwatt bei Thun (Schweiz). Wir produzieren und verkaufen weltweit Bohrerschleifmaschinen und Werkzeugschleifmaschinen für die metallverarbeitende und holzverarbeitende Industrie. Sowie verschiedene kundenspezifische Mehrspindelbohrköpfe für die metallverarbeitende und holzverarbeitende Industrie. Unsere Maschinen sind weltweit, seit über 40 Jahren = Das Mass aller Dinge, wenn es um konventionell perfekt geschliffene Bohrer geht! Egal, ob in HSS / HM / VHM Ausführung.Die Maschine werden komplett in Thun/Gwatt (Kanton Bern) hergestellt = 100% Swiss Made. Mit einer Bohrerschleifmaschine von BERGER technologie GmbH haben Sie folgende Vorteile: - verbesserte Durchmessergenauigkeit: der präzise Anschliff führt zu genauen Bohrungen - verbesserte Positionsgenauigkeit: die scharfe Bohrerspitze schneidet weich an - deutliche Erhöhung der Standzeit Ihrer Bohrer durch gleichmässige Verteilung der Schnittkräfte - deutliche Reduktion der Vorschubkräfte dank präziser, symmetrischer Ausspitzung - sehr schnelles und einfaches Nachschleifen: ergibt eine erhebliche Reduktion der Werkzeugkosten, z.B. durch höhere Verfügbarkeit = weniger Kapitalbindung - keine Bohrwerkzeug- Engpässe mehr - deutliche Reduktion der Bohrwerkzeugkosten - rasche Amortisation der Maschine und der Bohrwerkzeuge - und viele weiter Vorteile mehr... Die Maschinen von BERGER technologie, sind weltweit bewährt und geschätzt! Ihre direkten Ansprechspartner: Bohrerschleiftechnik: marc.broennimann@bergertech.ch Mehrspindeltechnik: thomas.berger@bergertech.ch Lohnfertigung: pascal.winiger@bergertech.ch",
+          "homepage": "https://bergertech.ch/de/",
+          "fit_points": [
+            "Produktion von Bohrerschleifmaschinen weltweit",
+            "Mehrspindelbohrköpfe für Metall und Holz"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/berger-technologie-gmbh-1710798"
+        },
+        {
+          "company_id": "12452",
+          "name": "Friedrich Britsch GmbH & Co. KG",
+          "cpp_url": "https://www.wlw.de/de/firma/friedrich-britsch-gmbh-co-kg-837158",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/dca64e55-12cb-4b4a-9a1e-726d90db8ec1.jpeg",
+          "city": "Pforzheim",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1976,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "DIN ISO 9001"
+          ],
+          "pitch": "Handelshaus für Präzisionswerkzeuge und Drehereibedarf seit Gründung 1976.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "PRÄZISIONSWERKZEUGE FÜR DREHMASCHINEN IHR BEDARF – UNSERE LEIDENSCHAFT Bei uns bekommen Sie alles, was Sie zum Drehen brauchen. Getreu unserem Motto alles. immer. schnell. DAS WICHTIGSTE ZU F.BRITSCH Von Friedrich Britsch im Jahre 1976 als Handelshaus für Drehereibedarf gegründet, ist f.britsch heute ein stetig wachsendes modernes Unternehmen, das für Drehereien in ganz Deutschland, Europa und in aller Welt zuverlässiger Lieferant und bewährter Handelspartner ist. Mit einem der größten Lager in Deutschland und mit unserer hauseigenen Änderungs- und Fertigungswerkstatt stellen wir sicher, dass kein einziger Kundenwunsch offen bleibt. Auch in Sachen Qualität ist auf uns Verlass: Unser umfangreiches Produkt-Sortiment wird in Eigenproduktion hergestellt oder von namhaften Herstellern bezogen. Mittlerweile sorgen mehr als 50 bestens ausgebildete und serviceorientierte Mitarbeiterinnen und Mitarbeiter dafür, dass alle Bestellungen von Lagerware innerhalb von 24 Stunden ausgeliefert werden. Wenn wir „alles“ sagen, dann meinen wir das auch so. Vor allem, wenn es um Präzisionswerkzeuge geht: z. B. -Druckspannzangen -Führungsbüchsen -Spannhülsen und Spannhülsenlagerungen für Stangenlademagazine -Zugspannzangen -Vorschubzangen -Hydromatspannzangen -Spannzangen für alle Mehrspindeldrehautomaten -Spannköpfe -ER-Spannzangen in diversen Ausführungen -Spannzangenfutter für ER-Spannzangen -Bohrstangenaufnahmen -Reduzierhülsen -Gewindebohrerhalter mit Auszug -Pendelhalter -Räumwerkzeuge -Werkzeughalter für Rückseitenbearbeitung -Druckhülsen und Überwurfmuttern für div. Drehmaschinen -Angetriebene Werkzeughalter -Kühlmittelsysteme -Rändelwerkzeuge -Schneidwerkzeuge wie Kreissägeblätter, Fräser, Bohrer, Schneideisen etc. -Gewinderolleisen, Reibahlen uvm. -BIMU Wendeschneidplatten und Aufnahmen -Schnellwechselsystem für Schneidwerkzeuge -ISO-Wendeschneidplatten und Aufnahmen -Innenausdrehwerkzeuge -Prüfmittel -Schleifscheiben und noch vieles mehr … Das gilt natürlich auch für Kleinmaschinen und Maschinenzubehör wie z. B. Bohrerschleifmaschinen, Stangenanfasmaschinen, Schleif- und Läppmaschinen, Teileselektoren, Drehteller. Mehr als 34.000 Artikel ständig auf Lager! Was nicht ganz passt, wird nach Ihren Zeichnungen und Angaben passend gemacht. Unser hauseigener Schleif- und Erodierservice macht’s möglich – immer mit äußerster Präzision und nach strengen Qualitätsmaßstäben (DIN EN ISO 9001:2015). Und sollten Sie in unserem schier unerschöpflichen Lager doch einmal nicht fündig geworden sein, weil keines der marktüblichen Produkte auf Ihren Bedarf passt, dann gehen wir selbstverständlich exklusiv für Sie in die Sonderanfertigung. f.britsch – wirklich alles rund ums Drehen!",
+          "homepage": "http://www.f-britsch.com/",
+          "fit_points": [
+            "Handelshaus für Drehereibedarf Europa",
+            "Großes Lager für schnelle Verfügbarkeit",
+            "Änderungs- und Fertigungswerkstatt integriert"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/friedrich-britsch-gmbh-co-kg-837158"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "605223",
+            "name": "Tiemann Schleif & Werkzeugtechnik GmbH & Co. KG",
+            "paid": true,
+            "owner_company_id": "605223",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/403c93ed-e907-409d-9cd3-3e9d02639c71.gif",
+            "cpp_url": "https://www.wlw.de/de/firma/tiemann-schleif-werkzeugtechnik-gmbh-co-kg-617440"
+          },
+          {
+            "company_id": "1163322",
+            "name": "SWK Sonderwerkzeuge Kuttler GmbH",
+            "paid": true,
+            "owner_company_id": "3787777",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a908bb10-847c-44cd-b9a2-6aa327bf8938.gif",
+            "cpp_url": "https://www.wlw.de/de/firma/swk-sonderwerkzeuge-kuttler-gmbh-1674882"
+          },
+          {
+            "company_id": "870344",
+            "name": "GEM Müllerleile GmbH",
+            "paid": true,
+            "owner_company_id": "870344",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/03a422e5-041f-4476-a84e-9ad8076bee8b.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/gem-muellerleile-gmbh-870344"
+          }
+        ],
+        "seats": [
+          "605223",
+          "1163322",
+          "870344"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Zertifikate",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produkte",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Liefergebiet",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "605223",
+            "Name": "Tiemann Schleif & Werkzeugtechnik GmbH & Co. KG",
+            "Standort (Ort, Land)": "Osnabrück, Deutschland",
+            "Zertifikate": [
+              "ISO 9001:2015 DE"
+            ],
+            "Liefergebiet": "National",
+            "Gegründet": 1970,
+            "Rollen": [
+              "Vertrieb/Händler",
+              "Hersteller",
+              "Dienstleister"
+            ]
+          },
+          {
+            "company_id": "1163322",
+            "Name": "SWK Sonderwerkzeuge Kuttler GmbH",
+            "Standort (Ort, Land)": "Waldböckelheim, Deutschland",
+            "Zertifikate": [],
+            "Liefergebiet": "National",
+            "Gegründet": 2000,
+            "Rollen": [
+              "Hersteller",
+              "Dienstleister",
+              "Großhändler"
+            ]
+          },
+          {
+            "company_id": "870344",
+            "Name": "GEM Müllerleile GmbH",
+            "Standort (Ort, Land)": "Zell, Deutschland",
+            "Zertifikate": [
+              "DIN EN ISO 9001:2015"
+            ],
+            "Produkte": 24,
+            "Liefergebiet": "International",
+            "Gegründet": 1994,
+            "Rollen": [
+              "Hersteller",
+              "Dienstleister"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "605223",
+            "points": [
+              "Trenn- und Sägetechnik für Stahl, Holz, Kunststoffe",
+              "Automobil-, Luftfahrt- und Maschinenbauzulieferer",
+              "Vollstahlkreissägeblätter und Wendeplattenwerkzeuge"
+            ]
+          },
+          {
+            "company_id": "1163322",
+            "points": [
+              "Sonderwerkzeuge mit PKD- und CBN-Schneiden",
+              "CNC-gesteuerte Fertigung von Einzelanfertigungen",
+              "Kurze Durchlaufzeiten unter vier Wochen"
+            ]
+          },
+          {
+            "company_id": "870344",
+            "points": [
+              "Konstruktion von Spiral- und Stufenbohrern",
+              "Bearbeitungswerkzeuge für Metall und Kunststoff",
+              "Spezialisiert auf Sonderwerkzeuge und Reibahlen"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Benötigen Sie hochpräzise Vollhartmetallbohrer für Metallzerspanung made in Germany?",
+          "company_id": "20669",
+          "name": "Jongen Werkzeugtechnik GmbH",
+          "url": "https://www.wlw.de/de/firma/jongen-werkzeugtechnik-gmbh-484257",
+          "points": [
+            "Vollhartmetallwerkzeuge höchster Präzision",
+            "Werkzeugaufnahmen und Ersatzteile inklusive"
+          ]
+        },
+        {
+          "if": "Suchen Sie Sonderbohrer mit CBN-Schneiden als Einzelanfertigung oder Kleinserie?",
+          "company_id": "1163322",
+          "name": "SWK Sonderwerkzeuge Kuttler GmbH",
+          "url": "https://www.wlw.de/de/firma/swk-sonderwerkzeuge-kuttler-gmbh-1674882",
+          "points": [
+            "Gelaserte PKD- und CBN-Schneiden",
+            "Kostengünstige Kleinserien ohne Qualitätsverlust"
+          ]
+        },
+        {
+          "if": "Brauchen Sie Spiralbohrer und Steilnutbohrer für Kunststoffverarbeitung?",
+          "company_id": "870344",
+          "name": "GEM Müllerleile GmbH",
+          "url": "https://www.wlw.de/de/firma/gem-muellerleile-gmbh-870344",
+          "points": [
+            "Steilnutbohrer und Vierfasenbohrer im Sortiment",
+            "Konstruktion von Stufenreibahlen möglich"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Zertifikate haben die Anbieter?",
+          "a": "Kuhn Präzisionsspindeln und Gewindetechnik GmbH UMBRA Group weist 3 Zertifikate auf, darunter DIN EN ISO 9001:2008, ISO 14001, OHSAS 18001."
+        },
+        {
+          "q": "Welche Anbieter haben die höchste Antwortquote?",
+          "a": "Werkzeugschmiede24 hat eine Antwortquote von 98 %."
+        },
+        {
+          "q": "Woher kommen die Anbieter?",
+          "a": "Die Anbieter kommen aus Deutschland (16), Italien (2), Schweiz (1), Frankreich (1)."
+        },
+        {
+          "q": "Wie werden die Anbieter ausgewählt?",
+          "a": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "870344",
+          "name": "GEM Müllerleile GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b32c5cc9-010d-4f5e-ab56-b0d733922f5b.jpeg",
+          "title": "Einstechwerkzeug",
+          "cpp_url": "https://www.wlw.de/de/firma/gem-muellerleile-gmbh-870344"
+        },
+        {
+          "company_id": "270307",
+          "name": "Ernst Rehfuss Werkzeugbau GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/90fc3c2e-5e02-42ae-9c68-e6ce7fe8b696.jpeg",
+          "title": "Sinterwerkzeuge",
+          "cpp_url": "https://www.wlw.de/de/firma/ernst-rehfuss-werkzeugbau-gmbh-270307"
+        },
+        {
+          "company_id": "22375202",
+          "name": "Werkstattschmiede24",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6b047fa0-716b-492a-8f78-9f55beb97b26.jpeg",
+          "title": "",
+          "cpp_url": "https://www.wlw.de/de/firma/werkstattschmiede24-22375202"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "0,5 mm Bohrer",
+        "slug": "0-5-mm-bohrer",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestsupplier/0-5-mm-bohrer",
+        "og_title": "0,5-mm-Bohrer Hersteller & Lieferanten im Vergleich",
+        "og_description": "Vergleichen Sie Anbieter für 0,5-mm-Bohrer. Überwiegend aus DE und CH mit ISO-Zertifizierungen. Jetzt passende B2B-Lieferanten finden. Anbieter im Überblick.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestsupplier/0-5-mm-bohrer",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Zertifikate haben die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Kuhn Präzisionsspindeln und Gewindetechnik GmbH UMBRA Group weist 3 Zertifikate auf, darunter DIN EN ISO 9001:2008, ISO 14001, OHSAS 18001."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Anbieter haben die höchste Antwortquote?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Werkzeugschmiede24 hat eine Antwortquote von 98 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Woher kommen die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Anbieter kommen aus Deutschland (16), Italien (2), Schweiz (1), Frankreich (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie werden die Anbieter ausgewählt?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Tiemann Schleif & Werkzeugtechnik GmbH & Co. KG",
+                "url": "https://www.wlw.de/de/firma/tiemann-schleif-werkzeugtechnik-gmbh-co-kg-617440"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "SWK Sonderwerkzeuge Kuttler GmbH",
+                "url": "https://www.wlw.de/de/firma/swk-sonderwerkzeuge-kuttler-gmbh-1674882"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "GEM Müllerleile GmbH",
+                "url": "https://www.wlw.de/de/firma/gem-muellerleile-gmbh-870344"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Jongen Werkzeugtechnik GmbH",
+                "url": "https://www.wlw.de/de/firma/jongen-werkzeugtechnik-gmbh-484257"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Spanabhebende Präzisionswerkzeuge SPPW GmbH",
+                "url": "https://www.wlw.de/de/firma/spanabhebende-praezisionswerkzeuge-sppw-gmbh-499688"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Ernst Rehfuss Werkzeugbau GmbH",
+                "url": "https://www.wlw.de/de/firma/ernst-rehfuss-werkzeugbau-gmbh-270307"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Werkzeugschmiede24",
+                "url": "https://www.wlw.de/de/firma/werkzeugschmiede24-22366347"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Werkstattschmiede24",
+                "url": "https://www.wlw.de/de/firma/werkstattschmiede24-22375202"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "BERGER technologie GmbH",
+                "url": "https://www.wlw.de/de/firma/berger-technologie-gmbh-1710798"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Friedrich Britsch GmbH & Co. KG",
+                "url": "https://www.wlw.de/de/firma/friedrich-britsch-gmbh-co-kg-837158"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "0,5 mm Bohrer",
+                "item": "https://www.wlw.de/de/bestsupplier/0-5-mm-bohrer"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "0,5 mm Bohrer",
+            "url": ""
+          }
+        ],
+        "title": "0,5 mm Bohrer Hersteller & Lieferanten im Vergleich",
+        "description": "Vergleichen Sie Anbieter für 0,5 mm Bohrer. Überwiegend deutsche Zulieferer mit DIN EN ISO 9001 und CE-Kennzeichnung. Jetzt B2B-Partner finden.",
+        "h1": "0,5 mm Bohrer Hersteller"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/de/suche/makita-bohrer-set",
+          "name": "makita bohrer set",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-schleifen",
+          "name": "bohrer schleifen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-50-mm",
+          "name": "Bohrer 50 mm",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/bohrer-glas",
+          "name": "bohrer glas",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/bohrer-fuer-holz",
+          "name": "bohrer fuer holz",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-fuer-holz",
+          "name": "Bohrer für Holz",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-hersteller-deutschland",
+          "name": "bohrer hersteller deutschland",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/makita-bohrer",
+          "name": "Makita Bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bosch-bohrer",
+          "name": "Bosch Bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-fuer-naturstein",
+          "name": "Bohrer für Naturstein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/bohrer-fuer-naturstein",
+          "name": "bohrer fuer naturstein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/gewinde-bohrer",
+          "name": "gewinde bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/minibagger-bohrer",
+          "name": "minibagger bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-fuer-stein",
+          "name": "Bohrer für Stein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/bohrer-fuer-stein",
+          "name": "bohrer fuer stein",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/box-fuer-bohrer",
+          "name": "Box für Bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/bohrer-fuer-gfk",
+          "name": "Bohrer für GFK",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/drehmaschine-bohrer",
+          "name": "drehmaschine bohrer",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/hartmetall-bohrer-set",
+          "name": "hartmetall bohrer set",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/schraubendreher",
+          "name": "schraubendreher",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

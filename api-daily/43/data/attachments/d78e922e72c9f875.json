@@ -1,0 +1,1176 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 130,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:42 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestproduct",
+      "slug": "aziende-di-casale-monferrato",
+      "topic": "Aziende di Casale Monferrato",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "La categoria Aziende di Casale Monferrato riunisce fornitori attivi in diversi settori industriali e commerciali, con sede o operatività nell'area del Monferrato. Le offerte spaziano dalla produzione meccanica di precisione alla distribuzione di beni di consumo, garantendo una panoramica completa delle risorse disponibili per le imprese.",
+        "summary": "Il portafoglio aziendale include specializzazioni nella lavorazione del legno, nel settore enologico e nella torrefazione artigianale, oltre a componenti meccanici ad alta precisione per l'industria farmaceutica. Sono presenti anche soluzioni per l'arredo bagno, servizi finanziari per espatriati e consulenze strategiche di comunicazione. La varietà dei prodotti, dai vini DOC ai caffè premium, evidenzia la capacità del territorio di fornire sia beni strumentali che articoli di consumo su larga scala."
+      },
+      "entities": [
+        {
+          "company_id": "4798912",
+          "name": "Testiera Casale",
+          "cpp_url": "https://www.europages.it/it/company/disar-srls-22381944",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/186489f8-c1ad-438f-9094-ee845112ba3a.png",
+          "city": "SORA",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2021",
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Testiera in legno massello con doghe verticali, design classico e durevole.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4798912",
+          "description": "La testiera Casale in legno massello si caratterizza per il suo design classico con doghe verticali, che donano un tocco rustico ed elegante alla camera da letto. La struttura solida e resistente assicura una lunga durata nel tempo, mentre le linee essenziali la rendono adatta sia ad ambienti tradizionali che a contesti più moderni. Perfetta per chi desidera un arredo dal fascino naturale, capace di integrarsi armoniosamente in ogni spazio. Colori disponibili: Naturale - Miele - Noce - Cil",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4c0ca4f9-f070-47ce-9589-03c26646d428.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/disar-srls-22381944/products/testiera-casale-38528218",
+          "owner_name": "DISAR SRLS",
+          "owner_company_id": "152074665",
+          "owner_slug": "38528218",
+          "sparse_attrs": {
+            "Standort": "SORA",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2021",
+            "Rollen": "Produttore, Produzione su misura"
+          },
+          "fit_points": [
+            "Design classico con doghe verticali",
+            "Legno massello per lunga durata",
+            "Stile rustico ed elegante"
+          ]
+        },
+        {
+          "company_id": "4617590",
+          "name": "VR Dolcetto Monferrato DOC 13% 750ml x12",
+          "cpp_url": "https://www.europages.it/it/company/gusti-ditalia-srl-sb-22391926",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6da4db0b-c966-43f7-b2b6-f2d8c8582e1f.png",
+          "city": "Moncalieri",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "2009",
+          "employees_label": "5–9",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [
+            "BRC",
+            "HACCP",
+            "AEO",
+            "FDA Registration"
+          ],
+          "pitch": "Dolcetto DOC al 13%, note di ciliegia e frutti rossi.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4617590",
+          "description": "Il Dolcetto del Monferrato DOC è un vino rosso che rappresenta la quintessenza della convivialità piemontese. Con una gradazione alcolica del 13%, si presenta alla vista con un colore rosso rubino intenso dai vivaci riflessi violacei. Al naso sprigiona un bouquet fragrante e vinoso, dominato da sentori di ciliegia, marasca e piccoli frutti di bosco. Al palato è asciutto, armonico e piacevolmente mandorlato nel finale, con una morbidezza che lo rende estremamente versatile. La confezione da 12 bo",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/8136ef05-2054-403a-b93c-83f43e583fe2.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/gusti-d-italia-s-r-l-s-b-22391926/products/vr-dolcetto-monferrato-doc-13-750ml-x12-38345895",
+          "owner_name": "Gusti d'Italia S.r.L. S.B.",
+          "owner_company_id": "152472810",
+          "owner_slug": "38345895",
+          "sparse_attrs": {
+            "Standort": "Moncalieri",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2009",
+            "Rollen": "Distributore, Grossista"
+          },
+          "fit_points": [
+            "Vino rosso DOC del Monferrato",
+            "Colore rosso rubino intenso",
+            "Sentori di ciliegia e frutti bosco"
+          ]
+        },
+        {
+          "company_id": "2736433",
+          "name": "Kaffee Lieferant – Premium Kaffeebohnen für Handel & Gastro",
+          "cpp_url": "https://www.europages.it/it/company/ap-food-fashion-gmbh-22337464",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7eb3e8de-9d4a-42a8-ba03-d5417af76369.png",
+          "city": "Hamburg",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 30,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "",
+          "founding_year": 2023,
+          "employees_label": "1–4",
+          "roles": [
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Torrefazione torinese: tostatura a tamburo diretta per HoReCa e uffici.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2736433",
+          "description": "CAFFÈ TESTA Arte della tostatura autentica dal Piemonte. Direttamente per il tuo business. Siamo una torrefazione di caffè a conduzione familiare di Torino. Da decenni tostiamo espresso italiano con tostatura a tamburo – delicata, aromatica, riproducibile. Come fornitore diretto, consegniamo senza intermediari in tutta Europa direttamente a ristorazione, ospitalità, ingrosso e Office Coffee Service. IL NOSTRO ASSORTIMENTO PER LA TUA TAZZA Espresso in Grani Ideale per: Portafiltro, Macchina auto",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/aed83e8f-081d-11f1-bd2c-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.it/it/company/a-p-food-fashion-gmbh-22337464/products/kaffee-lieferant-premium-kaffeebohnen-f-r-handel-gastro-36517157",
+          "owner_name": "A.P Food & Fashion GmbH",
+          "owner_company_id": "137863125",
+          "owner_slug": "36517157",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4ed4451e-128c-46af-8217-e64af3fcc352.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8fe0de4c-d618-46ee-acbe-7ea1986f19b4.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9aaaf683-c5c3-4641-8ce4-06d1f8c25a44.webp",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3fbe7828-1f37-4cc6-b3ca-9f13de39ae9d.webp",
+              "title": ""
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Hamburg",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2023",
+            "Rollen": "Distributore, Grossista"
+          },
+          "fit_points": [
+            "Torrefazione familiare a Torino",
+            "Tostatura a tamburo delicata",
+            "Fornitore diretto senza intermediari"
+          ]
+        },
+        {
+          "company_id": "2731776",
+          "name": "Grifo Monomando Empotrado de Bañera. Mod. Cascais [E3-01133]",
+          "cpp_url": "https://www.europages.it/it/company/greenice-22356157",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3386fedf-56fc-473d-83b4-34c1ab2b4299.png",
+          "city": "Valmojado",
+          "country_code": "ES",
+          "country_name": "Spagna",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": "2002",
+          "employees_label": "20–49",
+          "roles": [
+            "Distributore",
+            "Produttore"
+          ],
+          "certificates": [
+            "BS EN ISO 9001:2015",
+            "DIN EN ISO 9001"
+          ],
+          "pitch": "Rubinetto incassato Cascais in ottone cromato con cartuccia ceramica.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2731776",
+          "description": "Rubinetto Monocomando Incassato per Vasca Modello Cascais Colore Cromo Materiale: Corpo in Ottone, con Maniglia in Zinco Cartuccia Ceramica (190x171x101mm)",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/5359613f-f6cd-11f0-9a62-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/greenice-22356157/products/grifo-monomando-empotrado-de-ba-era-mod-cascais-e3-01133-36513110",
+          "owner_name": "Greenice",
+          "owner_company_id": "142558698",
+          "owner_slug": "36513110",
+          "sparse_attrs": {
+            "Standort": "Valmojado",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2002",
+            "Rollen": "Distributore, Produttore"
+          },
+          "fit_points": [
+            "Rubinetto incassato per vasca",
+            "Corpo in ottone resistente",
+            "Maniglia in zinco cromato"
+          ]
+        },
+        {
+          "company_id": "2197649",
+          "name": "Componenti meccanici per settore farmaceutico",
+          "cpp_url": "https://www.europages.it/it/company/pupillo-costruzioni-meccaniche-srl-22292167",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bb399e77-227f-4356-a7c0-3c22ddf1a38d.png",
+          "city": "Catania",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": "2002",
+          "employees_label": "10–19",
+          "roles": [
+            "Produzione su misura",
+            "Servizio"
+          ],
+          "certificates": [
+            "BS EN ISO 9001:2015"
+          ],
+          "pitch": "Componenti meccanici ad alta precisione per l'industria farmaceutica.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2197649",
+          "description": "Pupillo Costruzioni Meccaniche Srl è un'azienda leader nella progettazione e produzione di componenti meccanici di alta precisione destinati al settore farmaceutico. Grazie all'esperienza consolidata e all'uso delle tecnologie più avanzate, offriamo soluzioni innovative per garantire l'affidabilità, la sicurezza e l'efficienza nelle attrezzature e nei macchinari utilizzati nel processo produttivo farmaceutico. I nostri componenti sono realizzati con materiali di altissima qualità, rispettando ri",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/06e1d6ae-f2e2-11ef-bb7b-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.it/it/company/pupillo-costruzioni-meccaniche-srl-22292167/products/componenti-meccanici-per-settore-farmaceutico-36065856",
+          "owner_name": "Pupillo Costruzioni Meccaniche Srl",
+          "owner_company_id": "82830914",
+          "owner_slug": "36065856",
+          "sparse_attrs": {
+            "Standort": "Catania",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2002",
+            "Rollen": "Produzione su misura, Servizio"
+          },
+          "fit_points": [
+            "Componenti meccanici alta precisione",
+            "Settore farmaceutico specializzato",
+            "Progettazione e produzione interna"
+          ]
+        },
+        {
+          "company_id": "2356188",
+          "name": "Monnet Capital – Servizi Finanziari",
+          "cpp_url": "https://www.europages.it/it/company/monnet-capital-bv-22317261",
+          "logo_url": "",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Pianificazione pensionistica personalizzata per espatriati e risparmiatori.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "2356188",
+          "description": "Monnet Capital guida gli espatriati nella pianificazione dei risparmi per la pensione con strategie personalizzate che superano le difficoltà finanzia...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b5200362-2eeb-11f0-b063-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.it/it/company/monnet-capital-bv-22317261/products/monnet-capital-financial-services-36198560",
+          "owner_name": "Monnet Capital BV",
+          "owner_company_id": "125136522",
+          "owner_slug": "monnet-capital-bv-22317261",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Pianificazione risparmi pensionistici",
+            "Strategie personalizzate espatriati",
+            "Servizi finanziari internazionali"
+          ]
+        },
+        {
+          "company_id": "1657559",
+          "name": "Distributors",
+          "cpp_url": "https://www.europages.it/SCE-COMPANY-SRL/SEAC005545557-002.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8aa7cb73-fee7-4c1d-b358-c0bc014d176b.png",
+          "city": "Pocenia",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "employees_label": "",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Servizi di distribuzione logistica e supply chain.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1657559",
+          "description": "Distributori",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a5e2a2f7-6ccd-11ef-9ce3-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/s-c-e-company-srl-22237331/products/distributors-35555500",
+          "owner_name": "S.C.E. COMPANY SRL",
+          "owner_company_id": "605664",
+          "owner_slug": "35555500",
+          "sparse_attrs": {
+            "Standort": "Pocenia",
+            "Rollen": "Produttore"
+          },
+          "fit_points": [
+            "Servizi di distribuzione logistica e supply chain."
+          ]
+        },
+        {
+          "company_id": "57ff1200-c9df-4170-a41c-822ec8b18897",
+          "name": "Concetti di Comunicazione – Soluzioni Strategiche per il Successo della Vostra Azienda",
+          "cpp_url": "https://www.europages.it/it/company/erni-druck-media-ag-1591156",
+          "logo_url": "",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": "1887",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Strategie di comunicazione mirate per il posizionamento aziendale efficace.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "57ff1200-c9df-4170-a41c-822ec8b18897",
+          "description": "I nostri concetti di comunicazione vi aiutano a posizionare i vostri messaggi in modo mirato ed efficace. Sviluppiamo strategie su misura, perfettamen...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/99382120-b789-11ef-96fe-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/erni-druck-media-ag-1591156/products/kommunikationskonzepte-strategische-loesungen-fuer-ihren-unternehmenserfolg-35976078",
+          "owner_name": "erni druck + media AG",
+          "owner_company_id": "4562209",
+          "owner_slug": "erni-druck-media-ag-1591156",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Strategie comunicazione mirate",
+            "Posizionamento messaggi efficace",
+            "Soluzioni strategiche su misura"
+          ]
+        },
+        {
+          "company_id": "1500179",
+          "name": "ECOCASO",
+          "cpp_url": "https://www.europages.it/ECOIMPIANTI-CRV-SRL/SEAC001873242-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8ae26bec-c1e2-424b-8af4-490c6717d7d3.png",
+          "city": "Asti",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "employees_label": "",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Soluzioni ECOCASO per la gestione ambientale e dei rifiuti.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1500179",
+          "description": "ECOCASO",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0cd06b27-6cd4-11ef-9361-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/ecoimpianti-c-r-v-srl-20709456/products/ecocaso-35595417",
+          "owner_name": "ECOIMPIANTI C.R.V. SRL",
+          "owner_company_id": "1113360",
+          "owner_slug": "35595417",
+          "sparse_attrs": {
+            "Standort": "Asti",
+            "Rollen": "Produttore"
+          },
+          "fit_points": [
+            "Soluzioni ECOCASO per la gestione ambientale e dei rifiuti."
+          ]
+        },
+        {
+          "company_id": "11588",
+          "name": "wlw",
+          "cpp_url": "https://www.europages.it/it/company/aaagiler-gmbh-1864451",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/51ae716c-eecf-4319-9f0c-6e1f857af19f.png",
+          "city": "Darmstadt",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nazionale",
+          "distribution_area_label": "Nazionale",
+          "founding_year": "2018",
+          "employees_label": "5–9",
+          "roles": [
+            "Servizio",
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [
+            "DEKRA Regalinspekteur"
+          ],
+          "pitch": "Piattaforma B2B per forniture industriali e magazzino.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "11588",
+          "description": "Forniture Industriali e Forniture di Magazzino",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/56a3a581-a073-426e-8a57-e8466558246b.jpeg",
+          "pdp_url": "https://www.europages.it/it/company/aaagiler-gmbh-1864451/products/wlw-30995033",
+          "owner_name": "AAAgiler GmbH",
+          "owner_company_id": "9040",
+          "owner_slug": "30995033",
+          "sparse_attrs": {
+            "Standort": "Darmstadt",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2018",
+            "Rollen": "Servizio, Distributore, Grossista"
+          },
+          "fit_points": [
+            "Piattaforma forniture industriali",
+            "Attrezzature magazzino disponibili",
+            "Rete commerciale B2B"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "4798912",
+            "name": "Testiera Casale",
+            "paid": true,
+            "owner_company_id": "152074665",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/186489f8-c1ad-438f-9094-ee845112ba3a.png",
+            "cpp_url": "https://www.europages.it/it/company/disar-srls-22381944",
+            "pdp_url": "https://www.europages.it/it/company/disar-srls-22381944/products/testiera-casale-38528218"
+          },
+          {
+            "company_id": "4617590",
+            "name": "VR Dolcetto Monferrato DOC 13% 750ml x12",
+            "paid": true,
+            "owner_company_id": "152472810",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6da4db0b-c966-43f7-b2b6-f2d8c8582e1f.png",
+            "cpp_url": "https://www.europages.it/it/company/gusti-ditalia-srl-sb-22391926",
+            "pdp_url": "https://www.europages.it/it/company/gusti-d-italia-s-r-l-s-b-22391926/products/vr-dolcetto-monferrato-doc-13-750ml-x12-38345895"
+          },
+          {
+            "company_id": "2736433",
+            "name": "Kaffee Lieferant – Premium Kaffeebohnen für Handel & Gastro",
+            "paid": true,
+            "owner_company_id": "137863125",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7eb3e8de-9d4a-42a8-ba03-d5417af76369.png",
+            "cpp_url": "https://www.europages.it/it/company/ap-food-fashion-gmbh-22337464",
+            "pdp_url": "https://www.europages.it/it/company/a-p-food-fashion-gmbh-22337464/products/kaffee-lieferant-premium-kaffeebohnen-f-r-handel-gastro-36517157"
+          }
+        ],
+        "seats": [
+          "4798912",
+          "4617590",
+          "2736433"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Fornitore",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "4798912",
+            "Name": "Testiera Casale",
+            "Anbieter": "DISAR SRLS",
+            "Rollen": "Produttore, Produzione su misura",
+            "Standort": "SORA",
+            "Gegründet": "2021",
+            "Mitarbeiter": "5–9"
+          },
+          {
+            "company_id": "4617590",
+            "Name": "VR Dolcetto Monferrato DOC 13% 750ml x12",
+            "Anbieter": "Gusti d'Italia S.r.L. S.B.",
+            "Rollen": "Distributore, Grossista",
+            "Standort": "Moncalieri",
+            "Gegründet": "2009",
+            "Mitarbeiter": "5–9"
+          },
+          {
+            "company_id": "2736433",
+            "Name": "Kaffee Lieferant – Premium Kaffeebohnen für Handel & Gastro",
+            "Anbieter": "A.P Food & Fashion GmbH",
+            "Rollen": "Distributore, Grossista",
+            "Standort": "Hamburg",
+            "Gegründet": "2023",
+            "Mitarbeiter": "1–4"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "4798912",
+            "points": [
+              "Design classico con doghe verticali",
+              "Legno massello per lunga durata",
+              "Stile rustico ed elegante"
+            ]
+          },
+          {
+            "company_id": "4617590",
+            "points": [
+              "Vino rosso DOC del Monferrato",
+              "Colore rosso rubino intenso",
+              "Sentori di ciliegia e frutti bosco"
+            ]
+          },
+          {
+            "company_id": "2736433",
+            "points": [
+              "Torrefazione familiare a Torino",
+              "Tostatura a tamburo delicata",
+              "Fornitore diretto senza intermediari"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Se cerchi un vino rosso versatile per cene conviviali in Piemonte",
+          "company_id": "4617590",
+          "name": "VR Dolcetto Monferrato DOC 13% 750ml x12",
+          "url": "https://www.europages.it/it/company/gusti-ditalia-srl-sb-22391926",
+          "points": [
+            "Bouquet fragrante e vinoso",
+            "Confezione da 12 bottiglie"
+          ]
+        },
+        {
+          "if": "Per l'approvvigionamento diretto di caffè espresso senza intermediari",
+          "company_id": "2736433",
+          "name": "Kaffee Lieferant – Premium Kaffeebohnen für Handel & Gastro",
+          "url": "https://www.europages.it/it/company/ap-food-fashion-gmbh-22337464",
+          "points": [
+            "Tostatura aromatica riproducibile",
+            "Espresso in grani portafiltro"
+          ]
+        },
+        {
+          "if": "Quando servono componenti meccanici affidabili per macchinari farmaceutici",
+          "company_id": "2197649",
+          "name": "Componenti meccanici per settore farmaceutico",
+          "url": "https://www.europages.it/it/company/pupillo-costruzioni-meccaniche-srl-22292167",
+          "points": [
+            "Soluzioni innovative per sicurezza",
+            "Materiali di altissima qualità"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali sono i principali settori industriali rappresentati?",
+          "a": "I settori includono la produzione di arredi in legno, l'enologia, la torrefazione, la meccanica di precisione farmaceutica, l'idrotermosanitario, i servizi finanziari e la consulenza di comunicazione."
+        },
+        {
+          "q": "Che tipo di materiali vengono utilizzati per gli arredi e i componenti?",
+          "a": "Gli arredi utilizzano legno massello, mentre i rubinetti sono realizzati in ottone con maniglie in zinco e cartucce ceramiche. I componenti meccanici impiegano materiali di altissima qualità specifici per il settore farmaceutico."
+        },
+        {
+          "q": "Per quali canali di distribuzione sono pensati i prodotti alimentari?",
+          "a": "Il caffè è destinato direttamente a ristorazione, ospitalità, ingrosso e Office Coffee Service in tutta Europa. Il vino è disponibile in confezioni multiple (es. 12 bottiglie) adatte alla convivialità e alla vendita al dettaglio o all'ingrosso."
+        },
+        {
+          "q": "Quali servizi non produttivi sono offerti dalle aziende presenti?",
+          "a": "Sono disponibili servizi finanziari personalizzati per la pianificazione della pensione degli espatriati e soluzioni strategiche di comunicazione per posizionare i messaggi aziendali in modo mirato ed efficace."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Testiera letto",
+          "material": "Legno massello",
+          "ideal": "Camera da letto tradizionale e moderna",
+          "anbieter": "Testiera Casale",
+          "company_id": "4798912",
+          "pdp_url": "https://www.europages.it/it/company/disar-srls-22381944/products/testiera-casale-38528218"
+        },
+        {
+          "typ": "Vino rosso",
+          "material": "Dolcetto",
+          "ideal": "Convivialità piemontese",
+          "anbieter": "VR Dolcetto Monferrato DOC 13% 750ml x12",
+          "company_id": "4617590",
+          "pdp_url": "https://www.europages.it/it/company/gusti-d-italia-s-r-l-s-b-22391926/products/vr-dolcetto-monferrato-doc-13-750ml-x12-38345895"
+        },
+        {
+          "typ": "Caffè in grani",
+          "material": "Espresso italiano",
+          "ideal": "Ristorazione, ospitalità, ingrosso",
+          "anbieter": "Kaffee Lieferant – Premium Kaffeebohnen für Handel & Gastro",
+          "company_id": "2736433",
+          "pdp_url": "https://www.europages.it/it/company/a-p-food-fashion-gmbh-22337464/products/kaffee-lieferant-premium-kaffeebohnen-f-r-handel-gastro-36517157"
+        },
+        {
+          "typ": "Rubinetto monocomando",
+          "material": "Ottone e Zinco",
+          "ideal": "Incassato per vasca",
+          "anbieter": "Grifo Monomando Empotrado de Bañera. Mod. Cascais [E3-01133]",
+          "company_id": "2731776",
+          "pdp_url": "https://www.europages.it/it/company/greenice-22356157/products/grifo-monomando-empotrado-de-ba-era-mod-cascais-e3-01133-36513110"
+        },
+        {
+          "typ": "Componenti meccanici",
+          "material": "Materiali di altissima qualità",
+          "ideal": "Settore farmaceutico",
+          "anbieter": "Componenti meccanici per settore farmaceutico",
+          "company_id": "2197649",
+          "pdp_url": "https://www.europages.it/it/company/pupillo-costruzioni-meccaniche-srl-22292167/products/componenti-meccanici-per-settore-farmaceutico-36065856"
+        }
+      ],
+      "norms": {
+        "intro": "Norme e verifiche registrate in questa selezione:",
+        "items": [
+          "AEO",
+          "BRC",
+          "BS EN ISO 9001:2015",
+          "DEKRA Regalinspekteur",
+          "DIN EN ISO 9001",
+          "FDA Registration",
+          "HACCP"
+        ]
+      },
+      "portfolio": [
+        {
+          "company_id": "2736433",
+          "name": "Kaffee Lieferant – Premium Kaffeebohnen für Handel & Gastro",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4ed4451e-128c-46af-8217-e64af3fcc352.jpeg",
+          "title": "",
+          "cpp_url": "https://www.europages.it/it/company/ap-food-fashion-gmbh-22337464"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "Aziende di Casale Monferrato",
+        "slug": "aziende-di-casale-monferrato",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestproduct/aziende-di-casale-monferrato",
+        "og_title": "Aziende di Casale Monferrato: fornitori B2B selezionati",
+        "og_description": "Confronta i partner locali a Casale Monferrato. Il territorio offre eccellenze enogastronomiche DOC e manifattura di arredi in legno massello. Contatta ora.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestproduct/aziende-di-casale-monferrato",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali sono i principali settori industriali rappresentati?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I settori includono la produzione di arredi in legno, l'enologia, la torrefazione, la meccanica di precisione farmaceutica, l'idrotermosanitario, i servizi finanziari e la consulenza di comunicazione."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Che tipo di materiali vengono utilizzati per gli arredi e i componenti?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Gli arredi utilizzano legno massello, mentre i rubinetti sono realizzati in ottone con maniglie in zinco e cartucce ceramiche. I componenti meccanici impiegano materiali di altissima qualità specifici per il settore farmaceutico."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Per quali canali di distribuzione sono pensati i prodotti alimentari?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Il caffè è destinato direttamente a ristorazione, ospitalità, ingrosso e Office Coffee Service in tutta Europa. Il vino è disponibile in confezioni multiple (es. 12 bottiglie) adatte alla convivialità e alla vendita al dettaglio o all'ingrosso."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quali servizi non produttivi sono offerti dalle aziende presenti?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sono disponibili servizi finanziari personalizzati per la pianificazione della pensione degli espatriati e soluzioni strategiche di comunicazione per posizionare i messaggi aziendali in modo mirato ed efficace."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Testiera Casale",
+                "url": "https://www.europages.it/it/company/disar-srls-22381944"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "VR Dolcetto Monferrato DOC 13% 750ml x12",
+                "url": "https://www.europages.it/it/company/gusti-ditalia-srl-sb-22391926"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Kaffee Lieferant – Premium Kaffeebohnen für Handel & Gastro",
+                "url": "https://www.europages.it/it/company/ap-food-fashion-gmbh-22337464"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Grifo Monomando Empotrado de Bañera. Mod. Cascais [E3-01133]",
+                "url": "https://www.europages.it/it/company/greenice-22356157"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Componenti meccanici per settore farmaceutico",
+                "url": "https://www.europages.it/it/company/pupillo-costruzioni-meccaniche-srl-22292167"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Monnet Capital – Servizi Finanziari",
+                "url": "https://www.europages.it/it/company/monnet-capital-bv-22317261"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Distributors",
+                "url": "https://www.europages.it/SCE-COMPANY-SRL/SEAC005545557-002.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Concetti di Comunicazione – Soluzioni Strategiche per il Successo della Vostra Azienda",
+                "url": "https://www.europages.it/it/company/erni-druck-media-ag-1591156"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "ECOCASO",
+                "url": "https://www.europages.it/ECOIMPIANTI-CRV-SRL/SEAC001873242-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "wlw",
+                "url": "https://www.europages.it/it/company/aaagiler-gmbh-1864451"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Aziende di Casale Monferrato",
+                "item": "https://www.europages.it/it/bestproduct/aziende-di-casale-monferrato"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "Aziende di Casale Monferrato",
+            "url": ""
+          }
+        ],
+        "title": "Aziende di Casale Monferrato: Fornitori B2B nel 2026",
+        "description": "Trova fornitori a Casale Monferrato. Dai componenti meccanici ai servizi amministrativi, confronta le offerte locali per ottimizzare la tua supply chain.",
+        "h1": "Aziende di Casale Monferrato"
+      },
+      "products": [
+        {
+          "auction_id": "4798912",
+          "name": "Testiera Casale",
+          "pdp_url": "https://www.europages.it/it/company/disar-srls-22381944/products/testiera-casale-38528218",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/4c0ca4f9-f070-47ce-9589-03c26646d428.jpeg",
+          "owner_company_id": "152074665",
+          "owner_name": "DISAR SRLS",
+          "owner_slug": "38528218",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Design classico con doghe verticali",
+            "Legno massello per lunga durata",
+            "Stile rustico ed elegante"
+          ],
+          "pitch": "Testiera in legno massello con doghe verticali, design classico e durevole.",
+          "sparse_attrs": {
+            "Standort": "SORA",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2021",
+            "Rollen": "Produttore, Produzione su misura"
+          }
+        },
+        {
+          "auction_id": "4617590",
+          "name": "VR Dolcetto Monferrato DOC 13% 750ml x12",
+          "pdp_url": "https://www.europages.it/it/company/gusti-d-italia-s-r-l-s-b-22391926/products/vr-dolcetto-monferrato-doc-13-750ml-x12-38345895",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/8136ef05-2054-403a-b93c-83f43e583fe2.jpeg",
+          "owner_company_id": "152472810",
+          "owner_name": "Gusti d'Italia S.r.L. S.B.",
+          "owner_slug": "38345895",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Vino rosso DOC del Monferrato",
+            "Colore rosso rubino intenso",
+            "Sentori di ciliegia e frutti bosco"
+          ],
+          "pitch": "Dolcetto DOC al 13%, note di ciliegia e frutti rossi.",
+          "sparse_attrs": {
+            "Standort": "Moncalieri",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2009",
+            "Rollen": "Distributore, Grossista"
+          }
+        },
+        {
+          "auction_id": "2736433",
+          "name": "Kaffee Lieferant – Premium Kaffeebohnen für Handel & Gastro",
+          "pdp_url": "https://www.europages.it/it/company/a-p-food-fashion-gmbh-22337464/products/kaffee-lieferant-premium-kaffeebohnen-f-r-handel-gastro-36517157",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/aed83e8f-081d-11f1-bd2c-0a58a9feac02.png",
+          "owner_company_id": "137863125",
+          "owner_name": "A.P Food & Fashion GmbH",
+          "owner_slug": "36517157",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Torrefazione familiare a Torino",
+            "Tostatura a tamburo delicata",
+            "Fornitore diretto senza intermediari"
+          ],
+          "pitch": "Torrefazione torinese: tostatura a tamburo diretta per HoReCa e uffici.",
+          "sparse_attrs": {
+            "Standort": "Hamburg",
+            "Mitarbeiter": "1–4",
+            "Gegründet": "2023",
+            "Rollen": "Distributore, Grossista"
+          }
+        },
+        {
+          "auction_id": "2731776",
+          "name": "Grifo Monomando Empotrado de Bañera. Mod. Cascais [E3-01133]",
+          "pdp_url": "https://www.europages.it/it/company/greenice-22356157/products/grifo-monomando-empotrado-de-ba-era-mod-cascais-e3-01133-36513110",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/5359613f-f6cd-11f0-9a62-0a58a9feac02.jpeg",
+          "owner_company_id": "142558698",
+          "owner_name": "Greenice",
+          "owner_slug": "36513110",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Rubinetto incassato per vasca",
+            "Corpo in ottone resistente",
+            "Maniglia in zinco cromato"
+          ],
+          "pitch": "Rubinetto incassato Cascais in ottone cromato con cartuccia ceramica.",
+          "sparse_attrs": {
+            "Standort": "Valmojado",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2002",
+            "Rollen": "Distributore, Produttore"
+          }
+        },
+        {
+          "auction_id": "2197649",
+          "name": "Componenti meccanici per settore farmaceutico",
+          "pdp_url": "https://www.europages.it/it/company/pupillo-costruzioni-meccaniche-srl-22292167/products/componenti-meccanici-per-settore-farmaceutico-36065856",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/06e1d6ae-f2e2-11ef-bb7b-0a58a9feac02.png",
+          "owner_company_id": "82830914",
+          "owner_name": "Pupillo Costruzioni Meccaniche Srl",
+          "owner_slug": "36065856",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Componenti meccanici alta precisione",
+            "Settore farmaceutico specializzato",
+            "Progettazione e produzione interna"
+          ],
+          "pitch": "Componenti meccanici ad alta precisione per l'industria farmaceutica.",
+          "sparse_attrs": {
+            "Standort": "Catania",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "2002",
+            "Rollen": "Produzione su misura, Servizio"
+          }
+        },
+        {
+          "auction_id": "2356188",
+          "name": "Monnet Capital – Servizi Finanziari",
+          "pdp_url": "https://www.europages.it/it/company/monnet-capital-bv-22317261/products/monnet-capital-financial-services-36198560",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/b5200362-2eeb-11f0-b063-0a58a9feac02.png",
+          "owner_company_id": "125136522",
+          "owner_name": "Monnet Capital BV",
+          "owner_slug": "monnet-capital-bv-22317261",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Pianificazione risparmi pensionistici",
+            "Strategie personalizzate espatriati",
+            "Servizi finanziari internazionali"
+          ],
+          "pitch": "Pianificazione pensionistica personalizzata per espatriati e risparmiatori.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1657559",
+          "name": "Distributors",
+          "pdp_url": "https://www.europages.it/it/company/s-c-e-company-srl-22237331/products/distributors-35555500",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a5e2a2f7-6ccd-11ef-9ce3-0a58a9feac02.jpeg",
+          "owner_company_id": "605664",
+          "owner_name": "S.C.E. COMPANY SRL",
+          "owner_slug": "35555500",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Servizi di distribuzione logistica e supply chain."
+          ],
+          "pitch": "Servizi di distribuzione logistica e supply chain.",
+          "sparse_attrs": {
+            "Standort": "Pocenia",
+            "Rollen": "Produttore"
+          }
+        },
+        {
+          "auction_id": "57ff1200-c9df-4170-a41c-822ec8b18897",
+          "name": "Concetti di Comunicazione – Soluzioni Strategiche per il Successo della Vostra Azienda",
+          "pdp_url": "https://www.europages.it/it/company/erni-druck-media-ag-1591156/products/kommunikationskonzepte-strategische-loesungen-fuer-ihren-unternehmenserfolg-35976078",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/99382120-b789-11ef-96fe-0a58a9feac02.jpeg",
+          "owner_company_id": "4562209",
+          "owner_name": "erni druck + media AG",
+          "owner_slug": "erni-druck-media-ag-1591156",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Strategie comunicazione mirate",
+            "Posizionamento messaggi efficace",
+            "Soluzioni strategiche su misura"
+          ],
+          "pitch": "Strategie di comunicazione mirate per il posizionamento aziendale efficace.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1500179",
+          "name": "ECOCASO",
+          "pdp_url": "https://www.europages.it/it/company/ecoimpianti-c-r-v-srl-20709456/products/ecocaso-35595417",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/0cd06b27-6cd4-11ef-9361-0a58a9feac02.jpeg",
+          "owner_company_id": "1113360",
+          "owner_name": "ECOIMPIANTI C.R.V. SRL",
+          "owner_slug": "35595417",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Soluzioni ECOCASO per la gestione ambientale e dei rifiuti."
+          ],
+          "pitch": "Soluzioni ECOCASO per la gestione ambientale e dei rifiuti.",
+          "sparse_attrs": {
+            "Standort": "Asti",
+            "Rollen": "Produttore"
+          }
+        },
+        {
+          "auction_id": "11588",
+          "name": "wlw",
+          "pdp_url": "https://www.europages.it/it/company/aaagiler-gmbh-1864451/products/wlw-30995033",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/56a3a581-a073-426e-8a57-e8466558246b.jpeg",
+          "owner_company_id": "9040",
+          "owner_name": "AAAgiler GmbH",
+          "owner_slug": "30995033",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Piattaforma forniture industriali",
+            "Attrezzature magazzino disponibili",
+            "Rete commerciale B2B"
+          ],
+          "pitch": "Piattaforma B2B per forniture industriali e magazzino.",
+          "sparse_attrs": {
+            "Standort": "Darmstadt",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2018",
+            "Rollen": "Servizio, Distributore, Grossista"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/it/bestsupplier/aziende-di-casale-monferrato",
+          "name": "Aziende di Casale Monferrato",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/grignolino-del-monferrato-casalese.html",
+          "name": "grignolino del monferrato casalese",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/casale-900",
+          "name": "Casale 900",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/il-borgo-cashmere-firenze",
+          "name": "il borgo cashmere firenze",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/rosso-di-montalcino",
+          "name": "Rosso di Montalcino",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/satrico-casale-del-giglio-prezzo",
+          "name": "satrico casale del giglio prezzo",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/rosso-di-montalcino-doc.html",
+          "name": "rosso di montalcino doc",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/vino-rosso-di-montalcino.html",
+          "name": "vino rosso di montalcino",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/mobile-rustico-soggiorno.html",
+          "name": "mobile rustico soggiorno",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/mobile-porta-tv-legno-rustico",
+          "name": "mobile porta tv legno rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/pavimento-rustico-esterno.html",
+          "name": "pavimento rustico esterno",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/pavimento-rustico.html",
+          "name": "pavimento rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/pavimento-rustico-moderno.html",
+          "name": "pavimento rustico moderno",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/mobile-bagno-legno-rustico",
+          "name": "mobile bagno legno rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/mobile-rustico-cucina.html",
+          "name": "mobile rustico cucina",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/mobile-rustico.html",
+          "name": "mobile rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/parete-in-legno-rustico",
+          "name": "parete in legno rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/letto-in-legno-rustico.html",
+          "name": "letto in legno rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/rustico-vicino-a-me",
+          "name": "rustico vicino a me",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/bungalow-in-vendita-in-campeggio-al-mare-cilento",
+          "name": "bungalow in vendita in campeggio al mare cilento",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/tavolo-in-legno-rustico",
+          "name": "Tavolo in legno rustico",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,853 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 138,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:42 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestsupplier",
+      "slug": "aziende-di-casale-monferrato",
+      "topic": "Aziende di Casale Monferrato",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "Scopri le aziende di Casale Monferrato e dintorni che offrono prodotti gastronomici italiani, ingredienti per la pasticceria e servizi professionali. Questa categoria riunisce produttori storici e partner B2B specializzati in eccellenze alimentari e consulenze.",
+        "summary": "Il panorama aziendale dell'area comprende realtà con radici storiche nella produzione alimentare italiana, come formaggi DOP e confetteria artigianale. Le imprese presenti vantano certificazioni di qualità internazionali, tra cui ISO 9001:2015 e registrazione FDA, garantendo standard elevati per il mercato europeo e globale. Alcune aziende si distinguono per una lunga tradizione familiare e capacità produttive moderne, offrendo anche soluzioni su misura per professionisti del settore."
+      },
+      "entities": [
+        {
+          "company_id": "22405222",
+          "name": "ZABO FORM - Casale di Parma",
+          "cpp_url": "https://www.europages.it/it/company/zabo-form-casale-di-parma-22405222",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2d1f0f0d-c424-403f-ba08-6461cf2991a9.png",
+          "city": "Parma",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 623,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1989,
+          "employees_label": "10–19",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Famiglia Bilzi: stagionatura Parmigiano Reggiano da inizio secolo scorso.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Da oltre un secolo, la famiglia Bilzi condivide la sua passione per la gastronomia italiana e le specialità di Parma. Nata all'inizio del XX secolo attorno al sapere caseario e alla stagionatura del Parmigiano Reggiano, questa tradizione familiare è stata trasmessa di generazione in generazione, dando vita a Zabo Form, fondata negli anni '60. Oggi, Il Casale di Parma offre un'ampia selezione di prodotti gastronomici italiani: Parmigiano Reggiano e altri formaggi, salumi e Prosciutto di Parma, senapi, prodotti di mare, prodotti biologici, pane e sostituti del pane, olio d'oliva extravergine, aceto balsamico di Modena, pasta, paté e salse, ragù, conserve e verdure, funghi, tartufi, vini e dolci. Dall'Emilia-Romagna alle altre grandi regioni gastronomiche italiane, ogni prodotto è selezionato per offrire autenticità, qualità e ricchezza di sapori. Una gamma completa che riunisce sia i grandi prodotti emblematici di Parma che i must della cucina italiana. Fedele alle sue radici, la famiglia Bilzi continua oggi questa storia con la stessa passione: selezionare e proporre il meglio dei prodotti italiani, unendo tradizione, savoir-faire e qualità.",
+          "homepage": "https://www.ilcasalediparma.com/it/",
+          "fit_points": [
+            "Selezione prodotti gastronomici italiani",
+            "Parmigiano Reggiano e salumi tipici",
+            "Tradizione familiare nella stagionatura"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/38617e04-5bb8-4945-a430-85fed94c8307.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a8a9a091-6c09-487f-b3da-de437a3f39cc.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a66d324a-ef18-4c5a-acb3-c36dad3670d5.jpeg",
+              "title": ""
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d1b9ae7b-b016-4e5b-8b9c-6819166c526f.jpeg",
+              "title": ""
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/zabo-form-casale-di-parma-22405222"
+        },
+        {
+          "company_id": "132249046",
+          "name": "Torronalba",
+          "cpp_url": "https://www.europages.it/it/company/torronalba-22323720",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/124620eb-5fba-4cc2-ac51-03a981d723d5.jpeg",
+          "city": "Piobesi d'Alba",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1969,
+          "employees_label": "20–49",
+          "roles": [
+            "Produttore",
+            "Produzione su misura"
+          ],
+          "certificates": [
+            "ISO 9001:2015",
+            "FDA Registration"
+          ],
+          "pitch": "Ingredienti semi-finiti per gelato e pasticceria, oltre 50 anni di attività.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Con sede ad Alba, nel cuore della regione piemontese in Italia, Torronalba crea e fornisce prodotti di alta qualità per la confetteria e ingredienti semi-finiti di alta qualità per professionisti del gelato e della pasticceria da oltre 50 anni. La nostra gamma di prodotti combina la tradizione dolciaria italiana con materie prime naturali accuratamente selezionate, offrendo soluzioni per artigiani, pasticceri professionisti, gelatieri, distributori e partner dell'industria alimentare in tutto il mondo. Dai tradizionali torroni italiani e specialità dolciarie a paste di frutta secca, basi di sapore e altri ingredienti per gelato e pasticceria, i nostri prodotti sono progettati per offrire un sapore autentico, qualità costante e prestazioni affidabili. Nel corso dei decenni, Torronalba si è sviluppata da produttore locale di dolciumi a partner B2B di rilevanza internazionale, mantenendo un forte focus sull'artigianato, sulla qualità del prodotto e sul carattere degli ingredienti italiani. La nostra esperienza ci consente di supportare i clienti professionali con prodotti e soluzioni affidabili, su misura per le loro esigenze specifiche. Dalla fine degli anni '80, Torronalba opera dalla sua struttura di 6.500 m² a Piobesi d'Alba, combinando capacità produttive moderne con il know-how e i valori sviluppati nel corso delle generazioni. Da oltre cinque decenni, Torronalba aiuta i professionisti della confetteria, della pasticceria e del gelato a trasformare ingredienti di alta qualità in prodotti distintivi, portando il sapore autentico dell'Italia ai clienti di tutto il mondo.",
+          "homepage": "https://torronalba.com/",
+          "fit_points": [
+            "Ingredienti semi-finiti per professionisti",
+            "Torroni e paste di frutta secca",
+            "Basi per gelato e pasticceria"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/torronalba-22323720"
+        },
+        {
+          "company_id": "22308434",
+          "name": "Mantova Moda Srl",
+          "cpp_url": "https://www.europages.it/it/company/mantova-moda-srl-22308434",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1061f3c1-9ee0-4681-ab9e-d8ea25c570b2.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Azienda Mantova Moda Srl, dati specifici non disponibili nel testo fornito.",
+          "paid": false,
+          "src": "register",
+          "description": "Azienda Grossista - specializzata Vendita di Abbigliamento Firmato in tutto il Mondo MantovaModa nasce nel 2005 e si trova a Marmirolo, in provincia di Mantova, città del nord Italia. Nel corso degli anni l'azienda ha acquisito il primato nel mondo diventando grossista di abbigliamento nel mercato del lusso e della moda. L'azienda è qualificata per fornire all'ingrosso abbigliamento firmato per grandi catene, centri commerciali, negozi online e fisici in tutto il mondo. Il suo core business è la distribuzione di articoli di lusso come abbigliamento, accessori, scarpe, borse, profumi e accessori per la casa della più importanti case di moda. I punti di forza dell'organizzazione sono: un'ampia varietà di articoli esposti, l'immediata disponibilità della merce, l'alta qualità del prodotto e dei servizi forniti. Un team di esperti gestisce i diversi processi di vendita a partire dal rapporto diretto con il cliente alle pratiche di vendita e a tutto il processo coinvolto nella preparazione dei documenti per la spedizione in tutto il mondo. I valori fondamentali dell'azienda sono lealtà, affidabilità e trasparenza con il cliente. La mission dell'azienda è la soddisfazione del cliente finale e della costruzione di partnership strategiche, relazioni a lungo termine in cui entrambe le parti fanno investimenti significativi per migliorare la redditività di entrambi e raggiungere congiuntamente gli obiettivi strategici.",
+          "homepage": "",
+          "fit_points": [
+            "Azienda Mantova Moda Srl, dati specifici non disponibili nel testo fornito."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/mantova-moda-srl-22308434"
+        },
+        {
+          "company_id": "22356725",
+          "name": "BSG Advisory D.O.O.",
+          "cpp_url": "https://www.europages.it/it/company/bsg-advisory-doo-22356725",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6ed2493c-4330-4112-88bf-0f4f82a7cf2a.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "BSG Advisory D.O.O., nessuna informazione di dettaglio presente nei dati.",
+          "paid": false,
+          "src": "register",
+          "description": "Siamo una boutique di consulenza e advisory M&A di nuova generazione specializzata che ti aiuta a vendere o acquistare aziende e beni. Agiamo come un'unica soluzione, offrendo un'ampia gamma di servizi di consulenza finanziaria e contabilità dedicati ad aiutarti a raggiungere il successo nel tuo business. Il nostro obiettivo è diventare la destinazione preferita per investitori internazionali e aziende locali in cerca di opportunità di partnership e investimento.",
+          "homepage": "",
+          "fit_points": [
+            "BSG Advisory D.O.O., nessuna informazione di dettaglio presente nei dati."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/bsg-advisory-doo-22356725"
+        },
+        {
+          "company_id": "22181440",
+          "name": "MATTEO BELLINATO CONSULTING",
+          "cpp_url": "https://www.europages.it/it/company/matteo-bellinato-consulting-22181440",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d3548d56-9080-4ed6-83f3-207373900225.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Matteo Bellinato Consulting, descrizione assente nelle informazioni fornite.",
+          "paid": false,
+          "src": "register",
+          "description": "La MBC ha creato un TEAM di oltre 20 professionisti, con diverse competenze, che si occupano di consulenza alle aziende Italiane ed Estere, affinché le stesse possano raggiungere i propri obbiettivi. Ricerchiamo risorse da impegnare e azioni da intraprendere a livello produttivo, commerciale, amministrativo, finanziario e organizzativo La MBC funge da Buyer, ricercando per le aziende nuovi fornitori, pianificando, gestendo approvvigionamenti, controllando le attività di acquisto di bene e servizi di: • aziende produttive nei settori alimentare, cosmetico, meccanico e metalmeccanico automotive, tessile • aziende commerciali e industrie della grande distribuzione “GDO, retail, e-commerce” La MBC è specializzata nello sviluppo di progetti nel settore immobiliare, delle infrastrutture, dell'energia, della sicurezza alimentare e dell'agroindustria in tutto il Medio Oriente e in Africa. Attraverso la nostra vasta rete di partner operativi siamo in grado di consigliare e facilitare lo sviluppo di progetti dalla loro ideazione alla consegna finale.",
+          "homepage": "",
+          "fit_points": [
+            "Servizi di consulenza strategica",
+            "Supporto professionale su misura"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/matteo-bellinato-consulting-22181440"
+        },
+        {
+          "company_id": "22340048",
+          "name": "Magazijnservice",
+          "cpp_url": "https://www.europages.it/it/company/magazijnservice-22340048",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6b7e39bd-1186-48c6-b0e2-b1e62c7fd52f.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Magazijnservice, nessun dato specifico disponibile per questa voce.",
+          "paid": false,
+          "src": "register",
+          "description": "Magazijnservice.be è un fornitore di soluzioni per scaffalature e stoccaggio con sede ad Anversa, Belgio, che serve aziende in tutta la Flandria, Bruxelles, Wallonia e nella più ampia regione del Benelux. Aiutiamo le aziende a progettare, fornire, installare e mantenere scaffalature per pallet, scaffali, soppalchi e sistemi di stoccaggio industriale su misura per il layout del loro magazzino, il budget e le esigenze operative. Il nostro team collabora con i principali produttori europei — tra cui Stow, Mecalux, OHRA, Nedcon, Dexion, SSI Schäfer, AR Racking, Bito, Meta, Jungheinrich e Profima — offrendo ai clienti accesso a una vasta gamma di tipi di scaffalature: selettive, drive-in, push-back, pallet flow, mobili (Movirack), a mensola e sistemi a corridoio stretto, tutti conformi agli standard di progettazione EN 15512 e ai requisiti di ispezione di sicurezza EN 15635. Oltre alle nuove installazioni, offriamo ispezioni di sicurezza periodiche, fornitura di scaffalature usate e consulenze per l'ottimizzazione del layout del magazzino, aiutando i clienti a massimizzare la capacità di stoccaggio senza costi di espansione non necessari. La nostra strategia si basa su reattività e affidabilità: preventivi rapidi, comunicazione chiara in olandese, inglese e francese, e pianificazione dell'installazione che si adatta a programmi di magazzino serrati. Il nostro obiettivo è diventare un partner a lungo termine per lo stoccaggio e le scaffalature per le aziende di logistica, retail, produzione ed e-commerce in tutto il Belgio.",
+          "homepage": "",
+          "fit_points": [
+            "Magazijnservice, nessun dato specifico disponibile per questa voce."
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/689eeb40-10c2-4f25-9678-b5c0cb3067c1.jpeg",
+              "title": "Scaffali per pallet"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/43d71d98-4a25-4db2-a386-bfa03fa88ff1.jpeg",
+              "title": "Scaffalature per pallet"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c5711d17-72a6-417e-ab6d-e7d12e074b42.jpeg",
+              "title": "Soluzioni di stoccaggio"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/magazijnservice-22340048"
+        },
+        {
+          "company_id": "22412848",
+          "name": "Almericarga Instalaciones, SL",
+          "cpp_url": "https://www.europages.it/it/company/almericarga-instalaciones-sl-22412848",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/72b29fee-5b41-4b82-b09c-6cade5b71d90.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Almericarga Instalaciones SL, dettagli operativi non presenti nei dati.",
+          "paid": false,
+          "src": "register",
+          "description": "AlmeriCarga S.L. è un'azienda specializzata nell'installazione di caricabatterie per auto elettriche ad Almería e provincia, offrendo soluzioni di ricarica adattate sia a privati che a aziende e comunità di proprietari. Effettuiamo l'installazione di punti di ricarica per veicoli elettrici in abitazioni unifamiliari, garage privati e comunitari, comunità di vicini, aziende, uffici, locali commerciali e parcheggi. Studiamo ogni installazione per offrire una soluzione sicura, efficiente e adeguata alle esigenze del veicolo e dell'immobile. Il nostro servizio copre Almería città e tutta la provincia, inclusi comuni e località del Poniente e Levante almeriense. Ci occupiamo di consigliare il cliente sulla migliore opzione per avere un punto di ricarica comodo e affidabile, sia per uso domestico che professionale. Se hai bisogno di installare un caricabatterie per auto elettrica ad Almería, in AlmeriCarga puoi contare su un servizio specializzato e vicino per avviare il tuo punto di ricarica con tutte le garanzie.",
+          "homepage": "",
+          "fit_points": [
+            "Almericarga Instalaciones SL, dettagli operativi non presenti nei dati."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/almericarga-instalaciones-sl-22412848"
+        },
+        {
+          "company_id": "22259823",
+          "name": "A/V/E GMBH",
+          "cpp_url": "https://www.europages.it/it/company/a-v-e-gmbh-22259823",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/48124f8b-856f-4f92-ac9d-5ecd50d307b5.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "A/V/E GmbH, nessuna informazione aggiuntiva disponibile nel testo.",
+          "paid": false,
+          "src": "register",
+          "description": "Per le aziende del settore energetico, A/V/E GmbH è da 25 anni uno dei principali fornitori di servizi per tutti i processi aziendali legati alla fatturazione dei servizi e alla gestione a 360° dei clienti, inclusa l'infrastruttura IT necessaria. In qualità di partner di servizio riconosciuto e neutrale, assistiamo aziende di diversi tipi di fornitura a livello comunale, regionale e nazionale in Germania. In questo modo, abbiamo sempre in mente l'aspetto più importante per la vostra azienda: i vostri clienti! Operiamo in tutti i punti di contatto tra i clienti energetici e la vostra azienda, riempiendo ogni interazione con esperienze positive per i clienti. Il buon sentimento dei vostri clienti ci sta molto a cuore. Per questo motivo, ci impegniamo a offrire servizi su misura per le aziende del mercato energetico. Con circa 400 dipendenti, forniamo servizi di processo individuali lungo il Customer Journey per oltre 50 clienti di tutti i settori, ruoli di mercato e strutture - a livello comunale, regionale e nazionale. Qualunque sia la situazione in cui vi trovate, quale sfida affrontate o quale sistema utilizzate, con noi avete un partner che conosce tutti i processi e l'infrastruttura IT necessaria. Il fattore competitivo più importante nel mercato energetico è la soddisfazione dei clienti energetici. Tuttavia, la soddisfazione del cliente raramente nasce da un colpo di fulmine. Per questo motivo, operiamo per voi nei cosiddetti touchpoint, ovvero in tutti i punti di contatto tra i clienti energetici e la vostra azienda, riempiendo esattamente questi punti di interazione con esperienze positive per i clienti.",
+          "homepage": "",
+          "fit_points": [
+            "A/V/E GmbH, nessuna informazione aggiuntiva disponibile nel testo."
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0921a994-c1ed-4428-9163-d06d68bc932d.jpeg",
+              "title": "Certificato"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/17614c19-b696-4224-baa9-6913d1366e57.jpeg",
+              "title": "Edificio aziendale"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/79499a9f-83cd-43ec-91c5-e357e840b509.jpeg",
+              "title": "A/V/E-Logo"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c7353c17-aebb-41c3-9476-b23c5fbd361d.jpeg",
+              "title": "una sensazione davvero buona"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/a-v-e-gmbh-22259823"
+        },
+        {
+          "company_id": "22382617",
+          "name": "Pamusan",
+          "cpp_url": "https://www.europages.it/it/company/pamusan-22382617",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2227ed8b-d1c2-474f-b1d1-21056432ad99.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Pamusan, assenza di descrizioni o fatti verificabili nei dati.",
+          "paid": false,
+          "src": "register",
+          "description": "Pamusan è un produttore professionale di borse in cotone personalizzate e borse in tessuto riutilizzabili all'ingrosso. Ci specializziamo nella produzione di borse di alta qualità con stampa di logo personalizzato per marchi, rivenditori e aziende promozionali in tutto il mondo. La nostra gamma di prodotti include borse tote personalizzate, borse in tela, borse con cordoncino e sacche in cotone progettate per ordini all'ingrosso. Offriamo soluzioni ecologiche e durevoli per le aziende che cercano di sostituire l'imballaggio in plastica con alternative sostenibili. Pamusan fornisce capacità di produzione flessibile, prezzi all'ingrosso competitivi e consegna rapida per clienti internazionali, in particolare in Nord America e Europa. I nostri prodotti sono ampiamente utilizzati nel commercio al dettaglio, eventi, promozioni aziendali e imballaggio per e-commerce. Con un focus sulla qualità, personalizzazione e partnership commerciali a lungo termine, Pamusan supporta le aziende globali con una produzione affidabile e soluzioni tessili moderne.",
+          "homepage": "",
+          "fit_points": [
+            "Pamusan, assenza di descrizioni o fatti verificabili nei dati."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/pamusan-22382617"
+        },
+        {
+          "company_id": "22294137",
+          "name": "AINERA UAB",
+          "cpp_url": "https://www.europages.it/it/company/ainera-uab-22294137",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c03230b9-3067-44d8-943f-b3404a428f46.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Ainera UAB, nessuna informazione specifica riportata nella fonte.",
+          "paid": false,
+          "src": "register",
+          "description": "Ainera – è un'azienda professionale di soluzioni IT con 18 anni di esperienza, che offre servizi completi di tecnologia dell'informazione a imprese di vari settori – da piccole aziende a grandi organizzazioni e al settore pubblico. Il nostro obiettivo è essere un partner affidabile a lungo termine, aiutando le aziende a operare senza intoppi, crescere e proteggersi dalle moderne minacce tecnologiche. Offriamo un'ampia gamma di servizi, che spaziano dall'implementazione di infrastrutture e attrezzature IT allo sviluppo di soluzioni software personalizzate e alla gestione completa dell'IT aziendale. Siamo pronti a lavorare con aziende di qualsiasi settore – produzione, logistica, commercio, sanità, agricoltura, istruzione, finanza o altro. I nostri servizi includono: - Gestione e amministrazione completa dell'IT Garantiamo il funzionamento stabile dei sistemi IT, eseguiamo monitoraggio continuo, manutenzione tecnica, aggiornamenti e risposta rapida a eventuali problemi. - Sicurezza informatica e protezione dei dati Implementiamo soluzioni di sicurezza avanzate, conduciamo audit di sicurezza e garantiamo la protezione di reti, workstation, server e piattaforme cloud. - Creazione e gestione dell'infrastruttura IT Forniamo consulenza, progettiamo e implementiamo soluzioni per reti, server, postazioni di lavoro, cloud e virtualizzazione, oltre a fornire attrezzature informatiche affidabili. - Sviluppo e personalizzazione di software Creiamo soluzioni personalizzate per l'ottimizzazione dei processi aziendali (sistemi ERP, CRM, CMS), per il servizio clienti, la gestione e l'automazione.",
+          "homepage": "",
+          "fit_points": [
+            "Ainera UAB, nessuna informazione specifica riportata nella fonte."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/ainera-uab-22294137"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22405222",
+            "name": "ZABO FORM - Casale di Parma",
+            "paid": true,
+            "owner_company_id": "22405222",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2d1f0f0d-c424-403f-ba08-6461cf2991a9.png",
+            "cpp_url": "https://www.europages.it/it/company/zabo-form-casale-di-parma-22405222"
+          },
+          {
+            "company_id": "132249046",
+            "name": "Torronalba",
+            "paid": true,
+            "owner_company_id": "132249046",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/124620eb-5fba-4cc2-ac51-03a981d723d5.jpeg",
+            "cpp_url": "https://www.europages.it/it/company/torronalba-22323720"
+          },
+          {
+            "company_id": "3611954",
+            "name": "TONTARELLI SPA",
+            "paid": true,
+            "owner_company_id": "152336928",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c9cff64b-f80b-46f2-9036-e1767d4b6da1.png",
+            "cpp_url": "https://www.europages.it/TONTARELLI-SPA/SEAC000114903-001.html"
+          }
+        ],
+        "seats": [
+          "22405222",
+          "132249046",
+          "3611954"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certificazioni",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Tasso di risposta (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Tempo di risposta (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Prodotti",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona di consegna",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22405222",
+            "Name": "ZABO FORM - Casale di Parma",
+            "Standort (Ort, Land)": "Parma, Italia",
+            "Zertifikate": [],
+            "Antwortquote": "100 %",
+            "Antwortzeit": "< 24 ore",
+            "Produkte": 623,
+            "Liefergebiet": "Europeo",
+            "Gegründet": 1989,
+            "Rollen": [
+              "Produttore"
+            ]
+          },
+          {
+            "company_id": "132249046",
+            "Name": "Torronalba",
+            "Standort (Ort, Land)": "Piobesi d'Alba, Italia",
+            "Zertifikate": [
+              "ISO 9001:2015",
+              "FDA Registration"
+            ],
+            "Liefergebiet": "Internazionale",
+            "Gegründet": 1969,
+            "Rollen": [
+              "Produttore",
+              "Produzione su misura"
+            ]
+          },
+          {
+            "company_id": "3611954",
+            "Name": "TONTARELLI SPA",
+            "Standort (Ort, Land)": "Castelfidardo, Italia",
+            "Zertifikate": [],
+            "Liefergebiet": "Internazionale",
+            "Rollen": [
+              "Produttore"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22405222",
+            "points": [
+              "Selezione prodotti gastronomici italiani",
+              "Parmigiano Reggiano e salumi tipici",
+              "Tradizione familiare nella stagionatura"
+            ]
+          },
+          {
+            "company_id": "132249046",
+            "points": [
+              "Ingredienti semi-finiti per professionisti",
+              "Torroni e paste di frutta secca",
+              "Basi per gelato e pasticceria"
+            ]
+          },
+          {
+            "company_id": "3611954",
+            "points": [
+              "Die Tontarelli AG ist ein Unternehmen in Castelfidardo, in der Provinz Ancona und produziert und vertreibt Behälter aus Plastik und Pappe. Es bietet eine große Auswahl an Artikeln fürs Haus, darunter Wäscheklammern, Körbe, Papierkörbe, Faltkörbe, sowie Wägen, Gemüsekörbe, Kleiderbügel, Wannen, Abfallbehälter, Büroartikel, Musik Zubehör, Eimer, Waschzuber, Werkzeugkasten, Schubladenschränke und Vasen. Darüber hinaus bieten es Plastikschachteln und Aufbewahrungsboxen, Heimwerkartikel, Hocker, Plastikartikel für die Lebensmittel- und Konservenindustrie, Mülltonnen, Einrichtungsgegenstände aus Plastik, Dosen, Flaschenregale, Werkzeugbehälter."
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Se cerchi Parmigiano stagionato da famiglia storica",
+          "company_id": "22405222",
+          "name": "ZABO FORM - Casale di Parma",
+          "url": "https://www.europages.it/it/company/zabo-form-casale-di-parma-22405222",
+          "points": [
+            "Famiglia Bilzi attiva dall'inizio del secolo",
+            "Primo caseificio nella Bassa Parmense"
+          ]
+        },
+        {
+          "if": "Se necessiti di torroni per pasticceri professionisti",
+          "company_id": "132249046",
+          "name": "Torronalba",
+          "url": "https://www.europages.it/it/company/torronalba-22323720",
+          "points": [
+            "Tradizione dolciaria italiana con materie prime naturali",
+            "Soluzioni per distributori e industria alimentare"
+          ]
+        },
+        {
+          "if": "Se richiedi consulenza aziendale personalizzata",
+          "company_id": "22181440",
+          "name": "MATTEO BELLINATO CONSULTING",
+          "url": "https://www.europages.it/it/company/matteo-bellinato-consulting-22181440",
+          "points": [
+            "Servizi di consulenza strategica",
+            "Supporto professionale su misura"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali certificati hanno i fornitori?",
+          "a": "FIMINOX spa dispone di 4 certificati, tra cui DIN EN ISO 9001:2015, DIN EN ISO 14001, REACH."
+        },
+        {
+          "q": "Quali fornitori hanno la quota di risposta più alta?",
+          "a": "ZABO FORM - Casale di Parma ha una quota di risposta del 100 %."
+        },
+        {
+          "q": "Da dove vengono i fornitori?",
+          "a": "I fornitori provengono da Italia (9), Germania (2)."
+        },
+        {
+          "q": "Come vengono selezionati i fornitori?",
+          "a": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22405222",
+          "name": "ZABO FORM - Casale di Parma",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/38617e04-5bb8-4945-a430-85fed94c8307.jpeg",
+          "title": "",
+          "cpp_url": "https://www.europages.it/it/company/zabo-form-casale-di-parma-22405222"
+        },
+        {
+          "company_id": "22340048",
+          "name": "Magazijnservice",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/689eeb40-10c2-4f25-9678-b5c0cb3067c1.jpeg",
+          "title": "Scaffali per pallet",
+          "cpp_url": "https://www.europages.it/it/company/magazijnservice-22340048"
+        },
+        {
+          "company_id": "22259823",
+          "name": "A/V/E GMBH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0921a994-c1ed-4428-9163-d06d68bc932d.jpeg",
+          "title": "Certificato",
+          "cpp_url": "https://www.europages.it/it/company/a-v-e-gmbh-22259823"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "Aziende di Casale Monferrato",
+        "slug": "aziende-di-casale-monferrato",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestsupplier/aziende-di-casale-monferrato",
+        "og_title": "Aziende di Casale Monferrato: fornitori B2B locali nel 2026",
+        "og_description": "Trova aziende di Casale Monferrato per il tuo approvvigionamento. Confronta i fornitori italiani certificati ISO e FDA disponibili sulla piattaforma.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestsupplier/aziende-di-casale-monferrato",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali certificati hanno i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "FIMINOX spa dispone di 4 certificati, tra cui DIN EN ISO 9001:2015, DIN EN ISO 14001, REACH."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quali fornitori hanno la quota di risposta più alta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ZABO FORM - Casale di Parma ha una quota di risposta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Da dove vengono i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori provengono da Italia (9), Germania (2)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come vengono selezionati i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ZABO FORM - Casale di Parma",
+                "url": "https://www.europages.it/it/company/zabo-form-casale-di-parma-22405222"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Torronalba",
+                "url": "https://www.europages.it/it/company/torronalba-22323720"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Mantova Moda Srl",
+                "url": "https://www.europages.it/it/company/mantova-moda-srl-22308434"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "BSG Advisory D.O.O.",
+                "url": "https://www.europages.it/it/company/bsg-advisory-doo-22356725"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "MATTEO BELLINATO CONSULTING",
+                "url": "https://www.europages.it/it/company/matteo-bellinato-consulting-22181440"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Magazijnservice",
+                "url": "https://www.europages.it/it/company/magazijnservice-22340048"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Almericarga Instalaciones, SL",
+                "url": "https://www.europages.it/it/company/almericarga-instalaciones-sl-22412848"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "A/V/E GMBH",
+                "url": "https://www.europages.it/it/company/a-v-e-gmbh-22259823"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Pamusan",
+                "url": "https://www.europages.it/it/company/pamusan-22382617"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "AINERA UAB",
+                "url": "https://www.europages.it/it/company/ainera-uab-22294137"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Aziende di Casale Monferrato",
+                "item": "https://www.europages.it/it/bestsupplier/aziende-di-casale-monferrato"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "Aziende di Casale Monferrato",
+            "url": ""
+          }
+        ],
+        "title": "Aziende di Casale Monferrato: Fornitori B2B – confronta i fornitori",
+        "description": "Trova aziende di Casale Monferrato e confronta i fornitori. La categoria mostra certificazioni IFS e risposta rapida. Contatta subito i partner.",
+        "h1": "Aziende di Casale Monferrato"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/it/bestproduct/aziende-di-casale-monferrato",
+          "name": "Aziende di Casale Monferrato",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/grignolino-del-monferrato-casalese.html",
+          "name": "grignolino del monferrato casalese",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/casale-900",
+          "name": "Casale 900",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/il-borgo-cashmere-firenze",
+          "name": "il borgo cashmere firenze",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/rosso-di-montalcino",
+          "name": "Rosso di Montalcino",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/satrico-casale-del-giglio-prezzo",
+          "name": "satrico casale del giglio prezzo",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/rosso-di-montalcino-doc.html",
+          "name": "rosso di montalcino doc",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/vino-rosso-di-montalcino.html",
+          "name": "vino rosso di montalcino",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/mobile-rustico-soggiorno.html",
+          "name": "mobile rustico soggiorno",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/mobile-porta-tv-legno-rustico",
+          "name": "mobile porta tv legno rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/pavimento-rustico-esterno.html",
+          "name": "pavimento rustico esterno",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/pavimento-rustico.html",
+          "name": "pavimento rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/pavimento-rustico-moderno.html",
+          "name": "pavimento rustico moderno",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/mobile-bagno-legno-rustico",
+          "name": "mobile bagno legno rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/mobile-rustico-cucina.html",
+          "name": "mobile rustico cucina",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/mobile-rustico.html",
+          "name": "mobile rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/parete-in-legno-rustico",
+          "name": "parete in legno rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/letto-in-legno-rustico.html",
+          "name": "letto in legno rustico",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/rustico-vicino-a-me",
+          "name": "rustico vicino a me",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/bungalow-in-vendita-in-campeggio-al-mare-cilento",
+          "name": "bungalow in vendita in campeggio al mare cilento",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/tavolo-in-legno-rustico",
+          "name": "Tavolo in legno rustico",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 2469,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:12 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "categoryName": "Elektrotechnik",
+      "categorySubtitle": "",
+      "categoryType": "root",
+      "categoryLogoUrl": null,
+      "categoryTitle": "Elektrotechnik auf wlw.de : 0 Lieferanten & 0 Produkte online",
+      "totalCompanyCount": 0,
+      "totalProductCount": 0,
+      "childNodes": [
+        {
+          "categoryName": "Transformatorenstationen",
+          "categoryId": "605764",
+          "categoryUrl": "transformatorenstationen-605764"
+        },
+        {
+          "categoryName": "Kühlkörper",
+          "categoryId": "605763",
+          "categoryUrl": "kuehlkoerper-605763"
+        },
+        {
+          "categoryName": "Quarze",
+          "categoryId": "605761",
+          "categoryUrl": "quarze-605761"
+        },
+        {
+          "categoryName": "Oszillatoren",
+          "categoryId": "605760",
+          "categoryUrl": "oszillatoren-605760"
+        },
+        {
+          "categoryName": "Ferrite",
+          "categoryId": "605759",
+          "categoryUrl": "ferrite-605759"
+        },
+        {
+          "categoryName": "Netzteile",
+          "categoryId": "605751",
+          "categoryUrl": "netzteile-605751"
+        },
+        {
+          "categoryName": "Elektroden",
+          "categoryId": "605670",
+          "categoryUrl": "elektroden-605670"
+        },
+        {
+          "categoryName": "Erder",
+          "categoryId": "605665",
+          "categoryUrl": "erder-605665"
+        },
+        {
+          "categoryName": "Aktuatoren",
+          "categoryId": "605663",
+          "categoryUrl": "aktuatoren-605663"
+        },
+        {
+          "categoryName": "Sicherungen",
+          "categoryId": "605645",
+          "categoryUrl": "sicherungen-605645"
+        },
+        {
+          "categoryName": "Schaltschütze",
+          "categoryId": "605643",
+          "categoryUrl": "schaltschuetze-605643"
+        },
+        {
+          "categoryName": "Relais",
+          "categoryId": "605634",
+          "categoryUrl": "relais-605634"
+        },
+        {
+          "categoryName": "Potentiometer",
+          "categoryId": "605627",
+          "categoryUrl": "potentiometer-605627"
+        },
+        {
+          "categoryName": "Kondensatoren",
+          "categoryId": "605612",
+          "categoryUrl": "kondensatoren-605612"
+        },
+        {
+          "categoryName": "Elektrospulen",
+          "categoryId": "605607",
+          "categoryUrl": "elektrospulen-605607"
+        },
+        {
+          "categoryName": "Thyristoren",
+          "categoryId": "605605",
+          "categoryUrl": "thyristoren-605605"
+        },
+        {
+          "categoryName": "Transistoren",
+          "categoryId": "605602",
+          "categoryUrl": "transistoren-605602"
+        },
+        {
+          "categoryName": "Leuchtdioden",
+          "categoryId": "605594",
+          "categoryUrl": "leuchtdioden-605594"
+        },
+        {
+          "categoryName": "Dioden",
+          "categoryId": "605588",
+          "categoryUrl": "dioden-605588"
+        },
+        {
+          "categoryName": "Mikroprozessoren",
+          "categoryId": "605587",
+          "categoryUrl": "mikroprozessoren-605587"
+        },
+        {
+          "categoryName": "Mikrocontroller",
+          "categoryId": "605586",
+          "categoryUrl": "mikrocontroller-605586"
+        },
+        {
+          "categoryName": "Integrierte Schaltkreise",
+          "categoryId": "605585",
+          "categoryUrl": "integrierte-schaltkreise-605585"
+        },
+        {
+          "categoryName": "Wafer",
+          "categoryId": "605583",
+          "categoryUrl": "wafer-605583"
+        },
+        {
+          "categoryName": "Leiterplatten",
+          "categoryId": "605577",
+          "categoryUrl": "leiterplatten-605577"
+        },
+        {
+          "categoryName": "Transformatoren",
+          "categoryId": "605571",
+          "categoryUrl": "transformatoren-605571"
+        },
+        {
+          "categoryName": "Abschirmung",
+          "categoryId": "605569",
+          "categoryUrl": "abschirmung-605569"
+        },
+        {
+          "categoryName": "Elektronische Bauelemente",
+          "categoryId": "605495",
+          "categoryUrl": "elektronische-bauelemente-605495"
+        },
+        {
+          "categoryName": "Überspannungsschutz",
+          "categoryId": "605494",
+          "categoryUrl": "ueberspannungsschutz-605494"
+        },
+        {
+          "categoryName": "SMD-Technik",
+          "categoryId": "605493",
+          "categoryUrl": "smd-technik-605493"
+        },
+        {
+          "categoryName": "Wickeltechnik",
+          "categoryId": "605492",
+          "categoryUrl": "wickeltechnik-605492"
+        },
+        {
+          "categoryName": "Hochleistungskeramik",
+          "categoryId": "605491",
+          "categoryUrl": "hochleistungskeramik-605491"
+        },
+        {
+          "categoryName": "Halbleiter",
+          "categoryId": "605490",
+          "categoryUrl": "halbleiter-605490"
+        },
+        {
+          "categoryName": "Messelektronik",
+          "categoryId": "605488",
+          "categoryUrl": "messelektronik-605488"
+        },
+        {
+          "categoryName": "Elektrotechnik (Sonstiges)",
+          "categoryId": "605477",
+          "categoryUrl": "elektrotechnik-sonstiges-605477"
+        },
+        {
+          "categoryName": "Steckverbinder",
+          "categoryId": "200395",
+          "categoryUrl": "steckverbinder-200395"
+        },
+        {
+          "categoryName": "Schalter",
+          "categoryId": "200394",
+          "categoryUrl": "schalter-200394"
+        },
+        {
+          "categoryName": "Stromrichter",
+          "categoryId": "200393",
+          "categoryUrl": "stromrichter-200393"
+        },
+        {
+          "categoryName": "Elektrische Filter",
+          "categoryId": "200389",
+          "categoryUrl": "elektrische-filter-200389"
+        },
+        {
+          "categoryName": "Widerstände",
+          "categoryId": "200384",
+          "categoryUrl": "widerstaende-200384"
+        },
+        {
+          "categoryName": "Elektroinstallationsmaterial",
+          "categoryId": "200373",
+          "categoryUrl": "elektroinstallationsmaterial-200373"
+        },
+        {
+          "categoryName": "Optoelektronik",
+          "categoryId": "200372",
+          "categoryUrl": "optoelektronik-200372"
+        },
+        {
+          "categoryName": "Elektrotechnische Baugruppen",
+          "categoryId": "200371",
+          "categoryUrl": "elektrotechnische-baugruppen-200371"
+        },
+        {
+          "categoryName": "Elektroindustrie-Maschinen",
+          "categoryId": "200369",
+          "categoryUrl": "elektroindustrie-maschinen-200369"
+        }
+      ],
+      "supplierRecom": null,
+      "supplierCards": null,
+      "products": null,
+      "productList": null,
+      "breadCrumbs": [
+        {
+          "categoryName": "Elektrotechnik",
+          "categoryId": "100038",
+          "categoryUrl": null
+        }
+      ],
+      "internalLinks": null,
+      "meta": {
+        "keywords": "Elektrotechnik",
+        "metaKeywords": "Elektrotechnik",
+        "title": "Elektrotechnik auf wlw.de : 0 Lieferanten & 0 Produkte online",
+        "site": "wlw.de",
+        "description": "Elektrotechnik auf wlw.de : 0 Lieferanten & 0 Produkte online",
+        "canonicalUrl": "/de/showroom-cate/elektrotechnik-100038",
+        "h1": null,
+        "alternates": [],
+        "index": null,
+        "follow": null
+      },
+      "paging": null,
+      "pageSize": 0,
+      "filters": null
+    }
+  }
+}

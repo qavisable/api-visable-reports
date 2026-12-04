@@ -1,0 +1,899 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 433,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:40 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestsupplier",
+      "slug": "tchibo-cafissimo-kaffee-maschinen",
+      "topic": "Tchibo Cafissimo Kaffee-Maschinen",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Diese Übersicht stellt Anbieter für Tchibo Cafissimo Kaffeemaschinen und kompatible Kapselsysteme vor. Sie finden hier Hersteller, Händler und Dienstleister aus Deutschland, Italien, Spanien und San Marino, die sich auf professionelle Kaffeeversorgung spezialisiert haben.",
+        "summary": "Der Markt für Tchibo Cafissimo Systeme umfasst eine breite Palette an Akteuren, von spezialisierten Röstereien bis hin zu Vollservice-Anbietern für die gewerbliche Nutzung. Die gelisteten Unternehmen bieten nicht nur Maschinen, sondern auch passende Kapseln, Pads und umfassenden Wartungsservice an. Zertifikate wie HACCP, Fairtrade oder EcoVadis unterstreichen das Engagement der Anbieter in den Bereichen Qualitätssicherung und Nachhaltigkeit. Je nach Standort und Liefergebiet reichen die Optionen von regionalen Partnern in Süddeutschland bis zu international agierenden Herstellern mit Exportaktivitäten in über 40 Länder."
+      },
+      "entities": [
+        {
+          "company_id": "8063327",
+          "name": "CAFFÈ DE ROCCIS",
+          "cpp_url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f364eda8-aa1c-4529-944a-09b4269ccbe6.gif",
+          "city": "Andalo Valtellino",
+          "country_code": "IT",
+          "country_name": "Italien",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "product_count": 22,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Kapseln für Cafissimo Tchibo und weitere Systeme.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Caffè De Roccis ist der ideale Partner für Qualität und Preis! Unsere Produkte: - Kaffeebohnen - gemahlener Kaffee - Kapseln und Maschinen für Nespresso, Dolce Gusto, Lavazza, Keurig, K-Cup, Caffitaly, Cafissimo Tchibo - Pads aus Papier - Herstellung von kundenspezifischen Kaffees und Kapseln sowohl bei der Mischung als auch für Handelsmarken. Die Rösterei De Roccis zeichnet sich durch ihre Fähigkeit aus, Kaffee mit Hilfe modernster Technologien auszuwählen, zu mischen und zu rösten und so eine konstante und strenge Qualitätskontrolle zu gewährleisten. De Roccis garantiert: - international ausgerichteter Service - mehrsprachige Mitarbeiter - Zusammenarbeit mit internationalen Spediteuren - Export und Niederlassungen in über 40 Ländern weltweit - 30 Jahre Erfahrung am Kaffeemarkt - Zugehörigkeit zum zweitgrößten Kaffeekonsortium Italiens - Produktion großer Mengen - Zusammenstellung spezieller Kaffeemischungen von höchster Qualität zum Bestpreis.",
+          "homepage": "http://www.caffederoccis.com/",
+          "fit_points": [
+            "Kapseln für Cafissimo Tchibo kompatibel",
+            "Herstellung kundenspezifischer Kaffee-Mischungen",
+            "Modernste Röst- und Mischtechnologien"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/428e1a17-ca65-4a4e-b7ca-880fe4a89324.jpeg",
+              "title": "Bild"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6ab8049b-3833-4005-b897-f0cb16d01600.jpeg",
+              "title": "Bild"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7f34efc3-d734-45db-ae76-6342fd5ccc38.jpeg",
+              "title": "Bild"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/15a448e6-6e0a-4d0a-839f-dcd993b6e0e9.jpeg",
+              "title": "Bild"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327"
+        },
+        {
+          "company_id": "153316981",
+          "name": "Tchibo Coffee Service GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/tchibo-coffee-service-gmbh-22412063",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/38789e8f-b96e-41a2-a836-73944fcccb81.png",
+          "city": "Hamburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 1972,
+          "employees_label": "500–999",
+          "roles": [
+            "Vertrieb/Händler",
+            "Dienstleister",
+            "Hersteller",
+            "Großhändler"
+          ],
+          "certificates": [
+            "EcoVadis"
+          ],
+          "pitch": "Professionelle Kaffeelösungen mit Rundum-Service in Deutschland.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Hamburger Tradition. Service in Deutschland und Österreich. Alles aus einer Hand. Tchibo Coffee Service ist Ihr Partner für professionelle Kaffee- und Getränkelösungen im Business-Bereich. Ob Kaffeemaschinen, Kaffeeversorgung oder Wasserspender, wir bieten Lösungen, die zu Ihrem Unternehmen und Ihrem Bedarf passen. Was uns ausmacht, ist unser Rundum-Service. Beratung, Maschine oder Wasserspender, Wartung und Nachschub kommen aus einer Hand, mit einem festen Ansprechpartner. Unsere 110 ISO-zertifizierten Techniker sorgen für einen zuverlässigen technischen Service und dafür, dass im Arbeitsalltag alles läuft. Mit 50 Jahren Erfahrung im Kaffeegeschäft wissen wir, worauf es bei einer guten Versorgung ankommt. Deshalb setzen wir nicht auf Lösungen von der Stange, sondern auf Konzepte, die zu Ihrem Standort, Ihrem Verbrauch und Ihren Anforderungen passen. Qualität ist unser Anspruch, Service unsere Passion. Passgenau statt Standard.",
+          "homepage": "https://sofortangebot.tchibo.de/",
+          "fit_points": [
+            "Rundum-Service aus einer Hand",
+            "Beratung und Nachschub inklusive"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/tchibo-coffee-service-gmbh-22412063"
+        },
+        {
+          "company_id": "1755461",
+          "name": "Kaffee Partner GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/086e1c7d-b596-4848-802f-d1e866a0e098.jpeg",
+          "city": "Osnabrück",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.25,
+          "response_rate_label": "25 %",
+          "response_time": "> 72 Stunden",
+          "response_time_label": "> 72 Stunden",
+          "product_count": 14,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 1973,
+          "employees_label": "500–999",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [
+            "HACCP",
+            "Bio-Siegel",
+            "TransFair Fairtrade"
+          ],
+          "pitch": "Robuste Systeme mit Full-Service und über 50 Jahren Erfahrung.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Eine Kaffee-Versorgung von Kaffee Partner bedeutet für Sie minimalen Aufwand und maximalen Genuss. Unsere Systeme sind mit automatischer Reinigung, langlebigen Bauteilen und einem Full-Service ausgestattet, sodass Sie sich um nichts kümmern müssen. Mit über 50 Jahren Erfahrung haben wir unsere Kaffee-Systeme in Qualität und Komfort perfektioniert. Wir setzen ausschließlich robuste Komponenten ein, die sich tausendfach bewährt haben, und kontrollieren die Qualität laufend. Unser engagiertes Qualitätsmanagement-Team arbeitet kontinuierlich an technischen und ergonomischen Innovationen, um den Kaffeegenuss auf Knopfdruck noch angenehmer zu machen. Durch regelmäßige Tests, Überprüfungen und Kundenfeedback stellen wir sicher, dass unsere Produkte stets höchsten Standards entsprechen und stetig verbessert werden. Bereits vor dem Kauf beraten wir Sie persönlich, ermitteln Ihren Bedarf und empfehlen die passende Lösung – selbstverständlich unverbindlich und kostenlos. Unser Ziel ist es, gemeinsam mit Ihnen die beste Kaffee-Versorgung für Ihr Unternehmen zu finden. Unser Full-Service umfasst eine kompetente Hotline, die Ihnen jederzeit zum Ortstarif zur Seite steht. Zudem sorgt unser bundesweites Netz an Service-Technikern dafür, dass wir oft schon wenige Stunden nach Ihrer Anfrage vor Ort sind – ganz ohne Mehraufwand für Sie. Genießen Sie den Komfort unserer Rundum-Betreuung und gewinnen Sie mehr Zeit für die wichtigen Dinge im Arbeitsalltag.",
+          "homepage": "https://www.kaffee-partner.de/de/",
+          "fit_points": [
+            "Systeme mit automatischer Reinigung",
+            "Full-Service für minimale Wartung",
+            "Robuste langlebige Komponenten"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f5778770-7d20-4509-9cdb-b7c76e538415.jpeg",
+              "title": "Firmenzentrale Kaffee Partner"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a96857f0-2d65-4467-bfeb-ee488fae4489.jpeg",
+              "title": "Ausgezeichneter Kaffeegenuss"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e27cc0a9-0c81-4d89-b499-fafa6ec1f241.jpeg",
+              "title": "Ausgezeichnetes Design"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7614ef25-86a7-40dd-8a93-ff4520f70be1.png",
+              "title": "Technik und Service"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461"
+        },
+        {
+          "company_id": "2306413",
+          "name": "CAFÉS DURBÁN",
+          "cpp_url": "https://www.wlw.de/de/firma/caf-s-durb-n-2306413",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/88837dd5-1f3a-4fa2-9614-30beb9b72460.gif",
+          "city": "Paterna-Valencia",
+          "country_code": "ES",
+          "country_name": "Spanien",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "founding_year": 1957,
+          "employees_label": "",
+          "roles": [
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Traditionelle Rösterei seit 1957 mit eigenen Marken.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Kaffeerösterei, seit 1957. Röstung und Röstung von Kaffee. Marken: DURBÁN, SUBLIME, SIXTO AYORA, MORUCHA.",
+          "homepage": "http://www.cafesdurban.com/",
+          "fit_points": [
+            "Fokus auf eigene Markenröstungen",
+            "Spezialisierung auf Kaffeeverarbeitung"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/caf-s-durb-n-2306413"
+        },
+        {
+          "company_id": "152143666",
+          "name": "MAGIKAFFE GROUP SRL",
+          "cpp_url": "https://www.wlw.de/de/firma/magikaffe-group-srl-152143666",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/546f8764-6ab4-4361-892a-e4701db0d211.jpeg",
+          "city": "Gualdicciolo di Acquaviva",
+          "country_code": "SM",
+          "country_name": "SM",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2020,
+          "employees_label": "1–4",
+          "roles": [
+            "Hersteller",
+            "kundenindividuelle Fertigung",
+            "Großhändler",
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Personalisierte Mischungen aus San Marino für B2B-Kunden.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "MAGIKAFFE GROUP SRL, mit Sitz in der Republik San Marino, ist auf die Röstung, Verarbeitung und den Vertrieb von Kaffee und verwandten Produkten spezialisiert und zeichnet sich durch Qualität, Flexibilität und Personalisierung aus. Das Unternehmen wählt hochwertige Rohstoffe aus und entwickelt Mischungen, die darauf abzielen, Aroma, Körper und Intensität zu betonen, um den Anforderungen verschiedener Märkte und Vertriebskanäle gerecht zu werden. Ein herausragendes Merkmal ist der Private Label-Service, der es Distributoren, Cafés, Hotels und HO.RE.CA.-Betrieben ermöglicht, Produkte unter ihrer eigenen Marke zu vertreiben. MAGIKAFFE verwaltet den gesamten Prozess, von der Auswahl der Mischung bis zur Erstellung der maßgeschneiderten Verpackung. Das Sortiment umfasst Kapseln, die mit den gängigsten Systemen kompatibel sind, Pads, Kaffeebohnen und spezielle Linien für den professionellen Sektor, mit spezifischen Lösungen für Cafés und Hotelbetriebe. Das Unternehmen produziert außerdem individuell gestaltete Portionsprodukte in Stick-Form, darunter löslicher Kaffee, entkoffeinierter Kaffee, Ginseng, Cappuccino, Schokolade und andere Getränke. Dank eines kundenorientierten Ansatzes und hoher Qualitätsstandards ist MAGIKAFFE GROUP ein zuverlässiger Partner für Unternehmen, die ihre Marke im Kaffeebereich entwickeln oder stärken möchten.",
+          "homepage": "https://magikaffe.com/",
+          "fit_points": [
+            "Private Label Service für Distributoren",
+            "Personalisierte Kaffee-Mischungen entwickelt",
+            "Auswahl hochwertiger Rohstoffe"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "pdp_url": "https://www.wlw.de/de/firma/magikaffe-group-srl-152143666"
+        },
+        {
+          "company_id": "89601",
+          "name": "Flavura GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/flavura-gmbh-1851970",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7c2ec044-31de-4aab-b1d6-1e2779234764.png",
+          "city": "Magdeburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 2018,
+          "employees_label": "5–9",
+          "roles": [
+            "Vertrieb/Händler"
+          ],
+          "certificates": [],
+          "pitch": "Hersteller und Händler von Vending-Automaten für Getränke.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Flavura Kaffee & Vending www.flavura.de: Automaten Hersteller, Automatenaufsteller, Automatenservice, Automatenvertrieb, Großhändler, Fachhändler von hochwertigen Kaffeeautomaten & Vending Automaten. Flavura Automaten: Kaffee- & Vendingautomaten für Kaffee, Getränke & Drinks, Eis, Food & Snacks sowie Non-Food für Indoor- und Outdoor-Bereiche! Flavura Kaffee & Vending (www.flavura.de) ist der spezialisierte Automaten Hersteller, Automatenaufsteller, Automatenservice, Automatenvertrieb, Automaten Großhändler, Fachhändler der Automatenhersteller von hochwertigen Kaffeeautomaten und Vending Automaten. Zum Sortiment der Kaffeeautomaten und Vending Automaten gehören: - Verpflegungsautomaten: Snackautomaten, Foodautomaten, Eisautomaten - Kaffeeautomaten: Kaffeevollautomaten - Getränkeautomaten: Kaltgetränkeautomaten & Heißgetränkeautomaten - Leergutautomaten & Rücknahmeautomaten: Automaten für Leergut, Einweg- und Mehrweg-Getränkeverpackungen - Vending Automaten: Verkaufsautomaten & Warenautomaten - Automatenstationen & Automatenstraßen - 24-7-Automatenshop: Automaten Minimarkt & Automaten Supermarkt mit technischem Service in Deutschland, Österreich und der Schweiz. Die Flavura Kaffeerösterei ist Hersteller, Produzent und Vertrieb der Kaffeemarke Flavura Kaffee. Automaten Umhausungen, Automaten Zahlungssysteme, Automaten Ersatzteile, Automaten Zubehör und Automatenfüllprodukte wie beispielsweise Getränke und Snacks für Vending-Automaten runden das Angebot von Flavura ab. Zu den Kunden von Flavura zählen Autohäuser & Tankstellen, Banken und Versicherungen, Bäckereien, Gastronomiebetriebe & Restaurants, Hotels und Hotelketten, Kantinen und Mensen, Caterer und Catering Dienstleister, Eventveranstalter, Festivals und Veranstaltungen, Fitnessstudios, EMS Training Studios, Kampfsportschulen & Sportzentren, Schwimmbad-, Schwimmhallen und Freibad-Betreiber, Thermen und Thermalbäder, Ferienparks und Freizeitparks, Campingplatz, Golfplatz, Spa & Wellness Einrichtungen, Saunen, Schulen, Kindergarten und Kitas, Krankenhäuser und Kliniken, Altenheime, Pflegeheime, Seniorenheime & Seniorenresidenzen, Kinos & Theater, Immobilienunternehmen, Medien- & Verlagshäuser, Unternehmen der Telekommunikationsbranche, Agenturen, Büros & Firmen, Discounter & Handelsmarken, Wiederverkäufer sowie der B2C-Handel. Weitere Informationen: www.flavura.de & www.flavura.de/shop/",
+          "homepage": "https://www.flavura-kaffee.de/",
+          "fit_points": [
+            "Automatenaufsteller und Fachhändler",
+            "Lösungsanbieter für Indoor Outdoor"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/flavura-gmbh-1851970"
+        },
+        {
+          "company_id": "82854108",
+          "name": "Caffè Morandini S.R.L.",
+          "cpp_url": "https://www.wlw.de/de/firma/caffe-morandini-srl-22292375",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e34607c6-bef8-4817-a3bb-c4e1fcda516f.png",
+          "city": "Esine",
+          "country_code": "IT",
+          "country_name": "Italien",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "Fairtrade",
+            "OK compost",
+            "HACCP",
+            "AB - Agriculture Biologique"
+          ],
+          "pitch": "Handwerkliche Röstung italienischen Kaffees mit sorgfältiger Auswahl.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Caffè Morandini ist ein Referenzpunkt im Bereich der handwerklichen Verarbeitung von italienischem Kaffee, spezialisiert auf die Röstung und den Vertrieb von hochwertigem Kaffee. Dank einer langen Erfahrung in der Branche wählt das Unternehmen sorgfältig die besten Ursprünge von Bohnen aus der ganzen Welt aus und garantiert ein Produkt mit raffiniertem Geschmack, ausgewogenem Aroma und unverwechselbarem Duft. Die Röstung erfolgt langsam, nach traditionellen Methoden, um jede einzelne Kreation zu würdigen, ihre organoleptischen Eigenschaften zu betonen und eine hervorragende Tassenqualität zu gewährleisten. Das Angebot von Caffè Morandini ist umfangreich und vielfältig: Kaffeebohnen, gemahlener Kaffee für Moka und Filter sowie zertifizierte kompostierbare Einzeldosierungen. Diese Vielfalt ermöglicht es dem Unternehmen, auf die Bedürfnisse verschiedener Kundensegmente zu reagieren, von Privatpersonen bis hin zu Akteuren im Ho.Re.Ca.-Sektor, wie Cafés, Restaurants, Hotels und Büros. Die Aufmerksamkeit für Qualität, Innovation in den Produktionsprozessen und der Respekt vor der Tradition machen Caffè Morandini zu einem zuverlässigen Partner für Importeure/Distributoren der Branche. Das Unternehmen zeichnet sich zudem dadurch aus, maßgeschneiderte Lösungen anzubieten, die den Anforderungen eines immer anspruchsvolleren Marktes gerecht werden. Das Unternehmen kann auf 19 Goldmedaillen bei der \"international Coffee Tasting\" verweisen: sich für Caffè Morandini zu entscheiden, bedeutet, sich auf eine italienische Exzellenz zu verlassen, die für Qualität, Leidenschaft und Authentizität steht.",
+          "homepage": "http://caffemorandini.it/en",
+          "fit_points": [
+            "Handwerkliche Verarbeitung italienischen Kaffees",
+            "Langsame traditionelle Röstmethoden",
+            "Auswahl weltweiter Bohnen-Ursprünge"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/caffe-morandini-srl-22292375"
+        },
+        {
+          "company_id": "3630644",
+          "name": "Rupp GmbH Verpflegungsautomaten",
+          "cpp_url": "https://www.wlw.de/de/firma/rupp-gmbh-verpflegungsautomaten-1038278",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/eb6a9263-e9e4-4d7d-adc0-858109a95e7c.png",
+          "city": "Neuenstadt-Stein",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Regional",
+          "distribution_area_label": "Regional",
+          "employees_label": "5–9",
+          "roles": [
+            "Vertrieb/Händler",
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "Maßgeschneiderte Automatenlösungen im süddeutschen Raum seit 30 Jahren.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die Rupp GmbH Verpflegungsautomaten ist Ihr zuverlässiger Partner für maßgeschneiderte Automatenlösungen im süddeutschen Raum – von der Kaffeeversorgung im Büro bis zu vollautomatisierten Rücknahmesystemen. Seit über 30 Jahren stehen wir für Qualität, Flexibilität und persönlichen Service in den Bereichen Heißgetränke-, Snack- und Kaltgetränkeautomaten sowie Pfandrücknahme und bargeldloses Bezahlen. Unser Leistungsspektrum reicht von der Miete und dem Kauf moderner Verkaufsautomaten über den kompletten Rundum-Service bis hin zu Eventlösungen wie dem mobilen Espresso Bus. Dabei setzen wir auf etablierte Marken wie Evoca, Sielaff, Trautwein und Hi! Leser. Unternehmen jeder Größe profitieren von individuell skalierbaren Lösungen für die tägliche Versorgung von Mitarbeitern, Kunden und Gästen. Ob Industrie, Büro, Bildung oder öffentlicher Raum – wir liefern bedarfsgerechte Technik mit kompetenter Beratung, schneller Wartung und persönlicher Betreuung. Durch unsere langjährige Erfahrung, regionale Nähe und technische Kompetenz sorgen wir für zuverlässige Verpflegungslösungen mit Mehrwert. Jetzt Automatenlösungen entdecken, die zu Ihrem Unternehmen passen – schnell, effizient und individuell.",
+          "homepage": "https://www.kaffeeautomaten-heilbronn.de/",
+          "fit_points": [
+            "Maßgeschneiderte Automatenlösungen im Süden",
+            "Miete Kauf und Rundum-Service",
+            "Mobile Eventlösungen wie Espresso Bus"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/rupp-gmbh-verpflegungsautomaten-1038278"
+        },
+        {
+          "company_id": "885777",
+          "name": "Der Kaffeemann GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/der-kaffeemann-gmbh-1017029",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/43dcf5f0-addd-4b0f-bb71-cc5420ca9031.jpeg",
+          "city": "Solingen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Regional",
+          "distribution_area_label": "Regional",
+          "founding_year": 1994,
+          "employees_label": "10–19",
+          "roles": [
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Versorgungslücken schließen durch über 50 Jahre Erfahrung in NRW.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Wir schließen Versorgungslücken - seit über 50 Jahren bringen wir Kaffeegenuss, Kaltgetränke und Snacks in NRW an den Arbeitsplatz und überall dorthin, wo eine professionelle Lösung gefragt ist. DER KAFFEEMANN Mehr als 50 Jahre Erfahrung und Leidenschaft sprechen für unser Erfolgskonzept und Ihre Zufriedenheit Kaffeekönnen Als inhabergeführtes Unternehmen ist der Kaffeemann schon traditionsgemäß ganz nah dran – ganz nah bei Ihnen. Hedwig und Helmut Theisen gaben 1968 mit der „Automatenversorgung Theisen“ den Startschuss dazu. Tradition, Innovation und die persönliche Bekanntschaft haben auch heute noch einen hohen Stellenwert. Uwe Theisen übernahm 1979 die Geschäftsführung und ist bis heute Kaffeemann mit Leib und Seele. Seine Leidenschaft teilt er mit seiner jüngsten Tochter, die in dritter Generation die Geschäfte fortführt. Als Mitglied im Bundesverband der Deutschen Vending-Automatenwirtschaft e.V. (bdv) erfüllt der Kaffeemann alle Qualitätsstandards, die zur Auszeichnung mit dem bdv-Gütesiegel gefordert werden. Dazu zählen Hygiene, Lebensmittelsicherheit, Produktqualität und die fachliche Qualität. Der Kaffeemann legt Wert auf qualifizierte Mitarbeiter und damit das so bleibt, ist der Kaffeemann IHK-Ausbildungsbetrieb für die Berufe Automatenfachfrau/-mann und Kaufleute für Büromanagement. Kaffeemann als Marke Kaffeegenuss an jedem Ort möglich zu machen, ist eine Herausforderung. Mit jahrzehntelanger Erfahrung, Forschergeist und Hingabe entwickelten wir eigene Produkte für unsere Standautomaten, die besten Geschmack auch an glanzlose Standorte bringen. Die Optimierung von Rezepten ist wahrlich keine Raketenwissenschaft, den oftmals zu süßen oder pappigen 08/15 Produkten bieten wir aber gerne Paroli. Kaffeemann® Kakaogetränk und Kaffeemann® Kaffeeweißer werden seit 2008 in kleiner, hochwertiger Auflage hergestellt. Philosoffee Wir verstehen Kaffee als Lebensgefühl und sind überzeugt, dass der achtsame Genuss einer guten Tasse Kaffee Menschen miteinander verbindet. Geschmackserlebnisse mit Hingabe und gutem Gewissen zu ermöglichen, ist Teil der Kaffeemann „Philosoffee“. Nachhaltiges Wirtschaften, das Stärken unserer Region und soziales Engagement liegen uns am Herzen.",
+          "homepage": "http://www.der-kaffeemann.de/",
+          "fit_points": [
+            "Inhabergeführte Tradition seit 1968",
+            "Versorgungslücken am Arbeitsplatz schließen",
+            "Persönlicher Service in NRW Region"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/der-kaffeemann-gmbh-1017029"
+        },
+        {
+          "company_id": "1016396",
+          "name": "gastro-service GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/gastro-service-gmbh-1016396",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/94ae5a8f-4ac8-49ce-80a6-cf3168b8694b.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Fachhändler für gewerbliche Vollautomaten namhafter Hersteller wie Schaerer.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Das Unternehmen gastro-service GmbH / KaffeeBremen ist Fachhändler für Kaffeemaschinen für dieGastronomie und Gewerbe namhafter Hersteller: Schaerer, Eversys, Reneka, Nuova Simonelli, Victoria Arduino Vertrieb und Reparatur gewerblicher Kaffeeautomaten für das Gastro-Gewerbe, Büros, Freizeiteinrichtungen, Autohäuser etc. Fachhändler für folgende Marken - Vollautomaten: Schaerer, Eversys, Sielaff; N&W; Servomat Steigler, Bonamat, Marco - Siebträger: Reneka, Nuova Simonelli, Victoria Arduino Für die von uns aufgestellten Maschinen führen wir alle Service- und Wartungsarbeiten durch. Unsere ge",
+          "homepage": "",
+          "fit_points": [
+            "Fachhändler namhafter Gastro-Hersteller",
+            "Reparatur gewerblicher Kaffeeautomaten",
+            "Vertrieb Vollautomaten Siebträgermaschinen"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/gastro-service-gmbh-1016396"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "8063327",
+            "name": "CAFFÈ DE ROCCIS",
+            "paid": true,
+            "owner_company_id": "8063327",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f364eda8-aa1c-4529-944a-09b4269ccbe6.gif",
+            "cpp_url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327"
+          },
+          {
+            "company_id": "153316981",
+            "name": "Tchibo Coffee Service GmbH",
+            "paid": true,
+            "owner_company_id": "153316981",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/38789e8f-b96e-41a2-a836-73944fcccb81.png",
+            "cpp_url": "https://www.wlw.de/de/firma/tchibo-coffee-service-gmbh-22412063"
+          },
+          {
+            "company_id": "1755461",
+            "name": "Kaffee Partner GmbH",
+            "paid": true,
+            "owner_company_id": "1755461",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/086e1c7d-b596-4848-802f-d1e866a0e098.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461"
+          }
+        ],
+        "seats": [
+          "8063327",
+          "153316981",
+          "1755461"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Zertifikate",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Antwortquote (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Antwortzeit (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produkte",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Liefergebiet",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "8063327",
+            "Name": "CAFFÈ DE ROCCIS",
+            "Standort (Ort, Land)": "Andalo Valtellino, Italien",
+            "Zertifikate": [],
+            "Antwortquote": "100 %",
+            "Antwortzeit": "< 24 Stunden",
+            "Produkte": 22,
+            "Liefergebiet": "Europaweit",
+            "Rollen": [
+              "Hersteller"
+            ]
+          },
+          {
+            "company_id": "153316981",
+            "Name": "Tchibo Coffee Service GmbH",
+            "Standort (Ort, Land)": "Hamburg, Deutschland",
+            "Zertifikate": [
+              "EcoVadis"
+            ],
+            "Liefergebiet": "Europaweit",
+            "Gegründet": 1972,
+            "Rollen": [
+              "Vertrieb/Händler",
+              "Dienstleister",
+              "Hersteller",
+              "Großhändler"
+            ]
+          },
+          {
+            "company_id": "1755461",
+            "Name": "Kaffee Partner GmbH",
+            "Standort (Ort, Land)": "Osnabrück, Deutschland",
+            "Zertifikate": [
+              "HACCP",
+              "Bio-Siegel",
+              "TransFair Fairtrade"
+            ],
+            "Antwortquote": "25 %",
+            "Antwortzeit": "> 72 Stunden",
+            "Produkte": 14,
+            "Liefergebiet": "Europaweit",
+            "Gegründet": 1973,
+            "Rollen": [
+              "Hersteller",
+              "Dienstleister",
+              "Vertrieb/Händler",
+              "Großhändler"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "8063327",
+            "points": [
+              "Kapseln für Cafissimo Tchibo kompatibel",
+              "Herstellung kundenspezifischer Kaffee-Mischungen",
+              "Modernste Röst- und Mischtechnologien"
+            ]
+          },
+          {
+            "company_id": "153316981",
+            "points": [
+              "Rundum-Service aus einer Hand",
+              "Beratung und Nachschub inklusive"
+            ]
+          },
+          {
+            "company_id": "1755461",
+            "points": [
+              "Systeme mit automatischer Reinigung",
+              "Full-Service für minimale Wartung",
+              "Robuste langlebige Komponenten"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Benötigen Sie Cafissimo-Kapseln mit eigener Marke?",
+          "company_id": "8063327",
+          "name": "CAFFÈ DE ROCCIS",
+          "url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327",
+          "points": [
+            "Handelsmarken für Kapseln möglich",
+            "Kundenspezifische Mischung bei Rösterei"
+          ]
+        },
+        {
+          "if": "Suchen Sie professionellen Business-Service für Kaffeemaschinen?",
+          "company_id": "153316981",
+          "name": "Tchibo Coffee Service GmbH",
+          "url": "https://www.wlw.de/de/firma/tchibo-coffee-service-gmbh-22412063",
+          "points": [
+            "Fester Ansprechpartner für Wartung",
+            "Nachschub und Beratung inklusive"
+          ]
+        },
+        {
+          "if": "Brauchen Sie robustes System mit wenig Aufwand?",
+          "company_id": "1755461",
+          "name": "Kaffee Partner GmbH",
+          "url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461",
+          "points": [
+            "Über 50 Jahre Erfahrung",
+            "Laufende Qualitätskontrolle der Systeme"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Zertifikate haben die Anbieter?",
+          "a": "Temeka GmbH weist 11 Zertifikate auf, darunter DIN EN ISO 9001:2001, DIN EN ISO 9001, DIN EN ISO 9001:2008."
+        },
+        {
+          "q": "Welche Anbieter haben die höchste Antwortquote?",
+          "a": "CAFFÈ DE ROCCIS hat eine Antwortquote von 100 %."
+        },
+        {
+          "q": "Woher kommen die Anbieter?",
+          "a": "Die Anbieter kommen aus Deutschland (9), Italien (3), Spanien (1), SM (1)."
+        },
+        {
+          "q": "Wie werden die Anbieter ausgewählt?",
+          "a": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "8063327",
+          "name": "CAFFÈ DE ROCCIS",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/428e1a17-ca65-4a4e-b7ca-880fe4a89324.jpeg",
+          "title": "Bild",
+          "cpp_url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327"
+        },
+        {
+          "company_id": "1755461",
+          "name": "Kaffee Partner GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f5778770-7d20-4509-9cdb-b7c76e538415.jpeg",
+          "title": "Firmenzentrale Kaffee Partner",
+          "cpp_url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "Tchibo Cafissimo Kaffee-Maschinen",
+        "slug": "tchibo-cafissimo-kaffee-maschinen",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestsupplier/tchibo-cafissimo-kaffee-maschinen",
+        "og_title": "Tchibo Cafissimo Kaffeemaschinen: B2B-Anbietervergleich",
+        "og_description": "Vergleichen Sie Lieferanten für Tchibo Cafissimo. Zertifikate wie Fairtrade und HACCP sichern Qualität. Finden Sie jetzt den passenden Partner.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestsupplier/tchibo-cafissimo-kaffee-maschinen",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Zertifikate haben die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Temeka GmbH weist 11 Zertifikate auf, darunter DIN EN ISO 9001:2001, DIN EN ISO 9001, DIN EN ISO 9001:2008."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Anbieter haben die höchste Antwortquote?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "CAFFÈ DE ROCCIS hat eine Antwortquote von 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Woher kommen die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Anbieter kommen aus Deutschland (9), Italien (3), Spanien (1), SM (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie werden die Anbieter ausgewählt?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "CAFFÈ DE ROCCIS",
+                "url": "https://www.wlw.de/de/firma/caffe-de-roccis-8063327"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Tchibo Coffee Service GmbH",
+                "url": "https://www.wlw.de/de/firma/tchibo-coffee-service-gmbh-22412063"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Kaffee Partner GmbH",
+                "url": "https://www.wlw.de/de/firma/kaffee-partner-gmbh-1755461"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "CAFÉS DURBÁN",
+                "url": "https://www.wlw.de/de/firma/caf-s-durb-n-2306413"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "MAGIKAFFE GROUP SRL",
+                "url": "https://www.wlw.de/de/firma/magikaffe-group-srl-152143666"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Flavura GmbH",
+                "url": "https://www.wlw.de/de/firma/flavura-gmbh-1851970"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Caffè Morandini S.R.L.",
+                "url": "https://www.wlw.de/de/firma/caffe-morandini-srl-22292375"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Rupp GmbH Verpflegungsautomaten",
+                "url": "https://www.wlw.de/de/firma/rupp-gmbh-verpflegungsautomaten-1038278"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Der Kaffeemann GmbH",
+                "url": "https://www.wlw.de/de/firma/der-kaffeemann-gmbh-1017029"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "gastro-service GmbH",
+                "url": "https://www.wlw.de/de/firma/gastro-service-gmbh-1016396"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Tchibo Cafissimo Kaffee-Maschinen",
+                "item": "https://www.wlw.de/de/bestsupplier/tchibo-cafissimo-kaffee-maschinen"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "Tchibo Cafissimo Kaffee-Maschinen",
+            "url": ""
+          }
+        ],
+        "title": "Tchibo Cafissimo Kaffee-Maschinen Lieferanten",
+        "description": "Vergleichen Sie Anbieter für Tchibo Cafissimo Kaffee-Maschinen. Über 50 Jahre Erfahrung und Bio-Siegel garantieren Qualität. Jetzt B2B-Partner finden.",
+        "h1": "Tchibo Cafissimo Kaffee-Maschinen"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/de/showroom/lidl-kaffeekapseln-fuer-cafissimo",
+          "name": "lidl kaffeekapseln für cafissimo",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/milchpulver-fuer-kaffeeautomaten-kaufen",
+          "name": "milchpulver für kaffeeautomaten kaufen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeeautomaten-mit-milchpulver",
+          "name": "Kaffeeautomaten mit Milchpulver",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeebohnen-fuer-espresso",
+          "name": "kaffeebohnen fuer espresso",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeebohnen-fuer-espresso",
+          "name": "Kaffeebohnen für Espresso",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeevollautomaten-firmen",
+          "name": "Kaffeevollautomaten Firmen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/italienische-kaffeevollautomaten-gastronomie",
+          "name": "italienische kaffeevollautomaten gastronomie",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeeautomaten",
+          "name": "kaffeeautomaten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/tchibo-kaffeeautomaten",
+          "name": "tchibo kaffeeautomaten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeevollautomaten-fuer-gewerbe",
+          "name": "kaffeevollautomaten fuer gewerbe",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/professionelle-kaffeevollautomaten",
+          "name": "professionelle Kaffeevollautomaten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeebohnen",
+          "name": "kaffeebohnen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeeglaeser",
+          "name": "Kaffeegläser",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeekapseln-nespresso-kompatibel",
+          "name": "Kaffeekapseln Nespresso kompatibel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/rewe-kaffeekapseln-nespresso",
+          "name": "rewe kaffeekapseln nespresso",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/mobile-kaffeebars-kaffeeservice",
+          "name": "mobile kaffeebars kaffeeservice",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kaffeevollautomaten-fuer-gewerbe",
+          "name": "Kaffeevollautomaten für Gewerbe",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeevollautomaten-mieten-buero",
+          "name": "kaffeevollautomaten mieten buero",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeevollautomaten-fuer-buero",
+          "name": "kaffeevollautomaten fuer buero",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kaffeevollautomaten-buero",
+          "name": "kaffeevollautomaten buero",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

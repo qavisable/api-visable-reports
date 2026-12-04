@@ -1,0 +1,864 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 139,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:40 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestsupplier",
+      "slug": "saugheber-veribor-produkte",
+      "topic": "Saugheber-Veribor-Produkte",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Diese Übersicht stellt Anbieter von Saughebern und Vakuumsaugern vor, die in Deutschland ansässig sind. Die gelisteten Unternehmen decken verschiedene Einsatzbereiche ab, von der industriellen Hebetechnik über Kunststoffverarbeitung bis hin zu spezialisierten Montagegeräten.",
+        "summary": "Die Kategorie umfasst zehn Einträge mit Fokus auf Hersteller und Dienstleister für Saugheber-Technik. Alle bekannten Standorte befinden sich in Deutschland, wobei mehrere Anbieter international liefern. Im Vergleich der dokumentierten Qualitätsstandards hebt sich ein zertifizierter Hersteller durch die DIN EN ISO 9001:2015-Auszeichnung hervor. Die Antwortquoten der aktiven Anbieter reichen von 16 % bis 37 %, was unterschiedliche Reaktionszeiten im Beschaffungsprozess widerspiegelt."
+      },
+      "entities": [
+        {
+          "company_id": "301534",
+          "name": "Finken GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/finken-gmbh-301534",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4a50c0a6-2b9e-41e5-9cef-8949f4e4a4ae.jpeg",
+          "city": "Friedrichsdorf",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 20,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2006,
+          "employees_label": "10–19",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Vakuumheber für dichte und poröse Platten in der Hebetechnik.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die Finken GmbH stellt Vakuumheber, Vakuumzentralen, Vakuumsauger, Saugnäpfe und Saugplatten her und ist in der Hebetechnik zu Hause. Die Vakuumhebegeräte für dichte sowie poröse Platten. Die Finken GmbH stellt Vakuumheber, Vakuumeinheiten und Vakuumsauger her und ist seit vielen Jahren erfolgreich in der Vakuum Hebetechnik zu Hause. Die Vakuumhebegeräte oder auch Saugheber werden zum Heben, Transportieren und Manipulieren von luftdichten oder leicht porösen Platten benötigt. Man unterscheidet nach dem Transportgut wie Glasscheiben, Bleche, beschichtete Holzplatten und andere Lasten mit luftdichten Oberflächen, nach der Art der Vakuumerzeugung und nach dem Einsatzzweck oder Einsatzort. Der zum Ansaugen benötigte Unterdruck kann bei dichten Oberflächen mit Hilfe von elektrischen Vakuumpumpen oder pneumatisch betriebenen Ejektoren erfolgen. Zum Heben von porösen Platten wie Spanplatten oder Gipskartonplatten werden meist Seitenkanalverdichter oder Vakuumgebläse eingesetzt. Je nach Einsatzort oder Einsatzzweck können Vakuum Hebegeräte auch netzunabhängig, entweder batteriebetrieben oder selbstansaugend sein. Vakuumheber können außerdem mit spezieller Winterausrüstung, Wetterschutz oder in Tropenausführung geliefert werden. Bei rauen Oberflächen können spezielle sehr anpassungsfähige Dichtungsmaterialien verwendet werden. So können mit Vakuumhebern auch Steine mit geflammter Oberfläche und sogar Waschbeton gehoben werden. Da die Finken GmbH nahezu alle für den Bau der Vakuumheber und Vakuumzentralen benötigten Komponenten im eigenen Hause herstellt oder in der Region produzieren lässt, ist „Made in Germany“ für uns selbstverständlich und steht für nachhaltige Produktion von hochwertigen Maschinen zum fairen Preis.",
+          "homepage": "http://www.finken-maschinenbau.de/",
+          "fit_points": [
+            "Vakuumheber für dichte und poröse Platten",
+            "Transport von Glas, Blechen und Holzplatten",
+            "Herstellung von Vakuumsaugern und Saugplatten"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bca94f0d-ddf5-4baf-90f8-0b00c0d32cc7.jpeg",
+              "title": "Horizontale Dichteplatten"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/60333b37-73ec-43fc-9412-4e11f6c911c6.jpeg",
+              "title": "90° dichte Platten"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6a74a0c8-be53-480a-9a03-0e48f5fb6502.gif",
+              "title": "180° dichte Platten"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9854c141-c0a8-474a-b240-d87888d8117b.jpeg",
+              "title": "Fenster drehen elektrisch"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/finken-gmbh-301534"
+        },
+        {
+          "company_id": "20019334",
+          "name": "Immoprodukte.de by 2BIS Print & Signs GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/immoproduktede-by-2bis-print-signs-gmbh-20019334",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/765fc412-6e0c-4f61-881c-a3331375b27b.jpeg",
+          "city": "Kleve",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.16,
+          "response_rate_label": "16 %",
+          "response_time": "> 72 Stunden",
+          "response_time_label": "> 72 Stunden",
+          "product_count": 56,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2015,
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Spezialist für Saugnapfschilder mit über 25 Jahren Erfahrung.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Immoprodukte.de ist mit mehr als 25 Jahren Erfahrung, der Spezialist für Maklergalgen, Faltschilder, Saugnapfschilder, (LED) Schaufensterdisplays, Aufkleber, PVC Werbebanner uvm! Sie suchen einen professionellen und zuverlässigen Partner für Immobilien Produkte? Suchen Sie nicht weiter, Immoprodukte.de ist mit mehr als 25 Jahren Erfahrung, der Spezialist für fast alle Immobilien Produkte! Die meisten Produkte produzieren wir in eigenem Haus. Wir legen großen Wert auf hohe Servicequalität und arbeiten an eine hohe Kundenzufriedenheit. Kundenorientiert und benutzerfreundlich – das sind die Kernbegriffe unserer Produkte. Orientiert an den Anforderungen des Marktes und den individuellen Ansprüchen unserer Kunden entwickeln wir so gemeinsam trag- und zukunftsfähige Lösungen. Wenn Sie Fragen oder Hinweise haben, wie wir unsere Produkte und Dienstleistungen weiter verbessern können, setzen Sie sich bitte mit uns in Verbindung. Wir sind für Sie da!",
+          "homepage": "http://www.immoprodukte.de/",
+          "fit_points": [
+            "Eigenproduktion der meisten Produkte",
+            "Hohe Servicequalität und Kundenorientierung"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8281571c-561a-430b-9240-8dfd9403e5a7.png",
+              "title": "Firmenlogo"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/immoproduktede-by-2bis-print-signs-gmbh-20019334"
+        },
+        {
+          "company_id": "397678",
+          "name": "Paul Thoors GmbH Kunststoffverarbeitung",
+          "cpp_url": "https://www.wlw.de/de/firma/paul-thoors-gmbh-kunststoffverarbeitung-397678",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6c790d82-83b8-4db3-96d4-8cbc0e6d9fe3.png",
+          "city": "Zülpich",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.37,
+          "response_rate_label": "37 %",
+          "response_time": "24–48 Stunden",
+          "response_time_label": "24–48 Stunden",
+          "product_count": 182,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1950,
+          "employees_label": "10–19",
+          "roles": [
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001:2015"
+          ],
+          "pitch": "Marktführer mit 65 Jahren Erfahrung bei Saugnäpfen aller Variationen.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Herstellung von Saugnäpfen in allen Variationen. Saugnäpfe mit Gewinde, Saugnäpfe mit Haken, Saugnäpfe mit Klammer, Saugnäpfe mit Querloch, Saugnäpfe mit Knopf, Saughaken, Doppelsauger, Wandhaken. Die Paul Thoors GmbH zählt mit zu den Marktführern in seiner Branche und produziert seit nun mehr als 65 Jahren qualitativ hochwertige Saugnäpfe und Kunststoffartikel für die unterschiedlichsten Branchen. Den größten Anteil unseres gesamten Produktionsvolumens macht die Fabrikation und der Vertrieb unserer Eigenprodukte aus. Darüber hinaus fertigen wir auch im Lohnauftrag und als Zulieferer nach Zeichnung oder Muster. Unser breites Produktsortiment produzieren wir auf modernsten Produktionsanlagen, z.B. mit Einlegerobotern und automatisierten Handlingsystemen, woduch ein effizienter und zuverlässiger Produktionsablauf sichergestellt wird. Mit unseren Spritzgussmaschinen der Firma ARBURG produzieren wir mit einer Zuhaltekraft von 50 - 1300 KN und erreichen damit ein Spritz - Teilegewicht von 0,1 - 230 g. Durch die ständige Optimierung unserer Prozesse, Schulung unserer Mitarbeiter und unseren regelmäßig durchgeführten Qualitäts- und Prozessaudits, garantieren wir für einen hohen Qualitätsstandart unserer Produkte. Seit 2011 sind wir im Rahmen des Qualitätsmanagementsystems nach DIN EN ISO 9001:2015 zertifiziert.",
+          "homepage": "http://www.thoors.de/",
+          "fit_points": [
+            "Saugnäpfe mit Gewinde, Haken oder Klammer",
+            "Produktion seit über 65 Jahren",
+            "Lohnfertigung als Zulieferer möglich"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2408d3ad-af89-4a31-8937-f1953be0bdac.jpeg",
+              "title": "Saugnapf 45mm mit Gewinde"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ac66f691-f550-4058-9884-25461508b199.jpeg",
+              "title": "Doppelsaugnapf 40mm"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5b53c66a-df7a-4d4c-a0cb-cfa3b812e181.jpeg",
+              "title": "Saugnapf 50mm mit Gewinde"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/58414cbf-63e6-471b-8941-b5ea64bb5a64.jpeg",
+              "title": "Saugnapf 40mm mit Haken"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/paul-thoors-gmbh-kunststoffverarbeitung-397678"
+        },
+        {
+          "company_id": "22147",
+          "name": "Heavydrive GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/heavydrive-gmbh-1357139",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b9e97078-d155-4ea5-994e-11dfd2ab1ee2.jpeg",
+          "city": "Tapfheim",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2006,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Maßgeschneiderte Montagelösungen zum Heben schwerer Lasten im Innen- und Außenbereich.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Montagelösungen vom Einzelgerät bis zum Großprojekt Die Heavydrive GmbH ist Ihr zuverlässiger Partner, wenn es um das Heben, Bewegen und Positionieren schwerer Lasten im Innen- und Außenbereich geht. Mit langjähriger Erfahrung und technischem Know-how entwickeln wir maßgeschneiderte Lösungen, die exakt auf die individuellen Anforderungen unserer Kunden abgestimmt sind – sei es auf der Baustelle, im Werk oder bei anspruchsvollen Spezialanwendungen. Unser Portfolio umfasst eine große Auswahl an hochwertigen Glasmontage- und Transportgeräten, die wir sowohl zur Vermietung als auch zum Verkauf weltweit anbieten. Ob Vakuumsauger, Minikrane, Glaslifter oder Transportwagen – unsere Geräte überzeugen durch präzise Technik, hohe Sicherheitsstandards und einfache Handhabung. Dabei stehen Zuverlässigkeit, Qualität und Service im Mittelpunkt unseres Handelns. Unsere Experten arbeiten eng mit Ihnen zusammen, um die passgenaue Lösung für Ihre Projekte zu finden – unabhängig von Größe, Gewicht oder baulicher Gegebenheit. Darüber hinaus investieren wir kontinuierlich in die Weiterentwicklung unseres Produktportfolios, um den steigenden Anforderungen am Markt stets einen Schritt voraus zu sein. Kontaktieren Sie uns – wir beraten Sie gerne persönlich und kompetent. Gemeinsam finden wir die optimale Lösung für Ihre Herausforderungen im Bereich Lastenhandling und Glasmontage.",
+          "homepage": "http://www.heavydrive.com/",
+          "fit_points": [
+            "Heben schwerer Lasten im Innen- und Außenbereich",
+            "Glasmontage- und Transportgeräte zur Miete",
+            "Maßgeschneiderte Lösungen für Baustellen"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/heavydrive-gmbh-1357139"
+        },
+        {
+          "company_id": "22334917",
+          "name": "CP ONE GmbH X JK Trade",
+          "cpp_url": "https://www.wlw.de/de/firma/cp-one-gmbh-x-jk-trade-22334917",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/145c211a-d702-4c68-9763-ccfc70b295bc.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Keine belegten Fakten zur Produktbeschreibung vorhanden.",
+          "paid": false,
+          "src": "register",
+          "description": "JK Trade ist spezialisiert auf langlebige Alltagshelfer für professionelle und private Anwendungen. Unser Sortiment umfasst hochwertige Schuhlöffel aus Edelstahl in verschiedenen Längen, Reifenwandhalterungen, Saugheber, Schuhspanner aus Holz sowie Stiefelknechte. Wir beliefern Werkstätten, Reha-Einrichtungen, Pflegeheime, Einzelhändler sowie Privatkunden über unseren eigenen Online-Shop. Unser Leitspruch: Nachhaltigkeit durch Langlebigkeit. Wir setzen auf robuste Materialien, funktionales Design und faire Preise. Direkt zum Shop: www.jk-trade.com",
+          "homepage": "",
+          "fit_points": [
+            "Keine belegten Fakten zur Produktbeschreibung vorhanden."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/cp-one-gmbh-x-jk-trade-22334917"
+        },
+        {
+          "company_id": "1147854",
+          "name": "Okle GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/okle-gmbh-1147854",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/992c3c30-fe98-4f43-a70e-c2689365a585.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Keine spezifischen Produktdetails in den Daten enthalten.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Mit uns als Partner sind Sie gut beraten und haben die richtigen Artikel zum richtigen Zeitpunkt am richtigen Ort.",
+          "homepage": "",
+          "fit_points": [
+            "Keine spezifischen Produktdetails in den Daten enthalten."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/okle-gmbh-1147854"
+        },
+        {
+          "company_id": "770158",
+          "name": "Gruber Ges.m.b.H. & Co.KG.",
+          "cpp_url": "https://www.wlw.de/de/firma/gruber-ges-m-b-h-co-kg-770158",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1a2cd9c9-795a-4791-9433-9427179404bd.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Keine beschriebenen Fachschwerpunkte in den Daten verfügbar.",
+          "paid": false,
+          "src": "deapi",
+          "description": "",
+          "homepage": "",
+          "fit_points": [
+            "Keine beschriebenen Fachschwerpunkte in den Daten verfügbar."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/gruber-ges-m-b-h-co-kg-770158"
+        },
+        {
+          "company_id": "673928",
+          "name": "Bernhard Möllers GmbH & Co. KG",
+          "cpp_url": "https://www.wlw.de/de/firma/bernhard-m-llers-gmbh-co-kg-673928",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/84a42f63-2686-4aba-89f7-6b0d9ee09d95.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Keine produktspezifischen Informationen aus den Daten ableitbar.",
+          "paid": false,
+          "src": "deapi",
+          "description": "",
+          "homepage": "",
+          "fit_points": [
+            "Keine produktspezifischen Informationen aus den Daten ableitbar."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/bernhard-m-llers-gmbh-co-kg-673928"
+        },
+        {
+          "company_id": "1078818",
+          "name": "Metzgerei Rehle GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/metzgerei-rehle-gmbh-1078818",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bf21f30c-1ac1-4a04-97b5-a7064c94aa9d.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Keine relevanten Fakten zu Saughebern in den Daten.",
+          "paid": false,
+          "src": "deapi",
+          "description": "",
+          "homepage": "",
+          "fit_points": [
+            "Keine relevanten Fakten zu Saughebern in den Daten."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/metzgerei-rehle-gmbh-1078818"
+        },
+        {
+          "company_id": "1091506",
+          "name": "Hennche Fleisch-und Wurstwaren GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/hennche-fleisch-und-wurstwaren-gmbh-1091506",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8f79094f-a001-4c63-b8a1-99e815f6e6bf.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Keine sachbezogenen Daten für die Pitch-Erstellung vorhanden.",
+          "paid": false,
+          "src": "deapi",
+          "description": "",
+          "homepage": "",
+          "fit_points": [
+            "Keine sachbezogenen Daten für die Pitch-Erstellung vorhanden."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/hennche-fleisch-und-wurstwaren-gmbh-1091506"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "301534",
+            "name": "Finken GmbH",
+            "paid": true,
+            "owner_company_id": "301534",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4a50c0a6-2b9e-41e5-9cef-8949f4e4a4ae.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/finken-gmbh-301534"
+          },
+          {
+            "company_id": "20019334",
+            "name": "Immoprodukte.de by 2BIS Print & Signs GmbH",
+            "paid": true,
+            "owner_company_id": "20019334",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/765fc412-6e0c-4f61-881c-a3331375b27b.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/immoproduktede-by-2bis-print-signs-gmbh-20019334"
+          },
+          {
+            "company_id": "397678",
+            "name": "Paul Thoors GmbH Kunststoffverarbeitung",
+            "paid": true,
+            "owner_company_id": "379233",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6c790d82-83b8-4db3-96d4-8cbc0e6d9fe3.png",
+            "cpp_url": "https://www.wlw.de/de/firma/paul-thoors-gmbh-kunststoffverarbeitung-397678"
+          }
+        ],
+        "seats": [
+          "301534",
+          "20019334",
+          "397678"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Zertifikate",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Antwortquote (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Antwortzeit (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produkte",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Liefergebiet",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "301534",
+            "Name": "Finken GmbH",
+            "Standort (Ort, Land)": "Friedrichsdorf, Deutschland",
+            "Zertifikate": [],
+            "Produkte": 20,
+            "Liefergebiet": "International",
+            "Gegründet": 2006,
+            "Rollen": [
+              "Hersteller"
+            ]
+          },
+          {
+            "company_id": "20019334",
+            "Name": "Immoprodukte.de by 2BIS Print & Signs GmbH",
+            "Standort (Ort, Land)": "Kleve, Deutschland",
+            "Zertifikate": [],
+            "Antwortquote": "16 %",
+            "Antwortzeit": "> 72 Stunden",
+            "Produkte": 56,
+            "Liefergebiet": "Europaweit",
+            "Gegründet": 2015,
+            "Rollen": [
+              "Hersteller",
+              "Dienstleister",
+              "Vertrieb/Händler",
+              "Großhändler"
+            ]
+          },
+          {
+            "company_id": "397678",
+            "Name": "Paul Thoors GmbH Kunststoffverarbeitung",
+            "Standort (Ort, Land)": "Zülpich, Deutschland",
+            "Zertifikate": [
+              "DIN EN ISO 9001:2015"
+            ],
+            "Antwortquote": "37 %",
+            "Antwortzeit": "24–48 Stunden",
+            "Produkte": 182,
+            "Liefergebiet": "International",
+            "Gegründet": 1950,
+            "Rollen": [
+              "Hersteller",
+              "Dienstleister"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "301534",
+            "points": [
+              "Vakuumheber für dichte und poröse Platten",
+              "Transport von Glas, Blechen und Holzplatten",
+              "Herstellung von Vakuumsaugern und Saugplatten"
+            ]
+          },
+          {
+            "company_id": "20019334",
+            "points": [
+              "Eigenproduktion der meisten Produkte",
+              "Hohe Servicequalität und Kundenorientierung"
+            ]
+          },
+          {
+            "company_id": "397678",
+            "points": [
+              "Saugnäpfe mit Gewinde, Haken oder Klammer",
+              "Produktion seit über 65 Jahren",
+              "Lohnfertigung als Zulieferer möglich"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Heben von Glas oder Platten im industriellen Umfeld",
+          "company_id": "301534",
+          "name": "Finken GmbH",
+          "url": "https://www.wlw.de/de/firma/finken-gmbh-301534",
+          "points": [
+            "Manipulation luftdichter Oberflächen",
+            "Vakuumzentralen für Hebetechnik"
+          ]
+        },
+        {
+          "if": "Mietlösungen für schwere Lasten auf Baustellen",
+          "company_id": "22147",
+          "name": "Heavydrive GmbH",
+          "url": "https://www.wlw.de/de/firma/heavydrive-gmbh-1357139",
+          "points": [
+            "Bewegen schwerer Lasten",
+            "Positionieren bei Spezialanwendungen"
+          ]
+        },
+        {
+          "if": "Kleine Saugnäpfe mit Haken oder Gewinde",
+          "company_id": "397678",
+          "name": "Paul Thoors GmbH Kunststoffverarbeitung",
+          "url": "https://www.wlw.de/de/firma/paul-thoors-gmbh-kunststoffverarbeitung-397678",
+          "points": [
+            "Saugnäpfe mit Querloch",
+            "Doppelsauger und Wandhaken"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Zertifikate haben die Anbieter?",
+          "a": "Logistictronic weist 3 Zertifikate auf, darunter BS EN ISO 9001:2015, IATF 16949, DIN EN ISO 14001:2015."
+        },
+        {
+          "q": "Welche Anbieter haben die höchste Antwortquote?",
+          "a": "Paul Thoors GmbH Kunststoffverarbeitung hat eine Antwortquote von 37 %."
+        },
+        {
+          "q": "Woher kommen die Anbieter?",
+          "a": "Die Anbieter kommen aus Deutschland (9), Österreich (1), Italien (1)."
+        },
+        {
+          "q": "Wie werden die Anbieter ausgewählt?",
+          "a": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "301534",
+          "name": "Finken GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bca94f0d-ddf5-4baf-90f8-0b00c0d32cc7.jpeg",
+          "title": "Horizontale Dichteplatten",
+          "cpp_url": "https://www.wlw.de/de/firma/finken-gmbh-301534"
+        },
+        {
+          "company_id": "20019334",
+          "name": "Immoprodukte.de by 2BIS Print & Signs GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8281571c-561a-430b-9240-8dfd9403e5a7.png",
+          "title": "Firmenlogo",
+          "cpp_url": "https://www.wlw.de/de/firma/immoproduktede-by-2bis-print-signs-gmbh-20019334"
+        },
+        {
+          "company_id": "397678",
+          "name": "Paul Thoors GmbH Kunststoffverarbeitung",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2408d3ad-af89-4a31-8937-f1953be0bdac.jpeg",
+          "title": "Saugnapf 45mm mit Gewinde",
+          "cpp_url": "https://www.wlw.de/de/firma/paul-thoors-gmbh-kunststoffverarbeitung-397678"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "Saugheber-Veribor-Produkte",
+        "slug": "saugheber-veribor-produkte",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestsupplier/saugheber-veribor-produkte",
+        "og_title": "Saugheber Veribor Hersteller & Anbieter im Vergleich",
+        "og_description": "Vergleichen Sie Anbieter für Saugheber. Die Liste umfasst Hersteller mit ISO-9001-Zertifizierung und Fokus auf Deutschland. Jetzt Lieferanten kontaktieren.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestsupplier/saugheber-veribor-produkte",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Zertifikate haben die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Logistictronic weist 3 Zertifikate auf, darunter BS EN ISO 9001:2015, IATF 16949, DIN EN ISO 14001:2015."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Anbieter haben die höchste Antwortquote?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Paul Thoors GmbH Kunststoffverarbeitung hat eine Antwortquote von 37 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Woher kommen die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Anbieter kommen aus Deutschland (9), Österreich (1), Italien (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie werden die Anbieter ausgewählt?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Finken GmbH",
+                "url": "https://www.wlw.de/de/firma/finken-gmbh-301534"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Immoprodukte.de by 2BIS Print & Signs GmbH",
+                "url": "https://www.wlw.de/de/firma/immoproduktede-by-2bis-print-signs-gmbh-20019334"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Paul Thoors GmbH Kunststoffverarbeitung",
+                "url": "https://www.wlw.de/de/firma/paul-thoors-gmbh-kunststoffverarbeitung-397678"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Heavydrive GmbH",
+                "url": "https://www.wlw.de/de/firma/heavydrive-gmbh-1357139"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "CP ONE GmbH X JK Trade",
+                "url": "https://www.wlw.de/de/firma/cp-one-gmbh-x-jk-trade-22334917"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Okle GmbH",
+                "url": "https://www.wlw.de/de/firma/okle-gmbh-1147854"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Gruber Ges.m.b.H. & Co.KG.",
+                "url": "https://www.wlw.de/de/firma/gruber-ges-m-b-h-co-kg-770158"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Bernhard Möllers GmbH & Co. KG",
+                "url": "https://www.wlw.de/de/firma/bernhard-m-llers-gmbh-co-kg-673928"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Metzgerei Rehle GmbH",
+                "url": "https://www.wlw.de/de/firma/metzgerei-rehle-gmbh-1078818"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Hennche Fleisch-und Wurstwaren GmbH",
+                "url": "https://www.wlw.de/de/firma/hennche-fleisch-und-wurstwaren-gmbh-1091506"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Saugheber-Veribor-Produkte",
+                "item": "https://www.wlw.de/de/bestsupplier/saugheber-veribor-produkte"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "Saugheber-Veribor-Produkte",
+            "url": ""
+          }
+        ],
+        "title": "Saugheber-Veribor-Produkte: Lieferanten & Anbieter 2026",
+        "description": "Vergleichen Sie Saugheber-Veribor-Produkte. Alle gelisteten Hersteller sind in Deutschland ansässig und liefern spezialisierte Vakuumtechnik für diverse Branchen.",
+        "h1": "Saugheber-Veribor-Produkte"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/de/showroom/saugheber",
+          "name": "Saugheber",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/elektrischer-saugheber",
+          "name": "elektrischer Saugheber",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/schleifereien-fuer-kurbelwellen",
+          "name": "schleifereien fuer kurbelwellen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/brunnen-saugleitung-rueckschlagventil",
+          "name": "brunnen saugleitung rückschlagventil",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kurbelwellen-wuchtmaschine-gebraucht",
+          "name": "kurbelwellen wuchtmaschine gebraucht",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/zuschlaege-dosieranlagen-dosierwaagen-fuer-betonfarben-zement-wasser-und-zusatzmittel",
+          "name": "zuschlaege dosieranlagen dosierwaagen fuer betonfarben zement wasser und zusatzmittel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/schmierstoffe-fuer-die-metallbearbeitung",
+          "name": "schmierstoffe fuer die metallbearbeitung",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/wickelmaschinen-fuer-metallbaender",
+          "name": "wickelmaschinen fuer metallbaender",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/schmierstoffe-fuer-die-lebensmittelindustrie",
+          "name": "schmierstoffe fuer die lebensmittelindustrie",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/schutzrohre-fuer-thermoelemente",
+          "name": "schutzrohre fuer thermoelemente",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/gummi-und-kunststoffteile-fuer-steckverbinder",
+          "name": "gummi und kunststoffteile fuer steckverbinder",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/saugdosen-fuer-zentralstaubsauganlagen",
+          "name": "saugdosen fuer zentralstaubsauganlagen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kunststoffbearbeitungswerkzeuge",
+          "name": "Kunststoffbearbeitungswerkzeuge",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/richtmaschinen-fuer-bandstahl",
+          "name": "richtmaschinen fuer bandstahl",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/spinnmaschinen-fuer-stapelfasern",
+          "name": "spinnmaschinen fuer stapelfasern",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/kassettenschrauber",
+          "name": "kassettenschrauber",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/zuckerstangen",
+          "name": "zuckerstangen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/fallschutzplatten-aus-gummirecyclinggranulaten",
+          "name": "fallschutzplatten aus gummirecyclinggranulaten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/pruefung-von-schlauchleitungen",
+          "name": "pruefung von schlauchleitungen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kunststoffschlauchhalter",
+          "name": "Kunststoffschlauchhalter",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

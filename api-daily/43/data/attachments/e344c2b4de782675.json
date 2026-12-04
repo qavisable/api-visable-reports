@@ -1,0 +1,930 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 128,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:41 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.fr",
+      "pageType": "bestsupplier",
+      "slug": "ar-storage-racking",
+      "topic": "AR Storage & Racking",
+      "lang": "fr",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+      "intro": {
+        "lede": "La catégorie Stockage et rayonnage regroupe des experts tels que POLYPAL STORAGE SYSTEMS SA, fort de plus de 115 ans d'expérience dans les étagères industrielles. VAROL ÇADIR BRANDA İNŞAAT propose des tentes de stockage sur mesure depuis 1987, tandis que RMZ OFIS se distingue par sa fabrication de casiers métalliques avec plus de 40 ans de savoir-faire.",
+        "summary": "Les fournisseurs de cette catégorie offrent des solutions variées allant des rayonnages lourds aux structures temporaires et aux conteneurs modulaires. Plusieurs entreprises disposent de certifications ISO 9001 et EN 1090, garantissant la conformité aux normes européennes de sécurité et de qualité. La présence internationale est fréquente, avec des acteurs basés en Espagne, en Turquie, en France et au Royaume-Uni servant des marchés mondiaux."
+      },
+      "entities": [
+        {
+          "company_id": "22177239",
+          "name": "RACK CONCEPT",
+          "cpp_url": "https://www.europages.fr/fr/company/rack-concept-22177239",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7ad4ef5b-1121-4ad3-88c3-382638101289.gif",
+          "city": "Manage",
+          "country_code": "BE",
+          "country_name": "Belgique",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 31,
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1998,
+          "employees_label": "5–9",
+          "roles": [
+            "Distributeur",
+            "Grossiste",
+            "Service"
+          ],
+          "certificates": [
+            "DIN EN 15512",
+            "EN ISO 9001",
+            "DIN EN 45001"
+          ],
+          "pitch": "Spécialiste belge du rayonnage industriel et stockage d'occasion depuis plus de 20 ans.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "RACK CONCEPT – Spécialiste du rayonnage et du stockage depuis plus de 20 ans Basée en Belgique, RACK CONCEPT est une entreprise spécialisée dans le rayonnage industriel et les solutions de stockage d’occasion depuis plus de 20 ans. Nous proposons une large gamme de produits adaptés aux besoins des entreprises, entrepôts, magasins, bureaux et plateformes logistiques : Rayonnages pour charges lourdes, semi-lourdes, légères ou charges longues Mezzanines et plateformes industrielles Portes sectionnelles industrielles Accessoires : caillebotis, garde-corps, palettes métalliques, cloisons grillagées, etc. Nous disposons d’un large stock de systèmes de stockage provenant des principaux fabricants européens : FERALCO, MECALUX, STOW, DUWIC, SSI SCHÄFER, REDIRACK, POLYPAL, AR RACKING, entre autres. Nous collaborons étroitement avec des partenaires spécialisés dans le rayonnage d’occasion, afin de garantir un excellent rapport qualité/prix sur des solutions de seconde main fiables et durables. Zones desservies : Belgique, France, Luxembourg, Pays-Bas Atouts : grande mobilité, forte réactivité, respect des délais de livraison Notre professionnalisme nous a permis de gagner la confiance de clients tels que : SNCB, Interlogistics, Intertrans, Carrefour, Options, Carlam, etc. Contactez-nous pour toute demande ou devis personnalisé!",
+          "homepage": "https://rack-concept.be/",
+          "fit_points": [
+            "Rayonnage industriel et stockage occasion",
+            "Mezzanines et plateformes industrielles",
+            "Portes sectionnelles et accessoires"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1079ab5d-a250-46c5-9616-8da17a3a30c8.jpeg",
+              "title": "Mini racks"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0180c0b2-cce3-434a-bc84-1b08320b6d19.jpeg",
+              "title": "Rayonnage à tablettes"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1dc2e9eb-010a-4cfb-81cc-43471ff5a3cf.jpeg",
+              "title": "Rayonnage tubulaires"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c36114e9-3241-42a1-b969-87f983dc89b2.jpeg",
+              "title": "Cantilever"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/rack-concept-22177239"
+        },
+        {
+          "company_id": "142682454",
+          "name": "POLYPAL STORAGE SYSTEMS SA",
+          "cpp_url": "https://www.europages.fr/fr/company/polypal-storage-systems-sa-22360334",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/23c329a0-8dd4-4b7f-a79e-b5fca8defa72.jpeg",
+          "city": "Vizcaya",
+          "country_code": "ES",
+          "country_name": "Espagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1909,
+          "employees_label": "100–199",
+          "roles": [
+            "Fabricant",
+            "Fabrication sur mesure"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001",
+            "DIN EN ISO 3834",
+            "DIN EN 1090",
+            "DIN EN ISO 14001",
+            "DIN EN 45001"
+          ],
+          "pitch": "Fabricant européen de systèmes de stockage métallique avec plus de 115 ans d'expérience.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "POLYPAL Storage Systems est une entreprise européenne fabricante de systèmes de stockage métallique, spécialisée dans la conception, la fabrication et l'installation d'étagères industrielles pour tous types de secteurs. Avec plus de 115 ans d'expérience, nous aidons des entreprises du monde entier à optimiser l'espace, améliorer l'efficacité logistique et augmenter la rentabilité de leurs entrepôts. Notre portefeuille de produits comprend : • des étagères industrielles pour charges lourdes sur palettes ou autres types de conteneurs • des étagères de picking pour charges de poids moyen et léger • des étagères pour bureaux et archives • des mezzanines et plateformes pour maximiser l'espace en hauteur • des casiers métalliques pour vestiaires Nous développons à la fois des entrepôts conventionnels et des projets d'automatisation, toujours avec une approche entièrement sur mesure. Chez POLYPAL, nous accompagnons le client tout au long du projet pour garantir la rentabilité maximale et l'efficacité opérationnelle de l'entrepôt : • ingénierie et conseil personnalisé • conception et fabrication selon les normes européennes • montage professionnel • inspections techniques des étagères • service après-vente et maintenance Avec son siège central et sa fabrique à Bizkaia (Espagne), et une présence directe dans plusieurs pays européens tels que l'Allemagne, la France, la Belgique et les Pays-Bas, POLYPAL développe des solutions de stockage efficaces, sûres et durables partout dans le monde. Solutions européennes de stockage efficaces, sûres et sur mesure. Pour en savoir plus, visitez : www.polypal.com",
+          "homepage": "https://www.polypal.com/",
+          "fit_points": [
+            "Fabricant systèmes stockage métallique",
+            "Étagères industrielles charges lourdes",
+            "Systèmes picking charges moyennes"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/polypal-storage-systems-sa-22360334"
+        },
+        {
+          "company_id": "22330491",
+          "name": "ideal ekipman teknolojileri san. tic. ltd. sti.",
+          "cpp_url": "https://www.europages.fr/fr/company/ideal-ekipman-teknolojileri-san-tic-ltd-sti-22330491",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1f400a03-5fb1-4fb4-9b3b-7db00a017e60.jpeg",
+          "city": "Bursa",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 216,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2019,
+          "employees_label": "50–99",
+          "roles": [
+            "Fabricant",
+            "Fabrication sur mesure",
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Fournisseur turc d'équipements industriels et solutions de stockage pour divers secteurs.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Ideal Ekipman Teknolojileri est un fournisseur de premier plan d'équipements industriels de haute qualité et de solutions de stockage, spécialisé dans une gamme diversifiée de produits conçus pour améliorer la productivité, l'efficacité et l'organisation. Nous proposons une gamme complète de solutions qui répondent aux besoins de diverses industries, y compris les ateliers, l'automobile, le médical, la fabrication et la logistique. Notre portefeuille de produits comprend des bancs de travail modulaires, des armoires de stockage industrielles, des chariots à outils, des chariots à outils, des tableaux perforés, des accessoires, des armoires de pharmacie et des systèmes de casiers avancés. Ces solutions sont conçues pour aider les entreprises et les professionnels à garder leurs espaces de travail organisés, sûrs et efficaces. Nous sommes fiers de fournir des produits offrant une durabilité et une personnalisation inégalées. Nos systèmes de tableaux perforés, nos casiers numériques et nos solutions de stockage d'outils aident à optimiser le flux de travail et garantissent que les outils, les matériaux et les équipements sont toujours à portée de main. Nous nous spécialisons également dans les postes de travail ergonomiques et les chariots à outils mobiles, qui permettent une plus grande flexibilité et commodité dans n'importe quel espace de travail. Nous utilisons des matériaux de haute qualité pour garantir la durabilité et des performances durables. Nos produits sont conçus pour un usage pratique, alliant fonctionnalité, fiabilité et innovation. Que vous souhaitiez moderniser votre atelier, augmenter votre productivité ou améliorer l'organisation du stockage, Ideal Ekipman Teknolojileri propose des solutions sur mesure pour répondre à vos besoins. Nous opérons également en Allemagne grâce à notre entrepôt.",
+          "homepage": "https://www.idealekipman.com.tr/",
+          "fit_points": [
+            "Équipements industriels haute qualité",
+            "Bancs travail modulaires armoires",
+            "Solutions logistique atelier médical"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, FOB, CPT"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ba3bbced-355d-4dca-9c6b-91ad04e433f5.jpeg",
+              "title": "Entrepôt"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c140fd90-3234-4e64-9afb-d815996ebf83.jpeg",
+              "title": "Marchandises"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8c0e6732-46c1-4735-a2e2-b4444ffe5b7a.jpeg",
+              "title": "Chargement"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/eb60b1f0-04d1-4e07-bf8e-e18f0ba66403.jpeg",
+              "title": "Chargement"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/ideal-ekipman-teknolojileri-san-tic-ltd-sti-22330491"
+        },
+        {
+          "company_id": "153297171",
+          "name": "Punto de Estanterías S.L",
+          "cpp_url": "https://www.europages.fr/fr/company/punto-de-estanterias-sl-22411433",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b1b1ebb8-09ef-4a01-a52a-12a6399d1e25.jpeg",
+          "city": "Alcácer",
+          "country_code": "ES",
+          "country_name": "Espagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 2026,
+          "employees_label": "10–19",
+          "roles": [
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Distributeur espagnol d'étagères jusqu'à 1 500 kg avec configurateurs en ligne instantanés.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Racks Point distribue de l'équipement d'entrepôt, d'atelier et de garage : étagères métalliques de charge légère, moyenne et lourde, systèmes de palettisation jusqu'à 1 500 kg par niveau, bancs de travail, chariots de service et protections. Importation directe, stock propre et configurateurs en ligne qui fournissent des mesures, un schéma technique et un devis instantanément. Expédition vers 12 pays de l'UE et site web en 8 langues.",
+          "homepage": "https://rackspoint.com/",
+          "fit_points": [
+            "Distribution équipement entrepôt garage",
+            "Racks palettisation jusqu'à 1500kg",
+            "Importation directe stock propre"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "DAP"
+          },
+          "pdp_url": "https://www.europages.fr/fr/company/punto-de-estanterias-sl-22411433"
+        },
+        {
+          "company_id": "14713",
+          "name": "Ohra-Regalanlagen GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/ohra-regalanlagen-gmbh-349422",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3490e8d7-037e-4be9-9d55-2f2e84182f93.jpeg",
+          "city": "Kerpen",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1979,
+          "employees_label": "100–199",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Développeur allemand de rayonnages lourds, notamment cantilever, actif depuis près de 50 ans.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Nous sommes développeurs, planificateurs et fabricants de systèmes de rayonnage pour les entreprises industrielles et artisanales ainsi que pour le commerce de gros et de détail. Depuis près de 50 ans, OHRA produit des techniques de stockage robustes et des systèmes de rayonnage pour charges lourdes. En particulier, le rayonnage à bras cantilever fait partie des systèmes de stockage les plus vendus de l'entreprise basée à Kerpen. Pour chaque secteur, nous concevons et fabriquons le système de stockage adapté. Sur mesure pour votre entrepôt. Rayonnages à bras cantilever, rayonnages à palettes, plateformes de stockage ou rayonnages verticaux. Partout où il est nécessaire de stocker, les systèmes de rayonnage d'OHRA se sont révélés stables et durables. La vente se fait par l'intermédiaire de conseillers spécialisés formés en interne ou en ligne. Ici, vous trouverez également le configurateur de rayonnage pour les rayonnages à bras cantilever. Facile à utiliser, avec une représentation en 3D. D'un simple clic, votre configuration personnalisée est directement envoyée à notre attention. Vous recevrez rapidement votre offre personnalisée. Essayez-le maintenant : https://www.ohra.de/regalkonfiguratoren/kragarmregal-konfigurator",
+          "homepage": "https://www.ohra.de/",
+          "fit_points": [
+            "Développeur fabricant rayonnage",
+            "Spécialiste bras cantilever",
+            "Solutions sur mesure secteur"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/ohra-regalanlagen-gmbh-349422"
+        },
+        {
+          "company_id": "3485080",
+          "name": "SNI-Nord Regaltechnik GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/sni-nord-regaltechnik-gmbh-1747181",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8a50eed0-180a-46f1-a01a-51fd69cc2388.png",
+          "city": "Wildeshausen",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "employees_label": "20–49",
+          "roles": [
+            "Distributeur",
+            "Fabricant",
+            "Service"
+          ],
+          "certificates": [],
+          "pitch": "Prestataire européen indépendant spécialisé en technologie, inspection et réparation de rayonnages.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "SNI- Nord Regaltechnik GmbH | Votre partenaire pour la technologie des rayonnages | Systèmes de rayonnage, inspection de rayonnage & réparation de rayonnage Nous, chez SNI-Nord Regaltechnik GmbH, sommes un prestataire industriel indépendant actif dans toute l'Europe. Avec une connaissance approfondie du secteur et une grande expertise, nous réalisons chaque jour de manière fiable les projets les plus divers dans le domaine de la technologie des rayonnages, notamment dans les domaines de l'inspection, de l'entretien et de la réparation des systèmes de rayonnage. La technologie de stockage ainsi que la construction de plateformes de stockage font également partie de notre portefeuille de services - afin que dans votre entrepôt, toute la technologie des rayonnages soit mise en œuvre de manière systématique et sécurisée!",
+          "homepage": "http://www.sni-nord.de/",
+          "fit_points": [
+            "Inspection entretien réparation rayonnage",
+            "Technologie rayonnages expertise"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/sni-nord-regaltechnik-gmbh-1747181"
+        },
+        {
+          "company_id": "20255",
+          "name": "Gemac Lagertechnik + Trennwand GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/gemac-lagertechnik-trennwand-gmbh-351067",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fe201c9c-3ac1-4ef2-b693-aeca29e7614c.gif",
+          "city": "Bückeburg",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1972,
+          "employees_label": "50–99",
+          "roles": [
+            "Fabricant",
+            "Service",
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [
+            "DIN EN 1090-1",
+            "DIN EN 1090-2",
+            "RAL-RG 614"
+          ],
+          "pitch": "Fabricant allemand certifié RAL-RG 614 pour techniques d'entreposage et systèmes d'espace.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "GEMAC se spécialise dans le développement de solutions fonctionnelles pour les bureaux, les entrepôts et la production. Vous bénéficiez de notre expérience en tant que fabricant dans le domaine de la technique d'entreposage et des systèmes d'espace. Technique d'entreposage et systèmes d'espace certifiés selon RAL-RG 614 et DGUV Regel 108-007 - Rayonnages industriels : rayonnages à tablettes en système d'emboîtement, rayonnages à palettes, rayonnages à tiroirs, rayonnages à flux, rayonnages à bras articulés pour les longues pièces et les panneaux, armoires à rayonnages – construction légère en acier : plateformes de stockage, plateformes système, plateformes en acier, installations à plusieurs étages - Systèmes d'espace industriels en éléments en tôle d'acier à double paroi : bureaux polyvalents variables, salles d'exposition selon VDI/VDE 2627 - tous les produits avec un revêtement en poudre de haute qualité - Solutions sur mesure pour les bureaux, la production et l'entreposage directement du fabricant – Multiples possibilités d'utilisation des produits grâce au principe modulaire.",
+          "homepage": "https://www.gemac.de/",
+          "fit_points": [
+            "Solutions bureaux entrepôts production",
+            "Rayonnages système emboîtement flux"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/gemac-lagertechnik-trennwand-gmbh-351067"
+        },
+        {
+          "company_id": "34343153",
+          "name": "Fluxus Solutions GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/fluxus-solutions-gmbh-22264443",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9450d910-3073-47b0-9b1b-63a57b80ab5d.png",
+          "city": "Rödermark",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2020,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Expert allemand en technologie de stockage gravitaire et optimisation des surfaces logistiques.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La société Fluxus Solutions GmbH est votre expert en technologie de stockage basée sur la gravité, proposant des solutions sur mesure dans le domaine du flux de matériaux et des systèmes de stockage. Nous offrons des concepts innovants intersectoriels pour optimiser vos capacités de stockage. Grâce à notre planification complète, nous veillons à ce que votre surface de stockage soit utilisée de manière efficace, vous permettant ainsi de faire de la place pour les produits d'aujourd'hui et les idées de demain. Notre portefeuille comprend des systèmes de stockage dynamiques et statiques, qui se distinguent par une grande flexibilité et des adaptations personnalisées. Avec nos FXS Dynamics, nous proposons des solutions pour des systèmes de stockage dynamiques, parfaitement adaptés à vos exigences opérationnelles. Nos FXS Automation garantissent des systèmes de stockage statiques efficaces, qui vous aident à automatiser les processus et à améliorer le flux de matériaux. Les deux systèmes sont continuellement développés et vous offrent des avantages durables en logistique de stockage. Notre équipe est composée d'experts expérimentés, possédant une connaissance approfondie du secteur. Nous misons sur un conseil individuel pour trouver la solution parfaite pour vos besoins en matière de stockage. Que ce soit pour de petites ou de grandes entreprises – Fluxus Solutions vous fournit les concepts adaptés pour augmenter votre efficacité et optimiser vos capacités de stockage. Avez-vous des questions ou un besoin actuel en systèmes de stockage ? Envoyez-nous directement votre demande, ou appelez-nous – nous sommes impatients de faire votre connaissance !",
+          "homepage": "https://www.fluxus-solutions.com/",
+          "fit_points": [
+            "Expert technologie gravité stockage",
+            "Concepts flux matériaux innovants",
+            "Systèmes dynamiques statiques sur mesure"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/fluxus-solutions-gmbh-22264443"
+        },
+        {
+          "company_id": "4271940",
+          "name": "ABELATEC GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/abelatec-gmbh-1720708",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/475d8153-ee1f-4a6f-ac29-cd87f16962cd.jpeg",
+          "city": "Wennigsen",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Régional",
+          "distribution_area_label": "Régional",
+          "founding_year": 1976,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricant",
+            "Service"
+          ],
+          "certificates": [
+            "DIN EN 15635"
+          ],
+          "pitch": "Consultant allemand indépendant en solutions de stockage professionnelles depuis plus de 40 ans.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Vous souhaitez stocker vos marchandises de manière économique et optimale ? La société ABELATEC GmbH de Wennigsen a la solution en qualité professionnelle pour vous. Depuis 1976, soit depuis plus de 40 ans. Pour chaque entreprise, nous avons la réponse orientée vers les solutions et indépendante des fabricants. Nous vous proposons également l'équipement de stockage adapté de fabricants renommés. Ensemble, nous élaborons le concept individuel pour votre entreprise. Faites confiance à notre expérience de plusieurs décennies dans le conseil, la planification et le montage de systèmes de rayonnage de nombreux fabricants leaders. Nous ne sommes pas seulement heureux de nous occuper de la planification et du montage de votre technique de stockage et de votre aménagement, mais nous prenons également en charge l'inspection professionnelle et certifiée des rayonnages et le contrôle des échelles. Chez nous, vous trouverez une solution sur mesure pour votre entreprise, car la société ABELATEC GmbH possède le savoir-faire nécessaire. Cela garantit un bon investissement pour l'avenir.",
+          "homepage": "http://www.abelatec.de/",
+          "fit_points": [
+            "Conseil planification montage rayonnage",
+            "Solution indépendante fabricants renommés",
+            "Équipement stockage économique optimal"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/abelatec-gmbh-1720708"
+        },
+        {
+          "company_id": "19051",
+          "name": "HORGES GmbH Lagertechnik",
+          "cpp_url": "https://www.europages.fr/fr/company/horges-gmbh-lagertechnik-418442",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7eb3027b-2097-4ef6-9473-27dd740d582d.jpeg",
+          "city": "St. Gangloff",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 1990,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant",
+            "Service",
+            "Grossiste"
+          ],
+          "certificates": [
+            "RAL-RG 614"
+          ],
+          "pitch": "Fabricant allemand de rayonnages acier certifiés GS avec garantie de cinq ans.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Rayonnages standards et universels pour entrepôts, ateliers et entreprises, également disponibles en versions spéciales. Tous les rayonnages sont certifiés et portent le label GS. Garantie de 5 ans. Nous livrons en tant que fabricant des rayonnages en acier de haute qualité à des prix compétitifs. Nos rayonnages galvanisés ou revêtus de plastique offrent des solutions variées pour l'industrie, le commerce, l'artisanat et les archives. Les rayonnages à emboîtement et à vis sont planifiés individuellement pour vous et sont généralement livrés dans les 48 heures. Chez nous, vous trouverez des rayonnages spéciaux et des constructions sur mesure pour presque tous les types de marchandises d'entrepôt. Nous sommes certifiés selon RAL RG 614/1 ! Fabrication, planification, livraison, montage, avec service 3D, rayonnages à dossiers, rayonnages à étagères, rayonnages à large portée, rayonnages à bras, rayonnages à palettes, conteneurs en plastique, équipements de transport, bancs de travail, armoires, maintenant grand magasin en ligne et offres intéressantes www.horges.de. Notre catalogue CD-ROM hautement interactif vous génère plus de 2500 solutions de rayonnage avec plus de 1000 accessoires. Nouveau catalogue CD-ROM pour le soutien à la vente pour les revendeurs.",
+          "homepage": "http://www.horges.de/",
+          "fit_points": [
+            "Fabricant rayonnages acier galvanisé",
+            "Versions spéciales industrie artisanat"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/horges-gmbh-lagertechnik-418442"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22177239",
+            "name": "RACK CONCEPT",
+            "paid": true,
+            "owner_company_id": "22177239",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7ad4ef5b-1121-4ad3-88c3-382638101289.gif",
+            "cpp_url": "https://www.europages.fr/fr/company/rack-concept-22177239"
+          },
+          {
+            "company_id": "142682454",
+            "name": "POLYPAL STORAGE SYSTEMS SA",
+            "paid": true,
+            "owner_company_id": "142682454",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/23c329a0-8dd4-4b7f-a79e-b5fca8defa72.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/polypal-storage-systems-sa-22360334"
+          },
+          {
+            "company_id": "22330491",
+            "name": "ideal ekipman teknolojileri san. tic. ltd. sti.",
+            "paid": true,
+            "owner_company_id": "22330491",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1f400a03-5fb1-4fb4-9b3b-7db00a017e60.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/ideal-ekipman-teknolojileri-san-tic-ltd-sti-22330491"
+          }
+        ],
+        "seats": [
+          "22177239",
+          "142682454",
+          "22330491"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nom",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Localisation (ville, pays)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certifications",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Taux de réponse (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Délai de réponse (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produits",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zone de livraison",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Création",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Type de fournisseur",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22177239",
+            "Name": "RACK CONCEPT",
+            "Standort (Ort, Land)": "Manage, Belgique",
+            "Zertifikate": [
+              "DIN EN 15512",
+              "EN ISO 9001",
+              "DIN EN 45001"
+            ],
+            "Produkte": 31,
+            "Liefergebiet": "Européen",
+            "Gegründet": 1998,
+            "Rollen": [
+              "Distributeur",
+              "Grossiste",
+              "Service"
+            ]
+          },
+          {
+            "company_id": "142682454",
+            "Name": "POLYPAL STORAGE SYSTEMS SA",
+            "Standort (Ort, Land)": "Vizcaya, Espagne",
+            "Zertifikate": [
+              "DIN EN ISO 9001",
+              "DIN EN ISO 3834",
+              "DIN EN 1090",
+              "DIN EN ISO 14001",
+              "DIN EN 45001"
+            ],
+            "Liefergebiet": "International",
+            "Gegründet": 1909,
+            "Rollen": [
+              "Fabricant",
+              "Fabrication sur mesure"
+            ]
+          },
+          {
+            "company_id": "22330491",
+            "Name": "ideal ekipman teknolojileri san. tic. ltd. sti.",
+            "Standort (Ort, Land)": "Bursa, TR",
+            "Zertifikate": [],
+            "Antwortquote": "100 %",
+            "Antwortzeit": "< 24 h",
+            "Produkte": 216,
+            "Liefergebiet": "International",
+            "Gegründet": 2019,
+            "Rollen": [
+              "Fabricant",
+              "Fabrication sur mesure",
+              "Distributeur",
+              "Grossiste"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22177239",
+            "points": [
+              "Rayonnage industriel et stockage occasion",
+              "Mezzanines et plateformes industrielles",
+              "Portes sectionnelles et accessoires"
+            ]
+          },
+          {
+            "company_id": "142682454",
+            "points": [
+              "Fabricant systèmes stockage métallique",
+              "Étagères industrielles charges lourdes",
+              "Systèmes picking charges moyennes"
+            ]
+          },
+          {
+            "company_id": "22330491",
+            "points": [
+              "Équipements industriels haute qualité",
+              "Bancs travail modulaires armoires",
+              "Solutions logistique atelier médical"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Besoin de rayonnage à bras cantilever pour charges lourdes",
+          "company_id": "14713",
+          "name": "Ohra-Regalanlagen GmbH",
+          "url": "https://www.europages.fr/fr/company/ohra-regalanlagen-gmbh-349422",
+          "points": [
+            "Techniques de stockage robustes",
+            "Planificateurs et fabricants depuis 50 ans"
+          ]
+        },
+        {
+          "if": "Optimisation espace via systèmes de stockage par gravité",
+          "company_id": "34343153",
+          "name": "Fluxus Solutions GmbH",
+          "url": "https://www.europages.fr/fr/company/fluxus-solutions-gmbh-22264443",
+          "points": [
+            "Technologie basée sur la gravité",
+            "Planification complète pour surface efficace"
+          ]
+        },
+        {
+          "if": "Recherche configurateur en ligne avec devis instantané UE",
+          "company_id": "153297171",
+          "name": "Punto de Estanterías S.L",
+          "url": "https://www.europages.fr/fr/company/punto-de-estanterias-sl-22411433",
+          "points": [
+            "Configurateurs fournissant mesures schéma",
+            "Expédition vers 12 pays UE"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelles certifications les fournisseurs ont-ils ?",
+          "a": "POLYPAL STORAGE SYSTEMS SA détient 5 certifications, dont DIN EN ISO 9001, DIN EN ISO 3834, DIN EN 1090."
+        },
+        {
+          "q": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+          "a": "ideal ekipman teknolojileri san. tic. ltd. sti. affiche un taux de réponse de 100 %."
+        },
+        {
+          "q": "D'où viennent les fournisseurs ?",
+          "a": "Les fournisseurs viennent de Allemagne (7), Espagne (3), TR (3), Belgique (1)."
+        },
+        {
+          "q": "Comment les fournisseurs sont-ils sélectionnés ?",
+          "a": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22177239",
+          "name": "RACK CONCEPT",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1079ab5d-a250-46c5-9616-8da17a3a30c8.jpeg",
+          "title": "Mini racks",
+          "cpp_url": "https://www.europages.fr/fr/company/rack-concept-22177239"
+        },
+        {
+          "company_id": "22330491",
+          "name": "ideal ekipman teknolojileri san. tic. ltd. sti.",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ba3bbced-355d-4dca-9c6b-91ad04e433f5.jpeg",
+          "title": "Entrepôt",
+          "cpp_url": "https://www.europages.fr/fr/company/ideal-ekipman-teknolojileri-san-tic-ltd-sti-22330491"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparaison détaillée",
+        "nav_overview": "Aperçu Top 10",
+        "nav_scenario": "Fournisseurs adaptés",
+        "nav_faq": "FAQ & demande",
+        "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+        "norms_intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "no_data": "n. d.",
+        "col_fit": "Points forts"
+      },
+      "nav": [
+        "Comparaison détaillée",
+        "Aperçu Top 10",
+        "Fournisseurs adaptés",
+        "FAQ & demande"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.fr",
+        "lang": "fr",
+        "topic": "AR Storage & Racking",
+        "slug": "ar-storage-racking",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.fr/fr/bestsupplier/ar-storage-racking",
+        "og_title": "Stockage et rayonnage : fournisseurs B2B 2026",
+        "og_description": "Comparez les fabricants de stockage et rayonnage. Plus de 115 ans d'expérience, certifications DIN EN 1090/15512 et présence en BE, DE, ES, TR. Trouvez le",
+        "og_type": "website",
+        "og_url": "https://www.europages.fr/fr/bestsupplier/ar-storage-racking",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quelles certifications les fournisseurs ont-ils ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "POLYPAL STORAGE SYSTEMS SA détient 5 certifications, dont DIN EN ISO 9001, DIN EN ISO 3834, DIN EN 1090."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ideal ekipman teknolojileri san. tic. ltd. sti. affiche un taux de réponse de 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "D'où viennent les fournisseurs ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les fournisseurs viennent de Allemagne (7), Espagne (3), TR (3), Belgique (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment les fournisseurs sont-ils sélectionnés ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "RACK CONCEPT",
+                "url": "https://www.europages.fr/fr/company/rack-concept-22177239"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "POLYPAL STORAGE SYSTEMS SA",
+                "url": "https://www.europages.fr/fr/company/polypal-storage-systems-sa-22360334"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ideal ekipman teknolojileri san. tic. ltd. sti.",
+                "url": "https://www.europages.fr/fr/company/ideal-ekipman-teknolojileri-san-tic-ltd-sti-22330491"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Punto de Estanterías S.L",
+                "url": "https://www.europages.fr/fr/company/punto-de-estanterias-sl-22411433"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Ohra-Regalanlagen GmbH",
+                "url": "https://www.europages.fr/fr/company/ohra-regalanlagen-gmbh-349422"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "SNI-Nord Regaltechnik GmbH",
+                "url": "https://www.europages.fr/fr/company/sni-nord-regaltechnik-gmbh-1747181"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Gemac Lagertechnik + Trennwand GmbH",
+                "url": "https://www.europages.fr/fr/company/gemac-lagertechnik-trennwand-gmbh-351067"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Fluxus Solutions GmbH",
+                "url": "https://www.europages.fr/fr/company/fluxus-solutions-gmbh-22264443"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "ABELATEC GmbH",
+                "url": "https://www.europages.fr/fr/company/abelatec-gmbh-1720708"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "HORGES GmbH Lagertechnik",
+                "url": "https://www.europages.fr/fr/company/horges-gmbh-lagertechnik-418442"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.europages.fr"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "AR Storage & Racking",
+                "item": "https://www.europages.fr/fr/bestsupplier/ar-storage-racking"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Accueil",
+            "url": "https://www.europages.fr"
+          },
+          {
+            "name": "AR Storage & Racking",
+            "url": ""
+          }
+        ],
+        "title": "Systèmes de stockage et rayonnages industriels AR",
+        "description": "Trouvez des fournisseurs de systèmes de stockage et rayonnages. Certifications ISO, DIN et EN disponibles pour garantir la conformité et la sécurité.",
+        "h1": "Systèmes de stockage et rayonnages"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/fr/bestproduct/ar-storage-racking",
+          "name": "AR Storage & Racking",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/energy-storage-system.html",
+          "name": "energy storage system",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/self-storage.html",
+          "name": "self storage",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/la-roche-posay-purifying-foaming-cleanser",
+          "name": "la roche posay purifying foaming cleanser",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/open-top-container-shipping",
+          "name": "Open-Top Container Shipping",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/meuble-de-stockage.html",
+          "name": "meuble de stockage",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/rack-de-puissance-lourd-ii",
+          "name": "rack-de-puissance-lourd-ii",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/dualsense-wireless-controller",
+          "name": "DualSense Wireless Controller",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/degazage-entreprises-de.html",
+          "name": "degazage entreprises de",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/degazage.html",
+          "name": "degazage",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/rack-palette-occasion",
+          "name": "rack palette occasion",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/fendeuse-crossfer",
+          "name": "Fendeuse Crossfer",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/rack-a-palettes.html",
+          "name": "rack a palettes",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/rack-de-rangement-industriel.html",
+          "name": "rack de rangement industriel",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/rack-de-rangement-professionnel.html",
+          "name": "rack de rangement professionnel",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/complexage-film-plastique.html",
+          "name": "complexage film plastique",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/rack-a-vin",
+          "name": "rack à vin",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/rack.html",
+          "name": "rack",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/meuble-de-rangement-mural",
+          "name": "meuble de rangement mural",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/desamiantage.html",
+          "name": "desamiantage",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/rack-dynamique.html",
+          "name": "rack dynamique",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/rack-de-rangement.html",
+          "name": "rack de rangement",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

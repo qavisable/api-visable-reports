@@ -1,0 +1,1292 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 146,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:41 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestproduct",
+      "slug": "air-tubes-tubing",
+      "topic": "Air Tubes & Tubing",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "Esta página presenta una selección de tubos y mangueras para aire comprimido, diseñados para optimizar el flujo y la eficiencia en entornos industriales. Descubra soluciones versátiles fabricadas en materiales como aluminio, acero inoxidable y polímeros técnicos.",
+        "summary": "La oferta incluye sistemas de tuberías de aluminio con presión de servicio de 16 bar y mangueras espirales de poliuretano que soportan hasta 10 bar. Se destacan componentes de precisión en acero inoxidable y silicona de alta pureza para aplicaciones exigentes. Estos productos facilitan instalaciones rápidas, garantizan estanqueidad y ofrecen resistencia a la corrosión y al desgaste mecánico."
+      },
+      "entities": [
+        {
+          "company_id": "1892882",
+          "name": "Tubes aluminium bleus pour réseau d’air comprimé - Pièce du réseau d'air comprimé aluminium Prevost Piping System.",
+          "cpp_url": "https://www.europages.es/PREVOST/FRA254672-00101.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/450ef262-de88-4a6e-a413-36d4a0cbe80d.png",
+          "city": "Annecy-Le-Vieux Cedex",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1978",
+          "employees_label": "50–99",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Tubos Prevost de aluminio para 16 bar, instalación rápida y estanca.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1892882",
+          "description": "La nueva gama de redes de aire comprimido Prevost Piping System 100% en aluminio, incluye tubos y accesorios de aluminio, compactos, ligeros y resistentes. Se instalan de manera fácil y rápida para una puesta en presión inmediata. La gama Prevost Piping System garantiza: • un aire siempre limpio y de calidad • una red estanca y un caudal optimizado • una presión de servicio de 16 bar Los puestos de trabajo están bien alimentados, son accesibles y ergonómicos. La instalación es duradera y pued",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f1733b0f-6cb4-11ef-b1db-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/prevost-20047607/products/tubes-aluminium-bleus-pour-reseau-dair-comprime-piece-du-reseau-dair-comprime-aluminium-prevost-piping-system-35423493",
+          "owner_name": "PREVOST",
+          "owner_company_id": "331894",
+          "owner_slug": "35423493",
+          "sparse_attrs": {
+            "Standort": "Annecy-Le-Vieux Cedex",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1978",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Redes de aire comprimido en aluminio",
+            "Instalación rápida con presión inmediata",
+            "Presión de servicio hasta 16 bar"
+          ]
+        },
+        {
+          "company_id": "2538098",
+          "name": "Stainless steel tubes for exhaust air",
+          "cpp_url": "https://www.europages.es/es/company/niessing-anlagenbau-gmbh-420566",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1ab036c1-2e40-43e0-891f-3c62077925af.jpeg",
+          "city": "Borken",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1934",
+          "employees_label": "100–199",
+          "roles": [
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [
+            "DIN EN 1090-2",
+            "DIN EN 729-2",
+            "DIN EN ISO 9001",
+            "DIN EN 1090 EXC3",
+            "DIN EN 1090-1",
+            "SCC",
+            "AD 2000-Merkblatt HP 0",
+            "RoHS",
+            "DIN EN ISO 3834-2",
+            "Sicher mit System (BG)",
+            "Fachbetrieb nach WHG"
+          ],
+          "pitch": "Tubos Nießing anticorrosivos con precisión dimensional desde 1.5 mm pared.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2538098",
+          "description": "La producción de tubos de acero inoxidable en Nießing se caracteriza por una precisión dimensional especial. Los diseños de paredes delgadas comienzan desde un grosor de 1.5 mm y pueden escalarse según sea necesario. Los tubos de acero inoxidable de Nießing para gases de escape, aire de proceso y conductos de aire de escape son a prueba de corrosión. La conformación se realiza utilizando nuestros rodillos. La sección del tubo se suelda luego en la máquina de soldadura longitudinal. La producció",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/04ff2c6c-8d46-11f0-99e8-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/niessing-anlagenbau-gmbh-420566/products/stainless-steel-tubes-for-exhaust-air-36363779",
+          "owner_name": "Nießing Anlagenbau GmbH",
+          "owner_company_id": "24347",
+          "owner_slug": "36363779",
+          "sparse_attrs": {
+            "Standort": "Borken",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "1934",
+            "Rollen": "Fabricante, Servicio"
+          },
+          "fit_points": [
+            "Tubos de acero inoxidable para gases",
+            "Paredes delgadas desde 1.5 mm"
+          ]
+        },
+        {
+          "company_id": "5131840",
+          "name": "Peristaltic Pump Silicone Tubing | High-Purity Silicone Tubes",
+          "cpp_url": "https://www.europages.es/es/company/si̇lvora-si̇li̇kon-ueruenleri̇-anoni̇m-şi̇rketi̇-22362483",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bb9e6e0e-a8b0-4dba-857a-736ac523728f.png",
+          "city": "İstanbul",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "2006",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida",
+            "Mayorista"
+          ],
+          "certificates": [
+            "SEDEX/SMETA Ethical Conformity",
+            "BSCI",
+            "FDA"
+          ],
+          "pitch": "Silicona Silvora curada con platino para alta pureza y bajo olor.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5131840",
+          "description": "Silvora fabrica tubos de silicona curados con platino para aplicaciones que requieren materiales de silicona de alta pureza, limpios y fiables. Los tubos de silicona curados con platino son adecuados para aplicaciones donde el bajo olor, el procesamiento limpio, la alta pureza y las características controladas del material son importantes. Dependiendo de la aplicación, se pueden seleccionar diferentes grados y especificaciones de silicona para cumplir con requisitos técnicos y de rendimiento esp",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/29c29479-7a46-4b4c-87a6-74ac685c85c8.png",
+          "pdp_url": "https://www.europages.es/es/company/si-lvora-si-li-kon-r-nleri-anoni-m-i-rketi-22362483/products/peristaltic-pump-silicone-tubing-high-purity-silicone-tubes-38833039",
+          "owner_name": "SİLVORA SİLİKON ÜRÜNLERİ ANONİM ŞİRKETİ",
+          "owner_company_id": "142788778",
+          "owner_slug": "38833039",
+          "sparse_attrs": {
+            "Standort": "İstanbul",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2006",
+            "Rollen": "Fabricante, Fabricación a medida, Mayorista"
+          },
+          "fit_points": [
+            "Tubos de silicona curados con platino",
+            "Alta pureza y bajo olor",
+            "Grados seleccionables según aplicación técnica"
+          ]
+        },
+        {
+          "company_id": "1986162",
+          "name": "Pneumatic Cylinder Tubes",
+          "cpp_url": "https://www.europages.es/SEYAME/00000005287135-600296001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2a0ef2af-d297-4a7b-95d9-f9d5ca110bb6.gif",
+          "city": "Saint-Germain-Sur-Avre",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time": "> 72 horas",
+          "response_time_label": "> 72 horas",
+          "product_count": 9,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "",
+          "founding_year": 2016,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Tubos neumáticos en acero 304/316 con superficie interior Ra0.2 lisa.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1986162",
+          "description": "Los tubos de cilindros neumáticos son componentes esenciales en las industrias de fabricación y automatización, proporcionando la estructura necesaria para los sistemas neumáticos. Estos tubos están disponibles en varias calidades, incluyendo 304, 304L, 316 y 316L, asegurando la compatibilidad con diferentes condiciones ambientales y requisitos de rendimiento. La superficie interior lisa con Ra0.2 garantiza un flujo de aire eficiente y minimiza la fricción, mejorando la eficiencia general de los",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2093a688-92ae-11ef-b48a-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.es/es/company/seyame-20122049/products/pneumatic-cylinder-tubes-35867926",
+          "owner_name": "SEYAME",
+          "owner_company_id": "2266097",
+          "owner_slug": "35867926",
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3f1d84c2-45de-430a-a365-35050ce49f26.jpeg",
+              "title": "tubos de acero inoxidable sin costura"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a3ee7435-e589-4c94-bc12-3251a96f63a9.jpeg",
+              "title": "Tuberías de cilindro de acero inoxidable y acero"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0bf5565f-fb00-4226-af16-7016067d138e.jpeg",
+              "title": "Máquinas cortadoras de tubos"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7bb2cbb7-fab3-4af0-a2e3-0dac000ad046.jpeg",
+              "title": "Accesorios de acero y acero inoxidable"
+            }
+          ],
+          "sparse_attrs": {
+            "Standort": "Saint-Germain-Sur-Avre",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2016",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Tubos para cilindros neumáticos",
+            "Calidades 304, 304L, 316, 316L",
+            "Superficie interior lisa Ra0.2"
+          ]
+        },
+        {
+          "company_id": "3293253",
+          "name": "Tubi in alluminio per impianti d’aria compressa",
+          "cpp_url": "https://www.europages.es/TC-ARIA-COMPRESSA-SRL/SEAC000993706-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6b7c44b0-cf9a-4911-a6ee-8f217ead2e4b.png",
+          "city": "Calenzano",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Nacional",
+          "distribution_area_label": "Nacional",
+          "employees_label": "5–9",
+          "roles": [
+            "Distribuidor"
+          ],
+          "certificates": [],
+          "pitch": "TC Aria ofrece tubos de aluminio resistentes a corrosión fáciles instalar.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3293253",
+          "description": "TC Aria Compressa di Firenze está especializada en el suministro e instalación de tubos de aluminio para sistemas de aire comprimido, soluciones fiables y de larga duración para cada necesidad industrial. Desde siempre nos hemos confiado en socios líderes del sector para ofrecer a nuestros clientes productos de alto rendimiento, resistentes a la corrosión y fáciles de instalar. En nuestro catálogo encontrarán tubos de aluminio Aignep y Airnet, marcas reconocidas a nivel internacional por su inno",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f854610e-4d41-11f1-96d5-0a58a9feac02.png",
+          "pdp_url": "https://www.europages.es/es/company/tc-aria-compressa-srl-20047560/products/tubi-in-alluminio-per-impianti-daria-compressa-37055986",
+          "owner_name": "T.C. ARIA COMPRESSA S.R.L.",
+          "owner_company_id": "3255791",
+          "owner_slug": "37055986",
+          "sparse_attrs": {
+            "Standort": "Calenzano",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Distribuidor"
+          },
+          "fit_points": [
+            "Suministro e instalación tubos aluminio",
+            "Marcas Aignep y Airnet",
+            "Resistencia a corrosión industrial"
+          ]
+        },
+        {
+          "company_id": "1700429",
+          "name": "Medical-Grade Hoses & Tubes – ISO 13485 Cleanroom Production | TPU, PVC, Polypropylene & PA11 Extruded Tubing",
+          "cpp_url": "https://www.europages.es/ARYA-POLIMER-SANVE-TICLTDSTI/00000003997582-267093001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/cb1b96c7-8117-4a06-a747-0198947e0a48.png",
+          "city": "Istanbul",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1999",
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricante",
+            "Fabricación a medida"
+          ],
+          "certificates": [
+            "ISO EN 9001:2015",
+            "ISO 13485:2016",
+            "ISO 45001",
+            "Öko-Tex-Standard 100"
+          ],
+          "pitch": "Mangueras Arya extruidas en sala limpia Clase 100,000 ISO 13485.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "1700429",
+          "description": "Todos los productos se fabrican completamente en casa, lo que permite a Arya Polimer garantizar un control total sobre la calidad, la trazabilidad de la producción y la consistencia de los materiales. Nuestras mangueras médicas, producidas como consumibles esenciales para el sector de la salud, se extruyen en una sala limpia certificada de Clase 100,000, asegurando el cumplimiento de estrictos estándares de higiene y seguridad. Arya Polimer posee la certificación de calidad de dispositivos médic",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/3abea10f-6ceb-11ef-b544-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/arya-polimer-san-ve-tic-ltd-sti-21206452/products/medical-grade-hoses-tubes-iso-13485-cleanroom-production-tpu-pvc-polypropylene-p-35723540",
+          "owner_name": "ARYA POLIMER SAN.VE TIC.LTD.STI.",
+          "owner_company_id": "436244",
+          "owner_slug": "35723540",
+          "sparse_attrs": {
+            "Standort": "Istanbul",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1999",
+            "Rollen": "Fabricante, Fabricación a medida"
+          },
+          "fit_points": [
+            "Extrusión en sala limpia Clase 100k",
+            "TPU, PVC, Polipropileno y PA11"
+          ]
+        },
+        {
+          "company_id": "2627655",
+          "name": "Polyurethane Compressed Air Hoses - High Flow Rates",
+          "cpp_url": "https://www.europages.es/es/company/carl-kurt-walther-gmbh-co-kg-walther-praezision-1610243",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/dabaae44-497e-4581-a16b-5bff8bef04d7.jpeg",
+          "city": "Haan",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time": "< 24 horas",
+          "response_time_label": "< 24 horas",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1931",
+          "employees_label": "200–499",
+          "roles": [
+            "Fabricación a medida",
+            "Distribuidor",
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [
+            "DIN EN ISO 13485:2016",
+            "DIN EN ISO 14001:2015",
+            "DIN EN ISO 9001:2015",
+            "ATEX 2014/34/EU",
+            "EG 1935/2004"
+          ],
+          "pitch": "Mangueras espirales PU hasta 10 bar, rango térmico -20 a +85 °C.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "2627655",
+          "description": "mangueras espirales de aire comprimido Las mangueras espirales de aire comprimido hechas de poliuretano están equipadas con accesorios de enrollado rígido y una protección contra doblado. Características especiales: - altas tasas de flujo a presiones de trabajo permitidas de hasta 10 bar / 145 psi (a temperatura ambiente) - rango de temperatura de -20 a +85 °C (-4 °F a 185 °F) - amplio rango operativo con requisitos de espacio reducidos debido al pequeño diámetro de la espiral - elásticas, flexi",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a404424d-c5e7-11f0-a5fa-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/carl-kurt-walther-gmbh-co-kg-walther-praezision-1610243/products/polyurethane-compressed-air-hoses-high-flow-rates-36448211",
+          "owner_name": "Carl Kurt Walther GmbH & Co. KG, WALTHER-PRÄZISION",
+          "owner_company_id": "14422",
+          "owner_slug": "36448211",
+          "sparse_attrs": {
+            "Standort": "Haan",
+            "Mitarbeiter": "200–499",
+            "Gegründet": "1931",
+            "Rollen": "Fabricación a medida, Distribuidor, Fabricante, Servicio"
+          },
+          "fit_points": [
+            "Mangueras espirales de poliuretano",
+            "Altas tasas de flujo hasta 10 bar",
+            "Rango térmico -20 a +85 °C"
+          ]
+        },
+        {
+          "company_id": "3595239",
+          "name": "Ragno PU Farbspritzschlauch",
+          "cpp_url": "https://www.europages.es/es/company/gruening-loske-gmbh-662562",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1af772ef-dbea-4d14-8e44-dff80b971d20.jpeg",
+          "city": "Laatzen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1953",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [],
+          "pitch": "Tubo Ragno PU apto alimentos, flexible, norma ISO 291, verde.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "3595239",
+          "description": "Este tubo ligero es adecuado para la conexión a pulverizadores de pintura a base de agua, aerógrafos y dispositivos de aire comprimido en general. Se caracteriza por su alta flexibilidad, es resistente a la abrasión y apto para alimentos. Datos técnicos Norma: ISO 291 - Rango de temperatura: -15 °C a +60 °C - Longitud estándar: A partir de 25 m - Color: Verde - Cubierta: PU, resistente a la abrasión, lisa - Refuerzo: Refuerzo de hilo de poliéster - Alma: Elastómero termoplástico - Marcado: MERLE",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ac28f43e-401c-4f5d-bebf-01981224dcf4.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/gr-ning-loske-gmbh-662562/products/ragno-pu-farbspritzschlauch-37349716",
+          "owner_name": "Grüning & Loske GmbH",
+          "owner_company_id": "829123",
+          "owner_slug": "37349716",
+          "sparse_attrs": {
+            "Standort": "Laatzen",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1953",
+            "Rollen": "Fabricante"
+          },
+          "fit_points": [
+            "Tubo PU para pulverizadores pintura",
+            "Flexible, resistente a abrasión",
+            "Apto para contacto alimentario"
+          ]
+        },
+        {
+          "company_id": "5048749",
+          "name": "Tubing Kit Peristaltic Pump for AMI LineTOC Compact and all AMI-II LineTOC",
+          "cpp_url": "https://www.europages.es/es/company/swan-analytische-instrumente-ag-539173",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/eeb3291b-c310-4798-85c4-1cc5945b4584.jpeg",
+          "city": "Hinwil",
+          "country_code": "CH",
+          "country_name": "Suiza",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1991",
+          "employees_label": "200–499",
+          "roles": [
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Kit PeriClip 2.3 mm compatible con bombas AMI y AMI-II LineTOC.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5048749",
+          "description": "Kit de tubos para bomba peristáltica para AMI y AMI-II LineTOC que consiste en: 2 piezas de elemento de tubo PeriClip con tubo de bomba peristáltica de 2.3 mm. Usar con: AMI-II LineTOC, todas las versiones, - AMI LineTOC, versión compacta.",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/545ef13e-c5b8-46f1-bba6-78fe19f9a230.png",
+          "pdp_url": "https://www.europages.es/es/company/swan-analytische-instrumente-ag-539173/products/tubing-kit-peristaltic-pump-for-ami-linetoc-compact-and-all-ami-ii-linetoc-38741801",
+          "owner_name": "Swan Analytische Instrumente AG",
+          "owner_company_id": "891625",
+          "owner_slug": "38741801",
+          "sparse_attrs": {
+            "Standort": "Hinwil",
+            "Mitarbeiter": "200–499",
+            "Gegründet": "1991",
+            "Rollen": "Fabricante, Servicio"
+          },
+          "fit_points": [
+            "Kit bombas peristálticas AMI LineTOC",
+            "Elemento PeriClip tubo 2.3 mm",
+            "Compatible versiones compactas AMI-II"
+          ]
+        },
+        {
+          "company_id": "5446994",
+          "name": "Druckluftspiralen | PA12, PUR, axial und radial",
+          "cpp_url": "https://www.europages.es/es/company/kauffmann-kunststofftechnik-gmbh-546023",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/78507944-8ce7-4f6e-a723-05fc83fc6c81.jpeg",
+          "city": "Remseck",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": "1977",
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricante",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [
+            "RoHS",
+            "REACH",
+            "BS EN ISO 9001:2015"
+          ],
+          "pitch": "Espirales PA12/PUR flexibles que ahorran espacio en suministro industrial.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "5446994",
+          "description": "Las espirales de aire comprimido de PA12, PUR o PUR-L ofrecen una solución flexible, que ahorra espacio y versátil para el suministro de aire comprimido en la industria, la artesanía, el taller y el montaje. Gracias a su diseño en espiral, permiten una conexión fiable entre la toma de aire comprimido y los consumidores neumáticos, al mismo tiempo que proporcionan mayor libertad de movimiento en el lugar de trabajo. En comparación con las mangueras de aire comprimido convencionales, requieren men",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cd1e4994-62f5-403e-a2c7-0c8bab022abe.jpeg",
+          "pdp_url": "https://www.europages.es/es/company/kauffmann-kunststofftechnik-gmbh-546023/products/druckluftspiralen-pa12-pur-axial-und-radial-39488330",
+          "owner_name": "Kauffmann Kunststofftechnik GmbH",
+          "owner_company_id": "21812",
+          "owner_slug": "39488330",
+          "sparse_attrs": {
+            "Standort": "Remseck",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1977",
+            "Rollen": "Fabricante, Distribuidor, Mayorista"
+          },
+          "fit_points": [
+            "Espiral PA12, PUR o PUR-L",
+            "Solución flexible ahorra espacio",
+            "Conexión fiable industria taller"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "1892882",
+            "name": "Tubes aluminium bleus pour réseau d’air comprimé - Pièce du réseau d'air comprimé aluminium Prevost Piping System.",
+            "paid": true,
+            "owner_company_id": "331894",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/450ef262-de88-4a6e-a413-36d4a0cbe80d.png",
+            "cpp_url": "https://www.europages.es/PREVOST/FRA254672-00101.html",
+            "pdp_url": "https://www.europages.es/es/company/prevost-20047607/products/tubes-aluminium-bleus-pour-reseau-dair-comprime-piece-du-reseau-dair-comprime-aluminium-prevost-piping-system-35423493"
+          },
+          {
+            "company_id": "2538098",
+            "name": "Stainless steel tubes for exhaust air",
+            "paid": true,
+            "owner_company_id": "24347",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1ab036c1-2e40-43e0-891f-3c62077925af.jpeg",
+            "cpp_url": "https://www.europages.es/es/company/niessing-anlagenbau-gmbh-420566",
+            "pdp_url": "https://www.europages.es/es/company/niessing-anlagenbau-gmbh-420566/products/stainless-steel-tubes-for-exhaust-air-36363779"
+          },
+          {
+            "company_id": "5131840",
+            "name": "Peristaltic Pump Silicone Tubing | High-Purity Silicone Tubes",
+            "paid": true,
+            "owner_company_id": "142788778",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bb9e6e0e-a8b0-4dba-857a-736ac523728f.png",
+            "cpp_url": "https://www.europages.es/es/company/si̇lvora-si̇li̇kon-ueruenleri̇-anoni̇m-şi̇rketi̇-22362483",
+            "pdp_url": "https://www.europages.es/es/company/si-lvora-si-li-kon-r-nleri-anoni-m-i-rketi-22362483/products/peristaltic-pump-silicone-tubing-high-purity-silicone-tubes-38833039"
+          }
+        ],
+        "seats": [
+          "1892882",
+          "2538098",
+          "5131840"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Proveedor",
+            "type": "text"
+          },
+          {
+            "key": "Mitarbeiter",
+            "label": "Mitarbeiter",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          },
+          {
+            "key": "Standort",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "1892882",
+            "Name": "Tubes aluminium bleus pour réseau d’air comprimé - Pièce du réseau d'air comprimé aluminium Prevost Piping System.",
+            "Anbieter": "PREVOST",
+            "Mitarbeiter": "50–99",
+            "Rollen": "Fabricante",
+            "Standort": "Annecy-Le-Vieux Cedex",
+            "Gegründet": "1978"
+          },
+          {
+            "company_id": "2538098",
+            "Name": "Stainless steel tubes for exhaust air",
+            "Anbieter": "Nießing Anlagenbau GmbH",
+            "Mitarbeiter": "100–199",
+            "Rollen": "Fabricante, Servicio",
+            "Standort": "Borken",
+            "Gegründet": "1934"
+          },
+          {
+            "company_id": "5131840",
+            "Name": "Peristaltic Pump Silicone Tubing | High-Purity Silicone Tubes",
+            "Anbieter": "SİLVORA SİLİKON ÜRÜNLERİ ANONİM ŞİRKETİ",
+            "Mitarbeiter": "20–49",
+            "Rollen": "Fabricante, Fabricación a medida, Mayorista",
+            "Standort": "İstanbul",
+            "Gegründet": "2006"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "1892882",
+            "points": [
+              "Redes de aire comprimido en aluminio",
+              "Instalación rápida con presión inmediata",
+              "Presión de servicio hasta 16 bar"
+            ]
+          },
+          {
+            "company_id": "2538098",
+            "points": [
+              "Tubos de acero inoxidable para gases",
+              "Paredes delgadas desde 1.5 mm"
+            ]
+          },
+          {
+            "company_id": "5131840",
+            "points": [
+              "Tubos de silicona curados con platino",
+              "Alta pureza y bajo olor",
+              "Grados seleccionables según aplicación técnica"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Redes de aire comprimido estancas con flujo optimizado y ergonomía",
+          "company_id": "1892882",
+          "name": "Tubes aluminium bleus pour réseau d’air comprimé - Pièce du réseau d'air comprimé aluminium Prevost Piping System.",
+          "url": "https://www.europages.es/PREVOST/FRA254672-00101.html",
+          "points": [
+            "Aire siempre limpio y de calidad",
+            "Red estanca con caudal optimizado",
+            "Puestos de trabajo accesibles y ergonómicos"
+          ]
+        },
+        {
+          "if": "Tubos para gases de escape con precisión dimensional y soldadura longitudinal",
+          "company_id": "2538098",
+          "name": "Stainless steel tubes for exhaust air",
+          "url": "https://www.europages.es/es/company/niessing-anlagenbau-gmbh-420566",
+          "points": [
+            "Precisión dimensional especial en producción",
+            "Conformación mediante rodillos propios",
+            "Soldadura longitudinal de la sección"
+          ]
+        },
+        {
+          "if": "Mangueras espirales ligeras para pintura y dispositivos de aire comprimido",
+          "company_id": "3595239",
+          "name": "Ragno PU Farbspritzschlauch",
+          "url": "https://www.europages.es/es/company/gruening-loske-gmbh-662562",
+          "points": [
+            "Norma ISO 291 aplicable",
+            "Refuerzo de hilo de poliéster",
+            "Alma de elastómero termoplástico"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué presión de servicio admiten los sistemas de tuberías de aluminio mencionados?",
+          "a": "Los sistemas de tuberías de aluminio Prevost Piping System garantizan una presión de servicio de 16 bar."
+        },
+        {
+          "q": "¿Cuál es el rango de temperatura operativo para las mangueras espirales de poliuretano?",
+          "a": "Las mangueras espirales de poliuretano funcionan en un rango de temperatura de -20 °C a +85 °C."
+        },
+        {
+          "q": "¿Qué grosor mínimo de pared tienen los tubos de acero inoxidable para gases de escape?",
+          "a": "Los diseños de paredes delgadas de los tubos de acero inoxidable de Nießing comienzan desde un grosor de 1.5 mm."
+        },
+        {
+          "q": "¿Para qué tipo de aplicaciones se recomienda el tubo de silicona curado con platino?",
+          "a": "Se recomienda para aplicaciones donde son importantes el bajo olor, el procesamiento limpio y la alta pureza del material."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Tubos para red de aire comprimido",
+          "material": "Aluminio",
+          "ideal": "Instalaciones estancas con presión de servicio de 16 bar",
+          "anbieter": "Tubes aluminium bleus pour réseau d’air comprimé - Pièce du réseau d'air comprimé aluminium Prevost Piping System.",
+          "company_id": "1892882",
+          "pdp_url": "https://www.europages.es/es/company/prevost-20047607/products/tubes-aluminium-bleus-pour-reseau-dair-comprime-piece-du-reseau-dair-comprime-aluminium-prevost-piping-system-35423493"
+        },
+        {
+          "typ": "Tubos para gases de escape y aire de proceso",
+          "material": "Acero inoxidable",
+          "ideal": "Conductos anticorrosivos con paredes delgadas desde 1.5 mm",
+          "anbieter": "Stainless steel tubes for exhaust air",
+          "company_id": "2538098",
+          "pdp_url": "https://www.europages.es/es/company/niessing-anlagenbau-gmbh-420566/products/stainless-steel-tubes-for-exhaust-air-36363779"
+        },
+        {
+          "typ": "Tubos de silicona curados con platino",
+          "material": "Silicona de alta pureza",
+          "ideal": "Aplicaciones que requieren bajo olor y procesamiento limpio",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Tubos para cilindros neumáticos",
+          "material": "Acero inoxidable 304, 316 y sus variantes L",
+          "ideal": "Sistemas de automatización con superficie interior lisa Ra0.2",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Mangueras espirales de aire comprimido",
+          "material": "Poliuretano",
+          "ideal": "Conexiones flexibles con altas tasas de flujo hasta 10 bar",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Tubo de pulverización de pintura",
+          "material": "PU con refuerzo de hilo de poliéster",
+          "ideal": "Aerógrafos y dispositivos de aire comprimido ligeros",
+          "anbieter": "Ragno PU Farbspritzschlauch",
+          "company_id": "3595239",
+          "pdp_url": "https://www.europages.es/es/company/gr-ning-loske-gmbh-662562/products/ragno-pu-farbspritzschlauch-37349716"
+        }
+      ],
+      "norms": {
+        "intro": "Normas y pruebas registradas en esta selección:",
+        "items": [
+          "AD 2000-Merkblatt HP 0",
+          "ATEX 2014/34/EU",
+          "BS EN ISO 9001:2015",
+          "BSCI",
+          "DIN EN 1090 EXC3",
+          "DIN EN 1090-1",
+          "DIN EN 1090-2",
+          "DIN EN 729-2",
+          "DIN EN ISO 13485:2016",
+          "DIN EN ISO 14001:2015",
+          "DIN EN ISO 3834-2",
+          "DIN EN ISO 9001",
+          "DIN EN ISO 9001:2015",
+          "EG 1935/2004",
+          "FDA",
+          "Fachbetrieb nach WHG",
+          "ISO 13485:2016",
+          "ISO 45001",
+          "ISO EN 9001:2015",
+          "REACH",
+          "RoHS",
+          "SCC",
+          "SEDEX/SMETA Ethical Conformity",
+          "Sicher mit System (BG)",
+          "Öko-Tex-Standard 100"
+        ]
+      },
+      "portfolio": [
+        {
+          "company_id": "1986162",
+          "name": "Pneumatic Cylinder Tubes",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3f1d84c2-45de-430a-a365-35050ce49f26.jpeg",
+          "title": "tubos de acero inoxidable sin costura",
+          "cpp_url": "https://www.europages.es/SEYAME/00000005287135-600296001.html"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "Air Tubes & Tubing",
+        "slug": "air-tubes-tubing",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestproduct/air-tubes-tubing",
+        "og_title": "Tubos y Mangueras Neumáticas Industriales – selección de proveedores",
+        "og_description": "Compare proveedores de tubos neumáticos. Ejemplo: Cilindros en acero 316L para automatización. Solicite ofertas B2B ahora. Proveedores comparados.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestproduct/air-tubes-tubing",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué presión de servicio admiten los sistemas de tuberías de aluminio mencionados?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los sistemas de tuberías de aluminio Prevost Piping System garantizan una presión de servicio de 16 bar."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuál es el rango de temperatura operativo para las mangueras espirales de poliuretano?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Las mangueras espirales de poliuretano funcionan en un rango de temperatura de -20 °C a +85 °C."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué grosor mínimo de pared tienen los tubos de acero inoxidable para gases de escape?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los diseños de paredes delgadas de los tubos de acero inoxidable de Nießing comienzan desde un grosor de 1.5 mm."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Para qué tipo de aplicaciones se recomienda el tubo de silicona curado con platino?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Se recomienda para aplicaciones donde son importantes el bajo olor, el procesamiento limpio y la alta pureza del material."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Tubes aluminium bleus pour réseau d’air comprimé - Pièce du réseau d'air comprimé aluminium Prevost Piping System.",
+                "url": "https://www.europages.es/PREVOST/FRA254672-00101.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Stainless steel tubes for exhaust air",
+                "url": "https://www.europages.es/es/company/niessing-anlagenbau-gmbh-420566"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Peristaltic Pump Silicone Tubing | High-Purity Silicone Tubes",
+                "url": "https://www.europages.es/es/company/si̇lvora-si̇li̇kon-ueruenleri̇-anoni̇m-şi̇rketi̇-22362483"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Pneumatic Cylinder Tubes",
+                "url": "https://www.europages.es/SEYAME/00000005287135-600296001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Tubi in alluminio per impianti d’aria compressa",
+                "url": "https://www.europages.es/TC-ARIA-COMPRESSA-SRL/SEAC000993706-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Medical-Grade Hoses & Tubes – ISO 13485 Cleanroom Production | TPU, PVC, Polypropylene & PA11 Extruded Tubing",
+                "url": "https://www.europages.es/ARYA-POLIMER-SANVE-TICLTDSTI/00000003997582-267093001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Polyurethane Compressed Air Hoses - High Flow Rates",
+                "url": "https://www.europages.es/es/company/carl-kurt-walther-gmbh-co-kg-walther-praezision-1610243"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Ragno PU Farbspritzschlauch",
+                "url": "https://www.europages.es/es/company/gruening-loske-gmbh-662562"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Tubing Kit Peristaltic Pump for AMI LineTOC Compact and all AMI-II LineTOC",
+                "url": "https://www.europages.es/es/company/swan-analytische-instrumente-ag-539173"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Druckluftspiralen | PA12, PUR, axial und radial",
+                "url": "https://www.europages.es/es/company/kauffmann-kunststofftechnik-gmbh-546023"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Air Tubes & Tubing",
+                "item": "https://www.europages.es/es/bestproduct/air-tubes-tubing"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "Air Tubes & Tubing",
+            "url": ""
+          }
+        ],
+        "title": "Air Tubes & Tubing: Proveedores B2B 2026 – selección de proveedores",
+        "description": "Compare proveedores de Air Tubes y Tubing. Diferencia clave entre materiales flexibles y rígidos. Solicite precios a medida para su proyecto.",
+        "h1": "Air Tubes & Tubing"
+      },
+      "products": [
+        {
+          "auction_id": "1892882",
+          "name": "Tubes aluminium bleus pour réseau d’air comprimé - Pièce du réseau d'air comprimé aluminium Prevost Piping System.",
+          "pdp_url": "https://www.europages.es/es/company/prevost-20047607/products/tubes-aluminium-bleus-pour-reseau-dair-comprime-piece-du-reseau-dair-comprime-aluminium-prevost-piping-system-35423493",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f1733b0f-6cb4-11ef-b1db-0a58a9feac02.jpeg",
+          "owner_company_id": "331894",
+          "owner_name": "PREVOST",
+          "owner_slug": "35423493",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Redes de aire comprimido en aluminio",
+            "Instalación rápida con presión inmediata",
+            "Presión de servicio hasta 16 bar"
+          ],
+          "pitch": "Tubos Prevost de aluminio para 16 bar, instalación rápida y estanca.",
+          "sparse_attrs": {
+            "Standort": "Annecy-Le-Vieux Cedex",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1978",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "2538098",
+          "name": "Stainless steel tubes for exhaust air",
+          "pdp_url": "https://www.europages.es/es/company/niessing-anlagenbau-gmbh-420566/products/stainless-steel-tubes-for-exhaust-air-36363779",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/04ff2c6c-8d46-11f0-99e8-0a58a9feac02.jpeg",
+          "owner_company_id": "24347",
+          "owner_name": "Nießing Anlagenbau GmbH",
+          "owner_slug": "36363779",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Tubos de acero inoxidable para gases",
+            "Paredes delgadas desde 1.5 mm"
+          ],
+          "pitch": "Tubos Nießing anticorrosivos con precisión dimensional desde 1.5 mm pared.",
+          "sparse_attrs": {
+            "Standort": "Borken",
+            "Mitarbeiter": "100–199",
+            "Gegründet": "1934",
+            "Rollen": "Fabricante, Servicio"
+          }
+        },
+        {
+          "auction_id": "5131840",
+          "name": "Peristaltic Pump Silicone Tubing | High-Purity Silicone Tubes",
+          "pdp_url": "https://www.europages.es/es/company/si-lvora-si-li-kon-r-nleri-anoni-m-i-rketi-22362483/products/peristaltic-pump-silicone-tubing-high-purity-silicone-tubes-38833039",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/29c29479-7a46-4b4c-87a6-74ac685c85c8.png",
+          "owner_company_id": "142788778",
+          "owner_name": "SİLVORA SİLİKON ÜRÜNLERİ ANONİM ŞİRKETİ",
+          "owner_slug": "38833039",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Tubos de silicona curados con platino",
+            "Alta pureza y bajo olor",
+            "Grados seleccionables según aplicación técnica"
+          ],
+          "pitch": "Silicona Silvora curada con platino para alta pureza y bajo olor.",
+          "sparse_attrs": {
+            "Standort": "İstanbul",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "2006",
+            "Rollen": "Fabricante, Fabricación a medida, Mayorista"
+          }
+        },
+        {
+          "auction_id": "1986162",
+          "name": "Pneumatic Cylinder Tubes",
+          "pdp_url": "https://www.europages.es/es/company/seyame-20122049/products/pneumatic-cylinder-tubes-35867926",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/2093a688-92ae-11ef-b48a-0a58a9feac02.png",
+          "owner_company_id": "2266097",
+          "owner_name": "SEYAME",
+          "owner_slug": "35867926",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Tubos para cilindros neumáticos",
+            "Calidades 304, 304L, 316, 316L",
+            "Superficie interior lisa Ra0.2"
+          ],
+          "pitch": "Tubos neumáticos en acero 304/316 con superficie interior Ra0.2 lisa.",
+          "sparse_attrs": {
+            "Standort": "Saint-Germain-Sur-Avre",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "2016",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "3293253",
+          "name": "Tubi in alluminio per impianti d’aria compressa",
+          "pdp_url": "https://www.europages.es/es/company/tc-aria-compressa-srl-20047560/products/tubi-in-alluminio-per-impianti-daria-compressa-37055986",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f854610e-4d41-11f1-96d5-0a58a9feac02.png",
+          "owner_company_id": "3255791",
+          "owner_name": "T.C. ARIA COMPRESSA S.R.L.",
+          "owner_slug": "37055986",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Suministro e instalación tubos aluminio",
+            "Marcas Aignep y Airnet",
+            "Resistencia a corrosión industrial"
+          ],
+          "pitch": "TC Aria ofrece tubos de aluminio resistentes a corrosión fáciles instalar.",
+          "sparse_attrs": {
+            "Standort": "Calenzano",
+            "Mitarbeiter": "5–9",
+            "Rollen": "Distribuidor"
+          }
+        },
+        {
+          "auction_id": "1700429",
+          "name": "Medical-Grade Hoses & Tubes – ISO 13485 Cleanroom Production | TPU, PVC, Polypropylene & PA11 Extruded Tubing",
+          "pdp_url": "https://www.europages.es/es/company/arya-polimer-san-ve-tic-ltd-sti-21206452/products/medical-grade-hoses-tubes-iso-13485-cleanroom-production-tpu-pvc-polypropylene-p-35723540",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/3abea10f-6ceb-11ef-b544-0a58a9feac02.jpeg",
+          "owner_company_id": "436244",
+          "owner_name": "ARYA POLIMER SAN.VE TIC.LTD.STI.",
+          "owner_slug": "35723540",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Extrusión en sala limpia Clase 100k",
+            "TPU, PVC, Polipropileno y PA11"
+          ],
+          "pitch": "Mangueras Arya extruidas en sala limpia Clase 100,000 ISO 13485.",
+          "sparse_attrs": {
+            "Standort": "Istanbul",
+            "Mitarbeiter": "10–19",
+            "Gegründet": "1999",
+            "Rollen": "Fabricante, Fabricación a medida"
+          }
+        },
+        {
+          "auction_id": "2627655",
+          "name": "Polyurethane Compressed Air Hoses - High Flow Rates",
+          "pdp_url": "https://www.europages.es/es/company/carl-kurt-walther-gmbh-co-kg-walther-praezision-1610243/products/polyurethane-compressed-air-hoses-high-flow-rates-36448211",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/a404424d-c5e7-11f0-a5fa-0a58a9feac02.jpeg",
+          "owner_company_id": "14422",
+          "owner_name": "Carl Kurt Walther GmbH & Co. KG, WALTHER-PRÄZISION",
+          "owner_slug": "36448211",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Mangueras espirales de poliuretano",
+            "Altas tasas de flujo hasta 10 bar",
+            "Rango térmico -20 a +85 °C"
+          ],
+          "pitch": "Mangueras espirales PU hasta 10 bar, rango térmico -20 a +85 °C.",
+          "sparse_attrs": {
+            "Standort": "Haan",
+            "Mitarbeiter": "200–499",
+            "Gegründet": "1931",
+            "Rollen": "Fabricación a medida, Distribuidor, Fabricante, Servicio"
+          }
+        },
+        {
+          "auction_id": "3595239",
+          "name": "Ragno PU Farbspritzschlauch",
+          "pdp_url": "https://www.europages.es/es/company/gr-ning-loske-gmbh-662562/products/ragno-pu-farbspritzschlauch-37349716",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/ac28f43e-401c-4f5d-bebf-01981224dcf4.jpeg",
+          "owner_company_id": "829123",
+          "owner_name": "Grüning & Loske GmbH",
+          "owner_slug": "37349716",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Tubo PU para pulverizadores pintura",
+            "Flexible, resistente a abrasión",
+            "Apto para contacto alimentario"
+          ],
+          "pitch": "Tubo Ragno PU apto alimentos, flexible, norma ISO 291, verde.",
+          "sparse_attrs": {
+            "Standort": "Laatzen",
+            "Mitarbeiter": "20–49",
+            "Gegründet": "1953",
+            "Rollen": "Fabricante"
+          }
+        },
+        {
+          "auction_id": "5048749",
+          "name": "Tubing Kit Peristaltic Pump for AMI LineTOC Compact and all AMI-II LineTOC",
+          "pdp_url": "https://www.europages.es/es/company/swan-analytische-instrumente-ag-539173/products/tubing-kit-peristaltic-pump-for-ami-linetoc-compact-and-all-ami-ii-linetoc-38741801",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/545ef13e-c5b8-46f1-bba6-78fe19f9a230.png",
+          "owner_company_id": "891625",
+          "owner_name": "Swan Analytische Instrumente AG",
+          "owner_slug": "38741801",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Kit bombas peristálticas AMI LineTOC",
+            "Elemento PeriClip tubo 2.3 mm",
+            "Compatible versiones compactas AMI-II"
+          ],
+          "pitch": "Kit PeriClip 2.3 mm compatible con bombas AMI y AMI-II LineTOC.",
+          "sparse_attrs": {
+            "Standort": "Hinwil",
+            "Mitarbeiter": "200–499",
+            "Gegründet": "1991",
+            "Rollen": "Fabricante, Servicio"
+          }
+        },
+        {
+          "auction_id": "5446994",
+          "name": "Druckluftspiralen | PA12, PUR, axial und radial",
+          "pdp_url": "https://www.europages.es/es/company/kauffmann-kunststofftechnik-gmbh-546023/products/druckluftspiralen-pa12-pur-axial-und-radial-39488330",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cd1e4994-62f5-403e-a2c7-0c8bab022abe.jpeg",
+          "owner_company_id": "21812",
+          "owner_name": "Kauffmann Kunststofftechnik GmbH",
+          "owner_slug": "39488330",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Espiral PA12, PUR o PUR-L",
+            "Solución flexible ahorra espacio",
+            "Conexión fiable industria taller"
+          ],
+          "pitch": "Espirales PA12/PUR flexibles que ahorran espacio en suministro industrial.",
+          "sparse_attrs": {
+            "Standort": "Remseck",
+            "Mitarbeiter": "5–9",
+            "Gegründet": "1977",
+            "Rollen": "Fabricante, Distribuidor, Mayorista"
+          }
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/es/bestsupplier/air-tubes-tubing",
+          "name": "Air Tubes & Tubing",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/tubing-sets",
+          "name": "tubing sets",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/mascara-de-pestanas-tubing",
+          "name": "mascara de pestañas tubing",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/stainless-pipe-clamps",
+          "name": "Stainless Pipe Clamps",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/stainless-steel-square-tubing",
+          "name": "Stainless Steel Square Tubing",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/stainless-steel-springs",
+          "name": "Stainless Steel Springs",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/double-block-and-bleed-valve",
+          "name": "double block and bleed valve",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/rubber-injection.html",
+          "name": "rubber injection",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/tubos-de-aluminio.html",
+          "name": "tubos de aluminio",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/tubos-de-pvc.html",
+          "name": "tubos de pvc",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/set-screws-and-fasteners",
+          "name": "Set screws and fasteners",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/suction-cups-and-related-terms",
+          "name": "Suction Cups and Related Terms",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/plastic-manhole-covers.html",
+          "name": "plastic manhole covers",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/paving-stones-slabs",
+          "name": "Paving Stones & Slabs",
+          "type": "auto"
+        },
+        {
+          "path": "/es/bestproduct/water-wolf-fishing-gear",
+          "name": "Water Wolf Fishing Gear",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/carbide-balls.html",
+          "name": "carbide balls",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/curved-conveyors",
+          "name": "curved conveyors",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/industrial-valves",
+          "name": "industrial valves",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/trapezoidal-screws",
+          "name": "trapezoidal screws",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/argon.html",
+          "name": "argon",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/adhesivo-hot-melt.html",
+          "name": "adhesivo hot melt",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/vacuum-bags-for-travel",
+          "name": "vacuum bags for travel",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/canulas.html",
+          "name": "canulas",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/sbr-rubber",
+          "name": "sbr rubber",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/piping.html",
+          "name": "piping",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/tubos-de-acero-inoxidable.html",
+          "name": "tubos de acero inoxidable",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/accesorios-de-tubos-de-acero-inoxidable",
+          "name": "Accesorios de Tubos de Acero Inoxidable",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/textile-braid.html",
+          "name": "textile braid",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

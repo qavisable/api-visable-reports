@@ -1,0 +1,980 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 119,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:40 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestproduct",
+      "slug": "umzugskosten-und-steuerfragen",
+      "topic": "Umzugskosten und Steuerfragen",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Umzugszubehör wie Kartons und Folien von Zustellexpress schützt empfindliche Möbel zuverlässig vor Beschädigungen. Die Flügel & Sohn GmbH in Dresden bietet einen umfassenden Umzugsservice inklusive fachgerechter Möbelmontage und Halteverbotsregelung. Für steuerliche Aspekte unterstützen wir bei der Erstellung von Steuererklärungen für Privatpersonen, Freiberufler und mittelständische Unternehmen.",
+        "summary": "Die angebotenen Dienstleistungen decken sowohl die physische Durchführung von Umzügen als auch die damit verbundenen administrativen und steuerlichen Aufgaben ab. Im Bereich Logistik stehen professionelle Umzugsservices mit Möbelabbau und -aufbau sowie spezialisiertes Verpackungsmaterial zur Verfügung. Ergänzend bieten verschiedene Anbieter Unterstützung bei der Steuerberatung, insbesondere für die Absetzung von Modernisierungskosten oder die Erstellung von Jahresabschlüssen. Diese Kombination ermöglicht eine ganzheitliche Planung von Umzugsprojekten unter Berücksichtigung rechtlicher und finanzieller Rahmenbedingungen."
+      },
+      "entities": [
+        {
+          "company_id": "4847230",
+          "name": "Checkliste Tipps und Tricks Liegenschaftssteuern",
+          "cpp_url": "https://www.wlw.de/de/firma/weka-business-media-ag-1607777",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b98ffaf3-db40-4788-9ab8-e38f2ceac76a.gif",
+          "city": "Zürich",
+          "country_code": "CH",
+          "country_name": "Schweiz",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "1978",
+          "employees_label": "50–99",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller",
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "Checkliste Liegenschaftssteuern als PDF für CHF 30.00 verfügbar.",
+          "paid": true,
+          "src": "local",
+          "auction_id": "4847230",
+          "description": "pdf Checkliste Tipps und Tricks Liegenschaftssteuern CHF 30.00",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/9922099f-8bc7-4f9d-97e6-10a8e9a48b91.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/weka-business-media-ag-1607777/produkte/checkliste-tipps-und-tricks-liegenschaftssteuern-38579178",
+          "owner_name": "WEKA Business Media AG",
+          "owner_company_id": "3748687",
+          "owner_slug": "38579178",
+          "sparse_attrs": {
+            "Standort": "Zürich",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1978",
+            "Rollen": "Vertrieb/Händler, Hersteller, Dienstleister"
+          },
+          "fit_points": [
+            "Checkliste für Liegenschaftssteuern"
+          ]
+        },
+        {
+          "company_id": "1024976",
+          "name": "Kosten für ein Umzug, von oder nach Horgen",
+          "cpp_url": "https://www.wlw.de/de/firma/fankhauser-co-148136",
+          "logo_url": "",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Umzugskosten nach Horgen hängen von Inventar und Zugänglichkeit ab.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1024976",
+          "description": "Die Kosten für Ihren Umzug hängen von verschiedenen Faktoren ab. Dazu gehören unter anderem die Größe Ihrer Wohnung bzw. Ihres Inventars und die Zugän...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/6fc19b0c-ab11-11ee-929e-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/fankhauser-co-148136/produkte/kosten-fuer-ein-umzug-von-oder-nach-horgen-33466994",
+          "owner_name": "Fankhauser & Co",
+          "owner_company_id": "2891465",
+          "owner_slug": "fankhauser-co-148136",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Umzugskostenabhängig von Inventargröße",
+            "Service im Raum Horgen"
+          ]
+        },
+        {
+          "company_id": "1145560",
+          "name": "Steuererklärungen für Privatpersonen, Freiberufler und Inhaber mittelständischer Unternehmen.",
+          "cpp_url": "https://www.wlw.de/de/firma/steuerberatersozietaet-1072463",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c3c4f30f-efe8-48a7-ac8b-3c78a1723eef.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Professionelle Steuererklärungshilfe für Privatpersonen, Freiberufler und KMU-Inhaber.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1145560",
+          "description": "Wir bieten professionelle Unterstützung bei der Erstellung von Steuererklärungen für verschiedene Kundengruppen. Privatpersonen, Freiberufler und In...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cae80d87-53ae-11f1-b4ac-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/steuerberatersozietaet-1072463/produkte/steuererklaerungen-fuer-privatpersonen-freiberufler-und-inhaber-mittelstaendischer-unternehmen-35027029",
+          "owner_name": "Steuerberatersozietät",
+          "owner_company_id": "4576508",
+          "owner_slug": "steuerberatersozietaet-1072463",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Steuererklärungen für Privatpersonen",
+            "Beratung für Freiberufler und Mittelstand"
+          ]
+        },
+        {
+          "company_id": "6da89db7-475d-5eeb-ab68-fd4ef7550338",
+          "name": "Was kostet umziehen in Zürich? Kostenfaktoren beim Umzug",
+          "cpp_url": "https://www.wlw.de/de/firma/streiff-umzuege-1561074",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e45a8337-1fb1-472c-b984-ddc8ef48ba51.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": "2006",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Vielfältige Faktoren bestimmen die Umzugskosten in Zürich.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "6da89db7-475d-5eeb-ab68-fd4ef7550338",
+          "description": "Die Kosten Ihres Umzugs in Zürich hängen von vielen verschiedenen Faktoren ab. Für die Berechnung der Kosten des Umzugs in Zürich sind mehrere Faktore...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/d365561b-abc3-11ee-902c-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/streiff-umzuege-1561074/produkte/was-kostet-umziehen-in-zuerich-kostenfaktoren-beim-umzug-33533236",
+          "owner_name": "Streiff Umzüge",
+          "owner_company_id": "4905006",
+          "owner_slug": "streiff-umzuege-1561074",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Kostenfaktoren bei Umzügen in Zürich",
+            "Analyse verschiedener Preistreiber"
+          ]
+        },
+        {
+          "company_id": "241b1f8c-8460-5278-902d-261255d2a683",
+          "name": "Steuerberatung als der Schlüssel zur Kostenersparnis",
+          "cpp_url": "https://www.wlw.de/de/firma/saremba-schinogl-steuerberatungs-kg-1053110",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6c44bebd-7e9d-4782-9454-8da3efbe5ccd.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Hochqualifiziertes Expertenteam sorgt für sorgfältige Steuerberatung zur Kostenersparnis.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "241b1f8c-8460-5278-902d-261255d2a683",
+          "description": "Unser hochqualifiziertes Team besteht aus Experten mit hoher Affinität zum Beruf und Einsatzbereitschaft. Wir arbeiten sehr sorgfältig, selbstverständ...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/fa3b669b-ab5d-11ee-929e-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/saremba-schinogl-steuerberatungs-kg-1053110/produkte/steuerberatung-als-der-schluessel-zur-kostenersparnis-33490464",
+          "owner_name": "Saremba & Schinogl Steuerberatungs KG",
+          "owner_company_id": "3641847",
+          "owner_slug": "saremba-schinogl-steuerberatungs-kg-1053110",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Experten für Steuerberatung",
+            "Fokus auf Kostenersparnis"
+          ]
+        },
+        {
+          "company_id": "2423aefb-0f31-4f33-a7fd-2b248a04e1e7",
+          "name": "Steuerliche Absetzung von Modernisierungskosten",
+          "cpp_url": "https://www.wlw.de/de/firma/immobilien-ulrich-inh-moritz-ulrich-22347025",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/59d0a799-8ef2-4ff3-95de-0f55345bba8f.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time": "< 24 Stunden",
+          "response_time_label": "< 24 Stunden",
+          "distribution_area": "Regional",
+          "distribution_area_label": "Regional",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Steuerliche Absetzung von Modernisierungskosten bietet Eigentümern finanzielle Vorteile.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "2423aefb-0f31-4f33-a7fd-2b248a04e1e7",
+          "description": "Die Möglichkeit, Modernisierungskosten steuerlich abzusetzen, bietet Eigentümern attraktive finanzielle Vorteile. Bei Immobilien Ulrich unterstützen w...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f3299970-b3df-11f0-8284-0a58a9feac02.png",
+          "pdp_url": "https://www.wlw.de/de/firma/immobilien-ulrich-inh-moritz-ulrich-22347025/produkte/steuerliche-absetzung-von-modernisierungskosten-36419579",
+          "owner_name": "Immobilien Ulrich, Inh. Moritz Ulrich",
+          "owner_company_id": "138256952",
+          "owner_slug": "immobilien-ulrich-inh-moritz-ulrich-22347025",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Absetzung von Modernisierungskosten",
+            "Finanzielle Vorteile für Eigentümer"
+          ]
+        },
+        {
+          "company_id": "1247948",
+          "name": "Stundenauftrag – Umzug zum Pauschalpreisen",
+          "cpp_url": "https://www.wlw.de/de/firma/profi-moebelpacker-umzuege-1782312",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/afb45714-6eb3-4b4a-9733-d21b39c6acf6.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Pauschalpreis-Umzüge ideal bei unklarem Inventar innerhalb einer Stadt.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1247948",
+          "description": "Wenn Sie nicht wissen, was genau am Umzugstag mitgenommen werden soll und innerhalb einer Stadt umziehen, dann ist diese Variante ideal für Sie. Bei ...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/bfd95f89-1e8f-11ef-9329-0a58a9feac02.png",
+          "pdp_url": "https://www.wlw.de/de/firma/profi-moebelpacker-umzuege-1782312",
+          "owner_name": "Profi Möbelpacker Umzüge",
+          "owner_company_id": "4538554",
+          "owner_slug": "profi-moebelpacker-umzuege-1782312",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Umzug zum Pauschalpreis",
+            "Stundenauftrag für lokale Umzüge"
+          ]
+        },
+        {
+          "company_id": "1330280",
+          "name": "Umzüge mit Umzugsservice und Kosten sparen",
+          "cpp_url": "https://www.wlw.de/de/firma/turm-umzuege-inh-salih-eygi-1869848",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3a4231ac-ed70-482b-a881-b747e4bf3a42.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Umzugsservice hilft, Kosten bei Berliner Umzügen effektiv zu sparen.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1330280",
+          "description": "Wenn Sie planen, innerhalb oder nach Berlin umzuziehen, wissen Sie wahrscheinlich bereits, dass Umzüge in dieser Stadt eine besondere Herausforderung ...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7df52e02-f1e9-11ee-b18d-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/turm-umzuege-inh-salih-eygi-1869848",
+          "owner_name": "Turm Umzüge Inh.: Salih Eygi",
+          "owner_company_id": "3151168",
+          "owner_slug": "turm-umzuege-inh-salih-eygi-1869848",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Umzugsservice in Berlin",
+            "Kostenoptimierung bei Stadtumzügen"
+          ]
+        },
+        {
+          "company_id": "1053690",
+          "name": "Steuererklärungen für Firmen und Privatpersonen",
+          "cpp_url": "https://www.wlw.de/de/firma/steuerbuero-martin-weber-gbr-1120597",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/62363d63-bbd4-493b-a813-abeca3aa58cc.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Regional",
+          "distribution_area_label": "Regional",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Erstellung von Steuererklärungen für Firmen und Privatpersonen nach Bedarf.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1053690",
+          "description": "Unser Repertoire an Steuererklärungen reicht, soweit wie es von Ihnen benötigt wird. Wir erstellen Steuererklärungen nicht nur für Firmen, sondern nat...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f1ea5571-ab6c-11ee-929e-0a58a9feac02.jpeg",
+          "pdp_url": "https://www.wlw.de/de/firma/steuerbuero-martin-weber-gbr-1120597/produkte/steuererklaerungen-fuer-firmen-und-privatpersonen-33496139",
+          "owner_name": "Steuerbüro Martin & Weber GbR",
+          "owner_company_id": "4393136",
+          "owner_slug": "steuerbuero-martin-weber-gbr-1120597",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Steuererklärungen für Firmen",
+            "Erstellung für Privatpersonen"
+          ]
+        },
+        {
+          "company_id": "1053983",
+          "name": "Steuerberatung - Steuer zahlen und Steuern sparen!",
+          "cpp_url": "https://www.wlw.de/de/firma/fix-hahn-kuhne-steuerberater-partg-mbb-1127122",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/76ea225d-8651-4174-ba95-cb4903441ed8.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Gestaltungen minimieren die hohe deutsche Steuerbelastung für Sparer.",
+          "paid": false,
+          "src": "deapi",
+          "auction_id": "1053983",
+          "description": "Die Steuerbelastung ist in Deutschland immer noch auf einem hohen Niveau, so dass es wichtig ist, durch entsprechende Gestaltungen eine Minimierung an...",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/91c2d284-aba3-11ee-a89d-0a58a9feac02.png",
+          "pdp_url": "https://www.wlw.de/de/firma/fix-hahn-kuhne-steuerberater-partg-mbb-1127122/produkte/steuerberatung-steuer-zahlen-und-steuern-sparen-33496763",
+          "owner_name": "Fix-Hahn & Kuhne Steuerberater PartG mbB",
+          "owner_company_id": "4992655",
+          "owner_slug": "fix-hahn-kuhne-steuerberater-partg-mbb-1127122",
+          "sparse_attrs": {},
+          "fit_points": [
+            "Minimierung der Steuerbelastung",
+            "Gestaltung zur Steuersenkung"
+          ]
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "4847230",
+            "name": "Checkliste Tipps und Tricks Liegenschaftssteuern",
+            "paid": true,
+            "owner_company_id": "3748687",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b98ffaf3-db40-4788-9ab8-e38f2ceac76a.gif",
+            "cpp_url": "https://www.wlw.de/de/firma/weka-business-media-ag-1607777",
+            "pdp_url": "https://www.wlw.de/de/firma/weka-business-media-ag-1607777/produkte/checkliste-tipps-und-tricks-liegenschaftssteuern-38579178"
+          },
+          {
+            "company_id": "2408861",
+            "name": "Verpackungsdienste und Auspackungsdienste",
+            "paid": true,
+            "owner_company_id": "125269093",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1d9f0b76-9c13-4b50-ad04-59007da508c8.png",
+            "cpp_url": "https://www.wlw.de/de/firma/jahan-umzug-transport-22319401",
+            "pdp_url": "https://www.wlw.de/de/firma/jahan-umzug-transport-22319401/produkte/verpackungsdienste-und-auspackungsdienste-36259764"
+          },
+          {
+            "company_id": "668728",
+            "name": "Einlagerung Möbel und Hausrat sicher flexibel Service",
+            "paid": true,
+            "owner_company_id": "290632",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/9ec774ad-5ac4-4328-a929-0c767806278f.png",
+            "cpp_url": "https://www.wlw.de/de/firma/zustellexpress-umzuege-transporte-eu-1868278",
+            "pdp_url": "https://www.wlw.de/de/firma/zustellexpress-umzuege-transporte-eu-1868278/produkte/einlagerung-moebel-und-hausrat-sicher-flexibel-service-23003365"
+          }
+        ],
+        "seats": [
+          "4847230",
+          "2408861",
+          "668728"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Anbieter",
+            "label": "Anbieter",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "4847230",
+            "Name": "Checkliste Tipps und Tricks Liegenschaftssteuern",
+            "Anbieter": "WEKA Business Media AG"
+          },
+          {
+            "company_id": "2408861",
+            "Name": "Verpackungsdienste und Auspackungsdienste",
+            "Anbieter": "Jahan Umzug &Transport"
+          },
+          {
+            "company_id": "668728",
+            "Name": "Einlagerung Möbel und Hausrat sicher flexibel Service",
+            "Anbieter": "Zustellexpress Umzüge Transporte EU"
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "4847230",
+            "points": [
+              "Checkliste für Liegenschaftssteuern"
+            ]
+          },
+          {
+            "company_id": "2408861",
+            "points": [
+              "Mit unseren professionellen Verpackungs- und auspackungsdiensten sparen Sie Zeit und Mühe bei Ihrem Umzug"
+            ]
+          },
+          {
+            "company_id": "668728",
+            "points": [
+              "Die Einlagerungen von Zustellexpress bieten eine sichere und flexible Lösung für die Lagerung von Möbeln und Hausrat – s"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Eigentümer plant Renovierung und sucht steuerliche Vorteile",
+          "company_id": "2423aefb-0f31-4f33-a7fd-2b248a04e1e7",
+          "name": "Steuerliche Absetzung von Modernisierungskosten",
+          "url": "https://www.wlw.de/de/firma/immobilien-ulrich-inh-moritz-ulrich-22347025",
+          "points": [
+            "Unterstützung bei Immobilien Ulrich",
+            "Attraktive finanzielle Vorteile nutzen"
+          ]
+        },
+        {
+          "if": "Umzug innerhalb einer Stadt ohne genaue Inventarliste",
+          "company_id": "1247948",
+          "name": "Stundenauftrag – Umzug zum Pauschalpreisen",
+          "url": "https://www.wlw.de/de/firma/profi-moebelpacker-umzuege-1782312",
+          "points": [
+            "Ideal bei unklarem Umzugsgut",
+            "Variante für lokale Umzüge"
+          ]
+        },
+        {
+          "if": "Firmenkunde benötigt umfassende Steuererklärungserstellung",
+          "company_id": "1053690",
+          "name": "Steuererklärungen für Firmen und Privatpersonen",
+          "url": "https://www.wlw.de/de/firma/steuerbuero-martin-weber-gbr-1120597",
+          "points": [
+            "Repertoire nach individuellem Bedarf",
+            "Erstellung nicht nur für Firmen"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Materialien werden für den sicheren Umzugstransport empfohlen?",
+          "a": "Hochwertiges Verpackungsmaterial wie stabile Umzugskartons, schützende Folien und robuste Möbeldecken sind entscheidend, um Kratzer und Brüche zu vermeiden."
+        },
+        {
+          "q": "Welche Zusatzleistungen bietet ein professioneller Umzugsservice?",
+          "a": "Professionelle Anbieter übernehmen den fachgerechten Abbau und Aufbau von Möbeln, stellen Umzugslifte bereit und regeln das erforderliche Halteverbot."
+        },
+        {
+          "q": "Für wen ist eine professionelle Steuererklärung relevant?",
+          "a": "Eine professionelle Unterstützung bei der Erstellung von Steuererklärungen richtet sich an Privatpersonen, Freiberufler und Inhaber mittelständischer Unternehmen."
+        },
+        {
+          "q": "Wie können Kosten für Umzüge reduziert werden?",
+          "a": "Durch die Vermietung eigener Transportfahrzeuge vom Kleintransporter bis zum Lieferwagen lassen sich Umzüge kostengünstiger gestalten als mit Full-Service-Anbietern."
+        }
+      ],
+      "typen": [
+        {
+          "typ": "Umzugszubehör",
+          "material": "Kartons, Folien, Decken",
+          "ideal": "Sicheres Verpacken, Transportieren und Lagern",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Umzugsservice",
+          "material": "Möbelmontage, Umzugslift",
+          "ideal": "Privat- und Firmenumzüge in Dresden",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Umzugsdienstleistung",
+          "material": "Komplettservice",
+          "ideal": "Stressfreier Umzug im Raum Hannover/Braunschweig",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Steuererklärung",
+          "material": "Beratungsleistung",
+          "ideal": "Privatpersonen, Freiberufler, Mittelstand",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Fahrzeugvermietung",
+          "material": "Kleintransporter bis Lieferwagen",
+          "ideal": "Kostengünstige Umzüge und Möbeltransporte",
+          "pdp_url": ""
+        },
+        {
+          "typ": "Steuerberatung",
+          "material": "Fachwissen",
+          "ideal": "Kostenersparnis durch Expertenberatung",
+          "pdp_url": ""
+        }
+      ],
+      "norms": {
+        "intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "items": []
+      },
+      "portfolio": null,
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestproduct",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "Umzugskosten und Steuerfragen",
+        "slug": "umzugskosten-und-steuerfragen",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:01:51+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestproduct/umzugskosten-und-steuerfragen",
+        "og_title": "Umzugskosten und Steuerfragen: Anbietervergleich 2026",
+        "og_description": "Vergleichen Sie Dienstleister für Umzugskosten und Steuerfragen. Professionelle Unterstützung bei der Erstellung von Steuererklärungen für Privatpersonen.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestproduct/umzugskosten-und-steuerfragen",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Materialien werden für den sicheren Umzugstransport empfohlen?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Hochwertiges Verpackungsmaterial wie stabile Umzugskartons, schützende Folien und robuste Möbeldecken sind entscheidend, um Kratzer und Brüche zu vermeiden."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Zusatzleistungen bietet ein professioneller Umzugsservice?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Professionelle Anbieter übernehmen den fachgerechten Abbau und Aufbau von Möbeln, stellen Umzugslifte bereit und regeln das erforderliche Halteverbot."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Für wen ist eine professionelle Steuererklärung relevant?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Eine professionelle Unterstützung bei der Erstellung von Steuererklärungen richtet sich an Privatpersonen, Freiberufler und Inhaber mittelständischer Unternehmen."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie können Kosten für Umzüge reduziert werden?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Durch die Vermietung eigener Transportfahrzeuge vom Kleintransporter bis zum Lieferwagen lassen sich Umzüge kostengünstiger gestalten als mit Full-Service-Anbietern."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Checkliste Tipps und Tricks Liegenschaftssteuern",
+                "url": "https://www.wlw.de/de/firma/weka-business-media-ag-1607777"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Kosten für ein Umzug, von oder nach Horgen",
+                "url": "https://www.wlw.de/de/firma/fankhauser-co-148136"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Steuererklärungen für Privatpersonen, Freiberufler und Inhaber mittelständischer Unternehmen.",
+                "url": "https://www.wlw.de/de/firma/steuerberatersozietaet-1072463"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Was kostet umziehen in Zürich? Kostenfaktoren beim Umzug",
+                "url": "https://www.wlw.de/de/firma/streiff-umzuege-1561074"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Steuerberatung als der Schlüssel zur Kostenersparnis",
+                "url": "https://www.wlw.de/de/firma/saremba-schinogl-steuerberatungs-kg-1053110"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Steuerliche Absetzung von Modernisierungskosten",
+                "url": "https://www.wlw.de/de/firma/immobilien-ulrich-inh-moritz-ulrich-22347025"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Stundenauftrag – Umzug zum Pauschalpreisen",
+                "url": "https://www.wlw.de/de/firma/profi-moebelpacker-umzuege-1782312"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Umzüge mit Umzugsservice und Kosten sparen",
+                "url": "https://www.wlw.de/de/firma/turm-umzuege-inh-salih-eygi-1869848"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Steuererklärungen für Firmen und Privatpersonen",
+                "url": "https://www.wlw.de/de/firma/steuerbuero-martin-weber-gbr-1120597"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "Steuerberatung - Steuer zahlen und Steuern sparen!",
+                "url": "https://www.wlw.de/de/firma/fix-hahn-kuhne-steuerberater-partg-mbb-1127122"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Umzugskosten und Steuerfragen",
+                "item": "https://www.wlw.de/de/bestproduct/umzugskosten-und-steuerfragen"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "Umzugskosten und Steuerfragen",
+            "url": ""
+          }
+        ],
+        "title": "Umzugskosten und Steuerfragen: Anbieter vergleichen",
+        "description": "Vergleichen Sie Dienstleister für Umzugskosten und Steuerfragen. Finden Sie Experten für Absetzbarkeit und Planung. Jetzt kostenlos Anfragen starten.",
+        "h1": "Umzugskosten und Steuerfragen"
+      },
+      "products": [
+        {
+          "auction_id": "4847230",
+          "name": "Checkliste Tipps und Tricks Liegenschaftssteuern",
+          "pdp_url": "https://www.wlw.de/de/firma/weka-business-media-ag-1607777/produkte/checkliste-tipps-und-tricks-liegenschaftssteuern-38579178",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/9922099f-8bc7-4f9d-97e6-10a8e9a48b91.jpeg",
+          "owner_company_id": "3748687",
+          "owner_name": "WEKA Business Media AG",
+          "owner_slug": "38579178",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Checkliste für Liegenschaftssteuern"
+          ],
+          "pitch": "Checkliste Liegenschaftssteuern als PDF für CHF 30.00 verfügbar.",
+          "sparse_attrs": {
+            "Standort": "Zürich",
+            "Mitarbeiter": "50–99",
+            "Gegründet": "1978",
+            "Rollen": "Vertrieb/Händler, Hersteller, Dienstleister"
+          }
+        },
+        {
+          "auction_id": "1024976",
+          "name": "Kosten für ein Umzug, von oder nach Horgen",
+          "pdp_url": "https://www.wlw.de/de/firma/fankhauser-co-148136/produkte/kosten-fuer-ein-umzug-von-oder-nach-horgen-33466994",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/6fc19b0c-ab11-11ee-929e-0a58a9feac02.jpeg",
+          "owner_company_id": "2891465",
+          "owner_name": "Fankhauser & Co",
+          "owner_slug": "fankhauser-co-148136",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Umzugskostenabhängig von Inventargröße",
+            "Service im Raum Horgen"
+          ],
+          "pitch": "Umzugskosten nach Horgen hängen von Inventar und Zugänglichkeit ab.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1145560",
+          "name": "Steuererklärungen für Privatpersonen, Freiberufler und Inhaber mittelständischer Unternehmen.",
+          "pdp_url": "https://www.wlw.de/de/firma/steuerberatersozietaet-1072463/produkte/steuererklaerungen-fuer-privatpersonen-freiberufler-und-inhaber-mittelstaendischer-unternehmen-35027029",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/cae80d87-53ae-11f1-b4ac-0a58a9feac02.jpeg",
+          "owner_company_id": "4576508",
+          "owner_name": "Steuerberatersozietät",
+          "owner_slug": "steuerberatersozietaet-1072463",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Steuererklärungen für Privatpersonen",
+            "Beratung für Freiberufler und Mittelstand"
+          ],
+          "pitch": "Professionelle Steuererklärungshilfe für Privatpersonen, Freiberufler und KMU-Inhaber.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "6da89db7-475d-5eeb-ab68-fd4ef7550338",
+          "name": "Was kostet umziehen in Zürich? Kostenfaktoren beim Umzug",
+          "pdp_url": "https://www.wlw.de/de/firma/streiff-umzuege-1561074/produkte/was-kostet-umziehen-in-zuerich-kostenfaktoren-beim-umzug-33533236",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/d365561b-abc3-11ee-902c-0a58a9feac02.jpeg",
+          "owner_company_id": "4905006",
+          "owner_name": "Streiff Umzüge",
+          "owner_slug": "streiff-umzuege-1561074",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Kostenfaktoren bei Umzügen in Zürich",
+            "Analyse verschiedener Preistreiber"
+          ],
+          "pitch": "Vielfältige Faktoren bestimmen die Umzugskosten in Zürich.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "241b1f8c-8460-5278-902d-261255d2a683",
+          "name": "Steuerberatung als der Schlüssel zur Kostenersparnis",
+          "pdp_url": "https://www.wlw.de/de/firma/saremba-schinogl-steuerberatungs-kg-1053110/produkte/steuerberatung-als-der-schluessel-zur-kostenersparnis-33490464",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/fa3b669b-ab5d-11ee-929e-0a58a9feac02.jpeg",
+          "owner_company_id": "3641847",
+          "owner_name": "Saremba & Schinogl Steuerberatungs KG",
+          "owner_slug": "saremba-schinogl-steuerberatungs-kg-1053110",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Experten für Steuerberatung",
+            "Fokus auf Kostenersparnis"
+          ],
+          "pitch": "Hochqualifiziertes Expertenteam sorgt für sorgfältige Steuerberatung zur Kostenersparnis.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "2423aefb-0f31-4f33-a7fd-2b248a04e1e7",
+          "name": "Steuerliche Absetzung von Modernisierungskosten",
+          "pdp_url": "https://www.wlw.de/de/firma/immobilien-ulrich-inh-moritz-ulrich-22347025/produkte/steuerliche-absetzung-von-modernisierungskosten-36419579",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f3299970-b3df-11f0-8284-0a58a9feac02.png",
+          "owner_company_id": "138256952",
+          "owner_name": "Immobilien Ulrich, Inh. Moritz Ulrich",
+          "owner_slug": "immobilien-ulrich-inh-moritz-ulrich-22347025",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Absetzung von Modernisierungskosten",
+            "Finanzielle Vorteile für Eigentümer"
+          ],
+          "pitch": "Steuerliche Absetzung von Modernisierungskosten bietet Eigentümern finanzielle Vorteile.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1247948",
+          "name": "Stundenauftrag – Umzug zum Pauschalpreisen",
+          "pdp_url": "https://www.wlw.de/de/firma/profi-moebelpacker-umzuege-1782312",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/bfd95f89-1e8f-11ef-9329-0a58a9feac02.png",
+          "owner_company_id": "4538554",
+          "owner_name": "Profi Möbelpacker Umzüge",
+          "owner_slug": "profi-moebelpacker-umzuege-1782312",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Umzug zum Pauschalpreis",
+            "Stundenauftrag für lokale Umzüge"
+          ],
+          "pitch": "Pauschalpreis-Umzüge ideal bei unklarem Inventar innerhalb einer Stadt.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1330280",
+          "name": "Umzüge mit Umzugsservice und Kosten sparen",
+          "pdp_url": "https://www.wlw.de/de/firma/turm-umzuege-inh-salih-eygi-1869848",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/7df52e02-f1e9-11ee-b18d-0a58a9feac02.jpeg",
+          "owner_company_id": "3151168",
+          "owner_name": "Turm Umzüge Inh.: Salih Eygi",
+          "owner_slug": "turm-umzuege-inh-salih-eygi-1869848",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Umzugsservice in Berlin",
+            "Kostenoptimierung bei Stadtumzügen"
+          ],
+          "pitch": "Umzugsservice hilft, Kosten bei Berliner Umzügen effektiv zu sparen.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1053690",
+          "name": "Steuererklärungen für Firmen und Privatpersonen",
+          "pdp_url": "https://www.wlw.de/de/firma/steuerbuero-martin-weber-gbr-1120597/produkte/steuererklaerungen-fuer-firmen-und-privatpersonen-33496139",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/f1ea5571-ab6c-11ee-929e-0a58a9feac02.jpeg",
+          "owner_company_id": "4393136",
+          "owner_name": "Steuerbüro Martin & Weber GbR",
+          "owner_slug": "steuerbuero-martin-weber-gbr-1120597",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Steuererklärungen für Firmen",
+            "Erstellung für Privatpersonen"
+          ],
+          "pitch": "Erstellung von Steuererklärungen für Firmen und Privatpersonen nach Bedarf.",
+          "sparse_attrs": {}
+        },
+        {
+          "auction_id": "1053983",
+          "name": "Steuerberatung - Steuer zahlen und Steuern sparen!",
+          "pdp_url": "https://www.wlw.de/de/firma/fix-hahn-kuhne-steuerberater-partg-mbb-1127122/produkte/steuerberatung-steuer-zahlen-und-steuern-sparen-33496763",
+          "image_url": "https://supplier-offers-media-production.s3.eu-central-1.amazonaws.com/91c2d284-aba3-11ee-a89d-0a58a9feac02.png",
+          "owner_company_id": "4992655",
+          "owner_name": "Fix-Hahn & Kuhne Steuerberater PartG mbB",
+          "owner_slug": "fix-hahn-kuhne-steuerberater-partg-mbb-1127122",
+          "material_label": "",
+          "application_label": "",
+          "digest_points": [
+            "Minimierung der Steuerbelastung",
+            "Gestaltung zur Steuersenkung"
+          ],
+          "pitch": "Gestaltungen minimieren die hohe deutsche Steuerbelastung für Sparer.",
+          "sparse_attrs": {}
+        }
+      ],
+      "bottom_links": [
+        {
+          "path": "/de/suche/kostenstellen",
+          "name": "kostenstellen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/gefaehrdungsbeurteilung-von-arbeitsmitteln",
+          "name": "gefaehrdungsbeurteilung von arbeitsmitteln",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/absturzsicherungen-fuer-hebezeuge",
+          "name": "absturzsicherungen fuer hebezeuge",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/leistungsmesser-hutschiene",
+          "name": "leistungsmesser hutschiene",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/leistungsschalter",
+          "name": "leistungsschalter",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/verarbeitungsmaschinen-fuer-klebebaender",
+          "name": "verarbeitungsmaschinen fuer klebebaender",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/sicherheitsleisten-fuer-tore",
+          "name": "sicherheitsleisten fuer tore",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/steuerberatungen",
+          "name": "steuerberatungen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/kostengruppen-bau",
+          "name": "Kostengruppen Bau",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/trockeneis-herstellungsanlagen",
+          "name": "trockeneis herstellungsanlagen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/abschriften",
+          "name": "Abschriften",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/aufbereitungsanlagen-fur-bauschutt",
+          "name": "aufbereitungsanlagen fur bauschutt",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/aufbereitungsanlagen-fuer-bauschutt",
+          "name": "aufbereitungsanlagen fuer bauschutt",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/leistungsnachweise",
+          "name": "leistungsnachweise",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/gefaehrdungsbeurteilung-arbeitsmittel",
+          "name": "Gefährdungsbeurteilung Arbeitsmittel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/gefaehrdungsbeurteilung-fuer-arbeitsmittel",
+          "name": "Gefährdungsbeurteilung für Arbeitsmittel",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/beglaubigte-abschriften",
+          "name": "beglaubigte Abschriften",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/schluesselkasten-mit-zahlenkombination",
+          "name": "schlüsselkasten mit zahlenkombination",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/mechanische-einbruchsicherungen",
+          "name": "mechanische einbruchsicherungen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/sicherheitsschrauben-mit-einschlagstern-loesen",
+          "name": "sicherheitsschrauben mit einschlagstern lösen",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

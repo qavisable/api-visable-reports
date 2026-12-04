@@ -1,0 +1,85 @@
+{
+  "status": 200,
+  "statusText": "OK",
+  "durationMs": 111,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:16:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Cookie",
+    "cache-control": "private, no-cache, no-store, must-revalidate",
+    "x-kratos-authenticated-identity-id": "9f8ada6d-91ea-44d5-a755-3f5ab77fd343",
+    "x-envoy-upstream-service-time": "7",
+    "strict-transport-security": "max-age=31536000",
+    "x-user-traffic": "external",
+    "content-encoding": "br"
+  },
+  "body": {
+    "id": "622cc379-cce0-4bff-8998-695edf63e0f9",
+    "active": true,
+    "expires_at": "2027-01-03T02:16:47.559435Z",
+    "authenticated_at": "2026-12-04T02:16:47.559435Z",
+    "authenticator_assurance_level": "aal1",
+    "authentication_methods": [
+      {
+        "method": "password",
+        "aal": "aal1",
+        "completed_at": "2026-12-04T02:16:47.559293459Z"
+      }
+    ],
+    "issued_at": "2026-12-04T02:16:47.559435Z",
+    "identity": {
+      "id": "9f8ada6d-91ea-44d5-a755-3f5ab77fd343",
+      "schema_id": "v2",
+      "schema_url": "https://www.europages-staging.de/.ory/kratos/schemas/djI",
+      "state": "active",
+      "state_changed_at": "2026-12-04T02:16:41.887551Z",
+      "traits": {
+        "email": "test+17963506010039941@automation.com",
+        "profile_registration": {
+          "phone": "+49 - 1701234567",
+          "surname": "ApiTest",
+          "given_name": "QA",
+          "salutation": "mr",
+          "country_code": "GB",
+          "preferred_language": "en"
+        }
+      },
+      "verifiable_addresses": [
+        {
+          "id": "6e70b741-6772-4aa6-84e6-96814d573779",
+          "value": "test+17963506010039941@automation.com",
+          "verified": true,
+          "via": "email",
+          "status": "completed",
+          "verified_at": "2026-12-04T02:16:46.684235Z",
+          "created_at": "2026-12-04T02:16:41.895413Z",
+          "updated_at": "2026-12-04T02:16:41.895413Z"
+        }
+      ],
+      "recovery_addresses": [
+        {
+          "id": "55b66ed2-db20-4768-84ee-2d5628c5ca5b",
+          "value": "test+17963506010039941@automation.com",
+          "via": "email",
+          "created_at": "2026-12-04T02:16:41.901303Z",
+          "updated_at": "2026-12-04T02:16:41.901303Z"
+        }
+      ],
+      "metadata_public": null,
+      "created_at": "2026-12-04T02:16:41.889975Z",
+      "updated_at": "2026-12-04T02:16:41.889975Z",
+      "organization_id": null
+    },
+    "devices": [
+      {
+        "id": "88d2644a-30b5-4f03-aa2e-769e42947a28",
+        "ip_address": "172.190.119.130",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.12 Safari/537.36",
+        "location": ""
+      }
+    ]
+  }
+}

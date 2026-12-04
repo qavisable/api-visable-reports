@@ -1,0 +1,840 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 147,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:41 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.es",
+      "pageType": "bestsupplier",
+      "slug": "aaf-international-network",
+      "topic": "AAF International Network",
+      "lang": "es",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+      "intro": {
+        "lede": "Encuentre proveedores especializados en soluciones de filtración industrial y tecnología ambiental. Esta red ofrece acceso a fabricantes y distribuidores con certificaciones ISO y experiencia internacional.",
+        "summary": "La categoría agrupa a diez empresas especializadas en medios filtrantes, sistemas de depuración y separación sólido-líquido. Los proveedores operan desde Alemania, Austria y Francia, atendiendo mercados europeos e internacionales. Se destaca la presencia de certificaciones como DIN EN ISO 9001 y 14001, así como normativas específicas para el manejo de aguas y materiales textiles. Las compañías abarcan desde la producción de filtros de aire hasta prensas industriales y carbón activado."
+      },
+      "entities": [
+        {
+          "company_id": "20643410",
+          "name": "AAF SA",
+          "cpp_url": "https://www.europages.es/es/company/aaf-sa-20643410",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/18bcc0c9-5f1c-4b01-b0db-fbb211f0ed11.gif",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Soluciones llave en mano para filtración industrial y salas blancas.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Entornos, aplicaciones de lo más diversas… Desde la entrada de aire de la turbina de gas hasta el proceso de fabricación farmacéutica, pasando por las salas blancas, AAF le ofrece LA solución a sus problemas de filtración y despolvo industrial. Nuestros servicios van desde el análisis de sus necesidades hasta la instalación llave en mano. Nuestros filtros y despolvadores se utilizan en los cuatro rincones del mundo y son prueba de nuestro reconocimiento internacional. Instalados en Francia desde 1968, ¡no dude en aprovechar también nuestra amplia experiencia en el ámbito de la calidad del aire",
+          "homepage": "",
+          "fit_points": [
+            "Soluciones filtración y despolvo industrial",
+            "Instalación llave en mano incluida análisis",
+            "Aplicaciones turbinas gas y salas blancas"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/aaf-sa-20643410"
+        },
+        {
+          "company_id": "16879",
+          "name": "Filcom Umwelttechnologie GmbH",
+          "cpp_url": "https://www.europages.es/es/company/filcom-umwelttechnologie-gmbh-547045",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/72c7d069-7b29-4ad9-afa5-8e8b290e193a.png",
+          "city": "Haid",
+          "country_code": "AT",
+          "country_name": "Austria",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1994,
+          "employees_label": "10–19",
+          "roles": [
+            "Servicio"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001"
+          ],
+          "pitch": "Medios filtrantes para aire hospitalario, farmacéutico y microelectrónica.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Producción de medios filtrantes para la filtración de aire de suministro y recirculación en hospitales, farmacéutica, biotecnología, química, óptica, procesamiento de alimentos, microelectrónica y en el tratamiento de materiales peligrosos. Purificadores de aire",
+          "homepage": "http://www.filcom-group.com/",
+          "fit_points": [
+            "Medios filtrantes aire suministro recirculación",
+            "Purificadores de aire especializados",
+            "Sector hospitalario farmacéutico biotecnología"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/filcom-umwelttechnologie-gmbh-547045"
+        },
+        {
+          "company_id": "169842",
+          "name": "KB Filter-Service Karin Burmeister GmbH",
+          "cpp_url": "https://www.europages.es/es/company/kb-filter-service-karin-burmeister-gmbh-488994",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e02dcc7b-5ab8-400a-8060-1392d2a4640e.jpeg",
+          "city": "Wardenburg",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1970,
+          "employees_label": "20–49",
+          "roles": [
+            "Distribuidor",
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001"
+          ],
+          "pitch": "Fabricante de filtros de fieltro, bolsas y patrones textiles.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fabricante de \"Filterschläuchen\" y \"Filtertaschen\" de fieltro y tejidos. \"Filterbeutel\", \"Verladeschläuche\", \"Raumbelüfter\", \"Filterpatronen\", \"Stützkörbe\" para filtros. Objeto social: Medios de filtración para la despolución y filtración. Asesoramiento, venta, producción, montaje y limpieza.",
+          "homepage": "http://www.kbfilter-service.de/",
+          "fit_points": [
+            "Fabricante mangas bolsas filtros fieltro",
+            "Servicios montaje limpieza asesoramiento",
+            "Patrones cestas soporte ventilación espacios"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/kb-filter-service-karin-burmeister-gmbh-488994"
+        },
+        {
+          "company_id": "21762",
+          "name": "Innofluid³ GmbH & Co. KG",
+          "cpp_url": "https://www.europages.es/es/company/innofluid-gmbh-co-kg-1643874",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a9a5c6a6-3a07-4e75-ab31-5991f5eeddb3.jpeg",
+          "city": "Kuchen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2006,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricante",
+            "Servicio",
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [
+            "DIN EN ISO 14001",
+            "Öko-Tex-Standard 100",
+            "DIN EN ISO 9001"
+          ],
+          "pitch": "Sistemas de filtración y mantas de fibra desde 2006.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La Innofluid GmbH & Co. KG es una empresa mediana innovadora con sede en Kuchen an der Fils. Desde 2006, diseña y produce sistemas de filtración y comercializa filtros de fibras, etc. Como proveedor de productos de tecnología de fluidos, confeccionamos y entregamos filtros de fibras (IPF 80 710mm x 50 m) adaptados exactamente a las necesidades, elementos filtrantes y mantas filtrantes. Teniendo en cuenta el volumen de rendimiento y dependiendo del uso, seleccionamos la calidad de filtración adecuada, el material correcto y calculamos el caudal requerido de los refrigerantes y lubricantes para el proceso de filtración. Nuestro surtido: Filtros de aire: filtros de partículas, filtros de bolsa, rollos de mantas filtrantes, cortes de mantas filtrantes, celdas filtrantes, etc. Rollos de fibra: viscosa, poliéster para la filtración de sólidos de líquidos para filtros de banda por gravedad, filtros de banda a presión, filtros de vacío, filtros hidrostáticos, filtros de banda compactos, filtros de placas. Cartuchos filtrantes / elementos filtrantes: filtros hidráulicos, etc. Vela filtrante Bolsas filtrantes Con nuestra experiencia de décadas en el campo de la tecnología de fluidos y la filtración, nuestros creativos diseñadores encuentran la solución adecuada para casi cualquier requerimiento. Le apoyamos de manera competente en sus desafíos. Con nuestros propios purificadores de aire móviles AIRWOLF, garantizamos aire limpio.",
+          "homepage": "http://www.innofluid.de/",
+          "fit_points": [
+            "Sistemas filtración fluidos refrigerantes lubricantes",
+            "Filtros fibra mantas elementos personalizados",
+            "Cálculo caudal según rendimiento volumen"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/innofluid-gmbh-co-kg-1643874"
+        },
+        {
+          "company_id": "385937",
+          "name": "ADAKO Aktivkohlen GmbH",
+          "cpp_url": "https://www.europages.es/es/company/adako-aktivkohlen-gmbh-509021",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bf2b6787-96b4-4c29-b9fb-89930d7bd5f4.jpeg",
+          "city": "Drolshagen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "employees_label": "20–49",
+          "roles": [
+            "Mayorista"
+          ],
+          "certificates": [],
+          "pitch": "Carbón activado para hidrocarburos, biogás y purificación de agua.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Carbón activado específicamente para la eliminación de hidrocarburos aromáticos policíclicos, desulfuración de biogás, filtros para aire y agua, aceites y grasas comestibles",
+          "homepage": "http://www.adako.de/",
+          "fit_points": [
+            "Carbón activado eliminación hidrocarburos aromáticos",
+            "Desulfuración biogás filtros aire agua",
+            "Tratamiento aceites grasas comestibles"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/adako-aktivkohlen-gmbh-509021"
+        },
+        {
+          "company_id": "22388",
+          "name": "ABM Filtersysteme GmbH",
+          "cpp_url": "https://www.europages.es/es/company/abm-filtersysteme-gmbh-1925267",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fe286311-89a5-498f-a98f-1927bb149730.png",
+          "city": "Solingen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2019,
+          "employees_label": "10–19",
+          "roles": [
+            "Distribuidor",
+            "Mayorista"
+          ],
+          "certificates": [],
+          "pitch": "Filtros técnicos para pintura y ventilación con stock inmediato.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Innovative Filtertechnik made in Germany. Medios filtrantes para el área de tecnología de pintura y ventilación (frío-clima). Filtros de bolsa, cartuchos o mantas filtrantes, etc. siempre los tenemos en stock. Como empresa innovadora, tenemos el compromiso de distribuir productos filtrantes de alta calidad técnica para la tecnología de pintura y ventilación. Así que puede estar seguro de que recibirá asesoramiento profesional y calidad made in Germany. No dude en ponerse en contacto con nosotros y benefíciese de la amplia experiencia de ABM Filtersysteme. Nuestros filtros de bolsa se fabrican todos según la norma ISO 16890. Aire & Clima: Le ofrecemos una variedad de medios filtrantes para el área de clima y ventilación. Ya sean filtros de bolsa, cartuchos o mantas filtrantes, tenemos el producto adecuado para todos los sistemas de clima y ventilación. Pintura & Tecnología de Superficies: Un área de aplicación importante para los filtros de aire ABM es el campo de la pintura y la tecnología de superficies. Ya sea pre-filtro, filtro de techo, separador de niebla de pintura o filtros especiales: aquí encontrará el filtro adecuado para cada aplicación.",
+          "homepage": "https://abm-filtersysteme.de/",
+          "fit_points": [
+            "Tecnología pintura ventilación climatización",
+            "Stock permanente bolsas cartuchos mantas",
+            "Asesoramiento profesional productos técnicos"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/abm-filtersysteme-gmbh-1925267"
+        },
+        {
+          "company_id": "261047",
+          "name": "F.E.S. GmbH",
+          "cpp_url": "https://www.europages.es/es/company/fes-gmbh-450430",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/08c32db0-89f5-4ed2-a841-47a03656de4d.jpeg",
+          "city": "Hattingen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1993,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante"
+          ],
+          "certificates": [
+            "DIN EN ISO 14001:2015",
+            "DIN EN ISO 9001:2015",
+            "Fachbetrieb gemäß Wasserhaushaltsgesetz (WHG) in Verbindung mit § 62 AwSV"
+          ],
+          "pitch": "Sistemas de filtración para fluidos de corte y lubricantes.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fabricación de componentes de filtración y sistemas de filtración/ instalaciones de filtración/ separadores de aceite y magnéticos para el tratamiento de fluidos de corte. Empresa especializada según la Ley de Recursos Hídricos. F.E.S. - Su socio confiable para sistemas de filtración Aumente la eficiencia de su producción mediante la limpieza óptima de los fluidos de corte y lubricantes. Como socio confiable para sistemas de filtración, desde 1993 ofrecemos calidad y rendimiento de primer nivel a nivel mundial. Sabemos que sus máquinas y equipos de producción son el corazón de su empresa y que la eficiencia, sostenibilidad y rentabilidad son de suma importancia para usted. A través de nuestros componentes de filtración y sistemas de filtración de alta calidad, contribuimos significativamente a hacer que sus procesos de producción sean más eficientes y sostenibles. Filtros de arrastre: Los filtros de arrastre de disco se utilizan para la microfiltración de aceites de baja viscosidad. Este filtro económico es un dispositivo compacto para el suministro de máquinas individuales. Filtros de vacío: Los filtros de vacío garantizan tiempos de inactividad más prolongados, mejoran la calidad de la superficie de las piezas de trabajo y sirven para la disipación de calor en el punto de procesamiento o deformación. Separadores de varilla magnética (separadores magnéticos): El separador de varilla magnética elimina de manera eficiente las impurezas magnéticas de materiales líquidos. Su fácil instalación y mantenimiento lo convierten en una solución confiable. Filtros de banda plegable: Las instalaciones compactas de filtros de banda plegable totalmente automáticas se utilizan para limpiar fluidos de corte contaminados en el procesamiento de metales y en la operación de laminado. Tecnología de filtración a medida – la más alta calidad a través de nuestros procesos de fabricación Soluciones personalizadas para su industria Ofrecemos sistemas de filtración individuales y lo acompañamos en cada paso: desde la planificación técnica hasta la construcción y tecnología de conexión, así como la tecnología eléctrica. Nuestros empleados experimentados utilizan tecnología de vanguardia y know-how para ofrecerle la mejor solución posible. Benefíciese de tecnología de filtración confiable y efectiva y optimice su producción. ¿Por qué los clientes nos eligen? Implementamos nuestras soluciones de filtración innovadoras para mejorar la calidad y eficiencia de nuestros clientes. A través de nuestro enfoque de creación de valor, garantizamos que nuestros productos cumplan con los más altos estándares. Innovador Desarrollamos y mejoramos continuamente nuevos sistemas de filtración. Generador de valor Productos de alta calidad para el mercado. Protección del medio ambiente Cuidamos el uso de energía y recursos. Certificado Un sistema de gestión de calidad que cumple con sus requisitos normativos. Descubra nuestra amplia gama de productos Con nuestra amplia gama de sistemas de filtración, le ofrecemos una solución personalizable para sus requisitos de filtración. Desde la microfiltración de aceites hasta la limpieza de fluidos de corte, ofrecemos una variedad de máquinas para satisfacer sus necesidades. Nuestras instalaciones de filtración se caracterizan por su alto rendimiento, fácil operación y mantenimiento, así como por su larga vida útil.",
+          "homepage": "http://www.fesfilter.de/",
+          "fit_points": [
+            "Separadores aceite magnéticos fluidos corte",
+            "Componentes sistemas filtración instalaciones",
+            "Especializada ley recursos hídricos"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/fes-gmbh-450430"
+        },
+        {
+          "company_id": "1687635",
+          "name": "HORUS ENVIRONNEMENT",
+          "cpp_url": "https://www.europages.es/HORUS-ENVIRONNEMENT/00000003828645-000020567001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/4b51a79b-7a85-48b0-956a-0d8227e22531.gif",
+          "city": "Saint-Ouen-L'aumône",
+          "country_code": "FR",
+          "country_name": "Francia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 2004,
+          "employees_label": "5–9",
+          "roles": [
+            "Distribuidor",
+            "Servicio"
+          ],
+          "certificates": [],
+          "pitch": "Tratamiento de aire y aguas mediante separación líquido-gas.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "HORUS ENVIRONNEMENT distribuye equipos y soluciones técnicas destinadas a mejorar el rendimiento industrial y a proteger el medio ambiente. Diseñamos sistemas innovadores para el tratamiento del aire mediante separación líquido/gas y para el tratamiento de aguas residuales industriales, municipales y pluviales. Proporcionamos una amplia gama de cuerpos de relleno que optimizan los intercambios térmicos y de materia entre un gas y un líquido, especialmente entre el aire y el agua en los refrigerantes atmosféricos. También desarrollamos superficies de intercambio que favorecen el contacto entre aire, agua y biomasa, así como medios para la decantación lamelar. Nuestros separadores de gotas y desgasificadores cumplen con los requisitos de las industrias sometidas a las normas de emisión más estrictas, garantizando el cumplimiento normativo y una reducción de las emisiones contaminantes. Acompañamos a los operadores de agua (Veolia, Suez, Saur), oficinas de estudios, estaciones de tratamiento y a industriales de todos los sectores con soluciones a medida, fiables y sostenibles, diseñadas para afrontar los desafíos medioambientales actuales. Contáctenos para más información.",
+          "homepage": "http://www.horus-environnement.com/",
+          "fit_points": [
+            "Tratamiento aire separación líquido gas",
+            "Aguas residuales industriales municipales pluviales",
+            "Cuerpos relleno intercambio térmico materia"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, FCA, FOB, CIF"
+          },
+          "pdp_url": "https://www.europages.es/HORUS-ENVIRONNEMENT/00000003828645-000020567001.html"
+        },
+        {
+          "company_id": "12984",
+          "name": "Filteron GmbH",
+          "cpp_url": "https://www.europages.es/es/company/filteron-gmbh-586226",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/25341a07-c4ae-40d0-bb81-945e7691ad35.jpeg",
+          "city": "Solingen",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1980,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante",
+            "Servicio",
+            "Distribuidor",
+            "Mayorista",
+            "Fabricación a medida"
+          ],
+          "certificates": [],
+          "pitch": "Mayorista de medios filtrantes para aire, agua y climatización.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fabricante y mayorista de medios filtrantes para la filtración de aire y agua. Confección de todos los materiales no metálicos. Filtros de fibra, filtros de bolsa, rollos de filtro, cartuchos filtrantes, y mucho más. Inicialmente una empresa comercial puramente en el área de filtros para aire y tecnología de climatización, FILTERON se desarrolló rápidamente en una empresa de producción para aplicaciones especiales orientadas al cliente, con un amplio conocimiento técnico y productos modernos que hoy en día también van mucho más allá de su origen. La gama de productos y las capacidades de fabricación crecieron constantemente y se refinaron aún más. Nuestros productos destacan por su alta durabilidad y la más alta calidad. Mientras que nuestro catálogo de 1990 tenía solo 2/4 páginas, hoy abarca más de 30 páginas con diferentes tipos de filtros para la filtración de aire y líquidos. Todos los materiales procesados por FILTERON cumplen con las normativas ambientales actuales y las normas DIN, lo que nos permite, junto con usted como usuario, contribuir a un medio ambiente limpio. A través de nuestro sistema de gestión de calidad interno, se inspeccionan todas las materias primas a la entrada y todos los productos a la salida, de modo que podamos cumplir con sus deseos hasta llegar a la gestión de calidad total. Hoy en día, la empresa opera en toda Europa y ofrece un punto de contacto para casi todos los usuarios de filtros e interesados. La empresa FILTERON GmbH trabaja en estrecha colaboración con proveedores seleccionados y de larga trayectoria para poder fabricar los mejores productos para usted.",
+          "homepage": "https://www.filteron.de/",
+          "fit_points": [
+            "Fabricación confección materiales no metálicos",
+            "Filtros fibra bolsa rollos cartuchos",
+            "Producción aplicaciones especiales cliente"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "pdp_url": "https://www.europages.es/es/company/filteron-gmbh-586226"
+        },
+        {
+          "company_id": "368405",
+          "name": "AQUACHEM GmbH Separationstechnik",
+          "cpp_url": "https://www.europages.es/es/company/aquachem-gmbh-separationstechnik-555128",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f9317d25-f6a4-4b7e-8136-440060996b2a.jpeg",
+          "city": "Senden",
+          "country_code": "DE",
+          "country_name": "Alemania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internacional",
+          "distribution_area_label": "Internacional",
+          "founding_year": 1996,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricante",
+            "Servicio"
+          ],
+          "certificates": [
+            "DIN ISO 9001:2015"
+          ],
+          "pitch": "Prensas de filtro automáticas para separación sólido-líquido eficiente.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Prensas de filtro para una separación sólido-líquido limpia y eficiente AQUACHEM desarrolla y fabrica prensas de filtro para aplicaciones industriales, desde prensas de filtro de cámara compactas y manuales hasta prensas de filtro de membrana totalmente automáticas. El enfoque está en la solución adecuada para su proceso: • Pastas de filtro secas – menos humedad residual y menores costos de eliminación o procesamiento posterior • Procesos automatizados – menos esfuerzo manual en la operación • Trabajo limpio – soluciones selladas reducen la contaminación y el contacto con el medio • Diseño adecuado – la superficie de filtración, el paquete de placas y la automatización se adaptan a su aplicación Pruebe la filtración de antemano: Con ensayos de laboratorio, así como prensas de filtro piloto y de alquiler, verificamos cómo se comporta su medio en condiciones realistas. Si lo desea, podemos llevar nuestra prensa de filtro de prueba directamente a usted y realizar las pruebas en el lugar. Para nosotros, lo decisivo no es la venta de una prensa de filtro, sino una solución técnica sensata. Por eso, verificamos de antemano si una prensa de filtro es adecuada para su proceso. Si no lo es, también se lo diremos. Nuestras prensas de filtro se utilizan, entre otros, en la química, el procesamiento de metales, el tratamiento de aguas residuales, el reciclaje y la industria alimentaria y de bebidas. ¿Tiene una tarea de filtración concreta? Hable con nosotros. Juntos aclararemos si y qué prensa de filtro es adecuada para su proceso.",
+          "homepage": "https://www.aquachem-filterpressen.de/?mtm_campaign=wlw&mtm_source=wlw&mtm_medium=referral",
+          "fit_points": [
+            "Prensas filtro cámara membrana automáticas",
+            "Separación sólido líquido procesos industriales",
+            "Pastas secas reducción humedad residual"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.es/es/company/aquachem-gmbh-separationstechnik-555128"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "16879",
+            "name": "Filcom Umwelttechnologie GmbH",
+            "paid": true,
+            "owner_company_id": "16879",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/72c7d069-7b29-4ad9-afa5-8e8b290e193a.png",
+            "cpp_url": "https://www.europages.es/es/company/filcom-umwelttechnologie-gmbh-547045"
+          },
+          {
+            "company_id": "169842",
+            "name": "KB Filter-Service Karin Burmeister GmbH",
+            "paid": true,
+            "owner_company_id": "169842",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e02dcc7b-5ab8-400a-8060-1392d2a4640e.jpeg",
+            "cpp_url": "https://www.europages.es/es/company/kb-filter-service-karin-burmeister-gmbh-488994"
+          },
+          {
+            "company_id": "21762",
+            "name": "Innofluid³ GmbH & Co. KG",
+            "paid": true,
+            "owner_company_id": "15291",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a9a5c6a6-3a07-4e75-ab31-5991f5eeddb3.jpeg",
+            "cpp_url": "https://www.europages.es/es/company/innofluid-gmbh-co-kg-1643874"
+          }
+        ],
+        "seats": [
+          "16879",
+          "169842",
+          "21762"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nombre",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Ubicación (ciudad, país)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certificados",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona de suministro",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fundación",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo de proveedor",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "16879",
+            "Name": "Filcom Umwelttechnologie GmbH",
+            "Standort (Ort, Land)": "Haid, Austria",
+            "Zertifikate": [
+              "DIN EN ISO 9001"
+            ],
+            "Liefergebiet": "Internacional",
+            "Gegründet": 1994,
+            "Rollen": [
+              "Servicio"
+            ]
+          },
+          {
+            "company_id": "169842",
+            "Name": "KB Filter-Service Karin Burmeister GmbH",
+            "Standort (Ort, Land)": "Wardenburg, Alemania",
+            "Zertifikate": [
+              "DIN EN ISO 9001"
+            ],
+            "Liefergebiet": "Europeo",
+            "Gegründet": 1970,
+            "Rollen": [
+              "Distribuidor",
+              "Fabricante",
+              "Servicio"
+            ]
+          },
+          {
+            "company_id": "21762",
+            "Name": "Innofluid³ GmbH & Co. KG",
+            "Standort (Ort, Land)": "Kuchen, Alemania",
+            "Zertifikate": [
+              "DIN EN ISO 14001",
+              "Öko-Tex-Standard 100",
+              "DIN EN ISO 9001"
+            ],
+            "Liefergebiet": "Internacional",
+            "Gegründet": 2006,
+            "Rollen": [
+              "Fabricante",
+              "Servicio",
+              "Distribuidor",
+              "Mayorista"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "16879",
+            "points": [
+              "Medios filtrantes aire suministro recirculación",
+              "Purificadores de aire especializados",
+              "Sector hospitalario farmacéutico biotecnología"
+            ]
+          },
+          {
+            "company_id": "169842",
+            "points": [
+              "Fabricante mangas bolsas filtros fieltro",
+              "Servicios montaje limpieza asesoramiento",
+              "Patrones cestas soporte ventilación espacios"
+            ]
+          },
+          {
+            "company_id": "21762",
+            "points": [
+              "Sistemas filtración fluidos refrigerantes lubricantes",
+              "Filtros fibra mantas elementos personalizados",
+              "Cálculo caudal según rendimiento volumen"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Requiere desulfuración de biogás y eliminación de hidrocarburos",
+          "company_id": "385937",
+          "name": "ADAKO Aktivkohlen GmbH",
+          "url": "https://www.europages.es/es/company/adako-aktivkohlen-gmbh-509021",
+          "points": [
+            "Carbón activado específico para biogás",
+            "Eliminación eficaz de hidrocarburos aromáticos"
+          ]
+        },
+        {
+          "if": "Necesita prensas de filtro automáticas para sólido-líquido",
+          "company_id": "368405",
+          "name": "AQUACHEM GmbH Separationstechnik",
+          "url": "https://www.europages.es/es/company/aquachem-gmbh-separationstechnik-555128",
+          "points": [
+            "Prensas membrana totalmente automáticas",
+            "Reducción de humedad en pastas"
+          ]
+        },
+        {
+          "if": "Busca refrigeración mediante separación líquido-gas industrial",
+          "company_id": "1687635",
+          "name": "HORUS ENVIRONNEMENT",
+          "url": "https://www.europages.es/HORUS-ENVIRONNEMENT/00000003828645-000020567001.html",
+          "points": [
+            "Cuerpos de relleno optimizados",
+            "Intercambio térmico aire-agua eficiente"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Qué certificados tienen los proveedores?",
+          "a": "BOGE Druckluftsysteme GmbH & Co. KG cuenta con 5 certificados, entre ellos DIN EN ISO 9001, DIN EN ISO 14001, ISO 14001."
+        },
+        {
+          "q": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+          "a": "ILK IHRACAT AS. tiene una tasa de respuesta del 98 %."
+        },
+        {
+          "q": "¿De dónde vienen los proveedores?",
+          "a": "Los proveedores provienen de Alemania (9), Austria (1), Francia (1), TR (1)."
+        },
+        {
+          "q": "¿Cómo se seleccionan los proveedores?",
+          "a": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": null,
+      "labels": {
+        "nav_compare": "Comparación detallada",
+        "nav_overview": "Resumen Top 10",
+        "nav_scenario": "Proveedores adecuados",
+        "nav_faq": "FAQ & solicitud",
+        "method": "Base: proveedores verificados de la categoría; datos de perfiles de empresa, actualizados cada mes.",
+        "norms_intro": "Normas y pruebas registradas en esta selección:",
+        "no_data": "s. dato",
+        "col_fit": "Puntos fuertes"
+      },
+      "nav": [
+        "Comparación detallada",
+        "Resumen Top 10",
+        "Proveedores adecuados",
+        "FAQ & solicitud"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.es",
+        "lang": "es",
+        "topic": "AAF International Network",
+        "slug": "aaf-international-network",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.es/es/bestsupplier/aaf-international-network",
+        "og_title": "AAF International Network: Proveedores de filtración industrial",
+        "og_description": "Compare proveedores del AAF International Network. Empresas en DE, AT y FR con certificaciones ISO 9001/14001 para filtración. Solicite ofertas hoy.",
+        "og_type": "website",
+        "og_url": "https://www.europages.es/es/bestsupplier/aaf-international-network",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué certificados tienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "BOGE Druckluftsysteme GmbH & Co. KG cuenta con 5 certificados, entre ellos DIN EN ISO 9001, DIN EN ISO 14001, ISO 14001."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué proveedores tienen la mayor tasa de respuesta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ILK IHRACAT AS. tiene una tasa de respuesta del 98 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿De dónde vienen los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los proveedores provienen de Alemania (9), Austria (1), Francia (1), TR (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se seleccionan los proveedores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selección según certificados documentados, tasa y tiempo de respuesta, profundidad del portfolio y zona de entrega; tres proveedores se seleccionan para la comparación detallada, todos los proveedores verificados permanecen visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "AAF SA",
+                "url": "https://www.europages.es/es/company/aaf-sa-20643410"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Filcom Umwelttechnologie GmbH",
+                "url": "https://www.europages.es/es/company/filcom-umwelttechnologie-gmbh-547045"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "KB Filter-Service Karin Burmeister GmbH",
+                "url": "https://www.europages.es/es/company/kb-filter-service-karin-burmeister-gmbh-488994"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Innofluid³ GmbH & Co. KG",
+                "url": "https://www.europages.es/es/company/innofluid-gmbh-co-kg-1643874"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "ADAKO Aktivkohlen GmbH",
+                "url": "https://www.europages.es/es/company/adako-aktivkohlen-gmbh-509021"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "ABM Filtersysteme GmbH",
+                "url": "https://www.europages.es/es/company/abm-filtersysteme-gmbh-1925267"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "F.E.S. GmbH",
+                "url": "https://www.europages.es/es/company/fes-gmbh-450430"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "HORUS ENVIRONNEMENT",
+                "url": "https://www.europages.es/HORUS-ENVIRONNEMENT/00000003828645-000020567001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Filteron GmbH",
+                "url": "https://www.europages.es/es/company/filteron-gmbh-586226"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "AQUACHEM GmbH Separationstechnik",
+                "url": "https://www.europages.es/es/company/aquachem-gmbh-separationstechnik-555128"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://www.europages.es"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "AAF International Network",
+                "item": "https://www.europages.es/es/bestsupplier/aaf-international-network"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Inicio",
+            "url": "https://www.europages.es"
+          },
+          {
+            "name": "AAF International Network",
+            "url": ""
+          }
+        ],
+        "title": "AAF International Network: Proveedores y Logística Global 2026",
+        "description": "Compare proveedores de la red AAF. Datos verificados: Certificaciones ISO, FDA y EcoVadis en DE, FR y NL. Solicite presupuestos ahora. Proveedores comparados.",
+        "h1": "Proveedores de la Red AAF International"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/es/bestproduct/aaf-international-network",
+          "name": "AAF International Network",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/impresora-tsc.html",
+          "name": "impresora tsc",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/asus-tuf-gaming-f15",
+          "name": "asus tuf gaming f15",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/ctt-express-shein",
+          "name": "ctt express shein",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/ctt-express",
+          "name": "ctt express",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/telefono-ptv",
+          "name": "teléfono PTV",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/ntt-toner",
+          "name": "NTT toner",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/iot-industrial.html",
+          "name": "iot industrial",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/soluciones-iot",
+          "name": "soluciones IoT",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/soluciones-iot-para-empresas",
+          "name": "soluciones IoT para empresas",
+          "type": "auto"
+        },
+        {
+          "path": "/empresas/rdi-plastics.html",
+          "name": "rdi plastics",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/mdi-icon",
+          "name": "mdi icon",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/herramientas-pcd",
+          "name": "Herramientas PCD",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/transporte-ftl",
+          "name": "Transporte FTL",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/transportes-cbl",
+          "name": "transportes CBL",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/mitsubishi-asx",
+          "name": "Mitsubishi ASX",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/motor-asx-mitsubishi",
+          "name": "motor ASX Mitsubishi",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/mitsubishi-asx-automatico",
+          "name": "Mitsubishi ASX automático",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/td-express-services-sarl",
+          "name": "td express services sarl",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/mitsubishi-asx-diesel",
+          "name": "Mitsubishi ASX diesel",
+          "type": "auto"
+        },
+        {
+          "path": "/es/showroom/https-connect-dubaitaxi-ae-dop",
+          "name": "https connect dubaitaxi ae dop",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

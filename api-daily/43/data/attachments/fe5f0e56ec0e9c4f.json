@@ -1,0 +1,921 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 429,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:40 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.wlw.de",
+      "pageType": "bestsupplier",
+      "slug": "hager-kdn451d-elektrikkomponenten",
+      "topic": "Hager KDN451D Elektrikkomponenten",
+      "lang": "de",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+      "intro": {
+        "lede": "Elektrikkomponenten wie der Hager KDN451D sind für moderne Installationsprojekte essenziell. Diese Übersicht stellt spezialisierte Lieferanten vor, die von nationaler bis internationaler Reichweite agieren und technische Beratung sowie flexible Lieferoptionen bieten.",
+        "summary": "Anbieter in diesem Segment decken ein breites Spektrum an elektrotechnischen Komponenten ab, von Verteilerzubehör bis hin zu komplexen Automatisierungslösungen. Die verfügbaren Daten zeigen eine Antwortquote zwischen 37 % und 62 %, wobei internationale Distributoren und spezialisierte Hersteller mit Zertifizierungen wie BS EN ISO 9001:2015 vertreten sind. Das Angebot umfasst sowohl Lagerware für den Sofortbedarf als auch kundenspezifische Lösungen für Industrie- und Handwerksbetriebe."
+      },
+      "entities": [
+        {
+          "company_id": "22401982",
+          "name": "Elektrikshop.de (Inh.: Denny Banz)",
+          "cpp_url": "https://www.wlw.de/de/firma/elektrikshopde-inh-denny-banz-22401982",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0e54b1d3-6c8f-4a18-96cd-bfa29588c64f.png",
+          "city": "Bernsdorf",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.5,
+          "response_rate_label": "50 %",
+          "response_time": "24–48 Stunden",
+          "response_time_label": "24–48 Stunden",
+          "product_count": 30,
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "founding_year": 2004,
+          "employees_label": "1–4",
+          "roles": [
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Spezialisierter Online-Fachhandel für Elektromaterial seit 2004.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Elektrikshop.de ist seit 2004 der spezialisierte Online-Fachhandel für Elektromaterial und Elektroinstallationsbedarf. Vom Firmensitz in Bernsdorf, Sachsen, beliefern wir Elektrofachbetriebe, Handwerker, Unternehmen, Bauherren und private Anwender deutschlandweit – vom einzelnen Ersatzteil bis zum Material für umfangreiche Neubau- und Sanierungsprojekte. Unser Sortiment umfasst mehrere Tausend Elektroartikel: Schalter, Steckdosen und Schalterprogramme namhafter Hersteller, Kabel und Leitungen, Erdkabel, FI-Schutzschalter, Leitungsschutzschalter und Sicherungen, Verteiler und Sicherungskästen, Elektrodosen, Installationsrohre, Elektroklemmen, CEE-Steckvorrichtungen sowie Komponenten für KNX, Smart Home, Haustechnik und moderne Gebäudetechnik. Damit beim Projekt alles zusammenpasst, unterstützen wir bei der Auswahl geeigneter Produkte, Ausführungen und Zubehörteile. Klare Produktinformationen, persönliche Fachberatung, zügige Bestellbearbeitung und zuverlässiger Versand erleichtern die Beschaffung. Ohne Mindestauftragswert – für kleine Reparaturen ebenso wie für größere Elektroinstallationen. Über 75.000 Kunden, mehr als 118.000 ausgelieferte Bestellungen und die Trusted-Shops-Zertifizierung seit 2009 stehen für langjährige Erfahrung im Elektrohandel. Passendes Elektromaterial gesucht? Jetzt Sortiment entdecken und persönlich beraten lassen!",
+          "homepage": "https://www.elektrikshop.de/",
+          "fit_points": [
+            "Spezialisierter Online-Fachhandel für Elektromaterial",
+            "Sortiment umfasst Schalter und Sicherungskästen",
+            "Belieferung von Fachbetrieben bis Privatanwendern"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CIF, DAP"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1c72b8bb-b93e-4fa6-a197-ac36467a54cf.png",
+              "title": "Elektro Fachhandel online"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7f0a2071-3761-4af5-8bf2-8c0590fc6cc3.webp",
+              "title": "Elektromaterial für Gewerbe"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/337ea994-be2a-457d-811b-75cb93da616e.png",
+              "title": "Elektrobedarf für Elektriker"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/fbc70edf-b226-4cd0-8088-1371fbf34dab.png",
+              "title": "Elektroinstallationsmaterial"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/elektrikshopde-inh-denny-banz-22401982"
+        },
+        {
+          "company_id": "1583945",
+          "name": "H&H Components GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/hh-components-gmbh-1583945",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/da8c9f12-2a97-4015-a757-bcdc54335c82.png",
+          "city": "Neuried",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 33,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2009,
+          "employees_label": "20–49",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [
+            "BS EN ISO 9001:2015"
+          ],
+          "pitch": "Anbieter aktiver und passiver elektronischer Bauelemente.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die H&H Components GmbH ist Ihr zuverlässiger Partner für hochwertige elektronische Bauelemente und maßgeschneiderte Komponentenlösungen. Als spezialisierter Anbieter für Industrie, EMS-Dienstleister und Gerätehersteller liefert das Unternehmen ein breites Portfolio an aktiven und passiven elektronischen Komponenten für unterschiedlichste Anwendungen. Zum Sortiment zählen unter anderem Steckverbinder, Kabelkonfektionen, Schalter, Relais, Sensoren, Stromversorgungen sowie kundenspezifische Baugruppen. H&H Components unterstützt Einkäufer und Entwickler bei der Auswahl geeigneter Komponenten und bietet wirtschaftliche Beschaffungslösungen – von der Einzelkomponente bis zur projektbezogenen Serienlieferung. Dank eines internationalen Netzwerks qualifizierter Hersteller gewährleistet H&H Components eine hohe Produktverfügbarkeit, geprüfte Qualität und wettbewerbsfähige Konditionen. Kurze Reaktionszeiten, technische Beratung und flexible Logistiklösungen sorgen für eine effiziente Supply Chain – auch bei anspruchsvollen Anforderungen und engen Zeitfenstern. Ob Maschinenbau, Automatisierungstechnik, Medizintechnik oder industrielle Elektronik: H&H Components steht für verlässliche Komponentenbeschaffung, technische Kompetenz und partnerschaftliche Zusammenarbeit entlang der gesamten Wertschöpfungskette. Profitieren Sie von einem erfahrenen Lieferanten für elektronische Komponenten, der Ihre Einkaufsprozesse effizient unterstützt und nachhaltige Versorgungssicherheit schafft.",
+          "homepage": "http://www.2h-components.de/",
+          "fit_points": [
+            "Anbieter für Industrie und EMS-Dienstleister",
+            "Portfolio mit aktiven passiven Komponenten",
+            "Steckverbinder Kabelkonfektionen Relais Sensoren"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/hh-components-gmbh-1583945"
+        },
+        {
+          "company_id": "22322684",
+          "name": "Multitech-Trading GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/multitech-trading-gmbh-22322684",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/61f1461a-ccc6-4aee-af89-a2823840cf74.jpeg",
+          "city": "Allershausen",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.37,
+          "response_rate_label": "37 %",
+          "response_time": "> 72 Stunden",
+          "response_time_label": "> 72 Stunden",
+          "product_count": 47,
+          "distribution_area": "Europaweit",
+          "distribution_area_label": "Europaweit",
+          "founding_year": 2001,
+          "employees_label": "1–4",
+          "roles": [
+            "Vertrieb/Händler",
+            "Großhändler",
+            "Dienstleister"
+          ],
+          "certificates": [],
+          "pitch": "B2B-Lieferant für Installationsmaterial und Automatisierungstechnik.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Wir sind Ihr spezialisierter B2B-Lieferant für hochwertiges Installationsmaterial und moderne Automatisierungstechnik im Bereich Elektrik und Elektronik. Unser Fokus liegt auf der zuverlässigen Versorgung von Industrieunternehmen, Handwerksbetrieben, Schaltschrankbauern und Systemintegratoren mit Markenkomponenten führender Hersteller – darunter SIEMENS, WAGO, Phoenix Contact, Harting, Lapp, Weidmüller, HellermannTyton, Hager, Finder, ABB, DEHN, Schneider Electric u.v.m. Wir bieten sowohl Lagerware für den Sofortbedarf als auch kundenspezifische Lieferung nach Projektanforderung – effizient, flexibel und herstellerübergreifend. Unser Sortiment umfasst u.a.: ➤ Installationsmaterial und Verdrahtungstechnik ➤ Steuerungstechnik & SPS-Komponenten ➤ Reihenklemmen, Relais, Hutschienenprodukte ➤ Kabel, Leitungen, Steckverbinder, Klemmen ➤ Schutz- und Schaltgeräte, Überspannungsschutz Kurze Lieferzeiten, persönliche Beratung und hohe Verfügbarkeit – Ihr technischer Großhandel für Industrieelektronik mit System.",
+          "homepage": "https://multitech-trading.com/",
+          "fit_points": [
+            "B2B-Lieferant für Installationsmaterial Automatisierungstechnik",
+            "Markenkomponenten führender Hersteller verfügbar",
+            "Lagerware und kundenspezifische Projektlieferung"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bdc2d050-1fc9-4278-b4df-e96bb844911c.png",
+              "title": "Elektronik Beschaffung"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/e567f73a-69e2-4db9-892a-9430dba17ded.png",
+              "title": "Schaltgeräte Industrie"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/f5b5de53-ef67-4f2e-988d-3713fe2f0a5d.png",
+              "title": "Reihenklemmen Systeme"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/60fa8263-1b53-447d-b7ab-85169ac3988c.png",
+              "title": "KI Automatisierung"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/multitech-trading-gmbh-22322684"
+        },
+        {
+          "company_id": "535291",
+          "name": "FEAS GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/feas-gmbh-535291",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/98239466-4e83-4e8e-af92-3fcaf28d0ec2.jpeg",
+          "city": "Ahrensburg",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate": 0.62,
+          "response_rate_label": "62 %",
+          "response_time": "48–72 Stunden",
+          "response_time_label": "48–72 Stunden",
+          "product_count": 552,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "50–99",
+          "roles": [
+            "Vertrieb/Händler",
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Robuste Komponenten wie Netzteile für Industrieeinsatz.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Leistungsstarke und robuste elektronische Komponenten für industriellen Einsatz Netzteile für DIN-Hutschiene oder Wand, SNT, USV, EMV-Filter, Koppler, Redundanzmodule.... Die FEAS GmbH bietet Ihnen eine große Auswahl an leistungsstarken elektronischen Komponenten für eine zuverlässige und effiziente Stromversorgung Ihrer Anlagen und Systeme. Bei uns finden Sie hochwertige Netzteile, Schaltnetzteile (SNT), Hutschienen-Netzteile, DC-DC-Wandler, DC-USV, EMV-Filter, Koppler, Redundanzmodule und verschiedene Funktionsmodule. Robust gegen Staub, Feuchtigkeit, extreme Temperaturen, Vibrationen Die FEAS GmbH ist spezialisiert auf elektrische Komponenten für den anspruchsvollen industriellen Einsatz. Vollvergossen in hochwertigen Aluminium- oder Polycarbonat-Gehäusen, sind die robusten Komponenten tropentauglich und optimal geschützt, auch unter widrigsten Bedingungen. Weder hohe Luftfeuchtigkeit, noch extremer Staub oder starke Vibrationen können der Leistungselektronik etwas anhaben. Große Produktpalette - Made in Germany Mit Firmensitz in der Nähe von Hamburg, entwickeln und fertigen wir unsere über 800 verschiedenen Produkte komplett in Deutschland. Sorgfältig geprüft, genügen sie höchsten Qualitätsansprüchen und neusten Sicherheitsstandards.",
+          "homepage": "http://www.feas.de/",
+          "fit_points": [
+            "Elektronische Komponenten für industriellen Einsatz",
+            "Netzteile USV EMV-Filter Redundanzmodule",
+            "Robust gegen Staub Feuchtigkeit Vibrationen"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c081e997-7be9-4338-8dcb-e75e4d101f7e.jpeg",
+              "title": "FEAS GmbH"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/feas-gmbh-535291"
+        },
+        {
+          "company_id": "13154",
+          "name": "Karl H. Ackermann GmbH & Co. KG",
+          "cpp_url": "https://www.wlw.de/de/firma/karl-h-ackermann-gmbh-co-kg-344313",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d9f7f259-4ddc-4907-8b91-50bc06cbb768.gif",
+          "city": "Gladenbach",
+          "country_code": "DE",
+          "country_name": "Deutschland",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1922,
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller"
+          ],
+          "certificates": [],
+          "pitch": "Elektrotechnische Spezialfabrik mit Fokus auf Klemmen.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Die Karl H. Ackermann GmbH & Co. KG ist eine elektrotechnische Spezialfabrik und vertreibt elektrotechnische Erzeugnisse. Herstellung und Vertrieb von elektrotechnischen Spezialartikeln, u.a. Elektroklemmen. - Klemmleisten, Klemmen, - Klemmbügel, Klemmsockel - Klemmplatten, Flachklemmleisten - Bolzenanschlussklemmen - Buchsenklemmleisten - Aufreih-Flachklemmen - Klemmbügel DIN 46282 - Flachklemmen DIN 41000 - Flachklemmleisten - Stützer - Klemmbretter - Durchführungen - Bolzenanschlussklemmen DIN 46260 - Hochspannungsklemmen DIN 46265 - Teflon-Lötstützpunkte",
+          "homepage": "http://www.ackermann-gmbh.net/",
+          "fit_points": [
+            "Elektrotechnische Spezialfabrik für Klemmen",
+            "Herstellung von Klemmleisten Durchführungen Stützer",
+            "Vertrieb elektrotechnischer Spezialartikel"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/karl-h-ackermann-gmbh-co-kg-344313"
+        },
+        {
+          "company_id": "92286383",
+          "name": "ELETRA ELEKTRIK SAN VE TİÇ LTD ŞTİ",
+          "cpp_url": "https://www.wlw.de/de/firma/eletra-elektrik-san-ve-ti-ltd-ti-92286383",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a52ea301-19dc-405a-89d4-b65c8599987d.jpeg",
+          "city": "Gaziantep",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2016,
+          "employees_label": "5–9",
+          "roles": [
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Türkischer Anbieter elektrischer Komponenten seit 2016.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "ELETRA ELEKTRİK ist ein führender Anbieter von hochwertigen elektrischen Komponenten und Lösungen, der 2016 gegründet wurde und seinen Hauptsitz in Gaziantep, Türkei hat. Wir sind darauf spezialisiert, eine breite Palette von elektrischen Produkten anzubieten, die darauf ausgelegt sind, die Leistung, Sicherheit und Effizienz elektrischer Systeme in verschiedenen Branchen zu verbessern. Von Wohn- und Gewerbegebäuden bis hin zu großangelegten Industrieoperationen verpflichtet sich ELETRA ELEKTRİK, zuverlässige, innovative und energieeffiziente Lösungen zu liefern. Im Produktportfolio von ELETRA ELEKTRİK finden sich branchenführende Komponenten wie Leistungsschalter, Kontaktoren, Motoren, Wechselrichter, Timer, Smart-Home-Systeme und vieles mehr. Wir sind stolz darauf, mit weltweit renommierten Marken wie Hager.Finder zusammenzuarbeiten, und wir beziehen Produkte von schneider.ABB. und anderen Marken, um sicherzustellen, dass unsere Kunden die besten Qualitätsprodukte auf dem Markt erhalten. Unser Team aus hochqualifizierten Ingenieuren und Fachleuten bringt jahrelange Erfahrung in jedes Projekt ein und hilft den Kunden, die richtigen Lösungen für ihre spezifischen Bedürfnisse zu finden. Von der Beratung und Planung bis hin zur Installation und Wartung bietet ELETRA ELEKTRİK umfassende Unterstützung, um die nahtlose Integration und optimale Leistung elektrischer Systeme sicherzustellen. Wir sind verpflichtet zu Qualität, Zuverlässigkeit und Kundenzufriedenheit. Mit einem Fokus auf kontinuierliche Verbesserung und Innovation ist ELETRA ELEKTRİK zu einem vertrauenswürdigen Partner für elektrische Komponenten in über 20 Ländern weltweit geworden.",
+          "homepage": "https://eletraelektrik.com.tr/",
+          "fit_points": [
+            "Anbieter elektrischer Komponenten und Lösungen",
+            "Produkte für Wohn Gewerbe Industrie",
+            "Fokus auf Energieeffizienz und Sicherheit"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "FOB, EXW, DPU, FCA, CIF"
+          },
+          "pdp_url": "https://www.wlw.de/de/firma/eletra-elektrik-san-ve-ti-ltd-ti-92286383"
+        },
+        {
+          "company_id": "1604928",
+          "name": "HARTMANN + LÄMMLE AG",
+          "cpp_url": "https://www.wlw.de/de/firma/hartmann-laemmle-ag-589964",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6445e361-e3f6-464e-a1f0-ead82f728cbb.gif",
+          "city": "Neuheim",
+          "country_code": "CH",
+          "country_name": "Schweiz",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "National",
+          "distribution_area_label": "National",
+          "employees_label": "5–9",
+          "roles": [
+            "Hersteller",
+            "Dienstleister",
+            "Vertrieb/Händler",
+            "Großhändler"
+          ],
+          "certificates": [],
+          "pitch": "Hersteller elektrotechnischer Bauteile und Testgeräte.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "HARTMANN + LÄMMLE AG ist auf die Herstellung und Vertrieb elektrotechnischer und ölhydraulischer Bauelemente und Anlagen spezialisiert. In unserem breiten Produktsortiment finden Sie eine Vielfalt von elektronischen Mess-, Prüf- und Testgeräten sowie elektronischen Komponenten. Wartung und Reparaturen von diesen Geräten sind ebenfalls in unserem Angebot enthalten.",
+          "homepage": "http://www.hl-hydraulic.com/",
+          "fit_points": [
+            "Herstellung elektrotechnischer ölhydraulischer Bauelemente",
+            "Mess Prüf Testgeräte im Sortiment",
+            "Wartung Reparaturen der Geräte angeboten"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/hartmann-laemmle-ag-589964"
+        },
+        {
+          "company_id": "1727969",
+          "name": "Hagen E-Commerce GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/hagen-e-commerce-gmbh-1727969",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/676c567a-b99e-4155-907e-11c92750bccf.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Hagen E-Commerce GmbH ohne spezifizierte Produktdaten.",
+          "paid": false,
+          "src": "register",
+          "description": "Online-Shop für Produkte aus der Elektro- , Daten- und Systemtechnik mit unschlagbar günstigen Preisen. Wir führen Produkte von namenhaften europ. u. dt. Herstellern in bewährter und geprüfter Qualität. Wir beliefern Privat- und Geschäftskunden. Mit motivierten, zuverlässigen und freundlichen Mitarbeitern können wir nicht alles, aber vieles dafür richtig. Wir haben viel Erfahrung in der Elektrotechnik und im Onlinehandel. Wir bieten Ihnen über 212.000 Artikel an, davon sind ca. 47.000 Artikel ständig auf Lager. Und: Wir wollen die Günstigsten sein!",
+          "homepage": "",
+          "fit_points": [
+            "Hagen E-Commerce GmbH ohne spezifizierte Produktdaten."
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a7090c44-98c8-4e41-b9cc-cfece51767ee.jpeg",
+              "title": "Contact-Zugfederklemme"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8f602969-3178-4dd9-9615-8b9fe3fed06c.jpeg",
+              "title": "Homeway Keystonemodul"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6fa9b13d-db3d-4af7-be66-d33595aaf873.jpeg",
+              "title": "Zahlungsmöglichkeiten"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c24c5c2e-2588-448f-8ee1-5868bf4ab1ed.jpeg",
+              "title": "Vertrauenswürdiger Shop"
+            }
+          ],
+          "pdp_url": "https://www.wlw.de/de/firma/hagen-e-commerce-gmbh-1727969"
+        },
+        {
+          "company_id": "1922340",
+          "name": "Elektro Jürgensen",
+          "cpp_url": "https://www.wlw.de/de/firma/elektro-j-rgensen-1922340",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/36c7890d-39b0-4e0a-bb2c-b05b04f14a4f.png",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Elektro Jürgensen ohne verfügbare Produktbeschreibung.",
+          "paid": false,
+          "src": "register",
+          "description": "Wir bieten umfangreiche Leistungen im Elektrikbereich an. Dazu gehören zum Beispiel Elektroinstallationen oder die Montage von Antennen. Zusätzlich verkaufen wir ein großes Angebot an Elektrowaren.",
+          "homepage": "",
+          "fit_points": [
+            "Elektro Jürgensen ohne verfügbare Produktbeschreibung."
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/elektro-j-rgensen-1922340"
+        },
+        {
+          "company_id": "301802",
+          "name": "widap electronic components GmbH & Co. KG",
+          "cpp_url": "https://www.wlw.de/de/firma/widap-electronic-components-gmbh-co-kg-301802",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/32ddf291-57b3-429c-bbcf-ecbb7110aa00.jpeg",
+          "city": "",
+          "country_code": "",
+          "country_name": "",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area_label": "",
+          "employees_label": "",
+          "roles": [],
+          "certificates": [],
+          "pitch": "Distributor für Energietechnik-Komponenten in Dachau.",
+          "paid": false,
+          "src": "deapi",
+          "description": "Die widap electronic components ist Hersteller und Distributor von elektronischen Bauelementen und Komponenten der Energietechnik. Das Unternehmen ist Distributor und Logistikzentrum für den Schweizer Hersteller Widap AG und weiterer namhafter Hersteller. Durch die zentrale Lage in Dachau im Norden Münchens werden die Kunden in der EU optimal betreut. Zusätzlich werden optimal abgestimmte Logistik- und Serviceleistungen angeboten. Unsere Kompetenz, Ihre Vorteile: Technische Kompetenz: Unsere qualifizierten und engagierten Mitarbeiter unterstützen Sie auch bei komplexen und anspruchsvollen A",
+          "homepage": "",
+          "fit_points": [
+            "Hersteller Distributor elektronischer Bauelemente",
+            "Komponenten der Energietechnik verfügbar",
+            "Logistikzentrum für Schweizer Widap AG"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.wlw.de/de/firma/widap-electronic-components-gmbh-co-kg-301802"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "22401982",
+            "name": "Elektrikshop.de (Inh.: Denny Banz)",
+            "paid": true,
+            "owner_company_id": "22401982",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/0e54b1d3-6c8f-4a18-96cd-bfa29588c64f.png",
+            "cpp_url": "https://www.wlw.de/de/firma/elektrikshopde-inh-denny-banz-22401982"
+          },
+          {
+            "company_id": "1583945",
+            "name": "H&H Components GmbH",
+            "paid": true,
+            "owner_company_id": "4836360",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/da8c9f12-2a97-4015-a757-bcdc54335c82.png",
+            "cpp_url": "https://www.wlw.de/de/firma/hh-components-gmbh-1583945"
+          },
+          {
+            "company_id": "22322684",
+            "name": "Multitech-Trading GmbH",
+            "paid": true,
+            "owner_company_id": "22322684",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/61f1461a-ccc6-4aee-af89-a2823840cf74.jpeg",
+            "cpp_url": "https://www.wlw.de/de/firma/multitech-trading-gmbh-22322684"
+          }
+        ],
+        "seats": [
+          "22401982",
+          "1583945",
+          "22322684"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Name",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Standort (Ort, Land)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Zertifikate",
+            "type": "text"
+          },
+          {
+            "key": "Antwortquote",
+            "label": "Antwortquote (%)",
+            "type": "text"
+          },
+          {
+            "key": "Antwortzeit",
+            "label": "Antwortzeit (Ø)",
+            "type": "text"
+          },
+          {
+            "key": "Produkte",
+            "label": "Produkte",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Liefergebiet",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Gegründet",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Lieferantentyp",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "22401982",
+            "Name": "Elektrikshop.de (Inh.: Denny Banz)",
+            "Standort (Ort, Land)": "Bernsdorf, Deutschland",
+            "Zertifikate": [],
+            "Antwortquote": "50 %",
+            "Antwortzeit": "24–48 Stunden",
+            "Produkte": 30,
+            "Liefergebiet": "National",
+            "Gegründet": 2004,
+            "Rollen": [
+              "Vertrieb/Händler",
+              "Großhändler"
+            ]
+          },
+          {
+            "company_id": "1583945",
+            "Name": "H&H Components GmbH",
+            "Standort (Ort, Land)": "Neuried, Deutschland",
+            "Zertifikate": [
+              "BS EN ISO 9001:2015"
+            ],
+            "Produkte": 33,
+            "Liefergebiet": "International",
+            "Gegründet": 2009,
+            "Rollen": [
+              "Hersteller"
+            ]
+          },
+          {
+            "company_id": "22322684",
+            "Name": "Multitech-Trading GmbH",
+            "Standort (Ort, Land)": "Allershausen, Deutschland",
+            "Zertifikate": [],
+            "Antwortquote": "37 %",
+            "Antwortzeit": "> 72 Stunden",
+            "Produkte": 47,
+            "Liefergebiet": "Europaweit",
+            "Gegründet": 2001,
+            "Rollen": [
+              "Vertrieb/Händler",
+              "Großhändler",
+              "Dienstleister"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "22401982",
+            "points": [
+              "Spezialisierter Online-Fachhandel für Elektromaterial",
+              "Sortiment umfasst Schalter und Sicherungskästen",
+              "Belieferung von Fachbetrieben bis Privatanwendern"
+            ]
+          },
+          {
+            "company_id": "1583945",
+            "points": [
+              "Anbieter für Industrie und EMS-Dienstleister",
+              "Portfolio mit aktiven passiven Komponenten",
+              "Steckverbinder Kabelkonfektionen Relais Sensoren"
+            ]
+          },
+          {
+            "company_id": "22322684",
+            "points": [
+              "B2B-Lieferant für Installationsmaterial Automatisierungstechnik",
+              "Markenkomponenten führender Hersteller verfügbar",
+              "Lagerware und kundenspezifische Projektlieferung"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Wenn Hager KDN451D als Teil eines Neubau- oder Sanierungsprojekts für Privatanwender benötigt wird",
+          "company_id": "22401982",
+          "name": "Elektrikshop.de (Inh.: Denny Banz)",
+          "url": "https://www.wlw.de/de/firma/elektrikshopde-inh-denny-banz-22401982",
+          "points": [
+            "Lieferung vom einzelnen Ersatzteil bis zum Projektmaterial",
+            "Belieferung von Bauherren und privaten Anwendern"
+          ]
+        },
+        {
+          "if": "Wenn Hager KDN451D im Schaltschrankbau mit weiteren Automatisierungskomponenten kombiniert werden soll",
+          "company_id": "22322684",
+          "name": "Multitech-Trading GmbH",
+          "url": "https://www.wlw.de/de/firma/multitech-trading-gmbh-22322684",
+          "points": [
+            "Versorgung von Schaltschrankbauern und Systemintegratoren",
+            "Fokus auf moderne Automatisierungstechnik im Bereich Elektrik"
+          ]
+        },
+        {
+          "if": "Wenn Hager KDN451D für den industriellen Einsatz in rauen Umgebungen robust konzipiert sein muss",
+          "company_id": "535291",
+          "name": "FEAS GmbH",
+          "url": "https://www.wlw.de/de/firma/feas-gmbh-535291",
+          "points": [
+            "Leistungsstarke Komponenten für zuverlässige Stromversorgung",
+            "Auswahl an Netzteilen und EMV-Filtern verfügbar"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Welche Zertifikate haben die Anbieter?",
+          "a": "Erwin Halder KG weist 8 Zertifikate auf, darunter REACH, RoHS, EASA-Genehmigung."
+        },
+        {
+          "q": "Welche Anbieter haben die höchste Antwortquote?",
+          "a": "Hemmer Global Steel Support GmbH hat eine Antwortquote von 66 %."
+        },
+        {
+          "q": "Woher kommen die Anbieter?",
+          "a": "Die Anbieter kommen aus Deutschland (11), TR (1), Schweiz (1), Italien (1)."
+        },
+        {
+          "q": "Wie werden die Anbieter ausgewählt?",
+          "a": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22401982",
+          "name": "Elektrikshop.de (Inh.: Denny Banz)",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1c72b8bb-b93e-4fa6-a197-ac36467a54cf.png",
+          "title": "Elektro Fachhandel online",
+          "cpp_url": "https://www.wlw.de/de/firma/elektrikshopde-inh-denny-banz-22401982"
+        },
+        {
+          "company_id": "22322684",
+          "name": "Multitech-Trading GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bdc2d050-1fc9-4278-b4df-e96bb844911c.png",
+          "title": "Elektronik Beschaffung",
+          "cpp_url": "https://www.wlw.de/de/firma/multitech-trading-gmbh-22322684"
+        },
+        {
+          "company_id": "535291",
+          "name": "FEAS GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c081e997-7be9-4338-8dcb-e75e4d101f7e.jpeg",
+          "title": "FEAS GmbH",
+          "cpp_url": "https://www.wlw.de/de/firma/feas-gmbh-535291"
+        },
+        {
+          "company_id": "1727969",
+          "name": "Hagen E-Commerce GmbH",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/a7090c44-98c8-4e41-b9cc-cfece51767ee.jpeg",
+          "title": "Contact-Zugfederklemme",
+          "cpp_url": "https://www.wlw.de/de/firma/hagen-e-commerce-gmbh-1727969"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Detailvergleich",
+        "nav_overview": "Top-10-Überblick",
+        "nav_scenario": "Passende Anbieter",
+        "nav_faq": "FAQ & Anfrage",
+        "method": "Grundlage: qualitätsgeprüfte Anbieter der Kategorie; Daten aus Unternehmensprofilen, monatlich aktualisiert.",
+        "norms_intro": "In dieser Auswahl registrierte Normen und Prüfungen:",
+        "no_data": "k. A.",
+        "col_fit": "Stärken"
+      },
+      "nav": [
+        "Detailvergleich",
+        "Top-10-Überblick",
+        "Passende Anbieter",
+        "FAQ & Anfrage"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.wlw.de",
+        "lang": "de",
+        "topic": "Hager KDN451D Elektrikkomponenten",
+        "slug": "hager-kdn451d-elektrikkomponenten",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.wlw.de/de/bestsupplier/hager-kdn451d-elektrikkomponenten",
+        "og_title": "Hager KDN451D Elektrikkomponenten: Lieferanten",
+        "og_description": "Vergleichen Sie Anbieter für Hager KDN451D. Überwiegend ISO-9001-zertifizierte Händler aus DE, CH und TR liefern zuverlässig B2B-Elektrikmaterial.",
+        "og_type": "website",
+        "og_url": "https://www.wlw.de/de/bestsupplier/hager-kdn451d-elektrikkomponenten",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Welche Zertifikate haben die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Erwin Halder KG weist 8 Zertifikate auf, darunter REACH, RoHS, EASA-Genehmigung."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Welche Anbieter haben die höchste Antwortquote?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Hemmer Global Steel Support GmbH hat eine Antwortquote von 66 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Woher kommen die Anbieter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Die Anbieter kommen aus Deutschland (11), TR (1), Schweiz (1), Italien (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Wie werden die Anbieter ausgewählt?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Auswahl nach dokumentierten Zertifikaten, Antwortquote und -zeit, Portfolio-Tiefe und Liefergebiet; drei Anbieter werden für den Detailvergleich ausgewählt, alle geprüften Anbieter bleiben sichtbar."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Elektrikshop.de (Inh.: Denny Banz)",
+                "url": "https://www.wlw.de/de/firma/elektrikshopde-inh-denny-banz-22401982"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "H&H Components GmbH",
+                "url": "https://www.wlw.de/de/firma/hh-components-gmbh-1583945"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Multitech-Trading GmbH",
+                "url": "https://www.wlw.de/de/firma/multitech-trading-gmbh-22322684"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "FEAS GmbH",
+                "url": "https://www.wlw.de/de/firma/feas-gmbh-535291"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Karl H. Ackermann GmbH & Co. KG",
+                "url": "https://www.wlw.de/de/firma/karl-h-ackermann-gmbh-co-kg-344313"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "ELETRA ELEKTRIK SAN VE TİÇ LTD ŞTİ",
+                "url": "https://www.wlw.de/de/firma/eletra-elektrik-san-ve-ti-ltd-ti-92286383"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "HARTMANN + LÄMMLE AG",
+                "url": "https://www.wlw.de/de/firma/hartmann-laemmle-ag-589964"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Hagen E-Commerce GmbH",
+                "url": "https://www.wlw.de/de/firma/hagen-e-commerce-gmbh-1727969"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Elektro Jürgensen",
+                "url": "https://www.wlw.de/de/firma/elektro-j-rgensen-1922340"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "widap electronic components GmbH & Co. KG",
+                "url": "https://www.wlw.de/de/firma/widap-electronic-components-gmbh-co-kg-301802"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Startseite",
+                "item": "https://www.wlw.de"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Hager KDN451D Elektrikkomponenten",
+                "item": "https://www.wlw.de/de/bestsupplier/hager-kdn451d-elektrikkomponenten"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Startseite",
+            "url": "https://www.wlw.de"
+          },
+          {
+            "name": "Hager KDN451D Elektrikkomponenten",
+            "url": ""
+          }
+        ],
+        "title": "Hager KDN451D Elektrikkomponenten kaufen – Anbieter 2026",
+        "description": "Vergleichen Sie Hager KDN451D Elektrikkomponenten. Überwiegend deutsche Zulieferer mit ISO- und REACH-Zertifikaten sichern hohe Qualität. Jetzt anfragen.",
+        "h1": "Hager KDN451D Elektrikkomponenten"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/de/suche/elektronische-steuerungen-fuer-maschinen-und-anlagenbau",
+          "name": "elektronische steuerungen fuer maschinen und anlagenbau",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/gleichrichter-zur-speisung-galvanischer-baeder",
+          "name": "gleichrichter zur speisung galvanischer baeder",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/transformator-lueftung",
+          "name": "transformator lüftung",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/mechanische-baugruppen-mit-elektronikkomponenten",
+          "name": "mechanische baugruppen mit elektronikkomponenten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/elektronikkomponenten",
+          "name": "Elektronikkomponenten",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/waschanlagen-fuer-kleinteile-aus-metall",
+          "name": "waschanlagen fuer kleinteile aus metall",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/schaltplan-zaehlerschrank-verdrahten-hausanschluss",
+          "name": "schaltplan zählerschrank verdrahten hausanschluss",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/wallbox-installieren-schaltplan",
+          "name": "wallbox installieren schaltplan",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/drehstrommotor-mit-bremse-schaltplan",
+          "name": "drehstrommotor mit bremse schaltplan",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/mini-inverter-schweissgeraet",
+          "name": "mini inverter schweißgerät",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/industrielle-steuerungen",
+          "name": "industrielle Steuerungen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/ersatzteile-fuer-steuerungen",
+          "name": "ersatzteile fuer steuerungen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/induktions-anwaermgeraete-fuer-waelzlager",
+          "name": "induktions anwaermgeraete fuer waelzlager",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/dosier-und-mischanlagen-fuer-mineralguss",
+          "name": "dosier und mischanlagen fuer mineralguss",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/induktions-schrumpfgeraete",
+          "name": "induktions schrumpfgeraete",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/reparaturen-von-geraeten-der-unterhaltungselektronik",
+          "name": "reparaturen von geraeten der unterhaltungselektronik",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/heber-lueftungsgeraete",
+          "name": "heber lüftungsgeräte",
+          "type": "auto"
+        },
+        {
+          "path": "/de/showroom/inverter-klimaanlage-ohne-aussengeraet",
+          "name": "inverter klimaanlage ohne außengerät",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/distribution-von-elektronischen-bauelementen",
+          "name": "distribution von elektronischen bauelementen",
+          "type": "auto"
+        },
+        {
+          "path": "/de/suche/dosier-und-mischanlagen-fuer-fluessige-produkte",
+          "name": "dosier und mischanlagen fuer fluessige produkte",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

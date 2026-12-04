@@ -1,0 +1,910 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 148,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:42 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.fr",
+      "pageType": "bestsupplier",
+      "slug": "tool-bags-and-tool-kits",
+      "topic": "Tool bags and tool kits",
+      "lang": "fr",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+      "intro": {
+        "lede": "Cette catégorie regroupe des fournisseurs de trousses à outils et kits d'outils professionnels, couvrant la fabrication sur mesure, le stockage industriel et la distribution technique. Les acteurs présentés offrent des solutions allant des malles techniques renforcées aux chariots mobiles pour ateliers.",
+        "summary": "L'offre disponible s'étend de la conception de flight cases et emballages personnalisés à la fourniture d'équipements de rangement modulaires et d'outils manuels spécialisés. Plusieurs fabricants européens maîtrisent la production d'étuis en aluminium ou plastique ainsi que les systèmes de transport pour instruments sensibles. La gamme inclut également des accessoires de fixation, des bancs de travail ergonomiques et des couteaux industriels, répondant aux exigences des secteurs aéronautique, artisanal et logistique."
+      },
+      "entities": [
+        {
+          "company_id": "65800278",
+          "name": "Otayco Ingeniería Industrial S.L.",
+          "cpp_url": "https://www.europages.fr/fr/company/otayco-ingenieria-industrial-sl-22280296",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6601fe00-3946-41c8-8e01-308e1a5d052b.png",
+          "city": "Alcalá de Guadaira",
+          "country_code": "ES",
+          "country_name": "Espagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 2019,
+          "employees_label": "5–9",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [
+            "DIN EN ISO 9001",
+            "BS EN ISO 9001:2015"
+          ],
+          "pitch": "Conception flight cases et emballages techniques haute résistance.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Chez Otayco Ingeniería Industrial S.L., nous nous spécialisons dans la conception et la fabrication de solutions professionnelles pour la protection, le transport et l'organisation d'équipements. Notre catalogue comprend des \"flight cases\", des malles, des valises techniques, des emballages sur mesure et des mousses usinées, tous développés avec des matériaux de haute résistance pour garantir sécurité et durabilité dans n'importe quel environnement. Les \"flight cases\" et les malles sont conçus pour résister à des conditions exigeantes dans des secteurs tels que l'aéronautique, l'audiovisuel, l'industrie ou les événements, offrant une protection optimale contre les chocs, les vibrations et les déplacements fréquents. Nos valises et emballages personnalisés permettent d'adapter chaque solution à la taille, au poids et à l'utilisation spécifique du contenu, optimisant ainsi le transport et la logistique. Les mousses usinées constituent l'un de nos produits les plus remarquables. Fabriquées avec précision, elles assurent un ajustement parfait pour les dispositifs, outils, instruments médicaux ou équipements électroniques, améliorant l'organisation intérieure et évitant les dommages lors de la manipulation. Depuis 2019, nous travaillons pour offrir des produits de qualité, de fonctionnalité et de design, devenant ainsi un référent pour les professionnels à la recherche de solutions fiables à des prix compétitifs. Chacun de nos produits reflète notre engagement envers l'innovation et la satisfaction du client.",
+          "homepage": "https://www.otaycoindustrial.com/",
+          "fit_points": [
+            "Conception fabrication flight cases malles techniques",
+            "Emballages sur mesure mousses usinées haute résistance",
+            "Secteurs aéronautique audiovisuel conditions exigeantes"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/otayco-ingenieria-industrial-sl-22280296"
+        },
+        {
+          "company_id": "543783",
+          "name": "Nineka Handels GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/nineka-handels-gmbh-543783",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/332ef59e-4c72-4237-ac43-55ef51da1938.jpeg",
+          "city": "Grebenstein",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 2007,
+          "employees_label": "1–4",
+          "roles": [
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Fournisseur technique fixation, outils et équipement d'atelier professionnel.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "SchraubenGigant.de est votre partenaire fiable pour la technique de fixation, les éléments de connexion, les outils, l'équipement d'atelier et la protection au travail. Nous fournissons des entreprises artisanales, des entreprises industrielles ainsi que des bricoleurs exigeants avec des produits de haute qualité pour des applications professionnelles. Notre gamme comprend des vis, des écrous, des rondelles, des ressorts, des chevilles, des rivets, des tiges filetées, des goupilles et d'autres accessoires de fixation dans de nombreuses variantes. L'offre est complétée par des outils tels que des tournevis, des douilles, des clés, des embouts, des forets, des scies, des pinces, des mallettes à outils et des chariots à outils. Pour une gestion des stocks structurée, nous proposons également des bacs de rangement, des boîtes industrielles, des conteneurs de stockage ESD ainsi que des accessoires adaptés tels que des séparateurs, des étiquettes et des dispositifs de sécurité pour tiroirs. Nous attachons une grande importance à la qualité, à la disponibilité et à des conseils compétents. Grâce à notre large gamme, nos clients obtiennent tout en un seul endroit – rapidement, de manière fiable et à des conditions équitables. Notre service client vous aide à choisir les produits adaptés par téléphone ou par e-mail. SchraubenGigant.de représente une technique de fixation de haute qualité, un service fiable et des solutions pratiques pour l'artisanat, l'industrie et le commerce.",
+          "homepage": "http://www.schraubengigant.de/",
+          "fit_points": [
+            "Technique fixation éléments connexion outils atelier",
+            "Vis écrous rondelles rivets tiges filetées",
+            "Fournisseur entreprises artisanales industrielles bricoleurs"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "FCA"
+          },
+          "pdp_url": "https://www.europages.fr/fr/company/nineka-handels-gmbh-543783"
+        },
+        {
+          "company_id": "19435",
+          "name": "Gmünder Etui-& Kofferfabrik GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/gmuender-etui-kofferfabrik-gmbh-1600933",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8c2d7992-9458-48fc-8ca0-7f82f17a97ed.gif",
+          "city": "Waldstetten",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Fabricant spécialisé étuis et valises aluminium ou plastique.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Alu-Koffer, Kunststoff-Koffer, TANOS-Koffer, Werkzeug-Koffer, Spezial-Taschen, Aktenkoffer, Etui/Laden, Innenausstattung für Koffer. Il est logique que vous trouviez chez nous une variété de valises standard dans toutes les exécutions, matériaux, designs et couleurs. En tant que spécialiste de la fabrication d'étuis et de valises, nous sommes également heureux de produire vos besoins en valises selon vos exigences, en d'autres termes, \"sur mesure\". Notre équipe de production se réjouit de chaque défi, car chaque commande est aussi individuelle que les produits, appareils ou outils que vous souhaitez emballer en toute sécurité et protection. Un contrôle final strict garantit que seule la meilleure qualité et le meilleur savoir-faire quittent notre entreprise. Appelez-nous - nous sommes ouverts à tout et cherchons volontiers avec vous la solution optimale pour vos exigences en matière de valises. C'est notre promesse.",
+          "homepage": "http://www.etui-koffer.de/",
+          "fit_points": [
+            "Fabrication étuis valises aluminium plastique spécial",
+            "Valises sur mesure selon exigences clients",
+            "Innenausstattung pour coffres et mallettes"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/gmuender-etui-kofferfabrik-gmbh-1600933"
+        },
+        {
+          "company_id": "17813",
+          "name": "C. J. KONGSBAK Technische Koffer und Lederwaren-Fabrik GmbH",
+          "cpp_url": "https://www.europages.fr/fr/company/c-j-kongsbak-technische-koffer-und-lederwaren-fabrik-gmbh-272427",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bc68dbbf-148e-4eb2-858e-733cc69e1ea3.jpeg",
+          "city": "Uetersen",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2010,
+          "employees_label": "10–19",
+          "roles": [
+            "Fabricant",
+            "Fabrication sur mesure",
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Production flight cases et valises sur mesure pour appareils.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fabricants de Flightcases, Alukoffer, valises sur mesure, valises de transport, valises pour appareils, valises d'affaires, valises échantillons, valises trolley, Aluetuis, dossiers de commande, valises de marque de Samsonite, Aleon, etc... C.J. KONGSBAK GmbH – Valises sur mesure Valises pour appareils et équipements. Fabrication et conception de Flightcases, Alukoffer, valises sur mesure, valises de transport, valises pour appareils, valises d'affaires, valises échantillons, valises trolley, Aluetuis, dossiers de commande, classeurs en cuir, valises de marque de Samsonite, ALEON, etc. ... . Toutes formes, tailles, quantités – nous chez KONGSBAK sommes prêts à tout. Que ce soit pour une fabrication unique ou en grande série – notre entreprise peut réagir à votre commande dans les plus brefs délais. C.J. KONGSBAK GmbH Technische Koffer- und Lederwaren-Fabrik GmbH représente des valises de maître et un artisanat de qualité. Avec une grande expérience, nous construisons des Flightcases, des valises en aluminium et des valises de transport technique. Toutes les valises sont fabriquées sur mesure selon vos spécifications. Notre spécialité est l'emballage d'appareils techniques dans des valises de présentation, des étuis et des dossiers personnalisés. L'équipe de C.J. KONGSBAK GmbH incarne un artisanat de qualité et des fabrications de valises exceptionnelles ! Profitez de notre vaste expérience et de nos conseils. VALISES DE VOYAGE EXQUISITES POUR LES AFFAIRES & LE VOYAGE. Depuis 1868, les valises de présentation et de voyage de maître sont notre métier, des valises industrielles de la plus haute qualité. Valises de voyage – sacs de voyage et articles en cuir. Avec nos valises de marque, par exemple Samsonite, ALEON, Wenger, Victorinox, Briggs & Riley, Bugatti, nous offrons toujours un design de pointe actuel. Flightcases sur mesure, valises de présentation, Alukoffer Toujours avec la plus haute exigence pour nos marques de qualité. Pour chaque utilisation professionnelle, nous proposons une fabrication individuelle de divers types de valises de transport. De bonnes valises naissent toujours d'un véritable travail manuel et d'un savoir-faire approfondi. En plus de notre technologie innovante, nous vous offrons une diversité de possibilités, une expérience de longue date et un management de qualité rigoureux. VALISES DE TRANSPORT POUR L'INDUSTRIE ET LES PROFESSIONNELS FABRICATION INDIVIDUELLE • Flightcase • Valises pour appareils • Valises trolley • Alukoffer • Valises d'expédition VALISES DE PRÉSENTATION • Valises échantillons • Aluetuis • Dossiers en cuir • Valises de démonstration • Valises en plastique VALISES DE MARQUE • Samsonite, Aleon, etc. • Valises d'affaires • Valises de pilote • Dossiers de commande • Valises de voyage KONGSBAK : \"Notre monde, ce sont de bonnes valises\" Votre valise sur mesure : Flightcase ou valise de voyage KONGSBAK développe des bagages pour des entreprises et organisations mondialement connues. Nos valises de marque établissent des tendances, offrent fonctionnalité, durabilité, haute esthétique et design contemporain. Nous sommes fabricants de FLIGHTCASES et de valises individuelles. Que ce soit des valises de marque, des valises sur mesure, des Alukoffer, des valises de transport, des valises d'affaires ou des dossiers en cuir – profitez de notre vaste expérience et de nos conseils. Appelez simplement – pour des questions ou pour plus d'informations, nos sympathiques collaborateurs du service sont à votre disposition. Contact / Conseil : Tél. : +49 -4122-978-533-0 info@kongsbak.de C.J. KONGSBAK GmbH Propriétaire et directeur général - Torsten Haritz NOTRE MONDE, CE SONT DE BONNES VALISES",
+          "homepage": "http://www.kongsbak.de/",
+          "fit_points": [
+            "Flightcases valises transport appareils équipements",
+            "Marques Samsonite Aleon cuir dossiers commande",
+            "Conception fabrication valises sur mesure"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/c-j-kongsbak-technische-koffer-und-lederwaren-fabrik-gmbh-272427"
+        },
+        {
+          "company_id": "151784563",
+          "name": "Werkstattschmiede24",
+          "cpp_url": "https://www.europages.fr/fr/company/werkstattschmiede24-22375202",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/24e0a776-5708-44f0-9013-6c6fd31ff033.png",
+          "city": "Delbrück",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 2026,
+          "employees_label": "1–4",
+          "roles": [
+            "Distributeur"
+          ],
+          "certificates": [],
+          "pitch": "Plateforme centrale outils qualité pour artisans et industriels.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Werkstattschmiede24 – Votre plateforme centrale pour l'artisanat, l'industrie et le commerce Werkstattschmiede24 est la boutique en ligne pour les utilisateurs professionnels qui apprécient la qualité, l'efficacité et la facilité d'approvisionnement. Notre gamme comprend des outils de haute qualité, de l'équipement d'exploitation, des produits techniques et des solutions spécialisées pour tous les secteurs de l'artisanat et de l'industrie. Que ce soit pour des projets en cours, des réparations planifiées ou des projets d'envergure – nous offrons tout ce dont les professionnels ont besoin, en un seul endroit. Notre plateforme allie un large choix de produits à une tarification transparente, des processus de commande et de livraison rapides ainsi que des informations sur les produits pratiques. Les clients bénéficient d'une utilisation intuitive qui relie de manière fluide l'achat et la livraison. Werkstattschmiede24 vise à rendre l'achat pour les entreprises plus efficace et économique. En mettant l'accent sur la disponibilité, la livraison rapide et l'infrastructure numérique, nous créons une valeur ajoutée durable pour les entreprises artisanales, les entreprises industrielles et les prestataires de services. Notre philosophie repose sur la fiabilité, l'orientation client et des solutions pratiques. Nous facilitons les processus de travail, optimisons les ressources et soutenons les projets de manière efficace. Werkstattschmiede24 est plus qu'une simple boutique – nous sommes un partenaire pour un approvisionnement professionnel, des produits fiables et des flux de travail économiques.",
+          "homepage": "http://werkstattschmiede24.de/",
+          "fit_points": [
+            "Plateforme outils qualité équipement exploitation technique",
+            "Solutions spécialisées artisanat industrie commerce",
+            "Approvisionnement efficace projets réparations envergure"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/werkstattschmiede24-22375202"
+        },
+        {
+          "company_id": "169118",
+          "name": "Paul Riethmüller Maler- und Bauwerkzeugfabrik Inh. Olaf Keller e.K.",
+          "cpp_url": "https://www.europages.fr/fr/company/paul-riethmueller-maler-und-bauwerkzeugfabrik-inh-olaf-keller-ek-493934",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/bc60be98-3478-41ca-a2ba-d485d796cd9a.png",
+          "city": "Hückeswagen",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1922,
+          "employees_label": "50–99",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Fabrication outils peinture, construction et fournitures en gros.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Fabrication. Outils de peintre et de tapissier, couteaux, lames, outils pour les poseurs de sol, vitriers, plaques de plâtre, carreleurs, maçons, outils de construction, marteaux, outils de mesure, emballages. Fabrication et vente en gros d'outils et de fournitures de construction.",
+          "homepage": "http://www.pariere.de/",
+          "fit_points": [
+            "Outils peintre tapissier couteaux lames pose sol",
+            "Outillage vitrier plâtrier carreleur maçon construction",
+            "Fabrication vente gros fournitures construction"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/paul-riethmueller-maler-und-bauwerkzeugfabrik-inh-olaf-keller-ek-493934"
+        },
+        {
+          "company_id": "20041806",
+          "name": "MONGIN",
+          "cpp_url": "https://www.europages.fr/fr/company/mongin-20041806",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/3b1f67b6-4c64-4d7f-9374-5de7a7bd8a47.gif",
+          "city": "Isle",
+          "country_code": "FR",
+          "country_name": "France",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 207,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1954,
+          "employees_label": "20–49",
+          "roles": [
+            "Fabricant"
+          ],
+          "certificates": [],
+          "pitch": "Fabricant couteaux industriels et solutions découpe multi-générationnel.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Un savoir-faire né de l'expérience La société MONGIN fabrique des couteaux industriels et des outils de découpe depuis plusieurs générations. Nos compétences et savoir-faire de fabricant acquis ces dernières décennies, nous permettent de répondre à toutes vos problématiques de coupe. Nos équipes commerciales et techniques vous donneront ainsi conjointement des solutions afin d'améliorer la qualité de coupe de vos couteaux et leur durée de vie. Et de la connaissance des spécificités liées à votre activité Travailler pour différents secteurs (agroalimentaire, pharmaceutique et cosmétique, carton ondulé, papier, étiquettes, ouate de cellulose, laine de verre, plastique et caoutchouc) accroît nos connaissances et nous permet donc d’être plus réactifs pour résoudre vos problématiques de coupe. Car l'aspect de vos emballages est l'une de vos principales préoccupations, la précision de nos usinages permet une coupe nette et propre sans ainsi les altérer. Votre service Marketing en sera d'autant plus satisfait. Souples, rigides, collants, abrasifs, recyclés ou non : de la \"qualité\" de vos produits à découper découleront la matière utilisées pour fabriquer vos couteaux, le process d'usinage et la dureté apportée. Nous adaptons nos fabrications à vos spécificités.",
+          "homepage": "http://www.monginindustry.com/nos-produits/",
+          "fit_points": [
+            "Couteaux industriels outils découpe savoir-faire",
+            "Amélioration qualité coupe durée vie lames",
+            "Secteurs agroalimentaire pharmaceutique cosmétique carton"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "CFR, CIF, CIP, CPT, DAP, DDP, DPU, EXW, FAS, FCA, FOB"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/afd16246-4880-4fa4-9be5-b4786004064f.jpeg",
+              "title": "LAME DE COUPE DU DESIGN DU POT DE YAOURT"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/7bdeeb67-574d-429a-a3e2-82af3048537f.jpeg",
+              "title": "LAMES DE COUPE POUR FRUITS ET LÉGUMES"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d8dd8e1f-28d8-418b-8325-d4d51b10b45b.jpeg",
+              "title": "TYPE DE MACHINES DE SCELLAGE D'EMBALLAGE"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/11fcf650-9142-43dc-9cef-4fd88c9bc324.jpeg",
+              "title": "RANGEMENT"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/mongin-20041806"
+        },
+        {
+          "company_id": "22330491",
+          "name": "ideal ekipman teknolojileri san. tic. ltd. sti.",
+          "cpp_url": "https://www.europages.fr/fr/company/ideal-ekipman-teknolojileri-san-tic-ltd-sti-22330491",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/1f400a03-5fb1-4fb4-9b3b-7db00a017e60.jpeg",
+          "city": "Bursa",
+          "country_code": "TR",
+          "country_name": "TR",
+          "response_rate": 1,
+          "response_rate_label": "100 %",
+          "response_time": "< 24 h",
+          "response_time_label": "< 24 h",
+          "product_count": 216,
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 2019,
+          "employees_label": "50–99",
+          "roles": [
+            "Fabricant",
+            "Fabrication sur mesure",
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Fournisseur équipements industriels et solutions stockage productivité accrue.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Ideal Ekipman Teknolojileri est un fournisseur de premier plan d'équipements industriels de haute qualité et de solutions de stockage, spécialisé dans une gamme diversifiée de produits conçus pour améliorer la productivité, l'efficacité et l'organisation. Nous proposons une gamme complète de solutions qui répondent aux besoins de diverses industries, y compris les ateliers, l'automobile, le médical, la fabrication et la logistique. Notre portefeuille de produits comprend des bancs de travail modulaires, des armoires de stockage industrielles, des chariots à outils, des chariots à outils, des tableaux perforés, des accessoires, des armoires de pharmacie et des systèmes de casiers avancés. Ces solutions sont conçues pour aider les entreprises et les professionnels à garder leurs espaces de travail organisés, sûrs et efficaces. Nous sommes fiers de fournir des produits offrant une durabilité et une personnalisation inégalées. Nos systèmes de tableaux perforés, nos casiers numériques et nos solutions de stockage d'outils aident à optimiser le flux de travail et garantissent que les outils, les matériaux et les équipements sont toujours à portée de main. Nous nous spécialisons également dans les postes de travail ergonomiques et les chariots à outils mobiles, qui permettent une plus grande flexibilité et commodité dans n'importe quel espace de travail. Nous utilisons des matériaux de haute qualité pour garantir la durabilité et des performances durables. Nos produits sont conçus pour un usage pratique, alliant fonctionnalité, fiabilité et innovation. Que vous souhaitiez moderniser votre atelier, augmenter votre productivité ou améliorer l'organisation du stockage, Ideal Ekipman Teknolojileri propose des solutions sur mesure pour répondre à vos besoins. Nous opérons également en Allemagne grâce à notre entrepôt.",
+          "homepage": "https://www.idealekipman.com.tr/",
+          "fit_points": [
+            "Équipements industriels stockage solutions productivité",
+            "Bancs travail modulaires armoires chariots outils",
+            "Industries ateliers automobile médical logistique"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW, FOB, CPT"
+          },
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ba3bbced-355d-4dca-9c6b-91ad04e433f5.jpeg",
+              "title": "Entrepôt"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c140fd90-3234-4e64-9afb-d815996ebf83.jpeg",
+              "title": "Marchandises"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8c0e6732-46c1-4735-a2e2-b4444ffe5b7a.jpeg",
+              "title": "Chargement"
+            },
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/eb60b1f0-04d1-4e07-bf8e-e18f0ba66403.jpeg",
+              "title": "Chargement"
+            }
+          ],
+          "pdp_url": "https://www.europages.fr/fr/company/ideal-ekipman-teknolojileri-san-tic-ltd-sti-22330491"
+        },
+        {
+          "company_id": "153297171",
+          "name": "Punto de Estanterías S.L",
+          "cpp_url": "https://www.europages.fr/fr/company/punto-de-estanterias-sl-22411433",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/b1b1ebb8-09ef-4a01-a52a-12a6399d1e25.jpeg",
+          "city": "Alcácer",
+          "country_code": "ES",
+          "country_name": "Espagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Européen",
+          "distribution_area_label": "Européen",
+          "founding_year": 2026,
+          "employees_label": "10–19",
+          "roles": [
+            "Distributeur",
+            "Grossiste"
+          ],
+          "certificates": [],
+          "pitch": "Distribution rayonnages jusqu'à 1500 kg avec configurateurs instantanés.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Racks Point distribue de l'équipement d'entrepôt, d'atelier et de garage : étagères métalliques de charge légère, moyenne et lourde, systèmes de palettisation jusqu'à 1 500 kg par niveau, bancs de travail, chariots de service et protections. Importation directe, stock propre et configurateurs en ligne qui fournissent des mesures, un schéma technique et un devis instantanément. Expédition vers 12 pays de l'UE et site web en 8 langues.",
+          "homepage": "https://rackspoint.com/",
+          "fit_points": [
+            "Racks étagères palettisation bancs travail chariots",
+            "Importation directe stock propre configurateurs ligne",
+            "Expédition douze pays UE site huit langues"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "DAP"
+          },
+          "pdp_url": "https://www.europages.fr/fr/company/punto-de-estanterias-sl-22411433"
+        },
+        {
+          "company_id": "19422",
+          "name": "TIXIT Bernd Lauffer GmbH & Co. KG",
+          "cpp_url": "https://www.europages.fr/fr/company/tixit-bernd-lauffer-gmbh-co-kg-285766",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/47000bfd-13c6-4713-92fc-6842bd1d56c7.jpeg",
+          "city": "Villingen-Schwenningen",
+          "country_code": "DE",
+          "country_name": "Allemagne",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "International",
+          "distribution_area_label": "International",
+          "founding_year": 1962,
+          "employees_label": "20–49",
+          "roles": [
+            "Distributeur",
+            "Fabricant",
+            "Service"
+          ],
+          "certificates": [
+            "DIN EN1090-2:2008+A1:2011",
+            "ISO 9001:2015"
+          ],
+          "pitch": "Partenaire stockage entreprise depuis plus de 60 ans.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "TIXIT ÉQUIPEMENTS D'ENTREPRISE Depuis plus de 60 ans, nous sommes votre partenaire compétent pour les équipements de stockage et d'entreprise. De la consultation sur site à la planification, la conception, la fabrication et le montage, nous vous offrons un service complet. Systèmes de cloisons, bureaux de hall, plateformes de stockage, systèmes de grilles de protection, systèmes de rayonnage, systèmes de postes de travail, meubles en acier. www.tixit-shop.de et www.tixit-betriebseinrichtungen.de TIXIT MACHINES ET OUTILS De la compétence et de l'expérience est né un programme varié de machines de marques de qualité renommées pour l'artisanat et le commerce. Machines de travail du bois et du métal, mallettes à outils, Tormek, meuleuses, outils de sciage de tous types et plus encore. Pour plus d'informations, rendez-vous sur www.tixit-maschinen.de",
+          "homepage": "https://www.tixit.de/index.html",
+          "fit_points": [
+            "Équipements stockage entreprise service complet montage",
+            "Machines outils programme varié expérience"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.fr/fr/company/tixit-bernd-lauffer-gmbh-co-kg-285766"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "65800278",
+            "name": "Otayco Ingeniería Industrial S.L.",
+            "paid": true,
+            "owner_company_id": "65800278",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6601fe00-3946-41c8-8e01-308e1a5d052b.png",
+            "cpp_url": "https://www.europages.fr/fr/company/otayco-ingenieria-industrial-sl-22280296"
+          },
+          {
+            "company_id": "543783",
+            "name": "Nineka Handels GmbH",
+            "paid": true,
+            "owner_company_id": "543783",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/332ef59e-4c72-4237-ac43-55ef51da1938.jpeg",
+            "cpp_url": "https://www.europages.fr/fr/company/nineka-handels-gmbh-543783"
+          },
+          {
+            "company_id": "19435",
+            "name": "Gmünder Etui-& Kofferfabrik GmbH",
+            "paid": true,
+            "owner_company_id": "12856",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/8c2d7992-9458-48fc-8ca0-7f82f17a97ed.gif",
+            "cpp_url": "https://www.europages.fr/fr/company/gmuender-etui-kofferfabrik-gmbh-1600933"
+          }
+        ],
+        "seats": [
+          "65800278",
+          "543783",
+          "19435"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nom",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Localisation (ville, pays)",
+            "type": "text"
+          },
+          {
+            "key": "Zertifikate",
+            "label": "Certifications",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zone de livraison",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Création",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Type de fournisseur",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "65800278",
+            "Name": "Otayco Ingeniería Industrial S.L.",
+            "Standort (Ort, Land)": "Alcalá de Guadaira, Espagne",
+            "Zertifikate": [
+              "DIN EN ISO 9001",
+              "BS EN ISO 9001:2015"
+            ],
+            "Liefergebiet": "Européen",
+            "Gegründet": 2019,
+            "Rollen": [
+              "Fabricant"
+            ]
+          },
+          {
+            "company_id": "543783",
+            "Name": "Nineka Handels GmbH",
+            "Standort (Ort, Land)": "Grebenstein, Allemagne",
+            "Zertifikate": [],
+            "Liefergebiet": "Européen",
+            "Gegründet": 2007,
+            "Rollen": [
+              "Grossiste"
+            ]
+          },
+          {
+            "company_id": "19435",
+            "Name": "Gmünder Etui-& Kofferfabrik GmbH",
+            "Standort (Ort, Land)": "Waldstetten, Allemagne",
+            "Zertifikate": [],
+            "Liefergebiet": "International",
+            "Rollen": [
+              "Fabricant"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "65800278",
+            "points": [
+              "Conception fabrication flight cases malles techniques",
+              "Emballages sur mesure mousses usinées haute résistance",
+              "Secteurs aéronautique audiovisuel conditions exigeantes"
+            ]
+          },
+          {
+            "company_id": "543783",
+            "points": [
+              "Technique fixation éléments connexion outils atelier",
+              "Vis écrous rondelles rivets tiges filetées",
+              "Fournisseur entreprises artisanales industrielles bricoleurs"
+            ]
+          },
+          {
+            "company_id": "19435",
+            "points": [
+              "Fabrication étuis valises aluminium plastique spécial",
+              "Valises sur mesure selon exigences clients",
+              "Innenausstattung pour coffres et mallettes"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Besoin de caisses volantes et emballages techniques pour protéger des équipements fragiles",
+          "company_id": "65800278",
+          "name": "Otayco Ingeniería Industrial S.L.",
+          "url": "https://www.europages.fr/fr/company/otayco-ingenieria-industrial-sl-22280296",
+          "points": [
+            "Protection transport organisation d'équipements professionnels",
+            "Matériaux haute résistance sécurité durabilité"
+          ]
+        },
+        {
+          "if": "Recherche d'outils spécifiques pour les métiers du bâtiment comme la peinture ou le carrelage",
+          "company_id": "169118",
+          "name": "Paul Riethmüller Maler- und Bauwerkzeugfabrik Inh. Olaf Keller e.K.",
+          "url": "https://www.europages.fr/fr/company/paul-riethmueller-maler-und-bauwerkzeugfabrik-inh-olaf-keller-ek-493934",
+          "points": [
+            "Outils construction marteaux outils mesure",
+            "Fournitures gros vente en ligne"
+          ]
+        },
+        {
+          "if": "Aménagement complet d'un atelier avec bancs modulaires et solutions de stockage industrielles",
+          "company_id": "22330491",
+          "name": "ideal ekipman teknolojileri san. tic. ltd. sti.",
+          "url": "https://www.europages.fr/fr/company/ideal-ekipman-teknolojileri-san-tic-ltd-sti-22330491",
+          "points": [
+            "Organisation amélioration productivité efficacité",
+            "Gamme diversifiée produits industriels"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelles certifications les fournisseurs ont-ils ?",
+          "a": "Otayco Ingeniería Industrial S.L. détient 2 certifications, dont DIN EN ISO 9001, BS EN ISO 9001:2015."
+        },
+        {
+          "q": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+          "a": "ideal ekipman teknolojileri san. tic. ltd. sti. affiche un taux de réponse de 100 %."
+        },
+        {
+          "q": "D'où viennent les fournisseurs ?",
+          "a": "Les fournisseurs viennent de Allemagne (12), Espagne (3), Pologne (2), France (1), TR (1), UA (1)."
+        },
+        {
+          "q": "Comment les fournisseurs sont-ils sélectionnés ?",
+          "a": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "20041806",
+          "name": "MONGIN",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/afd16246-4880-4fa4-9be5-b4786004064f.jpeg",
+          "title": "LAME DE COUPE DU DESIGN DU POT DE YAOURT",
+          "cpp_url": "https://www.europages.fr/fr/company/mongin-20041806"
+        },
+        {
+          "company_id": "22330491",
+          "name": "ideal ekipman teknolojileri san. tic. ltd. sti.",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ba3bbced-355d-4dca-9c6b-91ad04e433f5.jpeg",
+          "title": "Entrepôt",
+          "cpp_url": "https://www.europages.fr/fr/company/ideal-ekipman-teknolojileri-san-tic-ltd-sti-22330491"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Comparaison détaillée",
+        "nav_overview": "Aperçu Top 10",
+        "nav_scenario": "Fournisseurs adaptés",
+        "nav_faq": "FAQ & demande",
+        "method": "Base : fournisseurs vérifiés de la catégorie ; données des profils d'entreprise, mises à jour chaque mois.",
+        "norms_intro": "Normes et contrôles enregistrés dans cette sélection :",
+        "no_data": "n. d.",
+        "col_fit": "Points forts"
+      },
+      "nav": [
+        "Comparaison détaillée",
+        "Aperçu Top 10",
+        "Fournisseurs adaptés",
+        "FAQ & demande"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.fr",
+        "lang": "fr",
+        "topic": "Tool bags and tool kits",
+        "slug": "tool-bags-and-tool-kits",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.fr/fr/bestsupplier/tool-bags-and-tool-kits",
+        "og_title": "Trousse à outils et kit d'outils : 10 fournisseurs B2B",
+        "og_description": "Comparez les kits d'outils professionnels. 10 fournisseurs certifiés ISO dans DE, ES, FR et TR. Demandez vos devis dès maintenant. Fournisseurs comparés.",
+        "og_type": "website",
+        "og_url": "https://www.europages.fr/fr/bestsupplier/tool-bags-and-tool-kits",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quelles certifications les fournisseurs ont-ils ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Otayco Ingeniería Industrial S.L. détient 2 certifications, dont DIN EN ISO 9001, BS EN ISO 9001:2015."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quels fournisseurs ont le taux de réponse le plus élevé ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ideal ekipman teknolojileri san. tic. ltd. sti. affiche un taux de réponse de 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "D'où viennent les fournisseurs ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Les fournisseurs viennent de Allemagne (12), Espagne (3), Pologne (2), France (1), TR (1), UA (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment les fournisseurs sont-ils sélectionnés ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sélection selon les certifications documentées, le taux et le délai de réponse, la profondeur du portfolio et la zone de livraison; trois fournisseurs sont retenus pour la comparaison détaillée, tous les fournisseurs vérifiés restent visibles."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Otayco Ingeniería Industrial S.L.",
+                "url": "https://www.europages.fr/fr/company/otayco-ingenieria-industrial-sl-22280296"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Nineka Handels GmbH",
+                "url": "https://www.europages.fr/fr/company/nineka-handels-gmbh-543783"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Gmünder Etui-& Kofferfabrik GmbH",
+                "url": "https://www.europages.fr/fr/company/gmuender-etui-kofferfabrik-gmbh-1600933"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "C. J. KONGSBAK Technische Koffer und Lederwaren-Fabrik GmbH",
+                "url": "https://www.europages.fr/fr/company/c-j-kongsbak-technische-koffer-und-lederwaren-fabrik-gmbh-272427"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Werkstattschmiede24",
+                "url": "https://www.europages.fr/fr/company/werkstattschmiede24-22375202"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Paul Riethmüller Maler- und Bauwerkzeugfabrik Inh. Olaf Keller e.K.",
+                "url": "https://www.europages.fr/fr/company/paul-riethmueller-maler-und-bauwerkzeugfabrik-inh-olaf-keller-ek-493934"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "MONGIN",
+                "url": "https://www.europages.fr/fr/company/mongin-20041806"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "ideal ekipman teknolojileri san. tic. ltd. sti.",
+                "url": "https://www.europages.fr/fr/company/ideal-ekipman-teknolojileri-san-tic-ltd-sti-22330491"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "Punto de Estanterías S.L",
+                "url": "https://www.europages.fr/fr/company/punto-de-estanterias-sl-22411433"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "TIXIT Bernd Lauffer GmbH & Co. KG",
+                "url": "https://www.europages.fr/fr/company/tixit-bernd-lauffer-gmbh-co-kg-285766"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://www.europages.fr"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Tool bags and tool kits",
+                "item": "https://www.europages.fr/fr/bestsupplier/tool-bags-and-tool-kits"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Accueil",
+            "url": "https://www.europages.fr"
+          },
+          {
+            "name": "Tool bags and tool kits",
+            "url": ""
+          }
+        ],
+        "title": "Sacs et trousses à outils : fournisseurs B2B 2026",
+        "description": "Comparez les fournisseurs de sacs et trousses à outils. Des certifications comme ISO 9001 sont présentes dans ce secteur. Trouvez votre partenaire fiable.",
+        "h1": "Sacs et trousses à outils"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/fr/bestproduct/tool-bags-and-tool-kits",
+          "name": "Tool bags and tool kits",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/tool-kits-tool-sets",
+          "name": "Tool Kits & Tool Sets",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/cnc-tool-holders",
+          "name": "cnc tool holders",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/professional-tools.html",
+          "name": "professional tools",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/automotive-tools",
+          "name": "automotive tools",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/cutting-tools",
+          "name": "Cutting Tools",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/precision-measuring-tools",
+          "name": "precision measuring tools",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/shampoing-system-professional",
+          "name": "shampoing system professional",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/syringe-needle",
+          "name": "syringe needle",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/skin-care-products.html",
+          "name": "skin care products",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/cosmetic-laboratory",
+          "name": "cosmetic laboratory",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/factory-price-jewelry",
+          "name": "Factory Price Jewelry",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/electronics-components-maker-hardware-suppliers",
+          "name": "electronics components & maker hardware suppliers",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/pneumatic-distributors",
+          "name": "pneumatic distributors",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/fine-tooling.html",
+          "name": "fine tooling",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/excavator-accessories.html",
+          "name": "excavator accessories",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/work-gloves",
+          "name": "work gloves",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/cleaner-for-office.html",
+          "name": "cleaner for office",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/hair-removal-cream",
+          "name": "hair removal cream",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/bestproduct/france-joint-sealing-systems",
+          "name": "France Joint Sealing Systems",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/logiciel-microsoft-project.html",
+          "name": "logiciel microsoft project",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/skin-care.html",
+          "name": "skin care",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/maintenance-plugin-wordpress.html",
+          "name": "maintenance plugin wordpress",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/kubota-mini-excavator",
+          "name": "kubota mini excavator",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/cnc-wood-machining",
+          "name": "cnc wood machining",
+          "type": "auto"
+        },
+        {
+          "path": "/entreprises/software-standard.html",
+          "name": "software standard",
+          "type": "auto"
+        },
+        {
+          "path": "/fr/showroom/maintenance-software",
+          "name": "maintenance software",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,865 @@
+{
+  "status": 200,
+  "statusText": "",
+  "durationMs": 128,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 02:15:42 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Accept-Encoding, Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE",
+    "content-encoding": "br"
+  },
+  "body": {
+    "code": 200,
+    "success": true,
+    "msg": null,
+    "data": {
+      "site": "www.europages.it",
+      "pageType": "bestsupplier",
+      "slug": "spazio-casa-italia",
+      "topic": "Spazio Casa Italia",
+      "lang": "it",
+      "dataVersion": "2026-12-03T00:00Z",
+      "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+      "intro": {
+        "lede": "Scopri i migliori produttori di articoli per la casa e l'arredo in Italia, con un focus su design, artigianato e materiali di qualità. Questa categoria riunisce aziende specializzate in complementi d'arredo, tessili, accessori da cucina e soluzioni per il riposo.",
+        "summary": "Il panorama dei fornitori italiani per la casa offre una vasta gamma di prodotti, dai mobili in legno massello agli accessori bagno di design storico. Le aziende presenti combinano tecniche tradizionali con tecnologie moderne, garantendo personalizzazione e sostenibilità. I settori coperti includono l'illuminazione, la biancheria per la casa, gli utensili da cucina e l'arredamento esterno, con capacità produttive che spaziano dalla piccola serie alla distribuzione internazionale."
+      },
+      "entities": [
+        {
+          "company_id": "1114086",
+          "name": "DIGIBI S.R.L.",
+          "cpp_url": "https://www.europages.it/DIGIBI-SRL/ITA320000-6619001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2d0e5d70-c7be-49c9-9534-7708e04081cc.gif",
+          "city": "Rossano Veneto",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1972,
+          "employees_label": "1–4",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Lavorazione legno e articoli casa dal 1972, unendo artigianato e tecnologia.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Checco è un’azienda italiana leader nella lavorazione del legno e nella produzione di articoli per la cucina e la casa, sinonimo di qualità e artigianalità dal 1972. Grazie all’unione tra tecniche tradizionali e tecnologie moderne, Checco offre prodotti che combinano estetica, funzionalità e sostenibilità, rendendoli ideali per un pubblico che apprezza il design autentico e raffinato. La gamma di prodotti comprende taglieri, ciotole, mestoli, vassoi e matterelli, progettati per adattarsi sia a cucine moderne che tradizionali. Ogni articolo è realizzato con legni pregiati e arricchito da dettagli rifiniti a mano, per un tocco unico e autentico. L’azienda utilizza anche tecnologie avanzate, come la marcatura laser, per personalizzare i prodotti e soddisfare le esigenze di ogni cliente. I prodotti di Checco sono apprezzati in Italia e all’estero, con una rete di distribuzione ben sviluppata, concentrata soprattutto nel Nord Italia. L’azienda partecipa regolarmente a fiere ed eventi del settore, condividendo la sua passione per l’artigianato e promuovendo il proprio impegno per la qualità. Checco offre soluzioni su misura per privati e professionisti, permettendo la personalizzazione di ogni prodotto. Questa flessibilità consente di realizzare regali aziendali e articoli per eventi speciali, con incisioni che aggiungono valore simbolico e distintivo. L’azienda si rivolge a un pubblico diversificato, dagli appassionati di cucina agli chef professionisti.",
+          "homepage": "http://www.checco.it/",
+          "fit_points": [
+            "Lavorazione legno per articoli cucina e casa",
+            "Taglieri, ciotole, vassoi in legni pregiati",
+            "Unione tecniche tradizionali e tecnologie moderne"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "pdp_url": "https://www.europages.it/DIGIBI-SRL/ITA320000-6619001.html"
+        },
+        {
+          "company_id": "138362907",
+          "name": "Gedy S.p.A",
+          "cpp_url": "https://www.europages.it/it/company/gedy-spa-22353965",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d9f51cd3-f053-4ef8-9a2b-90bfbedb1eaf.png",
+          "city": "Origgio",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1953,
+          "employees_label": "50–99",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Accessori bagno innovativi dal 1953, con design italiano in metallo e resina.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Da oltre 70 anni Gedy è sinonimo di innovazione e stile negli accessori bagno e complementi d’arredo. Fondata nel 1953, porta il design italiano nel mondo, offrendo soluzioni funzionali e decorative per ogni tipo di bagno. La nostra missione è creare prodotti che uniscano estetica, qualità e competitività, garantendo valore a clienti, partner e collaboratori. Con una gamma completa in metallo, resina e materiali innovativi, Gedy propone articoli iconici come il “Cucciolo”, parte della collezione permanente del MoMA di New York. La nostra vision è anticipare tendenze e diventare leader globale, con approccio attivo e attenzione alla responsabilità sociale. Oggi Gedy è riconosciuta per eccellenza del servizio, rapidità di consegna e capacità di soddisfare le richieste del mercato. I nostri valori si fondano su persone, professionalità e passione per le cose fatte bene, unite alla capacità di innovare e creare valore. Crediamo nella correttezza, nella qualità e nella dedizione, andando oltre il semplice fare per ispirare cambiamento. Le nostre unicità: ampiezza di gamma e design, servizio eccellente con disponibilità immediata e consegne rapide, approccio orientato alla partnership. Gedy è Marchio Storico di Interesse Nazionale, a conferma dell’eccellenza del design Made in Italy per l’arredo bagno. Con Gedy, il bagno diventa uno spazio unico, dove funzionalità e design italiano si incontrano per creare complementi d’arredo di qualità.",
+          "homepage": "https://gedy.com/",
+          "fit_points": [
+            "Accessori bagno in metallo e resina",
+            "Complementi d'arredo con design italiano",
+            "Articoli iconici come il Cucciolo MoMA"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/gedy-spa-22353965"
+        },
+        {
+          "company_id": "3516425",
+          "name": "TONTARELLI SPA",
+          "cpp_url": "https://www.europages.it/it/company/tontarelli-spa-3516425",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/23957ab7-3fcf-475d-8638-6bd982dfa508.gif",
+          "city": "Castelfidardo",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "founding_year": 1979,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Contenitori e accessori plastici industriali dal 1979, affermati in Europa.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Da Tontarelli trovi: contenitori, mollette, cestini, cesti di tutte le dimensioni, cesti pieghevoli, carrelli, contenitori per verdure, appendiabiti, comò, accessori per musica, ufficio, vasche, portautensili, mobili con cassetti, contenitori per rifiuti, secchi e molto altro. Dal 1979, l'artigianato di Sergio Tontarelli si è evoluto in un importante gruppo industriale, che si è affermato in Europa e nel mondo con i suoi articoli in plastica per uso domestico.",
+          "homepage": "http://www.tontarelli.com/",
+          "fit_points": [
+            "Contenitori e cestini in plastica domestica",
+            "Carrelli, secchi e mobili con cassetti",
+            "Articoli vari per uso quotidiano interno"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/tontarelli-spa-3516425"
+        },
+        {
+          "company_id": "22244254",
+          "name": "VIRGINIA CERAMICHE SRL",
+          "cpp_url": "https://www.europages.it/it/company/virginia-ceramiche-srl-22244254",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/46c967fb-b9dc-42ab-ab26-c547001cfcf4.png",
+          "city": "Montespertoli",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 100,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "employees_label": "",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Ceramiche artistiche Made in Italy per arredo, stile country e neoclassico.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "La fabbrica Virginia Casa è specializzata nella lavorazione della ceramica artistica realizzando articoli di arredo per la casa, decorazioni esclusive in grado di rendere unica la vostra casa, destinati ad arredare la casa. La collezione interamente Made in Italy, si compone di splendide ceramiche dalle molteplici linee e dallo stile più ricercato, dal country chic, al classico e neoclassico, dal barocco al minimalismo, reinterpretati secondo le tendenze e i mind-style del contemporaneo. La Virginia Casa realizza articoli per l'arredo della casa come bagno, cucina, decorazioni pareti e giardini, illuminazione, vasi; servizi da tavola, piatti e bicchieri coordinati, servizio da tè ecc. Visita il nostro sito per scoprire la nostra selezione di prodotti realizzati per te.",
+          "homepage": "https://virginiacasa.store/it/",
+          "fit_points": [
+            "Ceramica artistica per arredo casa",
+            "Decorazioni esclusive stile contemporaneo",
+            "Articoli bagno, cucina e pareti"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/eb76f510-a3f9-4b66-8db9-1ca14636ca62.jpeg",
+              "title": "VIRGINIA CASA Ceramiche"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/virginia-ceramiche-srl-22244254"
+        },
+        {
+          "company_id": "22187795",
+          "name": "EFFE SRL",
+          "cpp_url": "https://www.europages.it/it/company/effe-srl-22187795",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/ac22eaac-80c1-4c5b-a097-de90adcc5842.png",
+          "city": "Ottaviano",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "product_count": 8,
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "employees_label": "",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Guanciali e biancheria da letto a Ottaviano, scelta su esigenze fisiche.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Produzione e vendita di guanciali, cuscini, trapunte, biancheria per la casa. Allo showroom Effe di Ottaviano, in provincia di Napoli, potrete trovare una vasta scelta di guanciali: memory, lattice, lana, piuma o sintetico. Il cuscino non si limita a essere un semplice accessorio ma è parte integrante del sistema riposo, e come tale anch'esso va scelto con cura sulla base di esigenze fisiche e preferenze personali. Per assolvere alla sua funzione e garantire un sonno salutare, il cuscino deve sostenere la testa e la zona cervicale dove il materasso non può arrivare, permettendo il rilassamento della muscolatura. Di nostra produzione Effe propone un’ampia gamma di guanciali per dare a tutti la possibilità di trovare il modello più adatto, nella forma, nell'altezza (basso, medio, alto) e nei materiali. Le caratteristiche proprie di ciascun cuscino cambiano, inoltre, a seconda della qualità e della densità dei materiali che vengono utilizzati.",
+          "homepage": "http://www.effeguanciali.it/",
+          "fit_points": [
+            "Guanciali memory, lattice, lana e piuma",
+            "Biancheria per la casa e trapunte",
+            "Cuscini ergonomici per sistema riposo"
+          ],
+          "sparse_attrs": {},
+          "portfolio": [
+            {
+              "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c461b0b5-bb4d-4f41-82d7-3dc6c1df7564.jpeg",
+              "title": "LOGO"
+            }
+          ],
+          "pdp_url": "https://www.europages.it/it/company/effe-srl-22187795"
+        },
+        {
+          "company_id": "1901814",
+          "name": "LOTUS SPA",
+          "cpp_url": "https://www.europages.it/LOTUS-SPA/SEAC000928265-001.html",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/98ac56ce-0fcf-4c5b-9376-0c9ae93ce01d.png",
+          "city": "San Vendemiano",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "employees_label": "",
+          "roles": [
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Cucine modulari elettriche e a gas, inserimento facilitato nei componenti.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Lotus offre un'ampia gamma di articoli: piani di cottura elettrici e a gas; superfici di cottura in vetroceramica, cuoci pasta; bagnomaria; frigoriferi; cucine; complementi ed altro ancora. La grande modularità dei componenti garantisce una notevole facilità di inserimento e la possibilità di creare una cucina realmente su misura per le esigenze del cliente. I dispositivi di sicurezza, di regolazione, di controllo delle temperature, unite ad una grande potenza, offrono un sensibile risparmio energetico ma anche una grande produttività. Tutto è costruito secondo le norme europee. Lotus è ora il punto di riferimento per tutti i professionisti della ristorazione moderna che ricercano soluzioni innovative dal punto di vista tecnico e costruttivo, in un’ottica di consumi ottimizzati e ridotti, e per i progettisti: architetti, designer, arredatori, che amano suggerire e studiare layout singolari e dal design accurato, su misura e performante. Da valutare inoltre che l’estrema versatilità, grazie alle innumerevoli combinazioni delle linee, e la perfetta integrazione di tutti i modelli, consentono di ampliare le possibilità di creare le cucine del futuro. Cucine a vista, belle da vedere e da utilizzare ogni giorno, pratiche e ergonomiche. Lotus ha la produzione realizzata interamente in Italia e nel proprio stabilimento, e offre un servizio rapido e pronta consegna.",
+          "homepage": "http://www.lotuscookers.it/",
+          "fit_points": [
+            "Piani cottura elettrici e a gas",
+            "Superfici vetroceramica e cuoci pasta",
+            "Modularità componenti per cucine su misura"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/LOTUS-SPA/SEAC000928265-001.html"
+        },
+        {
+          "company_id": "662603",
+          "name": "Room & Garden GmbH",
+          "cpp_url": "https://www.europages.it/it/company/room-garden-gmbh-1567438",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5e9b15af-67d3-413c-8f69-0d4fbb3c8dc0.jpeg",
+          "city": "Berlin",
+          "country_code": "DE",
+          "country_name": "Germania",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2003,
+          "employees_label": "1–4",
+          "roles": [
+            "Produttore",
+            "Servizio",
+            "Distributore",
+            "Grossista"
+          ],
+          "certificates": [],
+          "pitch": "Mobili interni ed esterni in legno massello, con progetti personalizzati.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Mobili per interni ed esterni. Mobili in legno massello, panchine. Realizzazione di progetti personalizzati. Sedie da ristorante e ombrelloni.",
+          "homepage": "http://www.room-garden.de/",
+          "fit_points": [
+            "Mobili interni ed esterni in legno massello",
+            "Panchine, sedie ristorante e ombrelloni",
+            "Realizzazione progetti personalizzati"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/room-garden-gmbh-1567438"
+        },
+        {
+          "company_id": "3480251",
+          "name": "PIZETACI SRL",
+          "cpp_url": "https://www.europages.it/it/company/pizetaci-srl-3480251",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/5640a67a-d911-4651-9e24-a88b790d1a76.gif",
+          "city": "Falze' Di Piave TV",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 1978,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Tavoli e sedie contemporanei dal 1978, controllo totale della produzione.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Dal 1978, Pizetaci – Design e Produzione esprime la sua visione contemporanea dell'interior design attraverso i tavoli e le sedie che commercializza, realizzati con una combinazione di materiali come ferro, acciaio, legno, vetro, paglia, pelle e plastica. Per sottolineare l'unicità dell'offerta, l'azienda con sede a Treviso controlla attentamente ogni fase del processo di produzione, dalla progettazione del prodotto e sviluppo del prodotto fino alla consegna.",
+          "homepage": "http://www.pizetaci.it/",
+          "fit_points": [
+            "Tavoli e sedie interior design contemporaneo",
+            "Materiali misti ferro, acciaio, legno, vetro",
+            "Controllo totale processo produttivo e consegna"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/pizetaci-srl-3480251"
+        },
+        {
+          "company_id": "22351074",
+          "name": "JPS - Home & Textil",
+          "cpp_url": "https://www.europages.it/it/company/jps-home-textil-22351074",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/6972c928-fa54-4a5d-a3f4-560b99bde344.png",
+          "city": "Barcelos",
+          "country_code": "PT",
+          "country_name": "PT",
+          "response_rate": 0.42,
+          "response_rate_label": "42 %",
+          "response_time": "< 24 ore",
+          "response_time_label": "< 24 ore",
+          "product_count": 10,
+          "distribution_area": "Internazionale",
+          "distribution_area_label": "Internazionale",
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore"
+          ],
+          "certificates": [],
+          "pitch": "Produttore europeo di tessuti casa per rivenditori e marchi privati.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "JPS Home & Textil – Produttore Europeo di Soluzioni per Tessuti per la Casa JPS Home & Textil è un produttore europeo specializzato in prodotti tessili per la casa di alta qualità, progettati per rivenditori, marchi e partner a marchio privato. Con una lunga esperienza nella produzione tessile, l'azienda combina artigianato, innovazione e consapevolezza delle tendenze per offrire soluzioni tessili affidabili e attraenti. Offriamo una gamma personalizzabile di tessuti per la casa – come tovaglie, runner da tavolo, accessori da cucina e cuscini decorativi – progettati per soddisfare le esigenze sia dei mercati nazionali che internazionali. Ogni prodotto è sviluppato con un forte focus sulla qualità dei materiali, sulla durabilità e sulla rifinitura raffinata, garantendo comfort e prestazioni durature per l'uso quotidiano. JPS Home & Textil pone particolare enfasi sul design, creando collezioni che riflettono le attuali tendenze di mercato mantenendo al contempo un fascino senza tempo e versatile. L'azienda offre opzioni di personalizzazione flessibili, consentendo ai clienti di sviluppare design, colori e finiture esclusivi che si allineano con la loro identità di marca e i mercati target. Lavorando a stretto contatto con i suoi partner, JPS supporta l'intero processo di sviluppo – dal concetto e design alla produzione e consegna – fornendo un servizio affidabile, qualità costante e soluzioni scalabili. Questo orientamento al cliente",
+          "homepage": "https://www.jpshome.pt/",
+          "fit_points": [
+            "Tessuti casa tovaglie runner e cuscini",
+            "Soluzioni per rivenditori e private label",
+            "Produzione tessile artigianale e innovativa"
+          ],
+          "sparse_attrs": {},
+          "pdp_url": "https://www.europages.it/it/company/jps-home-textil-22351074"
+        },
+        {
+          "company_id": "152074665",
+          "name": "DISAR SRLS",
+          "cpp_url": "https://www.europages.it/it/company/disar-srls-22381944",
+          "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/186489f8-c1ad-438f-9094-ee845112ba3a.png",
+          "city": "SORA",
+          "country_code": "IT",
+          "country_name": "Italia",
+          "response_rate_label": "",
+          "response_time_label": "",
+          "distribution_area": "Europeo",
+          "distribution_area_label": "Europeo",
+          "founding_year": 2021,
+          "employees_label": "5–9",
+          "roles": [
+            "Produttore",
+            "Produzione su misura"
+          ],
+          "certificates": [],
+          "pitch": "Reti e letti in legno massello nel Lazio, design esclusivo.",
+          "paid": true,
+          "src": "local_pool",
+          "description": "Disar Reti (Disar s.r.l.s.) è un’azienda italiana specializzata nella produzione di letti, reti in legno e complementi per la zona notte ,on sede nel Lazio, nel cuore dell' Italia centrale . Eccellenza nel Legno Massello: Design Esclusivo e Ambizione Artigiana Siamo una realtà produttiva dinamica, nata con la determinazione di innovare il settore del riposo attraverso il vero Made in Italy. La nostra azienda si distingue per una forte spinta alla crescita e una capacità produttiva flessibile, pronta a rispondere con rapidità alle sfide del mercato B2B, Contract e Retail di lusso. UN PRODOTTO UNICO IN ESCLUSIVA Offriamo una soluzione esclusiva che non teme confronti: letti contenitore e reti realizzati interamente in vero legno massello artigianale . In un mercato dominato da materiali fragili, noi proponiamo strutture indistruttibili. Grazie al nostro divisorio centrale portante in legno, garantiamo una stabilità assoluta anche per pesi massimi, eliminando ogni rischio di flessione della rete nel tempo. I nostri punti di forza unici: Extra-Capienza: Vano contenitore con altezza interna maggiorata per riporre oggetti ingombranti. Sicurezza Avanzata: Meccanismi rinforzati con fermo meccanico anti-caduta brevettato. Igiene e Praticità: Il legno si pulisce come un mobile, senza accumulo di polvere o acari. Sartorialità: Produzione su misura e finiture illimitate abbinabili a ogni testiera a catalogo. il Nostro marchio distintivo e' : Mimax: arreda il tuo riposo",
+          "homepage": "http://www.disar-reti.it/",
+          "fit_points": [
+            "Reti letti in legno massello esclusivo",
+            "Complementi zona notte Made in Italy",
+            "Capacità produttiva flessibile B2B Contract"
+          ],
+          "sparse_attrs": {
+            "Incoterms": "EXW"
+          },
+          "pdp_url": "https://www.europages.it/it/company/disar-srls-22381944"
+        }
+      ],
+      "compare": {
+        "seats_meta": [
+          {
+            "company_id": "1114086",
+            "name": "DIGIBI S.R.L.",
+            "paid": true,
+            "owner_company_id": "3784924",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/2d0e5d70-c7be-49c9-9534-7708e04081cc.gif",
+            "cpp_url": "https://www.europages.it/DIGIBI-SRL/ITA320000-6619001.html"
+          },
+          {
+            "company_id": "138362907",
+            "name": "Gedy S.p.A",
+            "paid": true,
+            "owner_company_id": "138362907",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/d9f51cd3-f053-4ef8-9a2b-90bfbedb1eaf.png",
+            "cpp_url": "https://www.europages.it/it/company/gedy-spa-22353965"
+          },
+          {
+            "company_id": "3516425",
+            "name": "TONTARELLI SPA",
+            "paid": true,
+            "owner_company_id": "61598340",
+            "logo_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/23957ab7-3fcf-475d-8638-6bd982dfa508.gif",
+            "cpp_url": "https://www.europages.it/it/company/tontarelli-spa-3516425"
+          }
+        ],
+        "seats": [
+          "1114086",
+          "138362907",
+          "3516425"
+        ],
+        "columns": [
+          {
+            "key": "Name",
+            "label": "Nome",
+            "type": "text"
+          },
+          {
+            "key": "Standort (Ort, Land)",
+            "label": "Sede (città, paese)",
+            "type": "text"
+          },
+          {
+            "key": "Liefergebiet",
+            "label": "Zona di consegna",
+            "type": "text"
+          },
+          {
+            "key": "Gegründet",
+            "label": "Fondazione",
+            "type": "text"
+          },
+          {
+            "key": "Rollen",
+            "label": "Tipo di fornitore",
+            "type": "text"
+          }
+        ],
+        "values": [
+          {
+            "company_id": "1114086",
+            "Name": "DIGIBI S.R.L.",
+            "Standort (Ort, Land)": "Rossano Veneto, Italia",
+            "Liefergebiet": "Europeo",
+            "Gegründet": 1972,
+            "Rollen": [
+              "Produttore"
+            ]
+          },
+          {
+            "company_id": "138362907",
+            "Name": "Gedy S.p.A",
+            "Standort (Ort, Land)": "Origgio, Italia",
+            "Liefergebiet": "Europeo",
+            "Gegründet": 1953,
+            "Rollen": [
+              "Produttore"
+            ]
+          },
+          {
+            "company_id": "3516425",
+            "Name": "TONTARELLI SPA",
+            "Standort (Ort, Land)": "Castelfidardo, Italia",
+            "Liefergebiet": "Internazionale",
+            "Gegründet": 1979,
+            "Rollen": [
+              "Produttore"
+            ]
+          }
+        ],
+        "fit_row": [
+          {
+            "company_id": "1114086",
+            "points": [
+              "Lavorazione legno per articoli cucina e casa",
+              "Taglieri, ciotole, vassoi in legni pregiati",
+              "Unione tecniche tradizionali e tecnologie moderne"
+            ]
+          },
+          {
+            "company_id": "138362907",
+            "points": [
+              "Accessori bagno in metallo e resina",
+              "Complementi d'arredo con design italiano",
+              "Articoli iconici come il Cucciolo MoMA"
+            ]
+          },
+          {
+            "company_id": "3516425",
+            "points": [
+              "Contenitori e cestini in plastica domestica",
+              "Carrelli, secchi e mobili con cassetti",
+              "Articoli vari per uso quotidiano interno"
+            ]
+          }
+        ]
+      },
+      "scenarios": [
+        {
+          "if": "Se cerchi soluzioni riposo ergonomiche con materiali naturali",
+          "company_id": "22187795",
+          "name": "EFFE SRL",
+          "url": "https://www.europages.it/it/company/effe-srl-22187795",
+          "points": [
+            "Guanciali sintetici per esigenze fisiche",
+            "Cuscini scelti per sonno salutare"
+          ]
+        },
+        {
+          "if": "Per arredare spazi esterni con panchine e sedute robuste",
+          "company_id": "662603",
+          "name": "Room & Garden GmbH",
+          "url": "https://www.europages.it/it/company/room-garden-gmbh-1567438",
+          "points": [
+            "Mobili in legno massello esterni",
+            "Panchine resistenti all'uso esterno"
+          ]
+        },
+        {
+          "if": "Quando serve biancheria da tavola personalizzata per hotel",
+          "company_id": "22351074",
+          "name": "JPS - Home & Textil",
+          "url": "https://www.europages.it/it/company/jps-home-textil-22351074",
+          "points": [
+            "Runner e tovaglie di alta qualità",
+            "Soluzioni private label per rivenditori"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quali fornitori hanno la quota di risposta più alta?",
+          "a": "PrimeBalloons by Partylandia sas ha una quota di risposta del 100 %."
+        },
+        {
+          "q": "Da dove vengono i fornitori?",
+          "a": "I fornitori provengono da Italia (13), Germania (4), PT (1), Polonia (1), TR (1)."
+        },
+        {
+          "q": "Come vengono selezionati i fornitori?",
+          "a": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+        },
+        {
+          "q": "Quali settori coprono i fornitori?",
+          "a": "I fornitori coprono principalmente Produttore, Grossista, Servizio, Distributore."
+        }
+      ],
+      "typen": [],
+      "norms": null,
+      "portfolio": [
+        {
+          "company_id": "22244254",
+          "name": "VIRGINIA CERAMICHE SRL",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/eb76f510-a3f9-4b66-8db9-1ca14636ca62.jpeg",
+          "title": "VIRGINIA CASA Ceramiche",
+          "cpp_url": "https://www.europages.it/it/company/virginia-ceramiche-srl-22244254"
+        },
+        {
+          "company_id": "22187795",
+          "name": "EFFE SRL",
+          "image_url": "https://wlw-1-company-facts-media20191122174836234900000006.s3.eu-central-1.amazonaws.com/c461b0b5-bb4d-4f41-82d7-3dc6c1df7564.jpeg",
+          "title": "LOGO",
+          "cpp_url": "https://www.europages.it/it/company/effe-srl-22187795"
+        }
+      ],
+      "labels": {
+        "nav_compare": "Confronto dettagliato",
+        "nav_overview": "Panoramica Top 10",
+        "nav_scenario": "Fornitori adatti",
+        "nav_faq": "FAQ & richiesta",
+        "method": "Base: fornitori verificati della categoria; dati dei profili aziendali, aggiornati ogni mese.",
+        "norms_intro": "Norme e verifiche registrate in questa selezione:",
+        "no_data": "n. d.",
+        "col_fit": "Punti di forza"
+      },
+      "nav": [
+        "Confronto dettagliato",
+        "Panoramica Top 10",
+        "Fornitori adatti",
+        "FAQ & richiesta"
+      ],
+      "checklist": [],
+      "meta": {
+        "page_type": "bestsupplier",
+        "site": "www.europages.it",
+        "lang": "it",
+        "topic": "Spazio Casa Italia",
+        "slug": "spazio-casa-italia",
+        "data_version": "v7g-20261203",
+        "generated_at": "2026-12-03T05:07:53+00:00",
+        "status": "published"
+      },
+      "seo": {
+        "canonical": "https://www.europages.it/it/bestsupplier/spazio-casa-italia",
+        "og_title": "Spazio Casa Italia: Fornitori B2B di Arredo e Design",
+        "og_description": "Confronta fornitori di arredo e accessori casa. Trova partner in Italia, Germania e Portogallo specializzati in ceramica, legno e design funzionale.",
+        "og_type": "website",
+        "og_url": "https://www.europages.it/it/bestsupplier/spazio-casa-italia",
+        "robots": "index, follow",
+        "json_ld": [
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quali fornitori hanno la quota di risposta più alta?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "PrimeBalloons by Partylandia sas ha una quota di risposta del 100 %."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Da dove vengono i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori provengono da Italia (13), Germania (4), PT (1), Polonia (1), TR (1)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Come vengono selezionati i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Selezione in base a certificati documentati, quota e tempi di risposta, ampiezza del portfolio e area di consegna; tre fornitori vengono selezionati per il confronto dettagliato, tutti i fornitori verificati restano visibili."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quali settori coprono i fornitori?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "I fornitori coprono principalmente Produttore, Grossista, Servizio, Distributore."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "DIGIBI S.R.L.",
+                "url": "https://www.europages.it/DIGIBI-SRL/ITA320000-6619001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Gedy S.p.A",
+                "url": "https://www.europages.it/it/company/gedy-spa-22353965"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "TONTARELLI SPA",
+                "url": "https://www.europages.it/it/company/tontarelli-spa-3516425"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "VIRGINIA CERAMICHE SRL",
+                "url": "https://www.europages.it/it/company/virginia-ceramiche-srl-22244254"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "EFFE SRL",
+                "url": "https://www.europages.it/it/company/effe-srl-22187795"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "LOTUS SPA",
+                "url": "https://www.europages.it/LOTUS-SPA/SEAC000928265-001.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Room & Garden GmbH",
+                "url": "https://www.europages.it/it/company/room-garden-gmbh-1567438"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "PIZETACI SRL",
+                "url": "https://www.europages.it/it/company/pizetaci-srl-3480251"
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "name": "JPS - Home & Textil",
+                "url": "https://www.europages.it/it/company/jps-home-textil-22351074"
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "name": "DISAR SRLS",
+                "url": "https://www.europages.it/it/company/disar-srls-22381944"
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.europages.it"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Spazio Casa Italia",
+                "item": "https://www.europages.it/it/bestsupplier/spazio-casa-italia"
+              }
+            ]
+          }
+        ],
+        "breadcrumb": [
+          {
+            "name": "Home",
+            "url": "https://www.europages.it"
+          },
+          {
+            "name": "Spazio Casa Italia",
+            "url": ""
+          }
+        ],
+        "title": "Spazio Casa Italia: Fornitori e Soluzioni B2B 2026",
+        "description": "Confronta fornitori di Spazio Casa in Italia. Certificazioni come FSC, PEFC e ISO 9001 garantiscono qualità e sostenibilità nel settore arredo.",
+        "h1": "Fornitori Spazio Casa Italia"
+      },
+      "products": null,
+      "bottom_links": [
+        {
+          "path": "/it/bestproduct/spazio-casa-italia",
+          "name": "Spazio Casa Italia",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/spazio-verde",
+          "name": "spazio verde",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/nello-spazio",
+          "name": "nello spazio",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/spazio-di-gioco-esterno.html",
+          "name": "spazio di gioco esterno",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/camerette-due-letti-poco-spazio-ikea",
+          "name": "camerette due letti poco spazio ikea",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/sport-e-tempo-libero.html",
+          "name": "sport e tempo libero",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/strumenti-di-misura-per-il-vuoto.html",
+          "name": "strumenti di misura per il vuoto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/tute-tempo-libero-eleganti",
+          "name": "tute tempo libero eleganti",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/divano-contenitore-2-posti",
+          "name": "divano contenitore 2 posti",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/serbatoio-per-vuoto",
+          "name": "Serbatoio per Vuoto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/mobile-bagno-con-specchio-contenitore",
+          "name": "mobile bagno con specchio contenitore",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/calzature-sportive-e-per-il-tempo-libero.html",
+          "name": "calzature sportive e per il tempo libero",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/servizi-per-il-tempo-libero.html",
+          "name": "servizi per il tempo libero",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/mercato-libero-energia.html",
+          "name": "mercato libero energia",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/stampaggio-sotto-vuoto.html",
+          "name": "stampaggio sotto vuoto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/contenitore-grande-in-plastica",
+          "name": "Contenitore Grande in Plastica",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/contenitore-plastica-grande",
+          "name": "contenitore plastica grande",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/pompa-vuoto-ad-anello-liquido.html",
+          "name": "pompa vuoto ad anello liquido",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/gruppi-per-vuoto.html",
+          "name": "gruppi per vuoto",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/tende-da-interno-vicino-a-me",
+          "name": "tende da interno vicino a me",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/progettazione-spazi-esterni.html",
+          "name": "progettazione spazi esterni",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/spazi-industriali.html",
+          "name": "spazi industriali",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/spazi-esterni.html",
+          "name": "spazi esterni",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/divano-per-spazi-piccoli",
+          "name": "divano per spazi piccoli",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/spazi-commerciali",
+          "name": "Spazi Commerciali",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/tavoli-per-spazi-piccoli",
+          "name": "Tavoli per spazi piccoli",
+          "type": "auto"
+        },
+        {
+          "path": "/it/showroom/cucine-ikea-piccoli-spazi",
+          "name": "cucine ikea piccoli spazi",
+          "type": "auto"
+        },
+        {
+          "path": "/aziende/noleggio-spazi-per-eventi.html",
+          "name": "noleggio spazi per eventi",
+          "type": "auto"
+        }
+      ]
+    }
+  }
+}
