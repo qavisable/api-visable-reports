@@ -1,0 +1,21 @@
+{
+  "status": 400,
+  "statusText": "",
+  "durationMs": 163,
+  "headers": {
+    "date": "Sat, 05 Dec 2026 02:14:10 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET,PUT,POST,PATCH,OPTIONS,HEAD,DELETE"
+  },
+  "body": {
+    "timestamp": "2026-12-05T02:14:10.601+00:00",
+    "status": 400,
+    "error": "Bad Request",
+    "path": "/api/v1/seo-ranking-page/get"
+  }
+}
